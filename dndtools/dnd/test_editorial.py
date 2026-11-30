@@ -402,13 +402,43 @@ class EditorialFlowTests(TestCase):
         self.client.force_login(self.owner)
         self.client.post(reverse('editorial_decide', args=(translation_proposal.pk,)),
                          {'decision': 'approve'})
-        self.assertContains(self.client.get('/pt-br' + entry.get_absolute_url()), 'PT Close')
+        PublishedTranslation.objects.create(
+            resource='CharacterClass', target_pk=self.test_class.pk, locale='pt-br',
+            payload={'name': 'Classe de Teste'},
+            source_digest=source_digest(self.test_class, translation=True),
+            author=self.owner, reviewer=self.owner)
+
+        index = reverse('supplemental_index', args=('psionics',))
+        filtered = f'{index}?discipline=Clairsentience&class_levels={self.test_class.pk}'
+        switch = reverse('switch_language')
+        portuguese = self.client.get(switch, {'language': 'pt-br', 'next': filtered}, follow=True)
+        self.assertRedirects(portuguese, '/pt-br' + filtered)
+        self.assertContains(portuguese, '<h1>Poderes psiônicos</h1>', html=True)
+        self.assertContains(portuguese, '<label for="facet-discipline">Disciplina</label>', html=True)
+        self.assertContains(portuguese, '<option value="Clairsentience" selected>Clarividência</option>', html=True)
+        self.assertContains(portuguese, 'Classe de Teste 1')
+        self.assertContains(self.client.get('/pt-br' + index, {'q': 'PT Mind Eye'}), entry.get_absolute_url())
+        self.assertNotContains(self.client.get(index, {'q': 'PT Mind Eye'}), entry.get_absolute_url())
+
+        english = self.client.get(switch, {'language': 'en-us', 'next': '/pt-br' + filtered}, follow=True)
+        self.assertRedirects(english, filtered)
+        self.assertContains(english, '<h1>Psionic powers</h1>', html=True)
+        self.assertContains(english, '<label for="facet-discipline">Discipline</label>', html=True)
+        self.assertContains(english, '<option value="Clairsentience" selected>Clairsentience</option>', html=True)
+        self.assertContains(english, 'Test Class 1')
+
+        detail_pt = self.client.get('/pt-br' + entry.get_absolute_url())
+        self.assertContains(detail_pt, 'PT Close')
+        self.assertContains(detail_pt, 'Clarividência')
+        self.assertContains(detail_pt, 'Classe de Teste 1')
+        self.assertNotContains(self.client.get(entry.get_absolute_url()), 'PT Close')
         digest = source_digest(entry)
         entry.psionic_detail.range = 'Medium'
         entry.psionic_detail.save()
         self.assertNotEqual(source_digest(entry), digest)
         self.assertContains(self.client.get('/pt-br' + entry.get_absolute_url()),
                             'Este registro ainda está disponível apenas na versão original em inglês.')
+        self.assertNotContains(self.client.get('/pt-br' + index, {'q': 'PT Mind Eye'}), entry.get_absolute_url())
 
     def test_core_spell_feat_and_monster_can_be_added_through_review(self):
         school = SpellSchool.objects.create(name='Evocation', slug='evocation')

@@ -1,14 +1,14 @@
 from django.core.paginator import Paginator
 from django.db import models
 from django.db.models import F
-from django.db.models.functions import Collate
 from django.http import Http404
 from django.shortcuts import get_object_or_404, redirect, render
 from django.utils.translation import gettext_lazy as _
 
 from dnd.models import SupplementalEntry
-from dnd.catalog_ordering import order_catalog
-from dnd.supplemental.catalog import DETAILS, DISPLAY, FACETS, displayed_details, detail_for
+from dnd.catalog_ordering import order_catalog, search_book_names
+from dnd.supplemental.catalog import DETAILS, DISPLAY, FACETS, displayed_details
+from dnd.templatetags.catalog_i18n import localized_value
 
 
 def _label(kind):
@@ -33,15 +33,13 @@ def index(request, kind):
         entries = entries.prefetch_related(relation + '__class_levels__character_class')
     elif kind == 'monstrous-traits':
         entries = entries.prefetch_related(relation + '__monsters')
-    if query:
-        entries = entries.alias(search_name=Collate(F('name'), 'utf8mb4_0900_ai_ci')).filter(
-            search_name__contains=query)
     book_ids = SupplementalEntry.objects.filter(kind=kind).values_list('rulebook_id', flat=True).distinct()
     from dnd.models import Rulebook
     books = Rulebook.objects.filter(pk__in=book_ids).order_by('name')
     book = request.GET.get('book', '')
     if book.isdigit():
         entries = entries.filter(rulebook_id=int(book))
+    entries = search_book_names(entries, request)
     facets = []
     labels = dict(DISPLAY[kind])
     for name in FACETS[kind]:
@@ -56,7 +54,8 @@ def index(request, kind):
         elif name == 'class_levels':
             from dnd.models import CharacterClass
             ids = model.objects.values_list('class_levels__character_class_id', flat=True).distinct()
-            options = [(str(obj.pk), str(obj)) for obj in CharacterClass.objects.filter(pk__in=ids).order_by('name')]
+            classes = CharacterClass.objects.filter(pk__in=ids).order_by('name')
+            options = [(str(obj.pk), localized_value({'request': request}, obj, 'name')) for obj in classes]
         else:
             from dnd.models import Monster
             ids = model.objects.values_list('monsters__pk', flat=True).distinct()
@@ -90,7 +89,7 @@ def index(request, kind):
     querystring = params.urlencode()
     page = Paginator(entries, page_size).get_page(request.GET.get('page'))
     for entry in page.object_list:
-        entry.summary = displayed_details(entry)[:2] if detail_for(entry) else []
+        entry.summary = displayed_details(entry, request)[:2]
     return render(request, 'dnd/supplemental/index.html', {
         'kind': kind, 'label': label, 'query': query,
         'order': order,
@@ -108,5 +107,5 @@ def detail(request, kind, slug, entry_id):
     fallback = localize_record(request, entry)
     return render(request, 'dnd/supplemental/detail.html', {
         'entry': entry, 'label': label,
-        'typed_details': displayed_details(entry),
+        'typed_details': displayed_details(entry, request),
         'translation_fallback': fallback})

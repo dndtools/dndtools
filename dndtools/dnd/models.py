@@ -2429,12 +2429,12 @@ class SupplementalEntry(models.Model):
     """Source-backed D&D 3.5 mechanics not represented by the recovered schema."""
 
     KINDS = (
-        ('mysteries', 'Shadow casting mysteries'),
-        ('invocations', 'Invocations'),
-        ('psionics', 'Psionic powers'),
-        ('auras', 'Auras'),
-        ('maneuvers', 'Martial maneuvers'),
-        ('monstrous-traits', 'Monstrous traits'),
+        ('mysteries', _('Shadow casting mysteries')),
+        ('invocations', _('Invocations')),
+        ('psionics', _('Psionic powers')),
+        ('auras', _('Auras')),
+        ('maneuvers', _('Martial maneuvers')),
+        ('monstrous-traits', _('Monstrous traits')),
     )
     kind = models.CharField(max_length=24, choices=KINDS)
     rulebook = models.ForeignKey(Rulebook, on_delete=models.PROTECT)
@@ -2497,9 +2497,14 @@ class InvocationDetail(models.Model):
 
 class PsionicPowerDetail(models.Model):
     entry = models.OneToOneField(SupplementalEntry, on_delete=models.CASCADE, related_name='psionic_detail')
-    DISCIPLINES = tuple((name, name) for name in (
-        'Clairsentience', 'Metacreativity', 'Psychokinesis',
-        'Psychometabolism', 'Psychoportation', 'Telepathy'))
+    DISCIPLINES = (
+        ('Clairsentience', _('Clairsentience')),
+        ('Metacreativity', _('Metacreativity')),
+        ('Psychokinesis', _('Psychokinesis')),
+        ('Psychometabolism', _('Psychometabolism')),
+        ('Psychoportation', _('Psychoportation')),
+        ('Telepathy', _('Telepathy')),
+    )
     discipline = models.CharField(max_length=32, choices=DISCIPLINES, blank=True)
     power_points = models.PositiveSmallIntegerField(null=True, blank=True)
     manifestation_time = models.CharField(max_length=100, blank=True)

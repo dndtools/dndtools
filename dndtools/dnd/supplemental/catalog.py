@@ -5,6 +5,7 @@ from django.utils.translation import gettext_lazy as _
 
 from dnd.models import (AuraDetail, InvocationDetail, ManeuverDetail,
                         MonstrousTraitDetail, MysteryDetail, PsionicPowerDetail)
+from dnd.templatetags.catalog_i18n import localized_value
 
 
 DETAILS = {
@@ -61,14 +62,15 @@ def detail_for(entry):
         return None
 
 
-def displayed_details(entry):
+def displayed_details(entry, request):
     detail = detail_for(entry)
     if detail is None:
         return []
     values = []
+    context = {'request': request}
     for name, label in DISPLAY[entry.kind]:
         if name == 'class_levels':
-            value = ', '.join('%s %s' % (row.character_class.name, row.level)
+            value = ', '.join('%s %s' % (localized_value(context, row.character_class, 'name'), row.level)
                               for row in detail.class_levels.all())
         elif name == 'monsters':
             value = ', '.join(monster.name for monster in detail.monsters.all())

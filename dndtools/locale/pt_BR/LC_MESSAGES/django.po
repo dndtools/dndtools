@@ -3522,6 +3522,28 @@ msgstr "Nível de magia equivalente"
 msgid "Class levels"
 msgstr "Níveis por classe"
 
+msgid "Discipline"
+msgstr "Disciplina"
+
+#: dnd/models.py
+msgid "Clairsentience"
+msgstr "Clarividência"
+
+msgid "Metacreativity"
+msgstr "Metacriatividade"
+
+msgid "Psychokinesis"
+msgstr "Psicocinesia"
+
+msgid "Psychometabolism"
+msgstr "Psicometabolismo"
+
+msgid "Psychoportation"
+msgstr "Psicotransporte"
+
+msgid "Telepathy"
+msgstr "Telepatia"
+
 msgid "Power points"
 msgstr "Pontos de poder"
 
