@@ -21,9 +21,15 @@
 ## Publicação e reversão
 
 - O deploy normal verifica backup do fórum antes da atualização. O script de ativação desabilita e habilita novamente `dndtools/discussions` apenas quando a migração nova ainda está pendente; desabilitar não apaga tabelas. Não usar **purge** para reverter: o purge da extensão reverte o esquema e apaga também os dados de discussões.
-- Para reverter somente o código, implantar o commit anterior mantendo as tabelas. Se houver falha de dados, interromper alterações na área e restaurar o backup do fórum conforme o procedimento do deploy, conferindo as coleções criadas depois do backup antes de decidir a recuperação.
+- O workflow exige avanço de SHA. Para reverter somente o código, criar no `master` novos commits que revertam primeiro o merge `83ccaee` e depois o merge `8842678` (com `git revert -m 1`), validar e implantar esse novo HEAD. Manter as tabelas do fórum: o código anterior as ignora e as coleções voltam a ficar disponíveis se a funcionalidade for reaplicada. Se houver falha de dados, interromper alterações na área e restaurar o backup do fórum conforme o procedimento do deploy, conferindo as coleções criadas depois do backup antes de decidir a recuperação.
+
+## Produção verificada
+
+- PRs [#22](https://github.com/lagame/dndtools-1/pull/22) e [#23](https://github.com/lagame/dndtools-1/pull/23) foram integradas. O CI do merge final [46454861270](https://github.com/lagame/dndtools-1/actions/runs/46454861270) passou. O deploy [46455547711](https://github.com/lagame/dndtools-1/actions/runs/46455547711) publicou `83ccaee30bf0af33176e09462bbd09ba9cd68e22`.
+- O workflow verificou o backup do fórum em `/var/backups/dndtools/forum-20261130-155410` e o backup MySQL em `/srv/rvn-storage/backups/dndtools/dndtools-mysql-2026-11-30-125357.sql.gz`; a ativação da extensão foi registrada no log. A leitura direta do VPS confirmou o SHA, a árvore Git limpa, serviços ativos e as tabelas `phpbb_dnd_collections` e `phpbb_dnd_collection_items` criadas e vazias.
+- As páginas públicas PT-BR e EN, a tela de salvar, o link na ficha e o fórum retornaram HTTP 200. As páginas My D&D enviaram `no-store` e `noindex`; uma coleção requisitada sem login retornou HTTP 403. `www.dndtools.quest` redirecionou para o domínio principal. Os containers vizinhos HeroForge e Cursai permaneceram ativos.
 
 ## Limites e pendências
 
-- O teste real foi no laboratório SQLite; a migração de produção MySQL será verificada no workflow e na leitura pública após o deploy.
+- O teste autenticado de ponta a ponta foi feito no laboratório SQLite. O fórum de produção também usa SQLite; o esquema e as páginas públicas foram conferidos após o deploy, mas não foi criada uma conta temporária em produção para testar operações autenticadas.
 - A política descreve o comportamento implementado, mas a identificação jurídica do controlador e a retenção exata dos backups e da Cloudflare ainda precisam da revisão do responsável registrada em `docs/identity-privacy-qa-2026-11-15.md`.
