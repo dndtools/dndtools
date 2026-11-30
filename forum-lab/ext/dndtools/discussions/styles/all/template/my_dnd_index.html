@@ -1,6 +1,6 @@
 {% INCLUDE 'overall_header.html' %}
 <main class="dnd-my-dnd" style="max-width: 52rem; margin: 1rem auto; padding: 0 1rem;">
-  <h1>My D&amp;D</h1>
+  <h1>{% if DND_PT %}Minhas coleções{% else %}My collections{% endif %}</h1>
   {% if not DND_LOGGED_IN %}
     <p>{% if DND_PT %}Entre no fórum para criar e acessar suas coleções privadas.{% else %}Log in to the forum to create and access your private collections.{% endif %}</p>
     <p><a class="button" href="{{ DND_LOGIN_URL }}">{% if DND_PT %}Entrar{% else %}Log in{% endif %}</a></p>

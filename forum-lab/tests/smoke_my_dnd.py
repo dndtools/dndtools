@@ -75,8 +75,10 @@ def main():
                 assert "/my-dnd/save/spell/1094" in page.url
                 expect(page.get_by_text("Crie sua primeira coleção", exact=False)).to_be_visible()
                 page.goto(BASE + "/forum/app.php/my-dnd?dnd_lang=en-us")
+                expect(page.get_by_role("heading", name="My collections")).to_be_visible()
                 expect(page.get_by_label("New collection")).to_be_visible()
                 page.goto(BASE + "/forum/app.php/my-dnd?dnd_lang=pt-br")
+                expect(page.get_by_role("heading", name="Minhas coleções")).to_be_visible()
                 expect(page.get_by_label("Nova coleção")).to_be_visible()
                 invalid_csrf = page.request.post(BASE + "/forum/app.php/my-dnd", form={
                     "action": "create", "name": "bad csrf",
