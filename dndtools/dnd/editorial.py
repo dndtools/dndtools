@@ -69,14 +69,7 @@ RESOURCE_LABELS = {
     'ItemAuraType': _('Item aura types'), 'ItemActivationType': _('Item activation types'),
     'SupplementalEntry': _('Additional mechanics'),
 }
-KIND_LABELS = {
-    'mysteries': _('Shadow casting mysteries'),
-    'invocations': _('Invocations'),
-    'psionics': _('Psionic powers'),
-    'auras': _('Auras'),
-    'maneuvers': _('Martial maneuvers'),
-    'monstrous-traits': _('Monstrous traits'),
-}
+KIND_LABELS = dict(SupplementalEntry.KINDS)
 FIELD_LABELS = {
     'name': _('Name'), 'rulebook': _('Rulebook'), 'dnd_edition': _('Edition'),
     'page': _('Page'), 'page_from': _('First page'), 'page_to': _('Last page'),
