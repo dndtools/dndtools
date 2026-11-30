@@ -23,7 +23,7 @@ Inventário conferido contra `d603f04:dndtools/templates/dnd/menu.html`, os menu
 | Bestiary → Monstrous Traits, Templates | Bestiary → itens com selo Planned | Eram apenas anúncios sem rota |
 | Items → Magical | Items → Magical items | `/items/` |
 | Items → Mundane / Alchemical | Items → item com selo Planned | Era apenas anúncio sem rota |
-| My D&D | My D&D com selo Planned | Nunca houve área funcional nesse menu |
+| My D&D | My D&D | `/forum/app.php/my-dnd`; coleções privadas da conta do fórum quando a integração está habilitada |
 | Contacts → Contact Us, News, Staff | Contacts → Contact us, News, Staff | `/contacts/`, `/`, `/contacts/staff/` |
 | Android | Contacts → Android | `/contacts/android/`; o texto antigo não consta do snapshot, e a página informa a lacuna |
 

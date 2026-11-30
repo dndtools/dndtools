@@ -1,0 +1,24 @@
+{% INCLUDE 'overall_header.html' %}
+<main class="dnd-my-dnd" style="max-width: 52rem; margin: 1rem auto; padding: 0 1rem;">
+  <p><a href="{{ DND_RECORD_URL }}">← {{ DND_RECORD_NAME }}</a></p>
+  <h1>{% if DND_PT %}Salvar em My D&amp;D{% else %}Save to My D&amp;D{% endif %}</h1>
+  {% if not DND_LOGGED_IN %}
+    <p>{% if DND_PT %}Entre no fórum para salvar esta referência em uma coleção privada.{% else %}Log in to the forum to save this reference in a private collection.{% endif %}</p>
+    <a class="button" href="{{ DND_LOGIN_URL }}">{% if DND_PT %}Entrar{% else %}Log in{% endif %}</a>
+  {% elseif not collections %}
+    <p>{% if DND_PT %}Crie sua primeira coleção para salvar esta referência.{% else %}Create your first collection to save this reference.{% endif %}</p>
+    <a class="button" href="{{ DND_INDEX_URL }}">{% if DND_PT %}Criar coleção{% else %}Create collection{% endif %}</a>
+  {% else %}
+    <form method="post" action="{{ DND_SAVE_URL }}">
+      <label for="dnd-target-collection">{% if DND_PT %}Coleção{% else %}Collection{% endif %}</label>
+      <select id="dnd-target-collection" name="collection_id" required>
+        {% for collection in collections %}<option value="{{ collection.ID }}">{{ collection.NAME }}</option>{% endfor %}
+      </select>
+      <input type="hidden" name="action" value="save">
+      {{ S_FORM_TOKEN }}
+      <button class="button" type="submit">{% if DND_PT %}Salvar referência{% else %}Save reference{% endif %}</button>
+    </form>
+    <p><a href="{{ DND_INDEX_URL }}">{% if DND_PT %}Gerenciar coleções{% else %}Manage collections{% endif %}</a></p>
+  {% endif %}
+</main>
+{% INCLUDE 'overall_footer.html' %}

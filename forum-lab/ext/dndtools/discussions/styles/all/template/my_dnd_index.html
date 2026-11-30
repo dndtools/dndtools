@@ -1,0 +1,28 @@
+{% INCLUDE 'overall_header.html' %}
+<main class="dnd-my-dnd" style="max-width: 52rem; margin: 1rem auto; padding: 0 1rem;">
+  <h1>My D&amp;D</h1>
+  {% if not DND_LOGGED_IN %}
+    <p>{% if DND_PT %}Entre no fórum para criar e acessar suas coleções privadas.{% else %}Log in to the forum to create and access your private collections.{% endif %}</p>
+    <p><a class="button" href="{{ DND_LOGIN_URL }}">{% if DND_PT %}Entrar{% else %}Log in{% endif %}</a></p>
+  {% else %}
+    <p>{% if DND_PT %}Organize referências do catálogo em coleções privadas da sua conta do fórum.{% else %}Organize catalog references in private collections linked to your forum account.{% endif %}</p>
+    {% if DND_ERROR == 'invalid' %}<p role="alert">{% if DND_PT %}Informe um nome de até 80 caracteres.{% else %}Enter a name of up to 80 characters.{% endif %}</p>{% endif %}
+    {% if DND_ERROR == 'duplicate' %}<p role="alert">{% if DND_PT %}Você já tem uma coleção com esse nome.{% else %}You already have a collection with that name.{% endif %}</p>{% endif %}
+    <form method="post" action="{{ DND_INDEX_URL }}">
+      <label for="dnd-collection-name">{% if DND_PT %}Nova coleção{% else %}New collection{% endif %}</label>
+      <input id="dnd-collection-name" name="name" maxlength="80" required>
+      <input type="hidden" name="action" value="create">
+      {{ S_FORM_TOKEN }}
+      <button class="button" type="submit">{% if DND_PT %}Criar coleção{% else %}Create collection{% endif %}</button>
+    </form>
+    <h2>{% if DND_PT %}Suas coleções{% else %}Your collections{% endif %}</h2>
+    <ul>
+    {% for collection in collections %}
+      <li><a href="{{ collection.URL }}">{{ collection.NAME }}</a> ({{ collection.COUNT }})</li>
+    {% else %}
+      <li>{% if DND_PT %}Nenhuma coleção ainda.{% else %}No collections yet.{% endif %}</li>
+    {% endfor %}
+    </ul>
+  {% endif %}
+</main>
+{% INCLUDE 'overall_footer.html' %}

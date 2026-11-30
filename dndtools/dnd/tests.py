@@ -39,11 +39,14 @@ class ForumNavigationTests(TestCase):
     @override_settings(FORUM_ENABLED=False)
     def test_forum_link_is_hidden_without_local_forum(self):
         self.assertNotContains(self.client.get('/'), 'class="forum-nav-link"')
+        self.assertNotContains(self.client.get('/'), '/forum/app.php/my-dnd')
 
     @override_settings(FORUM_ENABLED=True)
     def test_forum_link_uses_local_gateway_in_both_languages(self):
         self.assertContains(self.client.get('/'), 'class="forum-nav-link" href="/forum/">Forum</a>')
         self.assertContains(self.client.get('/pt-br/'), 'class="forum-nav-link" href="/forum/">Fórum</a>')
+        self.assertContains(self.client.get('/'), 'href="/forum/app.php/my-dnd"')
+        self.assertContains(self.client.get('/pt-br/'), 'href="/forum/app.php/my-dnd"')
 
 
 class RecordDiscussionTests(TestCase):
@@ -52,6 +55,9 @@ class RecordDiscussionTests(TestCase):
         request = SimpleNamespace(resolver_match=SimpleNamespace(url_name='spell_detail'), LANGUAGE_CODE='en-us')
         result = record_discussions({'request': request, 'spell': SimpleNamespace(pk=2474)})
         self.assertEqual(result, {'discussion_kind': 'spell', 'discussion_id': 2474, 'discussion_language': 'en-us'})
+        from django.template.loader import render_to_string
+        self.assertIn('/forum/app.php/my-dnd/save/spell/2474?dnd_lang=en-us',
+                      render_to_string('dnd/discussions/widget.html', result))
         request.LANGUAGE_CODE = 'pt-br'
         self.assertEqual(record_discussions({'request': request, 'spell': SimpleNamespace(pk=2474)}), {
             'discussion_kind': 'spell', 'discussion_id': 2474, 'discussion_language': 'pt-br',
