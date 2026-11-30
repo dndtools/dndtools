@@ -6,7 +6,7 @@
       <h2 id="record-discussions-heading">{% translate 'Discuss this record' %}</h2>
       <p>{% translate 'Questions, interpretations and corrections stay connected to this catalog entry.' %}</p>
     </div>
-    <a href="/forum/">{% translate 'Open the forum' %} →</a>
+    <div><a href="/forum/app.php/my-dnd/save/{{ discussion_kind }}/{{ discussion_id }}?dnd_lang={{ discussion_language }}">{% translate 'Save to My D&D' %}</a> · <a href="/forum/">{% translate 'Open the forum' %} →</a></div>
   </div>
   <iframe class="record-discussions-frame" title="{% translate 'Discussions for this record' %}" src="/forum/app.php/record/{{ discussion_kind }}/{{ discussion_id }}?dnd_lang={{ discussion_language }}" loading="lazy"></iframe>
 </section>

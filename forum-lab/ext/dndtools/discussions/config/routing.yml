@@ -3,3 +3,22 @@ dndtools_discussions_record:
     defaults:
         _controller: dndtools.discussions.controller:display
     methods: [GET]
+dndtools_collections_index:
+    path: /my-dnd
+    defaults:
+        _controller: dndtools.discussions.collections:index
+    methods: [GET, POST]
+dndtools_collections_detail:
+    path: /my-dnd/collection/{collection_id}
+    defaults:
+        _controller: dndtools.discussions.collections:detail
+    requirements:
+        collection_id: \d+
+    methods: [GET, POST]
+dndtools_collections_save:
+    path: /my-dnd/save/{kind}/{id}
+    defaults:
+        _controller: dndtools.discussions.collections:save
+    requirements:
+        id: \d+
+    methods: [GET, POST]

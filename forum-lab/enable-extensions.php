@@ -12,6 +12,13 @@ $phpEx = 'php';
 require $phpbb_root_path . 'common.' . $phpEx;
 
 $extensions = $phpbb_container->get('ext.manager');
+$collections_migration = '\\dndtools\\discussions\\migrations\\add_collections';
+if ($extensions->is_enabled('dndtools/discussions') &&
+    $phpbb_container->get('migrator')->migration_state($collections_migration) === false)
+{
+    // phpBB runs new extension migrations when the extension is enabled again.
+    $extensions->disable('dndtools/discussions');
+}
 foreach (['dndtools/discussions', 'alfredoramos/markdown'] as $name)
 {
     if (!$extensions->is_enabled($name))

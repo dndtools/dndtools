@@ -3702,6 +3702,9 @@ msgstr "Dúvidas, interpretações e correções ficam ligadas a esta ficha do c
 msgid "Open the forum"
 msgstr "Abrir o fórum"
 
+msgid "Save to My D&D"
+msgstr "Salvar em Meu D&D"
+
 msgid "Discussions for this record"
 msgstr "Discussões deste registro"
 

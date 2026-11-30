@@ -1,6 +1,7 @@
 """Catalog navigation shared by desktop and compact layouts."""
 
 from django.urls import reverse
+from django.conf import settings
 from django.utils.translation import gettext_lazy as _
 
 from dnd.models import DndEdition
@@ -112,7 +113,8 @@ def catalog_navigation(request):
             _link('Maintainer', 'staff'),
             _link('Android', 'android'),
         ]),
-        _link('My D&D', planned=True),
+        _link('My D&D', url='/forum/app.php/my-dnd' if settings.FORUM_ENABLED else '',
+              planned=not settings.FORUM_ENABLED),
     ]
 
     path = request.path
