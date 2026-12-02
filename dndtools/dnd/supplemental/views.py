@@ -1,14 +1,16 @@
 from django.core.paginator import Paginator
 from django.db import models
-from django.db.models import F
+from django.db.models import Exists, F, OuterRef, Q
 from django.http import Http404
 from django.shortcuts import get_object_or_404, redirect, render
 from django.utils.translation import gettext_lazy as _
 
-from dnd.models import SupplementalEntry
+from dnd.models import PsionicClassLevel, PsionicMantleLevel, SupplementalEntry
 from dnd.catalog_ordering import order_catalog, search_book_names
-from dnd.supplemental.catalog import DETAILS, DISPLAY, FACETS, displayed_details
-from dnd.templatetags.catalog_i18n import localized_value
+from dnd.supplemental.catalog import DETAILS, DISPLAY, FACETS, displayed_details, psionic_class_label
+
+
+PSIONIC_ACCESS_RELATED = ('psionic_detail__class_levels__character_class', 'psionic_detail__mantle_levels')
 
 
 def _label(kind):
@@ -16,6 +18,26 @@ def _label(kind):
         return dict(SupplementalEntry.KINDS)[kind]
     except KeyError:
         raise Http404
+
+
+def _psionic_point_options(detail_model):
+    costs = set()
+    for model in (detail_model, PsionicClassLevel, PsionicMantleLevel):
+        costs.update(model.objects.filter(power_points__isnull=False).order_by()
+                     .values_list('power_points', flat=True).distinct())
+    return [(str(value), str(value)) for value in sorted(costs)]
+
+
+def _filter_psionic_access(entries, class_id, points):
+    classes = PsionicClassLevel.objects.filter(power__entry_id=OuterRef('pk'))
+    if class_id is not None:
+        classes = classes.filter(character_class_id=class_id)
+        if points is not None:
+            classes = classes.filter(Q(power__power_points=points) | Q(power_points=points))
+        return entries.filter(Exists(classes))
+    mantles = PsionicMantleLevel.objects.filter(power__entry_id=OuterRef('pk'), power_points=points)
+    return entries.filter(Q(psionic_detail__power_points=points)
+                          | Exists(classes.filter(power_points=points)) | Exists(mantles))
 
 
 def index(request, kind):
@@ -30,7 +52,7 @@ def index(request, kind):
     entries = (SupplementalEntry.objects.filter(kind=kind)
                .select_related(*related).order_by('name', 'pk'))
     if kind == 'psionics':
-        entries = entries.prefetch_related(relation + '__class_levels__character_class')
+        entries = entries.prefetch_related(*PSIONIC_ACCESS_RELATED)
     elif kind == 'monstrous-traits':
         entries = entries.prefetch_related(relation + '__monsters')
     book_ids = SupplementalEntry.objects.filter(kind=kind).values_list('rulebook_id', flat=True).distinct()
@@ -41,10 +63,13 @@ def index(request, kind):
         entries = entries.filter(rulebook_id=int(book))
     entries = search_book_names(entries, request)
     facets = []
+    psionic_filters = {}
     labels = dict(DISPLAY[kind])
     for name in FACETS[kind]:
         field = None if name in ('class_levels', 'monsters') else model._meta.get_field(name)
-        if field and field.choices:
+        if kind == 'psionics' and name == 'power_points':
+            options = _psionic_point_options(model)
+        elif field and field.choices:
             options = [(str(value), label) for value, label in field.choices]
         elif field and isinstance(field, models.ForeignKey):
             ids = model.objects.values_list(name + '_id', flat=True).distinct()
@@ -55,21 +80,25 @@ def index(request, kind):
             from dnd.models import CharacterClass
             ids = model.objects.values_list('class_levels__character_class_id', flat=True).distinct()
             classes = CharacterClass.objects.filter(pk__in=ids).order_by('name')
-            options = [(str(obj.pk), localized_value({'request': request}, obj, 'name')) for obj in classes]
+            options = [(str(obj.pk), psionic_class_label({'request': request}, obj)) for obj in classes]
         else:
             from dnd.models import Monster
             ids = model.objects.values_list('monsters__pk', flat=True).distinct()
             options = [(str(obj.pk), str(obj)) for obj in Monster.objects.filter(pk__in=ids).order_by('name')]
         selected = request.GET.get(name, '')
         if selected and selected in {str(value) for value, _ in options}:
-            lookup = '%s__%s' % (relation, name)
-            if name == 'class_levels':
-                lookup += '__character_class_id'
-            elif name in ('monsters',) or (field and isinstance(field, models.ForeignKey)):
-                lookup += '__pk'
-            entries = entries.filter(**{lookup: selected}).distinct()
+            if kind == 'psionics' and name in ('class_levels', 'power_points'):
+                psionic_filters[name] = int(selected)
+            else:
+                lookup = '%s__%s' % (relation, name)
+                if name == 'monsters' or (field and isinstance(field, models.ForeignKey)):
+                    lookup += '__pk'
+                entries = entries.filter(**{lookup: selected}).distinct()
         facets.append({'name': name, 'label': labels.get(name, _('Class')),
                        'options': options, 'selected': selected})
+    if psionic_filters:
+        entries = _filter_psionic_access(entries, psionic_filters.get('class_levels'),
+                                        psionic_filters.get('power_points'))
     order = request.GET.get('order', '')
     if order in ('details', '-details'):
         detail_field = {
@@ -100,7 +129,10 @@ def index(request, kind):
 
 def detail(request, kind, slug, entry_id):
     label = _label(kind)
-    entry = get_object_or_404(SupplementalEntry.objects.select_related('rulebook', DETAILS[kind][0]), pk=entry_id, kind=kind)
+    entries = SupplementalEntry.objects.select_related('rulebook', DETAILS[kind][0])
+    if kind == 'psionics':
+        entries = entries.prefetch_related(*PSIONIC_ACCESS_RELATED)
+    entry = get_object_or_404(entries, pk=entry_id, kind=kind)
     if slug != entry.slug:
         return redirect(entry.get_absolute_url(), permanent=True)
     from dnd.localization import localize_record

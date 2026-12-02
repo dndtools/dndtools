@@ -2516,13 +2516,43 @@ class PsionicPowerDetail(models.Model):
 
 
 class PsionicClassLevel(models.Model):
+    SPECIALTIES = (
+        ('Egoist', _('Egoist')),
+        ('Kineticist', _('Kineticist')),
+        ('Nomad', _('Nomad')),
+        ('Seer', _('Seer')),
+        ('Shaper', _('Shaper')),
+        ('Telepath', _('Telepath')),
+    )
     power = models.ForeignKey(PsionicPowerDetail, on_delete=models.CASCADE, related_name='class_levels')
     character_class = models.ForeignKey(CharacterClass, on_delete=models.PROTECT)
     level = models.PositiveSmallIntegerField()
+    specialty = models.CharField(max_length=16, choices=SPECIALTIES, blank=True, default='')
+    power_points = models.PositiveSmallIntegerField(null=True, blank=True)
 
     class Meta:
-        constraints = [models.UniqueConstraint(fields=('power', 'character_class'),
-                                               name='unique_psionic_class_level')]
+        constraints = [models.UniqueConstraint(fields=('power', 'character_class', 'specialty'),
+                                               name='unique_psionic_class_access')]
+
+
+class PsionicMantleLevel(models.Model):
+    MANTLES = (
+        ('Elements', _('Elements')),
+        ('Justice', _('Justice')),
+        ('Magic', _('Magic')),
+        ('Natural World', _('Natural World')),
+        ('Pain and Suffering', _('Pain and Suffering')),
+        ('Physical Power', _('Physical Power')),
+        ('Time', _('Time')),
+    )
+    power = models.ForeignKey(PsionicPowerDetail, on_delete=models.CASCADE, related_name='mantle_levels')
+    mantle = models.CharField(max_length=32, choices=MANTLES)
+    level = models.PositiveSmallIntegerField()
+    power_points = models.PositiveSmallIntegerField(null=True, blank=True)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=('power', 'mantle'),
+                                               name='unique_psionic_mantle_access')]
 
 
 class AuraDetail(models.Model):

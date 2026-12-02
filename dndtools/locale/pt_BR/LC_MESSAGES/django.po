@@ -3522,27 +3522,125 @@ msgstr "Nível de magia equivalente"
 msgid "Class levels"
 msgstr "Níveis por classe"
 
+msgid "Mantle levels"
+msgstr "Níveis por manto"
+
+msgid "Psionic accesses"
+msgstr "Acessos psiônicos"
+
+msgid ""
+"Use canonical English names. One line per access: class | Name | Level | Specialty | PP, "
+"or mantle | Name | Level | | PP. Omit trailing fields that do not apply."
+msgstr ""
+"Use os nomes canônicos em inglês. Preencha um acesso por linha no formato "
+"class | Nome | Nível | Especialidade | PP ou mantle | Nome | Nível | | PP. "
+"Omita os campos finais que não se aplicam."
+
+msgid "Use one access per line in the published format."
+msgstr "Preencha um acesso por linha no formato indicado."
+
+msgid "Access level and power points must be whole numbers."
+msgstr "Informe números inteiros para o nível de acesso e os pontos de poder."
+
+msgid "An access level must be from 0 to 9."
+msgstr "Informe um nível de acesso entre 0 e 9."
+
+msgid "Access power points must be from 0 to 32767."
+msgstr "Informe um custo entre 0 e 32.767 pontos de poder por acesso."
+
+msgid "Choose one existing class for each class access."
+msgstr "Selecione uma classe cadastrada para cada acesso por classe."
+
+msgid "Choose a valid Psion specialty for this class access."
+msgstr "Selecione uma especialidade válida do Psiônico para este acesso."
+
+msgid "Choose a known mantle and leave its specialty blank."
+msgstr "Selecione um manto reconhecido e deixe a especialidade em branco."
+
+msgid "Each psionic access must be unique."
+msgstr "Informe cada acesso psiônico uma única vez."
+
+msgid "Too many psionic accesses."
+msgstr "Limite de acessos psiônicos excedido."
+
+msgid "Use either psionic accesses or the legacy class levels."
+msgstr "Preencha os acessos psiônicos ou os níveis por classe do formato anterior."
+
+msgid "Enter at least one psionic access."
+msgstr "Informe pelo menos um acesso psiônico."
+
+msgid "Enter a common power point cost or a power point cost for each access."
+msgstr "Informe um custo comum em pontos de poder ou o custo de cada acesso."
+
+#, python-format
+msgid "%(access)s (%(points)s power point)"
+msgid_plural "%(access)s (%(points)s power points)"
+msgstr[0] "%(access)s (%(points)s ponto de poder)"
+msgstr[1] "%(access)s (%(points)s pontos de poder)"
+
 msgid "Discipline"
 msgstr "Disciplina"
 
 #: dnd/models.py
 msgid "Clairsentience"
-msgstr "Clarividência"
+msgstr "Clarissenciência"
 
 msgid "Metacreativity"
 msgstr "Metacriatividade"
 
 msgid "Psychokinesis"
-msgstr "Psicocinesia"
+msgstr "Psicocinese"
 
 msgid "Psychometabolism"
 msgstr "Psicometabolismo"
 
 msgid "Psychoportation"
-msgstr "Psicotransporte"
+msgstr "Psicoportação"
 
 msgid "Telepathy"
 msgstr "Telepatia"
+
+msgid "Psion"
+msgstr "Psiônico"
+
+msgid "Wilder"
+msgstr "Instintivo"
+
+msgid "Lurk"
+msgstr "Espreitador"
+
+msgid "Psychic Warrior"
+msgstr "Guerreiro Psíquico"
+
+msgid "Egoist"
+msgstr "Egoísta"
+
+msgid "Nomad"
+msgstr "Nômade"
+
+msgid "Seer"
+msgstr "Vidente"
+
+msgid "Shaper"
+msgstr "Modelador"
+
+msgid "Elements"
+msgstr "Elementos"
+
+msgid "Justice"
+msgstr "Justiça"
+
+msgid "Natural World"
+msgstr "Mundo Natural"
+
+msgid "Pain and Suffering"
+msgstr "Dor e Sofrimento"
+
+msgid "Physical Power"
+msgstr "Poder Físico"
+
+msgid "Time"
+msgstr "Tempo"
 
 msgid "Power points"
 msgstr "Pontos de poder"
@@ -3551,10 +3649,10 @@ msgid "Manifestation time"
 msgstr "Tempo de manifestação"
 
 msgid "Power resistance"
-msgstr "Resistência a poder"
+msgstr "Resistência ao Poder"
 
 msgid "Augment"
-msgstr "Aumento"
+msgstr "Ampliar"
 
 msgid "Radius"
 msgstr "Raio"

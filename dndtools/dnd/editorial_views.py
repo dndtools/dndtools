@@ -36,6 +36,7 @@ from dnd.editorial_import import (DOWNLOAD_FORMATS, INLINE_BYTES, INLINE_ROWS, M
 from dnd.editorial_batches import (CANCELLABLE_STATES, WORKING_STATES, enqueue_batch, notify_direct_import,
                                    review_expired, update_batch_from_review)
 from dnd.supplemental.catalog import detail_for
+from dnd.supplemental.forms import format_accesses
 
 
 logger = logging.getLogger(__name__)
@@ -527,11 +528,17 @@ def review(request, proposal_id):
                              target=original, structured=typed)()
         detail = detail_for(original) if original else None
         for name, value in proposal.payload.items():
+            if name == 'detail_accesses' and not value:
+                continue
+            if name == 'detail_class_levels' and proposal.payload.get('detail_accesses'):
+                continue
             field = form.fields.get(name)
             before = ''
             if original:
                 if name.startswith('detail_') and detail:
-                    if name == 'detail_class_levels':
+                    if name == 'detail_accesses':
+                        before = format_accesses(detail)
+                    elif name == 'detail_class_levels':
                         before = '\n'.join('%s | %s' % (row.character_class.name, row.level)
                                            for row in detail.class_levels.select_related('character_class'))
                     else:
