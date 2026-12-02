@@ -3,10 +3,12 @@ from django.conf import settings
 from django.contrib.auth.models import User
 from django.test import TestCase
 from django.utils.crypto import get_random_string
+from django.utils import translation
 
 from dnd.editorial import source_digest
 from dnd.models import (CharacterClass, CharacterClassVariant, DndEdition, Feat,
-                        PublishedTranslation, Rulebook, Skill, SkillVariant,
+                        Race, RaceSize, RaceSpeed, RaceSpeedType, PublishedTranslation,
+                        Rulebook, Skill, SkillVariant,
                         TextFeatPrerequisite)
 
 
@@ -88,3 +90,32 @@ class VariantTranslationTests(TestCase):
         self.assertContains(self.client.get('/pt-br' + feat.get_absolute_url()), prerequisite.text)
         self.assertNotContains(self.client.get('/pt-br' + feat.get_absolute_url()),
                                'Apenas no 1º nível ou treinamento especial')
+
+    def test_race_localizes_size_speed_and_distinct_space_and_reach(self):
+        size = RaceSize.objects.create(name='Medium', order=1)
+        land = RaceSpeedType.objects.create(name='Land')
+        race = Race.objects.create(rulebook=self.book, size=size, name='Test Folk',
+                                   slug='test-folk', space=5, reach=10)
+        speed = RaceSpeed.objects.create(race=race, type=land, speed=30)
+        self.translate(size, {'name': 'Médio'})
+        self.translate(land, {'name': 'Terrestre'})
+        for path in (race.get_absolute_url(), race.get_absolute_url_mobile()):
+            pt = self.client.get('/pt-br' + path, follow=True)
+            for text in ('Médio', 'Terrestre 9 m', '1,5 m', '3 m'):
+                self.assertContains(pt, text)
+            en = self.client.get(path, follow=True)
+            for text in ('Medium', 'Land 30 ft.', '5 ft.', '10 ft.'):
+                self.assertContains(en, text)
+        race.refresh_from_db()
+        speed.refresh_from_db()
+        self.assertEqual((race.space, race.reach, speed.speed), (5, 10, 30))
+
+    def test_distance_display_preserves_zero_and_missing_values(self):
+        from dnd.templatetags.custom_filters import catalog_distance_feet
+        with translation.override('pt-br'):
+            self.assertEqual(catalog_distance_feet(0), '0 m')
+            self.assertEqual(catalog_distance_feet(5), '1,5 m')
+            self.assertEqual(catalog_distance_feet(None), '—')
+        with translation.override('en-us'):
+            self.assertEqual(catalog_distance_feet(0), '0 ft.')
+            self.assertEqual(catalog_distance_feet(5), '5 ft.')

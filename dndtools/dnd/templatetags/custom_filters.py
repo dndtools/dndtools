@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 from django import template
+from decimal import Decimal
 from django.utils.safestring import mark_safe
 from django.utils.translation import get_language
 import dndproject.settings
@@ -75,6 +76,17 @@ def _catalog_ordinal(value):
 def _catalog_thousands_separator(value):
     formatted = int_with_commas(value)
     return formatted.replace(',', '.') if get_language() == 'pt-br' else formatted
+
+
+@register.filter
+def catalog_distance_feet(value):
+    """Display stored feet using the project's 0.3 m/foot PT-BR convention."""
+    if value is None:
+        return '—'
+    if get_language() == 'pt-br':
+        meters = format((Decimal(str(value)) * Decimal('0.3')).normalize(), 'f')
+        return meters.replace('.', ',') + ' m'
+    return '%s ft.' % value
 
 
 register.filter('boolean_as_img', _boolean_as_img)

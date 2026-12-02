@@ -37,7 +37,7 @@
         <tr>
             <th>{% translate 'Size:' %}</th>
             <td>
-                {{ race.size }}
+                {% localized_value race.size 'name' %}
             </td>
         </tr>
         <tr>
@@ -45,7 +45,7 @@
             <td>
                 {% for speed in race_speeds %}
                     {% if not forloop.first %}, {% endif %}
-                    {{ speed.type }} {{ speed.speed }}
+                    {% localized_value speed.type 'name' %}{% if speed.type.extra %} ({% localized_value speed.type 'extra' %}){% endif %} {{ speed.speed|catalog_distance_feet }}
                 {% endfor %}
             </td>
         </tr>
@@ -80,15 +80,13 @@
         <tr class="separator">
             <th>{% translate 'Space:' %}</th>
             <td>
-                {{ race.space }}
-                feet
+                {{ race.space|catalog_distance_feet }}
             </td>
         </tr>
         <tr>
             <th>{% translate 'Reach:' %}</th>
             <td>
-                {{ race.space }}
-                feet
+                {{ race.reach|catalog_distance_feet }}
             </td>
         </tr>
         {% if race.natural_armor %}
