@@ -9,7 +9,7 @@
     {{ feat_paginator.print_rel_prev_next }}
     {{ block.super }}
 {% endblock %}
-{% block title %}{% localized skill 'name' %} &ndash; Skills{% endblock %}
+{% block title %}{% localized skill 'name' %} &ndash; {% translate 'Skills' %}{% endblock %}
 {% block meta_description %}{% localized skill 'name' %} · {% translate 'Skills' %} · D&amp;D Tools{% endblock %}
 
 {% block breadcrumbs %}
@@ -27,9 +27,9 @@
 
 {% block content %}
 
-<h2>{% localized skill 'name' %} <span class="small">({{ skill.base_skill }}{% if skill.trained_only %}; Trained only{% endif %}{% if skill.armor_check_penalty %}; Armor check penalty{% endif %})</span></h2>
+<h2>{% localized skill 'name' %} <span class="small">({{ skill.base_skill }}{% if skill.trained_only %}; {% translate 'Trained only' %}{% endif %}{% if skill.armor_check_penalty %}; {% translate 'Armor check penalty' %}{% endif %})</span></h2>
 {% if selected_variant %}
-    <p>(<a href="{% url 'skills_in_rulebook' selected_variant.rulebook.slug selected_variant.rulebook.id %}">{% localized selected_variant.rulebook 'name' %}</a> variant, p. {{ selected_variant.page }})</p>
+    <p>(<a href="{% url 'skills_in_rulebook' selected_variant.rulebook.slug selected_variant.rulebook.id %}">{% localized selected_variant.rulebook 'name' %}</a> {% translate 'variant' %}, p. {{ selected_variant.page }})</p>
 
     {% with selected_variant as skill_variant %}
         {% include "dnd/skills/skill_variant_inner.html" %}

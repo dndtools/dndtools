@@ -2,7 +2,7 @@
 
 from dnd.editorial import source_digest, translatable_fields
 from dnd.models import PublishedTranslation
-from dnd.models import SupplementalEntry
+from dnd.models import SkillVariant, SupplementalEntry
 from dnd.utilities import update_html_cache_attributes
 
 
@@ -27,8 +27,9 @@ def localize_record(request, obj):
                 setattr(detail_for(obj), field[7:], value)
             else:
                 setattr(obj, field, value)
-                if hasattr(obj, field + '_html'):
+                html_field = 'check_html' if isinstance(obj, SkillVariant) and field == 'check_text' else field + '_html'
+                if hasattr(obj, html_field):
                     preserve_source = isinstance(obj, SupplementalEntry) and obj.kind == 'psionics'
-                    update_html_cache_attributes(obj, field, normalize_source=not preserve_source)
+                    update_html_cache_attributes(obj, (field, html_field), normalize_source=not preserve_source)
     obj._dnd_locale_fallback = False
     return False

@@ -50,7 +50,7 @@
         {{ req_special.format_value }},
     {% endfor %}
     {% for req_text in feat.textfeatprerequisite_set.all %}
-        {{ req_text.text }},
+        {% localized_value req_text 'text' %},
     {% endfor %}
 </p>
 {% if required_by_feats %}

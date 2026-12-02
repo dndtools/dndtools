@@ -49,9 +49,10 @@ def create_hr(s):
 
 def update_html_cache_attributes(object, *args, normalize_source=True):
     for attr_name in args:
-        html_attr_name = '%s_html' % attr_name
         if isinstance(attr_name, tuple):
             attr_name, html_attr_name = attr_name
+        else:
+            html_attr_name = '%s_html' % attr_name
         value = getattr(object, attr_name)
 
         if normalize_source:
