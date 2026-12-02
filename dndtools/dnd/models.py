@@ -1904,6 +1904,7 @@ class Race(models.Model):
 
     def save(self, *args, **kwargs):
         update_html_cache_attributes(self, 'description', 'combat', 'racial_traits')
+        resize_image = bool(self.image and not self.image._committed)
         pending_image = self.image if self.image and not self.pk and not self.image._committed else None
         with transaction.atomic():
             if pending_image:
@@ -1914,7 +1915,7 @@ class Race(models.Model):
                 super(Race, self).save(update_fields=['image'])
 
             # resize
-            if self.image:
+            if resize_image:
                 filename = self.image.path
                 with Image.open(filename) as image:
                     image.thumbnail((500, 500), Image.Resampling.LANCZOS)

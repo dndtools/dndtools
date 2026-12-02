@@ -1039,3 +1039,23 @@ class CatalogSmokeTests(TestCase):
             self.assertContains(detail, f'data-theme-src="/media/race/{race.pk}.jpg"')
             self.assertContains(detail, 'Illustration hidden in Simple')
             self.assertContains(detail, f'<noscript><img src="/media/race/{race.pk}.jpg"')
+            replacement = BytesIO()
+            Image.new('RGB', (800, 400), color='red').save(replacement, format='JPEG')
+            race.image = SimpleUploadedFile('replacement.jpg', replacement.getvalue(), content_type='image/jpeg')
+            race.save()
+            with Image.open(race.image.path) as saved:
+                self.assertEqual(saved.size, (500, 250))
+
+    def test_race_text_update_does_not_require_or_rewrite_existing_image(self):
+        size = RaceSize.objects.create(name='Medium', order=1)
+        race = Race.objects.create(rulebook=self.spell.rulebook, size=size,
+                                   name='Text Race', slug='text-race', space=5, reach=5)
+        # Legacy rows can retain an image path whose file is no longer deployed.
+        Race.objects.filter(pk=race.pk).update(image='race/missing.jpg')
+        race.refresh_from_db()
+        race.racial_traits = 'Corrected racial rule.'
+        with patch('dnd.models.Image.open', side_effect=AssertionError('Text update touched image')):
+            race.save()
+        race.refresh_from_db()
+        self.assertEqual(race.image.name, 'race/missing.jpg')
+        self.assertIn('Corrected racial rule.', race.racial_traits_html)

@@ -48,6 +48,9 @@ if not hasattr(shortcuts, 'render_to_response'):
                     if primary_fallback is None:
                         primary_fallback = fallback
             if template_name.endswith('_detail.html') and primary_fallback is not None:
+                selected_variant = context.get('selected_variant')
+                if isinstance(selected_variant, django_models.Model):
+                    primary_fallback = primary_fallback or localize_record(request, selected_variant)
                 context.setdefault('translation_fallback', primary_fallback)
         return render(
             request,
