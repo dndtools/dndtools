@@ -1,7 +1,7 @@
 """Typed catalog details; SupplementalEntry remains the stable public identity."""
 
 from django.core.exceptions import ObjectDoesNotExist
-from django.utils.translation import gettext_lazy as _
+from django.utils.translation import gettext_lazy as _, ngettext
 
 from dnd.models import (AuraDetail, InvocationDetail, ManeuverDetail,
                         MonstrousTraitDetail, MysteryDetail, PsionicPowerDetail)
@@ -27,6 +27,7 @@ DISPLAY = {
                     ('character_class', _('Class')), ('activation', _('Activation')),
                     ('range', _('Range')), ('duration', _('Duration'))),
     'psionics': (('discipline', _('Discipline')), ('class_levels', _('Class levels')),
+                 ('mantle_levels', _('Mantle levels')),
                  ('power_points', _('Power points')), ('manifestation_time', _('Manifestation time')),
                  ('range', _('Range')), ('duration', _('Duration')),
                  ('saving_throw', _('Saving throw')), ('power_resistance', _('Power resistance')),
@@ -51,6 +52,13 @@ FACETS = {
     'monstrous-traits': ('ability_type', 'role', 'monsters'),
 }
 
+PSIONIC_CLASS_LABELS = {
+    'psion': _('Psion'),
+    'wilder': _('Wilder'),
+    'lurk': _('Lurk'),
+    'psychic warrior': _('Psychic Warrior'),
+}
+
 
 def detail_for(entry):
     relation = DETAILS.get(entry.kind)
@@ -62,6 +70,31 @@ def detail_for(entry):
         return None
 
 
+def _access_text(name, row):
+    access = f'{name} {row.level}'
+    if row.power_points is None:
+        return access
+    return ngettext('%(access)s (%(points)s power point)',
+                    '%(access)s (%(points)s power points)', row.power_points) % {
+        'access': access,
+        'points': row.power_points,
+    }
+
+
+def psionic_class_label(context, character_class):
+    fallback = None
+    if getattr(context.get('request'), 'LANGUAGE_CODE', 'en-us') == 'pt-br':
+        fallback = PSIONIC_CLASS_LABELS.get(character_class.name.casefold())
+    return localized_value(context, character_class, 'name', fallback)
+
+
+def _class_access_text(context, row):
+    name = psionic_class_label(context, row.character_class)
+    if row.specialty:
+        name = f'{name} ({row.get_specialty_display()})'
+    return _access_text(name, row)
+
+
 def displayed_details(entry, request):
     detail = detail_for(entry)
     if detail is None:
@@ -70,12 +103,13 @@ def displayed_details(entry, request):
     context = {'request': request}
     for name, label in DISPLAY[entry.kind]:
         if name == 'class_levels':
-            value = ', '.join('%s %s' % (localized_value(context, row.character_class, 'name'), row.level)
-                              for row in detail.class_levels.all())
+            value = ', '.join(_class_access_text(context, row) for row in detail.class_levels.all())
+        elif name == 'mantle_levels':
+            value = ', '.join(_access_text(row.get_mantle_display(), row) for row in detail.mantle_levels.all())
         elif name == 'monsters':
             value = ', '.join(monster.name for monster in detail.monsters.all())
         else:
             value = getattr(detail, 'get_%s_display' % name)() if detail._meta.get_field(name).choices else getattr(detail, name)
-        if value:
+        if value or (name == 'power_points' and value == 0):
             values.append((label, value))
     return values

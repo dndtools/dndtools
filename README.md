@@ -49,6 +49,8 @@ Only Ronassic, as the owner, can publish a validated file directly. Collaborator
 
 For **creation prerequisites of existing items**, use **Structure creation prerequisites** on an editorial item or **Upload prerequisite groups** in the Items list. The separate JSON example supports cumulative groups, alternatives, bilingual conditions, and book and page references. For links, provide the confirmed catalog ID, original name, book, and printed page. Put alternatives in their own group and compare both language previews with the source. Submit the preview as a proposal. Ronassic approves the whole batch. The original text and translations are retained.
 
+For **psionic powers**, use one access per line in `detail_accesses` with the canonical English names. The formats are `class | Name | Level | Specialty | PP` and `mantle | Name | Level | | PP`. Leave the specialty blank when the class access is unrestricted. Use `detail_power_points` for a common cost, or fill the PP column for every access when costs differ. The older `detail_class_levels` field still accepts `Class name | Level` for class-only records. Publish the PT-BR content as a translation proposal linked to the English entry.
+
 ## Local setup (Windows PowerShell)
 
 Install Git, Python 3 and Docker Desktop. From PowerShell:
@@ -191,6 +193,8 @@ Somente Ronassic, como proprietário, pode publicar diretamente um arquivo valid
 5. Se tiver vários arquivos, conclua cada lote antes de enviar o próximo. A ferramenta cria registros novos e rejeita lotes inválidos ou duplicados. A publicação grava cada lote em uma única transação. O histórico editorial guarda autor e fonte de cada registro, e Ronassic recebe um e-mail por lote publicado quando o SMTP está configurado. Cabe a Ronassic conferir a informação na fonte e os direitos de publicação.
 
 Para **pré-requisitos de criação de itens existentes**, use **Estruturar pré-requisitos de criação** na ficha editorial ou **Enviar grupos de pré-requisitos** na lista de Itens. O exemplo JSON separado aceita grupos cumulativos, alternativas, condições nos dois idiomas e referências de livro e página. Para vincular um registro, use o ID confirmado, nome original, livro e página impressa. Coloque alternativas no grupo de opções e compare a prévia nos dois idiomas com a fonte. Envie a prévia como proposta. Ronassic aprova o lote inteiro. O texto original e as traduções são preservados.
+
+Para **poderes psiônicos**, preencha um acesso por linha em `detail_accesses` com os nomes canônicos em inglês. Use `class | Nome | Nível | Especialidade | PP` ou `mantle | Nome | Nível | | PP`. Deixe a especialidade vazia quando a classe tiver acesso geral. Informe o custo comum em `detail_power_points` ou, quando ele variar, preencha a coluna PP de cada acesso. O campo legado `detail_class_levels` continua aceitando `Classe | Nível` para registros com acesso por classe. Publique o conteúdo PT-BR como proposta de tradução vinculada à ficha original em inglês.
 
 ### Administração em produção
 

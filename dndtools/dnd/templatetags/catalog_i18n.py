@@ -42,11 +42,12 @@ def localized(context, obj, field):
 
 
 @register.simple_tag(takes_context=True)
-def localized_value(context, obj, field):
+def localized_value(context, obj, field, fallback=None):
     """Show a translated catalog value without repeating the English label."""
     values = _translation(context, obj)
-    original = getattr(obj, field, '')
-    return values.get(field, original) if values else original
+    if fallback is None:
+        fallback = getattr(obj, field, '')
+    return values.get(field, fallback) if values else fallback
 
 
 @register.simple_tag(takes_context=True)

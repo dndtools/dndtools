@@ -415,7 +415,7 @@ class EditorialFlowTests(TestCase):
         self.assertRedirects(portuguese, '/pt-br' + filtered)
         self.assertContains(portuguese, '<h1>Poderes psiônicos</h1>', html=True)
         self.assertContains(portuguese, '<label for="facet-discipline">Disciplina</label>', html=True)
-        self.assertContains(portuguese, '<option value="Clairsentience" selected>Clarividência</option>', html=True)
+        self.assertContains(portuguese, '<option value="Clairsentience" selected>Clarissenciência</option>', html=True)
         self.assertContains(portuguese, 'Classe de Teste 1')
         self.assertContains(self.client.get('/pt-br' + index, {'q': 'PT Mind Eye'}), entry.get_absolute_url())
         self.assertNotContains(self.client.get(index, {'q': 'PT Mind Eye'}), entry.get_absolute_url())
@@ -429,7 +429,7 @@ class EditorialFlowTests(TestCase):
 
         detail_pt = self.client.get('/pt-br' + entry.get_absolute_url())
         self.assertContains(detail_pt, 'PT Close')
-        self.assertContains(detail_pt, 'Clarividência')
+        self.assertContains(detail_pt, 'Clarissenciência')
         self.assertContains(detail_pt, 'Classe de Teste 1')
         self.assertNotContains(self.client.get(entry.get_absolute_url()), 'PT Close')
         digest = source_digest(entry)

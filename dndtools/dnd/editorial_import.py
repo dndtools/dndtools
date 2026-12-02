@@ -15,7 +15,6 @@ from django.utils.translation import gettext as _
 from dnd.editorial import (RESOURCE_LABELS, can_import, detect_duplicate, duplicate_name_key, editable_form, lock_creation_books,
                            save_catalog_entry, serialize_form, validate_new_edition)
 from dnd.models import EditorialProposal
-from dnd.supplemental.forms import parse_class_levels
 
 
 MAX_MIB = 40
@@ -50,8 +49,8 @@ EXAMPLE_FIELDS = {
                          'mechanical_changes': 'Replace with the verified template changes.'},
     'mysteries': {'detail_path': 'Example path', 'detail_grade': 'apprentice', 'detail_mystery_level': 1},
     'invocations': {'detail_grade': 'least', 'detail_invocation_type': 'other', 'detail_equivalent_level': 1},
-    'psionics': {'detail_discipline': 'Clairsentience', 'detail_power_points': 1,
-                 'detail_class_levels': 'Example class | 1'},
+    'psionics': {'detail_discipline': 'Clairsentience',
+                 'detail_accesses': 'class | Example class | 1 | | 1\nmantle | Magic | 1 | | 3'},
     'auras': {'detail_character_class': 'Example class', 'detail_radius': '30 ft.'},
     'maneuvers': {'detail_discipline': 'Desert Wind', 'detail_maneuver_type': 'strike', 'detail_maneuver_level': 1},
     'monstrous-traits': {'detail_ability_type': 'Ex', 'detail_role': 'attack',
@@ -238,9 +237,16 @@ def preview_digest(rows):
     values = []
     for _, _, form in rows:
         payload = serialize_form(form)
-        if payload.get('detail_class_levels'):
-            payload['detail_class_levels'] = [(cls.pk, level) for cls, level in
-                                               parse_class_levels(payload['detail_class_levels'])]
+        if payload.pop('detail_accesses', ''):
+            classes, mantles = form.psionic_accesses
+            payload['detail_accesses'] = {
+                'classes': sorted((cls.pk, level, specialty, points)
+                                  for cls, level, specialty, points in classes),
+                'mantles': sorted(mantles),
+            }
+        elif payload.get('detail_class_levels'):
+            classes, _ = form.psionic_accesses
+            payload['detail_class_levels'] = [(cls.pk, level) for cls, level, _, _ in classes]
         values.append(payload)
     return hashlib.sha256(json.dumps(values, sort_keys=True).encode()).hexdigest()
 

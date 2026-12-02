@@ -277,8 +277,17 @@ def source_digest(obj, *, translation=False):
             if obj.kind == 'monstrous-traits':
                 values['detail_monsters'] = sorted(detail.monsters.values_list('pk', flat=True))
             if obj.kind == 'psionics':
-                values['detail_class_levels'] = sorted(detail.class_levels.values_list(
-                    'character_class_id', 'level'))
+                class_levels = list(detail.class_levels.values_list(
+                    'character_class_id', 'level', 'specialty', 'power_points'))
+                mantle_levels = sorted(detail.mantle_levels.values_list('mantle', 'level', 'power_points'))
+                if mantle_levels or any(specialty or points is not None for _, _, specialty, points in class_levels):
+                    values['detail_accesses'] = {
+                        'classes': sorted(class_levels), 'mantles': mantle_levels,
+                    }
+                else:
+                    # Pending proposals for legacy class levels keep their original digest.
+                    values['detail_class_levels'] = sorted(
+                        (class_id, level) for class_id, level, _, _ in class_levels)
     return hashlib.sha256(json.dumps(values, sort_keys=True, default=str,
                                      ensure_ascii=False).encode('utf-8')).hexdigest()
 
@@ -371,9 +380,9 @@ def delete_without_cascading_catalog(target):
         allowed.add(ItemCreationRequirements)
     if isinstance(target, SupplementalEntry):
         from dnd.supplemental.catalog import DETAILS
-        from dnd.models import PsionicClassLevel
+        from dnd.models import PsionicClassLevel, PsionicMantleLevel
         allowed.update(model for _, model in DETAILS.values())
-        allowed.add(PsionicClassLevel)
+        allowed.update((PsionicClassLevel, PsionicMantleLevel))
     for model, entries in collector.data.items():
         if not model._meta.auto_created and (model not in allowed or
                 (model == type(target) and len(entries) != 1)):

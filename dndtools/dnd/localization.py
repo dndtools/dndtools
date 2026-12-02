@@ -28,6 +28,7 @@ def localize_record(request, obj):
             else:
                 setattr(obj, field, value)
                 if hasattr(obj, field + '_html'):
-                    update_html_cache_attributes(obj, field)
+                    preserve_source = isinstance(obj, SupplementalEntry) and obj.kind == 'psionics'
+                    update_html_cache_attributes(obj, field, normalize_source=not preserve_source)
     obj._dnd_locale_fallback = False
     return False
