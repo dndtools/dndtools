@@ -47,17 +47,17 @@ def create_hr(s):
     return re.sub(u'-{5,}', '<hr/>', s)
 
 
-def update_html_cache_attributes(object, *args):
+def update_html_cache_attributes(object, *args, normalize_source=True):
     for attr_name in args:
         html_attr_name = '%s_html' % attr_name
         if isinstance(attr_name, tuple):
             attr_name, html_attr_name = attr_name
         value = getattr(object, attr_name)
 
-        # remove ligatures and other bad characters
-        value = remove_special_chars(value, strict=True)
-        # set it back to the object
-        setattr(object, attr_name, value)
+        if normalize_source:
+            # Legacy entries store the normalized Textile input.
+            value = remove_special_chars(value, strict=True)
+            setattr(object, attr_name, value)
 
         # apply textile
         value = escape(value)

@@ -1,4 +1,5 @@
 import json
+from html import unescape
 
 from django import forms
 from django.conf import settings
@@ -96,11 +97,16 @@ class PsionicAccessTests(TestCase):
         self.assertFalse(SupplementalEntry.objects.exists())
 
     def test_bilingual_detail_and_matching_class_cost_filter(self):
-        self.publish([self.record('Armor Call', 'mantle | Justice | 2 | | 3\nclass | Psychic Warrior | 1 | | 1')])
+        en_mechanics = '|_. Check |_. Modifier |\n| Secondhand | –10 |'
+        pt_mechanics = '|_. Teste |_. Modificador |\n| Por relato | –10 |'
+        record = self.record('Armor Call', 'mantle | Justice | 2 | | 3\nclass | Psychic Warrior | 1 | | 1')
+        self.publish([record | {'mechanics': en_mechanics}])
         entry = SupplementalEntry.objects.get()
+        self.assertEqual(entry.mechanics, en_mechanics)
+        self.assertIn('–10', unescape(entry.mechanics_html))
         proposal = EditorialProposal.objects.create(
             resource='SupplementalEntry', action='translate', target_pk=entry.pk,
-            payload={**translatable_fields(entry), 'name': 'Convocar Armadura', 'mechanics': 'Efeito de teste.'},
+            payload={**translatable_fields(entry), 'name': 'Convocar Armadura', 'mechanics': pt_mechanics},
             source_digest=source_digest(entry, translation=True), source_reference='Reviewed translation',
             author=self.owner,
         )
@@ -111,6 +117,9 @@ class PsionicAccessTests(TestCase):
         self.assertContains(localized, 'Convocar Armadura')
         self.assertContains(localized, 'Justiça 2')
         self.assertContains(localized, 'Guerreiro Psíquico 1')
+        self.assertIn('–10', unescape(localized.content.decode()))
+        entry.refresh_from_db()
+        self.assertEqual(entry.mechanics, en_mechanics)
         self.assertContains(self.client.get(url), 'Armor Call')
 
         index = reverse('supplemental_index', args=('psionics',))

@@ -2459,7 +2459,7 @@ class SupplementalEntry(models.Model):
         return self.name
 
     def save(self, *args, **kwargs):
-        update_html_cache_attributes(self, 'mechanics', 'description')
+        update_html_cache_attributes(self, 'mechanics', 'description', normalize_source=self.kind != 'psionics')
         super().save(*args, **kwargs)
 
     def get_absolute_url(self):
