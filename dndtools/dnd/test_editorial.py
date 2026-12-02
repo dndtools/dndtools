@@ -1108,6 +1108,22 @@ class EditorialFlowTests(TestCase):
                 self.assertNotContains(response, '<dt>feat_categories</dt>')
                 self.assertFalse(Feat.objects.filter(name=record['name']).exists())
 
+    def test_item_import_preview_labels_equivalent_price_bonus_in_both_languages(self):
+        self.client.force_login(self.owner)
+        url = reverse('editorial_import', args=('Item',))
+        record = {'resource': 'Item', 'source_reference': 'Test Source, p. 5',
+                  'name': 'Armor with a price modifier', 'rulebook': self.book.name,
+                  'type': Item.ItemType.ENHANCEMENT, 'price_bonus': 2, 'description': 'Test property.'}
+
+        for language, label in (('pt-br', 'Bônus equivalente de preço'), ('en-us', 'Equivalent price bonus')):
+            with self.subTest(language=language):
+                self.client.cookies[settings.LANGUAGE_COOKIE_NAME] = language
+                upload = SimpleUploadedFile('item.json', json.dumps([record]).encode(),
+                                            content_type='application/json')
+                response = self.client.post(url, {'file': upload})
+                self.assertContains(response, f'<dt>{label}</dt>', html=True)
+                self.assertFalse(Item.objects.filter(name=record['name']).exists())
+
     def test_item_import_rejects_relic_name_alias_without_rejecting_other_suffixes(self):
         from dnd.editorial_import import validated_rows
 

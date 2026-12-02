@@ -2538,6 +2538,7 @@ class PsionicClassLevel(models.Model):
 class PsionicMantleLevel(models.Model):
     MANTLES = (
         ('Elements', _('Elements')),
+        ('Guardian', _('Guardian')),
         ('Justice', _('Justice')),
         ('Magic', _('Magic')),
         ('Natural World', _('Natural World')),
