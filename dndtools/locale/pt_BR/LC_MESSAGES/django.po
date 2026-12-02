@@ -798,9 +798,9 @@ msgstr "Abreviação"
 msgid "Price in gp"
 msgstr "Preço em po"
 
-#: dnd/editorial.py:122
-msgid "Enhancement bonus"
-msgstr "Bônus de melhoria"
+#: dnd/editorial.py:116
+msgid "Equivalent price bonus"
+msgstr "Bônus equivalente de preço"
 
 #: dnd/editorial.py:122
 msgid "Item level"
@@ -3621,6 +3621,9 @@ msgstr "Nômade"
 msgid "Seer"
 msgstr "Vidente"
 
+msgid "Telepath"
+msgstr "Telepata"
+
 msgid "Shaper"
 msgstr "Modelador"
 
@@ -3641,6 +3644,9 @@ msgstr "Poder Físico"
 
 msgid "Time"
 msgstr "Tempo"
+
+msgid "Guardian"
+msgstr "Guardião"
 
 msgid "Power points"
 msgstr "Pontos de poder"

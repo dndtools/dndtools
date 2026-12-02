@@ -113,7 +113,7 @@ FIELD_LABELS = {
     'bibliography_url': _('Bibliography URL'), 'year': _('Year'),
     'published': _('Published'), 'official_url': _('Official URL'),
     'abbr': _('Abbreviation'), 'price_gp': _('Price in gp'),
-    'price_bonus': _('Enhancement bonus'), 'item_level': _('Item level'),
+    'price_bonus': _('Equivalent price bonus'), 'item_level': _('Item level'),
     'body_slot': _('Body slot'), 'property': _('Property'),
     'caster_level': _('Caster level'), 'aura': _('Aura'), 'aura_dc': _('Aura DC'),
     'activation': _('Activation'), 'weight': _('Weight'),

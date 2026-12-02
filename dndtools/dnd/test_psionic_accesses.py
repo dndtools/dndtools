@@ -80,6 +80,26 @@ class PsionicAccessTests(TestCase):
                 self.validate([self.record('Invalid access', accesses, cost)])
         self.assertFalse(SupplementalEntry.objects.exists())
 
+    def test_guardian_mantle_survives_import_and_language_switch(self):
+        record = self.record('Guarded Power', 'mantle | Guardian | 2\nclass | Psion | 2 | Telepath', 3)
+        rows = self.validate([record])
+        self.assertFalse(SupplementalEntry.objects.exists())
+        self.assertEqual(self.publish([record], digest=preview_digest(rows)), 1)
+        entry = SupplementalEntry.objects.get()
+        detail = entry.psionic_detail
+        self.assertEqual(detail.mantle_levels.values_list('mantle', 'level').get(), ('Guardian', 2))
+        self.assertEqual(detail.class_levels.values_list('character_class_id', 'level', 'specialty').get(),
+                         (self.psion.pk, 2, 'Telepath'))
+        self.assertEqual(detail.power_points, 3)
+        url = entry.get_absolute_url()
+        self.assertContains(self.client.get(url), 'Guardian 2')
+        self.assertContains(self.client.get('/pt-br' + url), 'Guardião 2')
+        self.assertContains(self.client.get('/pt-br' + url), '(Telepata) 2')
+        self.assertContains(self.client.get(url), 'Guardian 2')
+        self.assertContains(self.client.get(url), '(Telepath) 2')
+        self.assertEqual(detail.mantle_levels.values_list('mantle', flat=True).get(), 'Guardian')
+        self.assertEqual(detail.class_levels.values_list('specialty', flat=True).get(), 'Telepath')
+
     def test_legacy_class_level_and_book_identity(self):
         record = self.record('Legacy access', '', 1) | {'detail_class_levels': 'Psion | 1'}
         self.assertEqual(self.publish([record]), 1)
