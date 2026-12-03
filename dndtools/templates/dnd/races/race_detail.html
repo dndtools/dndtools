@@ -20,17 +20,24 @@
 {% block admin_edit %}<a href="{% url 'admin:dnd_race_change' race.id %}">{% translate 'EDIT' %}</a>{% endblock %}
 
 {% block content %}
-    {% if race.image %}
-        {% available_catalog_image race.image as portrait_url %}
-        <span class="right" style="clear: right">{% if portrait_url %}<img data-theme-src="{{ portrait_url }}" loading="lazy" alt="{% localized race 'name' %}" /><span class="image-placeholder theme-image-placeholder">{% translate 'Illustration hidden in Simple' %}</span><noscript><img src="{{ portrait_url }}" alt="{% localized race 'name' %}" /></noscript>{% else %}<span class="image-placeholder" role="img" aria-label="{% translate 'Illustration unavailable' %}">{% translate 'Illustration unavailable' %}</span>{% endif %}</span>
-    {% endif %}
-
+{% available_catalog_image race.image as portrait_url %}
+<div class="race-profile{% if portrait_url %} race-profile-illustrated{% endif %}">
+  <header>
     <h2>{% localized race 'name' %}</h2>
-    (
-    <a href="{{ rulebook.get_absolute_url }}">{% localized rulebook 'name' %}</a>{% if race.page != None %},  p. {{ race.page }}{% endif %})
-    <br/>
-    <br/>
-
+    <p>(<a href="{{ rulebook.get_absolute_url }}">{% localized rulebook 'name' %}</a>{% if race.page != None %}, p. {{ race.page }}{% endif %})</p>
+  </header>
+    {% if race.image %}
+      <figure class="race-portrait">
+        {% if portrait_url %}
+          <img data-theme-src="{{ portrait_url }}" loading="lazy" alt="{% localized race 'name' %}">
+          <span class="image-placeholder theme-image-placeholder">{% translate 'Illustration hidden in Simple' %}</span>
+          <noscript><img src="{{ portrait_url }}" alt="{% localized race 'name' %}"></noscript>
+        {% else %}
+          <span class="image-placeholder" role="img" aria-label="{% translate 'Illustration unavailable' %}">{% translate 'Illustration unavailable' %}</span>
+        {% endif %}
+      </figure>
+    {% endif %}
+  <div class="race-details">
     <h3>{% translate 'Attributes' %}</h3>
 
     <table class="race-attributes">
@@ -181,5 +188,6 @@
             {% endfor %}
         </ol>
     {% endif %}
-
+  </div>
+</div>
 {% endblock %}

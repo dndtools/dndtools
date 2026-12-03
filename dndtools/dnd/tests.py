@@ -1036,6 +1036,9 @@ class CatalogSmokeTests(TestCase):
             with Image.open(race.image.path) as saved:
                 self.assertEqual(saved.size, (500, 500))
             detail = self.client.get(race.get_absolute_url())
+            self.assertContains(detail, 'class="race-profile race-profile-illustrated"')
+            self.assertContains(detail, '<figure class="race-portrait">')
+            self.assertContains(detail, 'class="race-details"')
             self.assertContains(detail, f'data-theme-src="/media/race/{race.pk}.jpg"')
             self.assertContains(detail, 'Illustration hidden in Simple')
             self.assertContains(detail, f'<noscript><img src="/media/race/{race.pk}.jpg"')
