@@ -4379,3 +4379,18 @@ msgstr "Linha %(row)s · Inclua a página impressa do item na fonte conferida."
 
 msgid "These requirements apply to creation. See the rules for using the item."
 msgstr "Estes requisitos são para criar. Para saber como usar o item, consulte as regras."
+
+#, python-format
+msgctxt "typed feat prerequisite"
+msgid "Character Level %s"
+msgstr "Nível de personagem %s"
+
+msgid "Mantles"
+msgstr "Mantos"
+
+#, python-format
+msgid "Powers (%(mantle)s)"
+msgstr "Poderes (%(mantle)s)"
+
+msgid "Powers of this mantle"
+msgstr "Poderes deste manto"

@@ -30,6 +30,7 @@
   <button type="submit">{% translate 'Apply filters' %}</button>
   <a href="{% url 'supplemental_index' kind %}">{% translate 'Clear all' %}</a>
 </form></details>
+{% if mantle_rule %}<p><a href="{{ mantle_rule.get_absolute_url }}">{% localized_value mantle_rule 'name' %}</a></p>{% endif %}
 <p>{{ entries.paginator.count }} {% translate 'results found.' %}</p>
 <div class="typed-results"><table tabindex="0"><thead><tr>{% editorial_sort_header 'name' 'Name' order %}{% editorial_sort_header 'details' 'Details' order %}{% editorial_sort_header 'book' 'Rulebook' order %}</tr></thead><tbody>
 {% for entry in entries %}<tr><td><a href="{{ entry.get_absolute_url }}">{% localized entry 'name' %}</a></td>

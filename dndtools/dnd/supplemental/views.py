@@ -5,7 +5,7 @@ from django.http import Http404
 from django.shortcuts import get_object_or_404, redirect, render
 from django.utils.translation import gettext_lazy as _
 
-from dnd.character_classes.power_lists import BY_MANTLE
+from dnd.character_classes.power_lists import BY_MANTLE, mantle_rules
 from dnd.models import PsionicClassLevel, PsionicMantleLevel, SupplementalEntry
 from dnd.catalog_ordering import order_catalog, search_book_names
 from dnd.supplemental.catalog import DETAILS, DISPLAY, FACETS, displayed_details, psionic_class_label
@@ -161,6 +161,7 @@ def index(request, kind):
         entry.summary = displayed_details(entry, request)[:2]
     return render(request, 'dnd/supplemental/index.html', {
         'kind': kind, 'label': label, 'query': query,
+        'mantle_rule': mantle_rules([psionic_filters['mantle']]).first() if 'mantle' in psionic_filters else None,
         'order': order,
         'entries': page, 'books': books, 'selected_book': book,
         'facets': facets, 'page_size': page_size, 'querystring': querystring,
