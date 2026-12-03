@@ -26,7 +26,7 @@ from dnd.models import (
     CharacterClass, CharacterClassVariant, DndEdition, Domain, DomainVariant, Feat, FeatCategory,
     Item, ItemActivationType, ItemAuraType, ItemProperty, ItemSlot, MonsterSubtype, MonsterType, PublishedTranslation, Race, RaceSize,
     NewsEntry, RuleCondition, Rulebook, Spell, SpellClassLevel, SpellDescriptor, SpellDomainLevel, SpellSchool, StaticPage,
-    TextFeatPrerequisite,
+    SupplementalEntry, TextFeatPrerequisite,
 )
 from dnd.templatetags.versioned_static import versioned_static
 from dnd.templatetags.discussion_tags import record_discussions
@@ -682,6 +682,18 @@ class CatalogSmokeTests(TestCase):
         response = self.client.get(path)
         self.assertContains(response, f'<a href="{edit_url}">Editar item</a>', html=True, count=1)
         self.assertContains(response, 'Informar um problema nesta página', count=1)
+
+    def test_psionic_textile_links_with_apostrophes_survive_caching_and_rendering(self):
+        url = '/spells/players-handbook-v35--6/tensers-floating-disk--2655/'
+        for i, label in enumerate(("Tenser's Floating Disk", 'Tenser’s Floating Disk', 'Floating Disk')):
+            with self.subTest(label=label):
+                source = f'"{label}":{url}'
+                power = SupplementalEntry.objects.create(kind='psionics', rulebook=self.spell.rulebook,
+                    name=f'Power {i}', slug=f'power-{i}', mechanics=source)
+                power.refresh_from_db()
+                self.assertEqual(power.mechanics, source)
+                self.assertIn(f'href="{url}"', power.mechanics_html)
+                self.assertContains(self.client.get(power.get_absolute_url()), f'href="{url}"')
 
     def test_legacy_html_is_sanitized_at_render_time(self):
         fragment = ('<table><tr><td style="text-align:center; background-image:url(javascript:alert(5))"><strong>Arcane</strong> '

@@ -28,11 +28,12 @@ def create_links(s):
 
     The usage of "&quote;" instead of quote character itself is because text is escaped first and only then it is textilized.
 
-    wont create link that has anything other than A-z0-9, "(", ")", ":" or space in their name.
+    Labels can include apostrophes already escaped by Django or a typographic apostrophe.
     """
-    s = re.sub(r"&quot;((?:[-\w ():/]|&#39;)+)&quot;:/?(?![-a-z0-9/]+://)([-a-z0-9/]+)", r'<a href="/\2">\1</a>', s)
+    label = r'&quot;((?:[-\w ():/’]|&#39;|&#x27;)+)&quot;:'
+    s = re.sub(label + r"/?(?![-a-z0-9/]+://)([-a-z0-9/]+)", r'<a href="/\2">\1</a>', s)
     s = re.sub(
-        r'&quot;((?:[-\w ():/]|&#39;)+)&quot;:(https?://(?:(?:[-A-z0-9]+)\.)+(?:[-A-z0-9]+)+/(?:[-A-z0-9/?&=%.;]+))',
+        label + r'(https?://(?:(?:[-A-z0-9]+)\.)+(?:[-A-z0-9]+)+/(?:[-A-z0-9/?&=%.;]+))',
         r'<a href="\2">\1</a>', s)
     s = re.sub(r'&quot;&quot;:(https?://(?:(?:[-A-z0-9]+)\.)+(?:[-A-z0-9]+)+/(?:[-A-z0-9/?&=%.;]+))',
                r'<a href="\1">\1</a>', s)

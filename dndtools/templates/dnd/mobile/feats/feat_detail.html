@@ -1,6 +1,6 @@
 {% extends "dnd/mobile/feats/feat_layout.html" %}
 {% load i18n %}
-{% load catalog_html %}
+{% load catalog_html catalog_i18n %}
 
 {% block title %}{{ feat.name }} &ndash; Feat{% endblock %}
 
@@ -31,7 +31,7 @@
     {% for req_feat in required_feats %}
         <a href="{{ req_feat.required_feat.get_absolute_url_mobile }}">{{ req_feat.required_feat.name }}</a> (<abbr title="{{ req_feat.required_feat.rulebook.name }}">{{ req_feat.required_feat.rulebook.abbr }}</abbr>)
         {% if req_feat.additional_text %}
-            ({{ req_feat.additional_text }})
+            ({% localized_value req_feat 'additional_text' %})
         {% endif %},
     {% endfor %}
     {% for req_skill in required_skills %}
