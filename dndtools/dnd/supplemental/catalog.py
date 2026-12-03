@@ -95,7 +95,7 @@ def _class_access_text(context, row):
     return _access_text(name, row)
 
 
-def displayed_details(entry, request):
+def displayed_details(entry, request, translated=None):
     detail = detail_for(entry)
     if detail is None:
         return []
@@ -110,7 +110,10 @@ def displayed_details(entry, request):
         elif name == 'monsters':
             value = ', '.join(monster.name for monster in detail.monsters.all())
         else:
-            value = getattr(detail, 'get_%s_display' % name)() if detail._meta.get_field(name).choices else getattr(detail, name)
+            field = detail._meta.get_field(name)
+            value = getattr(detail, 'get_%s_display' % name)() if field.choices else getattr(detail, name)
+            if translated and isinstance(value, str) and not field.choices:
+                value = translated.get('detail_' + name, value)
             if entry.kind == 'auras' and name == 'character_class' and value:
                 url = value.get_absolute_url()
                 value = localized_value(context, value, 'name')
