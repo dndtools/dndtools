@@ -40,7 +40,7 @@
     {% for req_feat in required_feats %}
         <a href="{{ req_feat.required_feat.get_absolute_url }}">{% localized req_feat.required_feat 'name' %}</a> (<abbr title="{% localized req_feat.required_feat.rulebook 'name' %}">{{ req_feat.required_feat.rulebook.abbr }}</abbr>)
         {% if req_feat.additional_text %}
-            ({{ req_feat.additional_text }})
+            ({% localized_value req_feat 'additional_text' %})
         {% endif %},
     {% endfor %}
     {% for req_skill in required_skills %}

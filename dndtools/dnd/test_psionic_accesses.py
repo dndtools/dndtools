@@ -318,7 +318,11 @@ class PsionicAccessTests(TestCase):
         index = reverse('supplemental_index', args=('auras',))
         filtered = f'{index}?character_class={mind.pk}'
         self.assertNotContains(self.client.get(mind.get_absolute_url()), filtered)
-        AuraDetail.objects.create(entry=aura, character_class=mind)
+        aura_detail = AuraDetail.objects.create(entry=aura, character_class=mind, radius='5 feet')
+        PublishedTranslation.objects.create(resource='SupplementalEntry', target_pk=aura.pk,
+            locale='pt-br', author=self.owner, reviewer=self.owner,
+            payload={'name': 'Aura de ataque', 'mechanics': 'Bônus de ataque.', 'detail_radius': '1,5 m'},
+            source_digest=source_digest(aura, translation=True))
         for locale, label in (('', 'Divine Mind'), ('/pt-br', 'Mente Divina')):
             for device in ('', '/m'):
                 with self.subTest(locale=locale, device=device):
@@ -327,6 +331,8 @@ class PsionicAccessTests(TestCase):
                     self.assertContains(detail, f'href="{locale}{filtered}"')
                     listing = self.client.get(prefix + filtered, follow=True)
                     self.assertContains(listing, f'href="{locale}{aura.get_absolute_url()}"')
+                    self.assertContains(listing, '1,5 m' if locale else '5 feet')
+                    self.assertNotContains(listing, '5 feet' if locale else '1,5 m')
                     self.assertNotContains(listing, other.name)
                     class_link = f'<a href="{locale}{mind.get_absolute_url()}">{label}</a>'
                     self.assertContains(listing, class_link, html=True)
@@ -337,3 +343,8 @@ class PsionicAccessTests(TestCase):
         invalid = self.client.get(index, {'character_class': self.warrior.pk})
         self.assertNotContains(invalid, aura.name)
         self.assertNotContains(invalid, other.name)
+        aura_detail.radius = '10 feet'
+        aura_detail.save(update_fields=['radius'])
+        stale = self.client.get('/pt-br' + filtered)
+        self.assertContains(stale, '10 feet')
+        self.assertNotContains(stale, '1,5 m')

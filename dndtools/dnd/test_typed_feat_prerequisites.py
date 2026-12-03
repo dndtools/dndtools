@@ -1,10 +1,31 @@
+from django.contrib.auth.models import User
 from django.test import TestCase
 from django.utils.translation import override
 
-from dnd.models import DndEdition, Feat, FeatSpecialFeatPrerequisite, Rulebook, SpecialFeatPrerequisite
+from dnd.editorial import source_digest
+from dnd.models import (DndEdition, Feat, FeatRequiresFeat, FeatSpecialFeatPrerequisite, PublishedTranslation,
+                        Rulebook, SpecialFeatPrerequisite)
 
 
 class TypedFeatPrerequisiteTests(TestCase):
+    def test_linked_feat_uses_the_reviewed_relationship_text_for_the_selected_language(self):
+        edition = DndEdition.objects.create(name='Core', slug='core', core=True, system='DnD 3.5')
+        book = Rulebook.objects.create(name='Test Book', slug='test-book', dnd_edition=edition)
+        focus = Feat.objects.create(name='Weapon Focus', slug='weapon-focus', rulebook=book)
+        greater = Feat.objects.create(name='Greater Weapon Focus', slug='greater-weapon-focus', rulebook=book)
+        link = FeatRequiresFeat.objects.create(source_feat=greater, required_feat=focus,
+                                               additional_text='with selected weapon')
+        user = User.objects.create_user('reviewer')
+        PublishedTranslation.objects.create(resource='FeatRequiresFeat', target_pk=link.pk, locale='pt-br',
+            author=user, reviewer=user, source_digest=source_digest(link, translation=True),
+            payload={'additional_text': 'com a arma escolhida'})
+        for route in (greater.get_absolute_url(), greater.get_absolute_url_mobile()):
+            with self.subTest(route=route):
+                pt = self.client.get('/pt-br' + route, follow=True)
+                self.assertContains(pt, '(com a arma escolhida)')
+                self.assertNotContains(pt, '(with selected weapon)')
+                self.assertContains(self.client.get(route, follow=True), '(with selected weapon)')
+
     def test_level_is_localized_on_public_routes_without_changing_the_source(self):
         edition = DndEdition.objects.create(name='Core', slug='core', core=True, system='DnD 3.5')
         book = Rulebook.objects.create(name='Test Book', slug='test-book', dnd_edition=edition)
