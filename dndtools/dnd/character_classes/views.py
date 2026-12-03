@@ -9,7 +9,7 @@ from dnd.menu import menu_item, submenu_item
 from dnd.dnd_paginator import DndPaginator
 from dnd.catalog_ordering import search_book_names
 from dnd.filters import CharacterClassFilter
-from dnd.models import Rulebook, Spell, CharacterClass, CharacterClassVariant
+from dnd.models import AuraDetail, Rulebook, Spell, CharacterClass, CharacterClassVariant
 from dnd.views import is_3e_edition, permanent_redirect_view, permanent_redirect_object
 
 
@@ -109,6 +109,8 @@ def character_class_detail(request, character_class_slug, rulebook_slug=None,
                                   'character_class': character_class,
                                   'power_levels': levels,
                                   'power_navigation': navigation,
+                                  'has_auras': not display_3e_warning and AuraDetail.objects.filter(
+                                      character_class=character_class, entry__kind='auras').exists(),
                                   'request': request,
                                   'i_like_it_url': request.build_absolute_uri(),
                                   'inaccurate_url': request.build_absolute_uri(),

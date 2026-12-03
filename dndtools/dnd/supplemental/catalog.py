@@ -102,6 +102,7 @@ def displayed_details(entry, request):
     values = []
     context = {'request': request}
     for name, label in DISPLAY[entry.kind]:
+        url = None
         if name == 'class_levels':
             value = ', '.join(_class_access_text(context, row) for row in detail.class_levels.all())
         elif name == 'mantle_levels':
@@ -110,6 +111,9 @@ def displayed_details(entry, request):
             value = ', '.join(monster.name for monster in detail.monsters.all())
         else:
             value = getattr(detail, 'get_%s_display' % name)() if detail._meta.get_field(name).choices else getattr(detail, name)
+            if entry.kind == 'auras' and name == 'character_class' and value:
+                url = value.get_absolute_url()
+                value = localized_value(context, value, 'name')
         if value or (name == 'power_points' and value == 0):
-            values.append((label, value))
+            values.append((label, value, url))
     return values
