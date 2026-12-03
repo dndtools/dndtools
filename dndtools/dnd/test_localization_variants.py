@@ -6,7 +6,7 @@ from django.utils.crypto import get_random_string
 from django.utils import translation
 
 from dnd.editorial import source_digest
-from dnd.models import (CharacterClass, CharacterClassVariant, DndEdition, Feat,
+from dnd.models import (CharacterClass, CharacterClassVariant, DndEdition, Feat, Item,
                         Race, RaceSize, RaceSpeed, RaceSpeedType, PublishedTranslation,
                         Rulebook, Skill, SkillVariant,
                         TextFeatPrerequisite)
@@ -24,6 +24,37 @@ class VariantTranslationTests(TestCase):
         return PublishedTranslation.objects.create(
             resource=obj._meta.object_name, target_pk=obj.pk, locale='pt-br', payload=payload,
             source_digest=source_digest(obj, translation=True), author=self.owner, reviewer=self.owner)
+
+    def test_proficiency_reference_uses_published_name_edition_and_language(self):
+        core = Rulebook.objects.create(name="Player's Handbook v.3.5", slug='players-handbook-v35',
+                                       dnd_edition=self.book.dnd_edition)
+        dagger = Item.objects.create(name='Dagger', slug='dagger', type=Item.ItemType.MUNDANE,
+                                     rulebook=core, description='A simple weapon.')
+        self.translate(dagger, {'name': 'Adaga'})
+        psion = CharacterClass.objects.create(name='Psion', slug='psion', prestige=False)
+        variant = CharacterClassVariant.objects.create(character_class=psion, rulebook=self.book,
+            class_features='*Weapon and Armor Proficiency*: Psions are proficient with the club, dagger, and shortspear.')
+        self.translate(variant, {'class_features': '*Usar armas e armaduras*: Psiônicos sabem usar clava, adaga e lança curta.'})
+        initial_digest = source_digest(variant, translation=True)
+        for lang, word in [('en-us', 'dagger'), ('pt-br', 'adaga')]:
+            with translation.override(lang):
+                dest = dagger.get_absolute_url()
+                for path in (psion.get_absolute_url(), psion.get_absolute_url_mobile()):
+                    response = self.client.get(path, follow=True)
+                    self.assertContains(response, f'<a class="catalog-auto-link" href="{dest}">{word}</a>', html=True)
+                self.assertEqual(self.client.get(dest, follow=True).status_code, 200)
+        variant.refresh_from_db()
+        self.assertEqual(initial_digest, source_digest(variant, translation=True))
+        self.assertNotIn('catalog-auto-link', variant.class_features_html)
+        # A second plausible source must not win by insertion order.
+        duplicate = Item.objects.create(name='Dagger', slug='another-dagger', type=Item.ItemType.MUNDANE,
+                                        rulebook=self.book, description='Another version.')
+        for prefix in ('', '/pt-br'):
+            self.assertNotContains(self.client.get(prefix + '/classes/psion/'), 'class="catalog-auto-link"')
+        duplicate.delete()
+        dagger.description = 'A revised source description.'
+        dagger.save()
+        self.assertNotContains(self.client.get('/pt-br/classes/psion/'), 'class="catalog-auto-link"')
 
     def test_selected_variant_controls_fallback_on_desktop_and_mobile(self):
         skill = Skill.objects.create(name='Focus', slug='focus', base_skill='INT', trained_only=False, armor_check_penalty=False)

@@ -400,3 +400,23 @@ html[data-theme="oled"] .privacy-policy td::before { color: #b3b3b3; }
   background: rgba(200, 148, 56, .1);
 }
 .original-name { font-size: .88rem; opacity: .8; margin-top: -.35rem; }
+
+/* Generated references read like the surrounding prose in every catalog theme. */
+#content a.catalog-auto-link {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+}
+@media screen and (hover: hover) and (pointer: fine) {
+  #content a.catalog-auto-link:hover { text-decoration: underline; }
+}
+@media screen {
+  #content a.catalog-auto-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+}
+@media print {
+  #content a.catalog-auto-link { outline: none; }
+  #content a.catalog-auto-link::after { content: none; }
+}

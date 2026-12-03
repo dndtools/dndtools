@@ -1,6 +1,7 @@
 {% load catalog_i18n %}
 {% load i18n %}
 {% load catalog_html %}
+{% load catalog_references %}
 <div class="nice-textile">
     {% if character_class_variant.requirements_html or character_class_variant.required_bab or required_skills or required_feats or required_races %}
         <h4>{% translate 'Requirements' %}</h4>
@@ -93,7 +94,7 @@
 
     <h4>{% translate 'Class Features' %}</h4>
     {% if character_class_variant.class_features_html %}
-        {{ character_class_variant.class_features_html|safe_catalog_html }}
+        {% linked_class_features character_class_variant %}
     {% else %}
         <p>{{ character_class_variant.class_features|linebreaksbr }}</p>
     {% endif %}
