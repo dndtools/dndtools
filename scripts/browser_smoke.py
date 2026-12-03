@@ -375,6 +375,26 @@ def main():
                     assert visit(page, MISSING_IMAGE).status == 200
                     assert page.get_by_role('img', name='Cover unavailable').is_visible()
                 page.close()
+            race_path = os.environ.get('DND_QA_ILLUSTRATED_RACE_URL')
+            if race_path:
+                page = browser.new_page(locale='en-US')
+                for language in ('', '/pt-br'):
+                    for width in (390, 1440):
+                        page.set_viewport_size({'width': width, 'height': 750})
+                        assert visit(page, language + race_path).status == 200
+                        image = page.locator('.race-portrait img[data-theme-src]')
+                        expect(image).to_be_visible()
+                        portrait = image.bounding_box()
+                        table = page.locator('.race-attributes').bounding_box()
+                        prose = page.locator('.race-details .nice-textile').bounding_box()
+                        if width == 1440:
+                            assert table['x'] + table['width'] <= portrait['x']
+                            assert prose['x'] + prose['width'] <= portrait['x']
+                            assert table['y'] < portrait['y'] + portrait['height']
+                        else:
+                            assert portrait['y'] + portrait['height'] <= table['y']
+                        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+                page.close()
         finally:
             browser.close()
     print('Browser smoke passed at 360px, 390px, 768px and 1440px.')
