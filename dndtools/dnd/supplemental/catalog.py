@@ -46,7 +46,7 @@ DISPLAY = {
 FACETS = {
     'mysteries': ('grade', 'mystery_level'),
     'invocations': ('grade', 'invocation_type', 'character_class'),
-    'psionics': ('discipline', 'power_points', 'class_levels', 'power_level'),
+    'psionics': ('discipline', 'power_points', 'class_levels', 'power_level', 'specialty', 'mantle', 'access'),
     'auras': ('character_class', 'monster'),
     'maneuvers': ('discipline', 'maneuver_level', 'maneuver_type'),
     'monstrous-traits': ('ability_type', 'role', 'monsters'),

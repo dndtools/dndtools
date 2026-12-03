@@ -3630,6 +3630,112 @@ msgstr "Modelador"
 msgid "Corruption and Madness"
 msgstr "Corrupção e Loucura"
 
+msgid "Ardent"
+msgstr "Ardente"
+
+msgid "Chaos"
+msgstr "Caos"
+
+msgid "Communication"
+msgstr "Comunicação"
+
+msgid "Conflict"
+msgstr "Conflito"
+
+msgid "Consumption"
+msgstr "Consumo"
+
+msgid "Creation"
+msgstr "Criação"
+
+msgid "Deception"
+msgstr "Engano"
+
+msgid "Destruction"
+msgstr "Destruição"
+
+msgid "Energy"
+msgstr "Energia"
+
+msgid "Evil"
+msgstr "Mal"
+
+msgid "Fate"
+msgstr "Destino"
+
+msgid "Freedom"
+msgstr "Liberdade"
+
+msgctxt "psionic mantle"
+msgid "Good"
+msgstr "Bem"
+
+msgid "Knowledge"
+msgstr "Conhecimento"
+
+msgid "Law"
+msgstr "Ordem"
+
+msgid "Life"
+msgstr "Vida"
+
+msgid "Light and Darkness"
+msgstr "Luz e Escuridão"
+
+msgid "Mental Power"
+msgstr "Poder Mental"
+
+msgid "Repose"
+msgstr "Repouso"
+
+msgid "The Planes"
+msgstr "Os Planos"
+
+msgid "Divine Mind"
+msgstr "Mente Divina"
+
+msgid "General Psion list"
+msgstr "Lista geral do Psiônico"
+
+msgid "Consult the power list of the class whose manifesting you advance. The progression table below specifies which levels count."
+msgstr "Consulte a lista de poderes da classe cuja manifestação você escolheu avançar. A tabela de progressão abaixo indica em quais níveis isso ocorre."
+
+msgid "Consult the class features below for psionic abilities and their uses."
+msgstr "Consulte as características de classe abaixo para saber quais habilidades psiônicas ela concede e como usá-las."
+
+msgid "Feats in this book"
+msgstr "Talentos deste livro"
+
+msgid "Psion specialty"
+msgstr "Especialidade do Psiônico"
+
+msgid "Psion specialties"
+msgstr "Especialidades do Psiônico"
+
+msgid "Mantle"
+msgstr "Manto"
+
+msgid "Mantle progression"
+msgstr "Progressão por manto"
+
+msgid "Mantles with published powers"
+msgstr "Mantos com poderes publicados"
+
+msgid "Choose a mantle your character has adopted."
+msgstr "Escolha um manto que seu personagem tenha adotado."
+
+msgid "Consult your deity’s mantles in the class description and choose one your character has adopted."
+msgstr "Consulte os mantos da sua divindade na descrição da classe e escolha um que seu personagem tenha adotado."
+
+msgid "The level links open the general list. Choose a specialty to see its exclusive powers."
+msgstr "Os links por nível abrem a lista geral. Escolha uma especialidade para consultar seus poderes exclusivos."
+
+msgid "The level links open the general Psion list. Additional discipline powers follow the Erudite acquisition rules below."
+msgstr "Os links por nível abrem a lista geral do Psiônico. Para aprender poderes adicionais de disciplina, consulte as regras do Erudito abaixo."
+
+msgid "This class learns powers from the Psychic Warrior list using its own progression."
+msgstr "Esta classe aprende poderes da lista do Guerreiro Psíquico e segue sua própria tabela de progressão."
+
 msgid "Death"
 msgstr "Morte"
 
