@@ -32,6 +32,17 @@
 <p>(<a href="{% url 'character_classes_in_rulebook' selected_variant.rulebook.slug selected_variant.rulebook.id %}">{% localized selected_variant.rulebook 'name' %}</a> {% translate 'variant' %}, p. {{ selected_variant.page }})</p>
 {% endif %}
 
+{% if power_levels %}
+<nav aria-labelledby="class-powers">
+  <h3 id="class-powers">{% translate 'Psionic powers' %}</h3>
+  <ul class="class-power-levels">
+    {% for level in power_levels %}
+      <li><a href="{% url 'supplemental_index' 'psionics' %}?class_levels={{ character_class.pk }}&amp;power_level={{ level }}">{% translate 'Level' %} {{ level }}</a></li>
+    {% endfor %}
+  </ul>
+</nav>
+{% endif %}
+
 <div class="nice-textile">
 {{ character_class.short_description_html|safe_catalog_html }}
 </div>
@@ -52,6 +63,7 @@
   </ol>
 {% endif %}
 
+{% if not power_levels %}
 <h3>{% translate 'Spells for' %} {% localized character_class 'name' %}</h3>
 
 <ul>
@@ -66,5 +78,6 @@
   <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=8 %}">{% translate 'Level' %} 8</a></li>
   <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=9 %}">{% translate 'Level' %} 9</a></li>
 </ul>
+{% endif %}
 
 {% endblock %}

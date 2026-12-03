@@ -3627,6 +3627,15 @@ msgstr "Telepata"
 msgid "Shaper"
 msgstr "Modelador"
 
+msgid "Corruption and Madness"
+msgstr "Corrupção e Loucura"
+
+msgid "Death"
+msgstr "Morte"
+
+msgid "Force"
+msgstr "Força"
+
 msgid "Elements"
 msgstr "Elementos"
 

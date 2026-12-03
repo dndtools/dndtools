@@ -2,7 +2,7 @@
   {% for node in nodes %}
     <li class="navigation-item{% if node.active %} is-active{% endif %}">
       <div class="navigation-row">
-        {% if node.url %}<a href="{{ node.url }}"{% if node.current %} aria-current="page"{% endif %}>{{ node.label }}</a>
+        {% if node.url %}<a href="{{ node.url }}"{% if node.current %} aria-current="{{ node.current }}"{% endif %}>{{ node.label }}</a>
         {% else %}<span class="navigation-label">{{ node.label }}{% if node.planned %}<small>{% translate 'Planned' %}</small>{% endif %}</span>{% endif %}
         {% if node.children %}<button class="navigation-expand" type="button" aria-label="{% blocktranslate with label=node.label %}Toggle {{ label }} sections{% endblocktranslate %}" aria-controls="{{ node.id }}" aria-expanded="{% if node.active %}true{% else %}false{% endif %}"><span aria-hidden="true">⌄</span></button>{% endif %}
       </div>

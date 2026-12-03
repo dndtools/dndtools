@@ -10,7 +10,8 @@ from django.urls import reverse
 
 from dnd.editorial import approve, source_digest, translatable_fields
 from dnd.editorial_import import preview_digest, publish_rows, validated_rows
-from dnd.models import CharacterClass, DndEdition, EditorialProposal, Rulebook, SupplementalEntry
+from dnd.models import (CharacterClass, CharacterClassVariant, DndEdition, EditorialProposal,
+                        PublishedTranslation, Rulebook, Skill, SupplementalEntry)
 
 
 class PsionicAccessTests(TestCase):
@@ -100,6 +101,29 @@ class PsionicAccessTests(TestCase):
         self.assertEqual(detail.mantle_levels.values_list('mantle', flat=True).get(), 'Guardian')
         self.assertEqual(detail.class_levels.values_list('specialty', flat=True).get(), 'Telepath')
 
+    def test_first_level_warrior_import_preserves_mantles_and_translates_labels(self):
+        cases = (
+            ('Deflection Field', 'Force', 'Força'),
+            ('Primal Fear', 'Corruption and Madness', 'Corrupção e Loucura'),
+            ('Stygian Discernment', 'Death', 'Morte'),
+        )
+        records = [self.record(name, f'mantle | {mantle} | 1\nclass | Psychic Warrior | 1', 1)
+                   for name, mantle, _ in cases]
+        preview = self.validate(records)
+        self.assertFalse(SupplementalEntry.objects.exists())
+        self.assertEqual(self.publish(records, digest=preview_digest(preview)), len(cases))
+        for name, mantle, translation in cases:
+            with self.subTest(mantle=mantle):
+                entry = SupplementalEntry.objects.get(name=name)
+                detail = entry.psionic_detail
+                self.assertEqual(detail.class_levels.values_list('character_class_id', 'level').get(),
+                                 (self.warrior.pk, 1))
+                self.assertEqual(detail.power_points, 1)
+                path = entry.get_absolute_url()
+                self.assertContains(self.client.get('/pt-br' + path), f'<dd>{translation} 1</dd>', html=True)
+                self.assertContains(self.client.get(path), f'<dd>{mantle} 1</dd>', html=True)
+                self.assertEqual(detail.mantle_levels.values_list('mantle', 'level').get(), (mantle, 1))
+
     def test_legacy_class_level_and_book_identity(self):
         record = self.record('Legacy access', '', 1) | {'detail_class_levels': 'Psion | 1'}
         self.assertEqual(self.publish([record]), 1)
@@ -146,3 +170,47 @@ class PsionicAccessTests(TestCase):
         self.assertContains(self.client.get(index, {'power_points': 3}), 'Armor Call')
         self.assertNotContains(self.client.get(index, {'class_levels': self.warrior.pk, 'power_points': 3}), 'Armor Call')
         self.assertContains(self.client.get(index, {'class_levels': self.warrior.pk, 'power_points': 1}), 'Armor Call')
+
+    def test_class_navigation_uses_power_level_in_both_languages_and_on_mobile(self):
+        variant = CharacterClassVariant.objects.create(character_class=self.warrior, rulebook=self.book,
+                                                     page=24, class_features='Bonus feats.')
+        climb = Skill.objects.create(name='Climb', slug='climb', base_skill='STR',
+                                     trained_only=False, armor_check_penalty=True)
+        variant.class_skills.add(climb)
+        PublishedTranslation.objects.create(resource='Skill', target_pk=climb.pk, locale='pt-br',
+            author=self.owner, reviewer=self.owner, payload={'name': 'Escalar', 'base_skill': 'For'},
+            source_digest=source_digest(climb, translation=True))
+        self.publish([self.record('First power', 'class | Psychic Warrior | 1', 1)])
+        for prefix, title in (('', 'Psionic powers'), ('/pt-br', 'Poderes psiônicos')):
+            target = prefix + '/reference/psionics/?class_levels=%d&power_level=1' % self.warrior.pk
+            for route in ('/classes/', '/m/classes/'):
+                with self.subTest(prefix=prefix, route=route):
+                    base = prefix + route + 'psychic-warrior/'
+                    response = self.client.get(base, follow=True)
+                    self.assertContains(response, title)
+                    ability = 'For' if prefix else 'STR'
+                    self.assertContains(response, f'<td>{ability}</td>', html=True)
+                    self.assertContains(response, 'href="%s"' % target.replace('&', '&amp;'))
+                    self.assertNotContains(response, base + 'spells-level-1/')
+                    saved_link = self.client.get(base + 'spells-level-1/', follow=True)
+                    self.assertEqual(saved_link.redirect_chain[-1], (target, 301))
+                    self.assertContains(saved_link, 'First power')
+        other = CharacterClass.objects.create(name='Wizard', slug='wizard', prestige=False)
+        self.assertContains(self.client.get(other.get_absolute_url()), '/classes/wizard/spells-level-1/')
+
+    def test_level_class_and_cost_match_the_same_access_and_keep_book_versions(self):
+        armor = self.record('Linked power', 'class | Psychic Warrior | 1 | | 1\nclass | Psion | 3 | | 5')
+        self.publish([armor, armor | {'rulebook': self.other_book.name},
+                      self.record('Other class at first', 'class | Psion | 1\nclass | Psychic Warrior | 2', 1),
+                      self.record('Mantle at first', 'mantle | Justice | 1 | | 1\nclass | Psychic Warrior | 3 | | 5')])
+        url = reverse('supplemental_index', args=('psionics',))
+        filters = {'class_levels': self.warrior.pk, 'power_level': 1}
+
+        def found(**params):
+            return {(entry.name, entry.rulebook_id) for entry in self.client.get(url, params).context['entries']}
+
+        both = {('Linked power', self.book.pk), ('Linked power', self.other_book.pk)}
+        self.assertEqual(found(**filters), both)
+        self.assertEqual(found(**filters, power_points=1), both)
+        self.assertEqual(found(**filters, power_points=5), set())
+        self.assertIn(('Mantle at first', self.book.pk), found(power_level=1, power_points=1))

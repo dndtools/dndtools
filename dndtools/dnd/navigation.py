@@ -4,6 +4,7 @@ from django.urls import reverse
 from django.conf import settings
 from django.utils.translation import gettext_lazy as _
 
+from dnd.menu import MenuItem
 from dnd.models import DndEdition
 
 LABELS = {
@@ -33,12 +34,13 @@ LABELS = {
 }
 
 
-def _link(label, route=None, *, children=(), kwargs=None, url=None, planned=False):
+def _link(label, route=None, *, children=(), kwargs=None, url=None, planned=False, in_section=False):
     return {
         'label': LABELS.get(label, label),
         'url': url if url is not None else reverse(route, kwargs=kwargs) if route else '',
         'children': list(children),
         'planned': planned,
+        'in_section': in_section,
     }
 
 
@@ -61,7 +63,8 @@ def catalog_navigation(request):
             ]),
         ]),
         _link('Character Options', 'character_class_list', children=[
-            _link('Classes', 'character_class_list'),
+            _link('Classes', 'character_class_list',
+                  in_section=getattr(request, 'submenu_item', None) == MenuItem.CharacterOptions.CLASSES),
             _link('Feats', 'feat_index', children=[
                 _link('Feat categories', 'feat_category_list', children=[
                     _link('Traits', 'feat_category_detail', kwargs={'category_slug': 'trait'}),
@@ -126,8 +129,12 @@ def catalog_navigation(request):
             next_id += 1
             node['id'] = 'catalog-nav-%d' % next_id
             mark(node['children'])
-            node['current'] = bool(node['url'] and path == node['url'])
-            node['active'] = node['current'] or any(child['active'] for child in node['children'])
+            node['current'] = None
+            if path == node['url'] and not any(child['current'] == 'page' for child in node['children']):
+                node['current'] = 'page'
+            elif node['in_section']:
+                node['current'] = 'location'
+            node['active'] = bool(node['current']) or any(child['active'] for child in node['children'])
             if node['url'] and node['children'] and path.startswith(node['url']):
                 node['active'] = True
 

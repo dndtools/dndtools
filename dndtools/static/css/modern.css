@@ -62,6 +62,7 @@ pre { max-width: 100%; overflow-x: auto; }
 .main-content hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
 .report-link { display: block; width: fit-content; margin-left: auto; margin-bottom: .7rem; font-size: .8rem; }
 .edit { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: .6rem .8rem; margin-bottom: 1rem; background: #eef6f8; border-radius: 8px; font-size: .85rem; }
+.class-power-levels { display: flex; flex-wrap: wrap; gap: .45rem 1rem; margin: .5rem 0 1rem; padding: 0; list-style: none; }
 .inline-form { display: inline-flex; margin: 0; }
 .edit button { border: 0; background: none; color: var(--blue); text-decoration: underline; }
 .sidebar { min-width: 0; font-size: .9rem; }
@@ -207,7 +208,7 @@ textarea { width: min(100%, 40rem); min-height: 8rem; }
 .navigation-label { color: var(--muted); }
 .navigation-label small { margin-left: auto; color: #7c8894; font-size: .65rem; }
 .navigation-item.is-active > .navigation-row > a { color: #0b5273; font-weight: 700; }
-.navigation-row > a[aria-current="page"] { background: #e9f1f4; box-shadow: inset 3px 0 var(--gold); }
+.navigation-row > a[aria-current] { background: #e9f1f4; box-shadow: inset 3px 0 var(--gold); }
 .navigation-expand { flex: none; width: 44px; min-height: 44px; border: 0; border-radius: 6px; background: transparent; color: var(--blue); }
 .navigation-expand:hover { background: #dfecef; }
 .navigation-expand span { display: inline-block; transition: transform .18s ease; }
