@@ -28,16 +28,22 @@ def _psionic_point_options(detail_model):
     return [(str(value), str(value)) for value in sorted(costs)]
 
 
-def _filter_psionic_access(entries, class_id, points):
+def _filter_psionic_access(entries, class_id, points, level):
     classes = PsionicClassLevel.objects.filter(power__entry_id=OuterRef('pk'))
+    mantles = PsionicMantleLevel.objects.filter(power__entry_id=OuterRef('pk'))
+    if level is not None:
+        classes = classes.filter(level=level)
+        mantles = mantles.filter(level=level)
+    if points is not None:
+        cost = Q(power__power_points=points) | Q(power_points=points)
+        classes = classes.filter(cost)
+        mantles = mantles.filter(cost)
     if class_id is not None:
-        classes = classes.filter(character_class_id=class_id)
-        if points is not None:
-            classes = classes.filter(Q(power__power_points=points) | Q(power_points=points))
-        return entries.filter(Exists(classes))
-    mantles = PsionicMantleLevel.objects.filter(power__entry_id=OuterRef('pk'), power_points=points)
-    return entries.filter(Q(psionic_detail__power_points=points)
-                          | Exists(classes.filter(power_points=points)) | Exists(mantles))
+        return entries.filter(Exists(classes.filter(character_class_id=class_id)))
+    matching = Q(Exists(classes)) | Q(Exists(mantles))
+    if level is None and points is not None:
+        matching |= Q(psionic_detail__power_points=points)
+    return entries.filter(matching)
 
 
 def index(request, kind):
@@ -65,10 +71,14 @@ def index(request, kind):
     facets = []
     psionic_filters = {}
     labels = dict(DISPLAY[kind])
+    if kind == 'psionics':
+        labels.update(class_levels=_('Class'), power_level=_('Level'))
     for name in FACETS[kind]:
-        field = None if name in ('class_levels', 'monsters') else model._meta.get_field(name)
+        field = None if name in ('class_levels', 'power_level', 'monsters') else model._meta.get_field(name)
         if kind == 'psionics' and name == 'power_points':
             options = _psionic_point_options(model)
+        elif name == 'power_level':
+            options = [(str(level), str(level)) for level in range(10)]
         elif field and field.choices:
             options = [(str(value), label) for value, label in field.choices]
         elif field and isinstance(field, models.ForeignKey):
@@ -87,18 +97,21 @@ def index(request, kind):
             options = [(str(obj.pk), str(obj)) for obj in Monster.objects.filter(pk__in=ids).order_by('name')]
         selected = request.GET.get(name, '')
         if selected and selected in {str(value) for value, _ in options}:
-            if kind == 'psionics' and name in ('class_levels', 'power_points'):
+            if kind == 'psionics' and name in ('class_levels', 'power_points', 'power_level'):
                 psionic_filters[name] = int(selected)
             else:
                 lookup = '%s__%s' % (relation, name)
                 if name == 'monsters' or (field and isinstance(field, models.ForeignKey)):
                     lookup += '__pk'
                 entries = entries.filter(**{lookup: selected}).distinct()
+        elif selected and name == 'class_levels':
+            # An empty or removed class's saved link must not show other classes' powers.
+            entries = entries.none()
         facets.append({'name': name, 'label': labels.get(name, _('Class')),
                        'options': options, 'selected': selected})
     if psionic_filters:
         entries = _filter_psionic_access(entries, psionic_filters.get('class_levels'),
-                                        psionic_filters.get('power_points'))
+                                        psionic_filters.get('power_points'), psionic_filters.get('power_level'))
     order = request.GET.get('order', '')
     if order in ('details', '-details'):
         detail_field = {

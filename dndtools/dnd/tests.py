@@ -861,6 +861,21 @@ class CatalogSmokeTests(TestCase):
         self.assertEqual(self.client.get('/m/skills/by-rulebooks/')['Location'],
                          reverse('skills_list_by_rulebook'))
 
+    def test_classes_navigation_marks_the_index_and_the_section_on_detail_pages(self):
+        character_class = CharacterClass.objects.create(name='Psychic Warrior', slug='psychic-warrior', prestige=False)
+        CharacterClassVariant.objects.create(character_class=character_class, rulebook=self.spell.rulebook)
+        for prefix, parent in (('', 'Character Options'), ('/pt-br', 'Opções de personagem')):
+            with self.subTest(prefix=prefix):
+                index_url = prefix + '/classes/'
+                index = self.client.get(index_url)
+                self.assertContains(index, f'<a href="{index_url}" aria-current="page">Classes</a>', html=True)
+                self.assertContains(index, f'<a href="{index_url}">{parent}</a>', html=True)
+
+                detail = self.client.get(index_url + 'psychic-warrior/')
+                section = f'<a href="{index_url}" aria-current="location">Classes</a>'
+                self.assertContains(detail, section, html=True)
+                self.assertNotContains(self.client.get(prefix + '/reference/psionics/'), section, html=True)
+
     def test_search_is_accent_insensitive_and_suggests_real_urls(self):
         spell = Spell.objects.create(
             rulebook=self.spell.rulebook, school=self.spell.school,

@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
 
+from django.http import HttpResponsePermanentRedirect
 from django.shortcuts import get_object_or_404, render_to_response
 from django.template.context import RequestContext
+from django.urls import reverse
 from dnd.menu import MenuItem
 from dnd.menu import menu_item, submenu_item
 from dnd.dnd_paginator import DndPaginator
@@ -9,6 +11,10 @@ from dnd.catalog_ordering import search_book_names
 from dnd.filters import CharacterClassFilter
 from dnd.models import Rulebook, Spell, CharacterClass, CharacterClassVariant
 from dnd.views import is_3e_edition, permanent_redirect_view, permanent_redirect_object
+
+
+# The Psychic Warrior's progression reaches 6th-level powers (Expanded Psionics Handbook).
+PSYCHIC_WARRIOR_POWER_LEVELS = range(1, 7)
 
 
 @menu_item(MenuItem.CHARACTER_OPTIONS)
@@ -102,6 +108,9 @@ def character_class_detail(request, character_class_slug, rulebook_slug=None,
     return render_to_response('dnd/character_classes/character_class_detail.html',
                               {
                                   'character_class': character_class,
+                                  'power_levels': (PSYCHIC_WARRIOR_POWER_LEVELS
+                                                   if character_class.slug == 'psychic-warrior'
+                                                   and not display_3e_warning else ()),
                                   'request': request,
                                   'i_like_it_url': request.build_absolute_uri(),
                                   'inaccurate_url': request.build_absolute_uri(),
@@ -120,6 +129,12 @@ def character_class_detail(request, character_class_slug, rulebook_slug=None,
 def character_class_spells(request, character_class_slug, level):
     character_class = get_object_or_404(CharacterClass,
                                         slug=character_class_slug)
+
+    if character_class.slug == 'psychic-warrior' and int(level) in PSYCHIC_WARRIOR_POWER_LEVELS:
+        params = request.GET.copy()
+        params['class_levels'] = character_class.pk
+        params['power_level'] = level
+        return HttpResponsePermanentRedirect(reverse('supplemental_index', args=('psionics',), query=params))
 
     spell_list = Spell.objects.filter(
         spellclasslevel__character_class=character_class.id,

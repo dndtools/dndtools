@@ -105,7 +105,7 @@ html[data-theme="simple"] .sidebar-card { border: 1px solid #ccc; border-radius:
 html[data-theme="simple"] .navigation-head { color: #111; }
 html[data-theme="simple"] .navigation-row:hover,
 html[data-theme="simple"] .navigation-expand:hover { background: #f3f3f3; }
-html[data-theme="simple"] .navigation-row > a[aria-current="page"] { background: #f2f2f2; box-shadow: inset 2px 0 #777; }
+html[data-theme="simple"] .navigation-row > a[aria-current] { background: #f2f2f2; box-shadow: inset 2px 0 #777; }
 html[data-theme="simple"] .breadcrumbs a { color: #000099; }
 html[data-theme="simple"] .filter-panel,
 html[data-theme="simple"] .search-page-form { border: 1px solid #ccc; border-radius: 8px; background: #fff; }
@@ -200,7 +200,7 @@ html:is([data-theme="dark"], [data-theme="oled"]) .navigation-row > a,
 html:is([data-theme="dark"], [data-theme="oled"]) .navigation-label { color: #e3ebf0; }
 html:is([data-theme="dark"], [data-theme="oled"]) .navigation-label small { color: #b9c7d1; }
 html:is([data-theme="dark"], [data-theme="oled"]) .navigation-item.is-active > .navigation-row > a { color: #a8e6ff; }
-html:is([data-theme="dark"], [data-theme="oled"]) .navigation-row > a[aria-current="page"] { background: #253c4a; }
+html:is([data-theme="dark"], [data-theme="oled"]) .navigation-row > a[aria-current] { background: #253c4a; }
 html:is([data-theme="dark"], [data-theme="oled"]) .navigation-toggle { border-color: #7f9aaa; background: #10283a; color: #f4f7f9; }
 html:is([data-theme="dark"], [data-theme="oled"]) .navigation-toggle:hover { background: #1a4057; }
 html:is([data-theme="dark"], [data-theme="oled"]) .theme-picker select { border-color: #718696; background: #172631; color: #f2f6f9; }
@@ -304,7 +304,7 @@ html[data-theme="oled"] .navigation-row:hover,
 html[data-theme="oled"] .navigation-expand:hover,
 html[data-theme="oled"] .search-suggestions a:hover,
 html[data-theme="oled"] .search-suggestions a[aria-selected="true"] { background: #171717; }
-html[data-theme="oled"] .navigation-row > a[aria-current="page"] { background: #171717; }
+html[data-theme="oled"] .navigation-row > a[aria-current] { background: #171717; }
 html[data-theme="oled"] .navigation-label,
 html[data-theme="oled"] .navigation-label small { color: #b3b3b3; }
 html[data-theme="oled"] .navigation-item.is-active > .navigation-row > a,

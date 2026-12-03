@@ -71,7 +71,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .navigation-row { border-radius: 9px; }
 .navigation-row:hover, .navigation-expand:hover { background: #f5effa; }
 .navigation-item.is-active > .navigation-row > a { color: #53389e; }
-.navigation-row > a[aria-current="page"] { background: #f2ebf9; box-shadow: inset 3px 0 #6750a4; }
+.navigation-row > a[aria-current] { background: #f2ebf9; box-shadow: inset 3px 0 #6750a4; }
 .sidebar-card { background: #f5effa; }
 .sidebar-card p { color: var(--muted); }
 .breadcrumbs a { color: #6750a4; }
