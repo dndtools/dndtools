@@ -11,7 +11,7 @@ from django.urls import reverse
 from dnd.editorial import approve, source_digest, translatable_fields
 from dnd.editorial_import import preview_digest, publish_rows, validated_rows
 from dnd.models import (CharacterClass, CharacterClassVariant, DndEdition, EditorialProposal,
-                        PublishedTranslation, Rulebook, Skill, SupplementalEntry)
+                        PublishedTranslation, Race, RaceSize, Rulebook, Skill, SupplementalEntry)
 
 
 class PsionicAccessTests(TestCase):
@@ -214,3 +214,68 @@ class PsionicAccessTests(TestCase):
         self.assertEqual(found(**filters, power_points=1), both)
         self.assertEqual(found(**filters, power_points=5), set())
         self.assertIn(('Mantle at first', self.book.pk), found(power_level=1, power_points=1))
+
+    def test_specialty_general_and_mantle_paths_preserve_access_restrictions(self):
+        self.publish([
+            self.record('General power', 'class | Psion | 1', 1),
+            self.record('Specialist power', 'class | Psion | 2 | Seer', 3),
+            self.record('First mantle power', 'mantle | Force | 1', 1),
+            self.record('High mantle power', 'mantle | Force | 7', 13),
+        ])
+        for slug in ('ardent', 'divine-mind', 'lurk', 'wilder', 'war-mind', 'zerth-cenobite', 'erudite-variant-psion'):
+            CharacterClass.objects.create(name=slug, slug=slug, prestige=slug in ('war-mind', 'zerth-cenobite'))
+        for prefix in ('', '/pt-br'):
+            index = prefix + '/reference/psionics/'
+            def observed(**query):
+                return {entry.name for entry in self.client.get(index, query).context['entries']}
+
+            self.assertEqual(observed(specialty='general'), {'General power'})
+            self.assertEqual(observed(specialty='Seer', power_level=2), {'Specialist power'})
+            self.assertFalse(observed(specialty='Seer', class_levels=self.warrior.pk))
+            self.assertEqual(observed(access='divine-mind', mantle='Force'), {'First mantle power'})
+            self.assertEqual(observed(access='ardent', mantle='Force'), {'First mantle power', 'High mantle power'})
+            self.assertFalse(observed(mantle='Missing'))
+            self.assertFalse(observed(access='divine-mind', power_level=7))
+            self.assertFalse(observed(access='ardent', class_levels=self.psion.pk))
+            for slug, maximum, query in (
+                ('lurk', 6, 'class_levels='), ('wilder', 9, 'class_levels='),
+                ('war-mind', 5, f'class_levels={self.warrior.pk}'), ('zerth-cenobite', 4, f'class_levels={self.warrior.pk}'),
+                ('erudite-variant-psion', 9, f'class_levels={self.psion.pk}&amp;specialty=general'),
+                ('ardent', 9, 'access=ardent'), ('divine-mind', 6, 'access=divine-mind'),
+            ):
+                with self.subTest(slug=slug, prefix=prefix):
+                    page = self.client.get(prefix + f'/classes/{slug}/')
+                    self.assertContains(page, query)
+                    self.assertContains(page, f'power_level={maximum}"')
+                    self.assertNotContains(page, f'power_level={maximum + 1}"')
+            legacy = self.client.get(prefix + '/classes/war-mind/spells-level-2/')
+            self.assertEqual(legacy['Location'], index + f'?class_levels={self.warrior.pk}&power_level=2')
+            outside = self.client.get(prefix + '/classes/war-mind/spells-level-6/')
+            self.assertEqual(outside['Location'], prefix + '/classes/war-mind/#class-powers')
+
+    def test_race_only_requirement_links_the_translated_record(self):
+        variant = CharacterClassVariant.objects.create(character_class=self.warrior, rulebook=self.book)
+        race = Race.objects.create(name='Test race', slug='test-race', rulebook=self.book,
+                                   size=RaceSize.objects.create(name='Medium', order=1), space=5, reach=5)
+        variant.required_races.create(race=race, remove_comma=False)
+        PublishedTranslation.objects.create(resource='Race', target_pk=race.pk, locale='pt-br',
+            author=self.owner, reviewer=self.owner, payload={'name': 'Raça de teste'},
+            source_digest=source_digest(race, translation=True))
+        for route in ('/classes/', '/m/classes/'):
+            for prefix, label in (('', 'Test race'), ('/pt-br', 'Raça de teste')):
+                page = self.client.get(prefix + route + 'psychic-warrior/', follow=True)
+                self.assertContains(page, label)
+                self.assertContains(page, 'href="' + prefix + race.get_absolute_url() + '"')
+
+    def test_class_features_and_inherited_manifesting_have_rules_and_feat_links(self):
+        for name in ('Soulknife', 'Cerebremancer'):
+            character_class = CharacterClass.objects.create(name=name, slug=name.lower(), prestige=name == 'Cerebremancer')
+            CharacterClassVariant.objects.create(character_class=character_class, rulebook=self.book,
+                                                 class_features='Class-specific abilities.')
+            path = '/pt-br/classes/' + name.lower() + '/'
+            detail = self.client.get(path)
+            self.assertContains(detail, 'Talentos deste livro')
+            self.assertContains(detail, 'Class-specific abilities.')
+            self.assertNotContains(detail, 'spells-level-1/')
+            self.assertRedirects(self.client.get(path + 'spells-level-1/'), path + '#class-powers',
+                                 status_code=301, fetch_redirect_response=False)

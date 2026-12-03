@@ -6,6 +6,7 @@ from django.contrib.auth.models import User
 from django.db import models, transaction
 from django.urls import reverse
 from django.utils.translation import gettext_lazy as _
+from django.utils.translation import pgettext_lazy
 
 from dnd.utilities import update_html_cache_attributes
 
@@ -2538,16 +2539,35 @@ class PsionicClassLevel(models.Model):
 
 class PsionicMantleLevel(models.Model):
     MANTLES = (
+        ('Chaos', _('Chaos')),
+        ('Communication', _('Communication')),
+        ('Conflict', _('Conflict')),
+        ('Consumption', _('Consumption')),
         ('Corruption and Madness', _('Corruption and Madness')),
+        ('Creation', _('Creation')),
         ('Death', _('Death')),
+        ('Deception', _('Deception')),
+        ('Destruction', _('Destruction')),
         ('Elements', _('Elements')),
+        ('Energy', _('Energy')),
+        ('Evil', _('Evil')),
+        ('Fate', _('Fate')),
         ('Force', _('Force')),
+        ('Freedom', _('Freedom')),
+        ('Good', pgettext_lazy('psionic mantle', 'Good')),
         ('Guardian', _('Guardian')),
         ('Justice', _('Justice')),
+        ('Knowledge', _('Knowledge')),
+        ('Law', _('Law')),
+        ('Life', _('Life')),
+        ('Light and Darkness', _('Light and Darkness')),
         ('Magic', _('Magic')),
+        ('Mental Power', _('Mental Power')),
         ('Natural World', _('Natural World')),
         ('Pain and Suffering', _('Pain and Suffering')),
         ('Physical Power', _('Physical Power')),
+        ('Repose', _('Repose')),
+        ('The Planes', _('The Planes')),
         ('Time', _('Time')),
     )
     power = models.ForeignKey(PsionicPowerDetail, on_delete=models.CASCADE, related_name='mantle_levels')

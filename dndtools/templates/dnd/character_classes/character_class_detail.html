@@ -32,14 +32,31 @@
 <p>(<a href="{% url 'character_classes_in_rulebook' selected_variant.rulebook.slug selected_variant.rulebook.id %}">{% localized selected_variant.rulebook 'name' %}</a> {% translate 'variant' %}, p. {{ selected_variant.page }})</p>
 {% endif %}
 
-{% if power_levels %}
+{% if power_navigation %}
 <nav aria-labelledby="class-powers">
-  <h3 id="class-powers">{% translate 'Psionic powers' %}</h3>
+  <h3 id="class-powers">{% if power_levels %}{% translate 'Psionic powers' %}{% else %}{% translate 'Psionics' %}{% endif %}</h3>
+  {% if power_navigation.note %}<p>{{ power_navigation.note }}</p>{% endif %}
+  {% if power_levels %}
   <ul class="class-power-levels">
-    {% for level in power_levels %}
-      <li><a href="{% url 'supplemental_index' 'psionics' %}?class_levels={{ character_class.pk }}&amp;power_level={{ level }}">{% translate 'Level' %} {{ level }}</a></li>
+    {% for level, url in power_levels %}
+      <li><a href="{{ url }}">{% translate 'Level' %} {{ level }}</a></li>
     {% endfor %}
   </ul>
+  {% endif %}
+  {% if power_navigation.inherited %}<a href="{% url 'character_class_list' %}">{% translate 'Classes' %}</a>{% endif %}
+  {% if power_navigation.specialties %}
+    <h4>{% translate 'Psion specialties' %}</h4>
+    <ul class="class-power-levels">{% for key, label in power_navigation.specialties %}
+      <li><a href="{% url 'supplemental_index' 'psionics' %}?class_levels={{ character_class.pk }}&amp;specialty={{ key|urlencode }}">{{ label }}</a></li>
+    {% endfor %}</ul>
+  {% endif %}
+  {% if power_navigation.mantles %}
+    <h4>{% translate 'Mantles with published powers' %}</h4>
+    <ul class="class-power-levels">{% for key, label in power_navigation.mantles %}
+      <li><a href="{% url 'supplemental_index' 'psionics' %}?access={{ power_navigation.params.access }}&amp;mantle={{ key|urlencode }}">{{ label }}</a></li>
+    {% endfor %}</ul>
+  {% endif %}
+  {% if selected_variant %}<p><a href="{% url 'feats_in_rulebook' selected_variant.rulebook.slug selected_variant.rulebook.pk %}">{% translate 'Feats in this book' %}</a></p>{% endif %}
 </nav>
 {% endif %}
 
@@ -63,7 +80,7 @@
   </ol>
 {% endif %}
 
-{% if not power_levels %}
+{% if not power_navigation %}
 <h3>{% translate 'Spells for' %} {% localized character_class 'name' %}</h3>
 
 <ul>
