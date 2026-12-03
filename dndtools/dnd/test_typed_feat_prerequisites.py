@@ -31,3 +31,12 @@ class TypedFeatPrerequisiteTests(TestCase):
                     requirement = FeatSpecialFeatPrerequisite(special_feat_prerequisite=definition,
                                                               value_1=first, value_2=second)
                     self.assertEqual(requirement.localized_value(), expected)
+
+    def test_ability_scores_in_psionic_feat_prerequisites_preserve_the_threshold(self):
+        for pattern, expected in [('STR %s', 'Força 13'), ('DEX %s', 'Destreza 13'), ('WIS %s', 'Sabedoria 13')]:
+            definition = SpecialFeatPrerequisite(print_format=pattern)
+            requirement = FeatSpecialFeatPrerequisite(special_feat_prerequisite=definition, value_1='13')
+            with self.subTest(pattern=pattern), override('pt-br'):
+                self.assertEqual(requirement.localized_value(), expected)
+            with override('en-us'):
+                self.assertEqual(requirement.localized_value(), pattern % 13)

@@ -4385,6 +4385,21 @@ msgctxt "typed feat prerequisite"
 msgid "Character Level %s"
 msgstr "Nível de personagem %s"
 
+#, python-format
+msgctxt "typed feat prerequisite"
+msgid "STR %s"
+msgstr "Força %s"
+
+#, python-format
+msgctxt "typed feat prerequisite"
+msgid "DEX %s"
+msgstr "Destreza %s"
+
+#, python-format
+msgctxt "typed feat prerequisite"
+msgid "WIS %s"
+msgstr "Sabedoria %s"
+
 msgid "Mantles"
 msgstr "Mantos"
 
