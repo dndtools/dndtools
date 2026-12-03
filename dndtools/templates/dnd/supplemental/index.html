@@ -34,7 +34,7 @@
 <p>{{ entries.paginator.count }} {% translate 'results found.' %}</p>
 <div class="typed-results"><table tabindex="0"><thead><tr>{% editorial_sort_header 'name' 'Name' order %}{% editorial_sort_header 'details' 'Details' order %}{% editorial_sort_header 'book' 'Rulebook' order %}</tr></thead><tbody>
 {% for entry in entries %}<tr><td><a href="{{ entry.get_absolute_url }}">{% localized entry 'name' %}</a></td>
-<td>{% for label, value in entry.summary %}<span><strong>{{ label }}:</strong> {{ value }}{% if not forloop.last %} · {% endif %}</span>{% empty %}{{ entry.category }}{% endfor %}</td>
+<td>{% for label, value, url in entry.summary %}<span><strong>{{ label }}:</strong> {% if url %}<a href="{{ url }}">{{ value }}</a>{% else %}{{ value }}{% endif %}{% if not forloop.last %} · {% endif %}</span>{% empty %}{{ entry.category }}{% endfor %}</td>
 <td>{% localized entry.rulebook 'name' %}</td></tr>
 {% empty %}<tr><td colspan="3">{% translate 'No published entries yet.' %}</td></tr>{% endfor %}
 </tbody></table></div>

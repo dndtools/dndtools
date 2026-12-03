@@ -9,6 +9,7 @@ from dnd.character_classes.power_lists import BY_MANTLE, mantle_rules
 from dnd.models import PsionicClassLevel, PsionicMantleLevel, SupplementalEntry
 from dnd.catalog_ordering import order_catalog, search_book_names
 from dnd.supplemental.catalog import DETAILS, DISPLAY, FACETS, displayed_details, psionic_class_label
+from dnd.templatetags.catalog_i18n import localized_value
 
 
 PSIONIC_ACCESS_RELATED = ('psionic_detail__class_levels__character_class', 'psionic_detail__mantle_levels')
@@ -109,7 +110,9 @@ def index(request, kind):
             options = [(str(value), label) for value, label in field.choices]
         elif field and isinstance(field, models.ForeignKey):
             ids = model.objects.values_list(name + '_id', flat=True).distinct()
-            options = [(str(obj.pk), str(obj)) for obj in field.related_model.objects.filter(pk__in=ids).order_by('name')]
+            choices = field.related_model.objects.filter(pk__in=ids).order_by('name')
+            options = [(str(obj.pk), localized_value({'request': request}, obj, 'name')
+                        if kind == 'auras' and name == 'character_class' else str(obj)) for obj in choices]
         elif field:
             options = [(str(value), str(value)) for value in model.objects.values_list(name, flat=True).distinct().order_by(name) if value is not None]
         elif name == 'class_levels':
@@ -132,8 +135,9 @@ def index(request, kind):
                 if name == 'monsters' or (field and isinstance(field, models.ForeignKey)):
                     lookup += '__pk'
                 entries = entries.filter(**{lookup: selected}).distinct()
-        elif selected and (name == 'class_levels' or name in psionic_choices):
-            # Stale access links must not silently return the entire power list.
+        elif selected and (name == 'class_levels' or name in psionic_choices
+                           or (kind == 'auras' and name == 'character_class')):
+            # A stale class or access link must not open the entire catalog.
             entries = entries.none()
         facets.append({'name': name, 'label': labels.get(name, _('Class')),
                        'options': options, 'selected': selected})
@@ -173,6 +177,8 @@ def detail(request, kind, slug, entry_id):
     entries = SupplementalEntry.objects.select_related('rulebook', DETAILS[kind][0])
     if kind == 'psionics':
         entries = entries.prefetch_related(*PSIONIC_ACCESS_RELATED)
+    elif kind == 'auras':
+        entries = entries.select_related('aura_detail__character_class', 'aura_detail__monster')
     entry = get_object_or_404(entries, pk=entry_id, kind=kind)
     if slug != entry.slug:
         return redirect(entry.get_absolute_url(), permanent=True)

@@ -32,6 +32,7 @@
 <p>(<a href="{% url 'character_classes_in_rulebook' selected_variant.rulebook.slug selected_variant.rulebook.id %}">{% localized selected_variant.rulebook 'name' %}</a> {% translate 'variant' %}, p. {{ selected_variant.page }})</p>
 {% endif %}
 
+{% if has_auras %}<p><a href="{% url 'supplemental_index' 'auras' %}?character_class={{ character_class.pk }}">{% translate 'Auras' %}</a></p>{% endif %}
 {% if power_navigation %}
 <nav aria-labelledby="class-powers">
   <h3 id="class-powers">{% if power_levels %}{% translate 'Psionic powers' %}{% else %}{% translate 'Psionics' %}{% endif %}</h3>

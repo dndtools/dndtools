@@ -10,7 +10,7 @@ from django.urls import reverse
 
 from dnd.editorial import approve, source_digest, translatable_fields
 from dnd.editorial_import import preview_digest, publish_rows, validated_rows
-from dnd.models import (CharacterClass, CharacterClassVariant, DndEdition, EditorialProposal,
+from dnd.models import (AuraDetail, CharacterClass, CharacterClassVariant, DndEdition, EditorialProposal,
                         PublishedTranslation, Race, RaceSize, Rule, Rulebook, Skill, SupplementalEntry)
 
 
@@ -304,3 +304,36 @@ class PsionicAccessTests(TestCase):
             self.assertNotContains(detail, 'spells-level-1/')
             self.assertRedirects(self.client.get(path + 'spells-level-1/'), path + '#class-powers',
                                  status_code=301, fetch_redirect_response=False)
+
+    def test_class_aura_links_follow_the_published_relation_in_both_languages(self):
+        mind = CharacterClass.objects.create(name='Divine Mind', slug='divine-mind', prestige=False)
+        PublishedTranslation.objects.create(resource='CharacterClass', target_pk=mind.pk, locale='pt-br',
+            author=self.owner, reviewer=self.owner, payload={'name': 'Mente Divina'},
+            source_digest=source_digest(mind, translation=True))
+        aura = SupplementalEntry.objects.create(name='Attack Aura', slug='attack-aura',
+            kind='auras', rulebook=self.book, page=10, mechanics='Attack bonus.')
+        other = SupplementalEntry.objects.create(name='Another Aura', slug='another-aura',
+            kind='auras', rulebook=self.other_book, page=12, mechanics='Another effect.')
+        AuraDetail.objects.create(entry=other)
+        index = reverse('supplemental_index', args=('auras',))
+        filtered = f'{index}?character_class={mind.pk}'
+        self.assertNotContains(self.client.get(mind.get_absolute_url()), filtered)
+        AuraDetail.objects.create(entry=aura, character_class=mind)
+        for locale, label in (('', 'Divine Mind'), ('/pt-br', 'Mente Divina')):
+            for device in ('', '/m'):
+                with self.subTest(locale=locale, device=device):
+                    prefix = locale + device
+                    detail = self.client.get(prefix + mind.get_absolute_url(), follow=True)
+                    self.assertContains(detail, f'href="{locale}{filtered}"')
+                    listing = self.client.get(prefix + filtered, follow=True)
+                    self.assertContains(listing, f'href="{locale}{aura.get_absolute_url()}"')
+                    self.assertNotContains(listing, other.name)
+                    class_link = f'<a href="{locale}{mind.get_absolute_url()}">{label}</a>'
+                    self.assertContains(listing, class_link, html=True)
+                    details = self.client.get(prefix + aura.get_absolute_url(), follow=True)
+                    self.assertContains(details, class_link, html=True)
+                    self.assertNotContains(self.client.get(prefix + other.get_absolute_url(), follow=True),
+                                           class_link, html=True)
+        invalid = self.client.get(index, {'character_class': self.warrior.pk})
+        self.assertNotContains(invalid, aura.name)
+        self.assertNotContains(invalid, other.name)
