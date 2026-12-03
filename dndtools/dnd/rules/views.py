@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 from django.shortcuts import render, render_to_response, get_object_or_404
 from django.template import RequestContext
+from dnd.character_classes.power_lists import powers_of_mantle_rule
 from dnd.dnd_paginator import DndPaginator
 from dnd.filters import RuleFilter
 from dnd.menu import menu_item, MenuItem, submenu_item
@@ -58,6 +59,7 @@ def rule_detail(request, rulebook_slug, rulebook_id, rule_slug, rule_id):
     return render_to_response('dnd/rules/rule_detail.html',
                               {
                                   'rule': rule,
+                                  'mantle_powers_url': powers_of_mantle_rule(rule),
                                   'rulebook': rule.rulebook,
                                   'request': request,
                                   'i_like_it_url': request.build_absolute_uri(),

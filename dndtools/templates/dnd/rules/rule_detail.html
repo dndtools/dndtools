@@ -26,6 +26,7 @@
 
     <h2>{% localized rule 'name' %}</h2>
     (<a href="{{ rulebook.get_absolute_url }}">{% localized rulebook 'name' %}</a>{% if rule.page_from %},  p. {{ rule.page_from }}{% if rule.page_to %}&mdash;{{ rule.page_to }}{% endif %}{% endif %})
+    {% if mantle_powers_url %}<p><a href="{{ mantle_powers_url }}">{% translate 'Powers of this mantle' %}</a></p>{% endif %}
 	<div class="nice-textile">
     {{ rule.body_html|safe_catalog_html }}
 	</div>

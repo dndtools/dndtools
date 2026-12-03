@@ -6,7 +6,7 @@ from django.contrib.auth.models import User
 from django.db import models, transaction
 from django.urls import reverse
 from django.utils.translation import gettext_lazy as _
-from django.utils.translation import pgettext_lazy
+from django.utils.translation import pgettext, pgettext_lazy
 
 from dnd.utilities import update_html_cache_attributes
 
@@ -1222,15 +1222,19 @@ class FeatSpecialFeatPrerequisite(models.Model):
         blank=True,
     )
 
-    def format_value(self):
+    def format_value(self, pattern=None):
+        if pattern is None:
+            pattern = self.special_feat_prerequisite.print_format
         try:
             if self.value_2 is None or self.value_2 == '':
-                return self.special_feat_prerequisite.print_format % self.value_1
+                return pattern % self.value_1
 
-            return self.special_feat_prerequisite.print_format % (
-                self.value_1, self.value_2)
+            return pattern % (self.value_1, self.value_2)
         except TypeError:
-            return self.special_feat_prerequisite.print_format
+            return pattern
+
+    def localized_value(self):
+        return self.format_value(pgettext('typed feat prerequisite', self.special_feat_prerequisite.print_format))
 
     def __str__(self):
         return '%s → %s' % (self.feat, self.format_value())

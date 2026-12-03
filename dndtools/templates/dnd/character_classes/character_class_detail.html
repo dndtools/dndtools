@@ -51,10 +51,10 @@
     {% endfor %}</ul>
   {% endif %}
   {% if power_navigation.mantles %}
-    <h4>{% translate 'Mantles with published powers' %}</h4>
-    <ul class="class-power-levels">{% for key, label in power_navigation.mantles %}
-      <li><a href="{% url 'supplemental_index' 'psionics' %}?access={{ power_navigation.params.access }}&amp;mantle={{ key|urlencode }}">{{ label }}</a></li>
-    {% endfor %}</ul>
+    <details><summary>{% translate 'Mantles' %}</summary>
+    <ul>{% for key, label, rule, has_powers in power_navigation.mantles %}
+      <li>{% if rule %}<a href="{{ rule.get_absolute_url }}">{% localized_value rule 'name' %}</a>{% else %}{{ label }}{% endif %}{% if has_powers %} · <a href="{% url 'supplemental_index' 'psionics' %}?access={{ power_navigation.params.access }}&amp;mantle={{ key|urlencode }}" aria-label="{% blocktranslate with mantle=label %}Powers ({{ mantle }}){% endblocktranslate %}">{% translate 'Psionic powers' %}</a>{% endif %}</li>
+    {% endfor %}</ul></details>
   {% endif %}
   {% if selected_variant %}<p><a href="{% url 'feats_in_rulebook' selected_variant.rulebook.slug selected_variant.rulebook.pk %}">{% translate 'Feats in this book' %}</a></p>{% endif %}
 </nav>

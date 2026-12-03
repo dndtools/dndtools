@@ -11,7 +11,7 @@ from django.urls import reverse
 from dnd.editorial import approve, source_digest, translatable_fields
 from dnd.editorial_import import preview_digest, publish_rows, validated_rows
 from dnd.models import (CharacterClass, CharacterClassVariant, DndEdition, EditorialProposal,
-                        PublishedTranslation, Race, RaceSize, Rulebook, Skill, SupplementalEntry)
+                        PublishedTranslation, Race, RaceSize, Rule, Rulebook, Skill, SupplementalEntry)
 
 
 class PsionicAccessTests(TestCase):
@@ -266,6 +266,31 @@ class PsionicAccessTests(TestCase):
                 page = self.client.get(prefix + route + 'psychic-warrior/', follow=True)
                 self.assertContains(page, label)
                 self.assertContains(page, 'href="' + prefix + race.get_absolute_url() + '"')
+
+    def test_mantle_grant_links_depend_on_the_published_rules_source(self):
+        book = Rulebook.objects.create(name='Complete Psionic', slug='complete-psionic',
+                                       abbr='CP', dnd_edition=self.book.dnd_edition)
+        ardent = CharacterClass.objects.create(name='Ardent', slug='ardent', prestige=False)
+        rule = Rule.objects.create(name='Force Mantle — Granted Ability', rulebook=book,
+                                   slug='force-mantle-granted-ability', body='Force grant.', page_from=68)
+        other = Rule.objects.create(name=rule.name, rulebook=self.other_book,
+                                    slug='other-force-grant', body='Another edition.')
+        PublishedTranslation.objects.create(resource='Rule', target_pk=rule.pk, locale='pt-br',
+            author=self.owner, reviewer=self.owner, payload={'name': 'Manto da Força — Habilidade concedida',
+            'body': 'Habilidade do manto.'}, source_digest=source_digest(rule, translation=True))
+        for prefix in ('', '/pt-br'):
+            path = prefix + rule.get_absolute_url()
+            index = prefix + '/reference/psionics/?mantle=Force'
+            classes = self.client.get(prefix + ardent.get_absolute_url())
+            self.assertContains(classes, f'href="{path}"')
+            self.assertNotContains(classes, other.get_absolute_url())
+            self.assertNotContains(classes, 'mantle=Force')
+            self.assertContains(self.client.get(index), f'href="{path}"')
+            for href in (path, prefix + rule.get_absolute_url_mobile()):
+                response = self.client.get(href, follow=True)
+                self.assertContains(response, f'href="{index}"')
+                self.assertContains(response, 'Habilidade do manto.' if prefix else 'Force grant.')
+            self.assertNotContains(self.client.get(prefix + other.get_absolute_url()), 'mantle=Force')
 
     def test_class_features_and_inherited_manifesting_have_rules_and_feat_links(self):
         for name in ('Soulknife', 'Cerebremancer'):

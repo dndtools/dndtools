@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 from django.shortcuts import render_to_response, get_object_or_404
 from django.template import RequestContext
+from dnd.character_classes.power_lists import powers_of_mantle_rule
 from dnd.mobile.views import permanent_redirect_object_mobile
 from dnd.models import Rule
 from dnd.views import is_3e_edition
@@ -18,6 +19,7 @@ def rule_detail_mobile(request, rulebook_slug, rulebook_id, rule_slug, rule_id):
     return render_to_response('dnd/mobile/rules/rule_detail.html',
                               {
                                   'rule': rule,
+                                  'mantle_powers_url': powers_of_mantle_rule(rule),
                                   'rulebook': rule.rulebook,
                                   'request': request,
                                   'i_like_it_url': request.build_absolute_uri(),

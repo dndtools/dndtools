@@ -1,7 +1,7 @@
 from django.urls import reverse
 from django.utils.translation import gettext_lazy as _
 
-from dnd.models import CharacterClass, PsionicClassLevel, PsionicMantleLevel
+from dnd.models import CharacterClass, PsionicClassLevel, PsionicMantleLevel, Rule
 
 
 # Maximum power level in the printed class progression, not character level.
@@ -23,6 +23,23 @@ CLASS_ABILITIES = {
     'githyanki-racial-class', 'githzerai-racial-class', 'half-giant-racial-class', 'thri-kreen-racial-class',
 }
 
+# These rules describe a mantle's granted ability independently of its list of powers.
+MANTLE_RULE_NAMES = {name: f'{name} Mantle — Granted Ability' for name, _label in PsionicMantleLevel.MANTLES}
+
+
+def mantle_rules(names):
+    return Rule.objects.select_related('rulebook').filter(
+        rulebook__slug='complete-psionic', name__in=[MANTLE_RULE_NAMES[name] for name in names],
+    )
+
+
+def powers_of_mantle_rule(rule):
+    if rule.rulebook.slug == 'complete-psionic':
+        for key, title in MANTLE_RULE_NAMES.items():
+            if rule.name == title:
+                return reverse('supplemental_index', args=('psionics',), query={'mantle': key})
+    return None
+
 
 def power_navigation(character_class):
     slug = character_class.slug
@@ -33,12 +50,16 @@ def power_navigation(character_class):
     if slug in BY_MANTLE:
         published = set(PsionicMantleLevel.objects.filter(level__lte=BY_MANTLE[slug])
                         .values_list('mantle', flat=True).distinct())
+        rules = {rule.name: rule for rule in mantle_rules(MANTLE_RULE_NAMES)}
+        mantles = [(name, label, rules.get(MANTLE_RULE_NAMES[name]), name in published)
+                   for name, label in PsionicMantleLevel.MANTLES
+                   if name in published or MANTLE_RULE_NAMES[name] in rules]
         return {
             'maximum': BY_MANTLE[slug],
             'params': {'access': slug},
             'note': (_('Choose a mantle your character has adopted.') if slug == 'ardent' else
                      _('Consult your deity’s mantles in the class description and choose one your character has adopted.')),
-            'mantles': [(name, label) for name, label in PsionicMantleLevel.MANTLES if name in published],
+            'mantles': mantles,
         }
     if slug in DIRECT:
         list_class = character_class

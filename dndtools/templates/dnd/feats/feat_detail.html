@@ -47,7 +47,7 @@
         <a href="{{ req_skill.skill.get_absolute_url }}">{% localized req_skill.skill 'name' %}</a> {% if req_skill.extra %}({{ req_skill.extra }}){% endif %} {{ req_skill.min_rank }} {% translate 'ranks' %},
     {% endfor %}
     {% for req_special in special_prerequisities %}
-        {{ req_special.format_value }},
+        {{ req_special.localized_value }},
     {% endfor %}
     {% for req_text in feat.textfeatprerequisite_set.all %}
         {% localized_value req_text 'text' %},
