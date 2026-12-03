@@ -30,11 +30,53 @@ def visit(page, path):
             time.sleep(1)
 
 
+def check_reference_styles(browser):
+    # Exercise the production styles even when the smoke database has no linked items.
+    for touch in (False, True):
+        page = browser.new_page(viewport={'width': 390 if touch else 1440, 'height': 750},
+                                has_touch=touch, is_mobile=touch, locale='en-US')
+        try:
+            assert visit(page, '/').status == 200
+            page.get_by_role('button', name='Got it').click()
+            page.locator('#content').evaluate("""main => {
+                main.innerHTML = '<p><button>Start</button> <em>Use a '
+                    + '<a class="catalog-auto-link" href="#equipment">dagger</a>'
+                    + '</em></p><p id="equipment">Equipment</p>';
+            }""")
+            link = page.get_by_role('link', name='dagger', exact=True)
+            context = page.locator('#content em')
+            for theme in ('standard', 'simple', 'modern', 'dark', 'oled'):
+                page.get_by_role('combobox', name='Site theme').select_option(theme)
+                expect(link).to_have_css('color', context.evaluate('x => getComputedStyle(x).color'))
+                expect(link).to_have_css('font-style', 'italic')
+                expect(link).to_have_css('text-decoration-line', 'none')
+            if touch:
+                link.tap()
+                assert page.url.endswith('#equipment')
+                expect(link).to_have_css('text-decoration-line', 'none')
+            else:
+                link.hover()
+                expect(link).to_have_css('text-decoration-line', 'underline')
+                page.emulate_media(media='print')
+                expect(link).to_have_css('text-decoration-line', 'none')
+                assert link.evaluate('x => getComputedStyle(x, "::after").content') == 'none'
+                page.emulate_media(media='screen')
+                page.get_by_role('button', name='Start').click()
+                page.keyboard.press('Tab')
+                expect(link).to_be_focused()
+                expect(link).to_have_css('outline-style', 'solid')
+                page.keyboard.press('Enter')
+                assert page.url.endswith('#equipment')
+        finally:
+            page.close()
+
+
 def main():
     with sync_playwright() as playwright:
         executable = os.environ.get('DND_BROWSER_EXECUTABLE')
         browser = playwright.chromium.launch(headless=True, executable_path=executable)
         try:
+            check_reference_styles(browser)
             for width in (360, 390, 768, 1440):
                 page = browser.new_page(viewport={'width': width, 'height': 750}, locale='en-US')
                 assert visit(page, '/').status == 200
