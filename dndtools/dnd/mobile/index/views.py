@@ -2,17 +2,19 @@
 from django.shortcuts import render_to_response
 from django.template import RequestContext
 from dnd.menu import menu_item
-from dnd.models import NewsEntry
+from dnd.views import get_home_news_entries
 
 
 @menu_item("home")
 def index_mobile(request):
-    news_entries = NewsEntry.objects.filter(enabled=True).exclude(
-        body__icontains='dndtools.eu').order_by('-published')[:15]
+    recent_news_entries, legacy_news_entries = get_home_news_entries(request)
 
     response = render_to_response('dnd/mobile/index/index.html',
                                   {
-                                      'request': request, 'newsEntries': news_entries,
+                                      'request': request,
+                                      'recent_news_entries': recent_news_entries,
+                                      'legacy_news_entries': legacy_news_entries,
+                                      'newsEntries': legacy_news_entries,
                                   },
                                   context_instance=RequestContext(request), )
 

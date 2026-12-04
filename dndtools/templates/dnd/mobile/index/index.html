@@ -1,8 +1,22 @@
 {% extends "dnd/mobile/index/index_layout.html" %}
-{% load catalog_html %}
+{% load catalog_html i18n %}
 
 {% block content %}
 
+{% if recent_news_entries %}
+<section class="project-update">
+  <h3>{% translate 'Project updates' %}</h3>
+  {% for news_entry in recent_news_entries %}
+  <article class="news-entry">
+    <h4>{{ news_entry.title }}</h4>
+    <p style="font-size: 11px;">{{ news_entry.published }}</p>
+    <div class="nice-textile">
+      {{ news_entry.body_html|safe_catalog_html }}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% else %}
 <h3>Project update — November 14, 2026</h3>
 <p style="font-size: 11px;">A modernized local version of D&amp;D Tools is now running again on current Python and Django versions.</p>
 
@@ -10,15 +24,20 @@
 <p>The project can be updated again with new corrections and content. If there is enough interest, we can also publish a current version on a VPS and make it available online.</p>
 <p>The README contains complete instructions for running and hosting the project locally. If you would like to help or request the database, please open an issue in the <a href="https://github.com/lagame/dndtools-1">project repository</a> so we can coordinate the next steps.</p>
 </div>
+{% endif %}
 
-{% for newsEntry in newsEntries %}
-<h3>{{ newsEntry.title }}</h3>
-<p style="font-size: 11px;">{{ newsEntry.published }}</p>
+{% if legacy_news_entries %}
+<details class="news-archive"><summary>{% translate 'Original project archive' %}</summary>
+  {% for newsEntry in legacy_news_entries %}
+  <h3>{{ newsEntry.title }}</h3>
+  <p style="font-size: 11px;">{{ newsEntry.published }}</p>
 
-<div class="nice-textile">
-{{ newsEntry.body_html|safe_catalog_html }}
-</div>
-{% endfor %}
+  <div class="nice-textile">
+  {{ newsEntry.body_html|safe_catalog_html }}
+  </div>
+  {% endfor %}
+</details>
+{% endif %}
 
 <h3>Disclaimer</h3>
 
