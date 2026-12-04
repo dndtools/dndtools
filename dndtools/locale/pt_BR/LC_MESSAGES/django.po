@@ -2581,6 +2581,10 @@ msgid "Browse by edition"
 msgstr "Explore por edição"
 
 #: templates/dnd/index.html:28
+msgid "Project updates"
+msgstr "Atualizações do projeto"
+
+#: templates/dnd/index.html:38
 msgid "Project update · November 15, 2026"
 msgstr "Atualização do projeto · 15 de novembro de 2026"
 

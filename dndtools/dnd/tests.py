@@ -847,6 +847,71 @@ class CatalogSmokeTests(TestCase):
         self.assertNotContains(response, 'Old domain update')
         self.assertNotContains(response, 'dndtools.eu')
 
+    def test_home_separates_recent_and_legacy_news_entries(self):
+        legacy = NewsEntry.objects.create(
+            published=date(2014, 3, 10),
+            title='Legacy milestone',
+            body='Archived announcement.',
+        )
+        older_recent = NewsEntry.objects.create(
+            published=date(2026, 11, 15),
+            title='First 2026 update',
+            body='Earlier 2026 news.',
+        )
+        newer_recent = NewsEntry.objects.create(
+            published=date(2026, 12, 3),
+            title='Latest 2026 update',
+            body='Newest 2026 news.',
+        )
+        response = self.client.get('/')
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(
+            [entry.pk for entry in response.context['recent_news_entries']],
+            [newer_recent.pk, older_recent.pk],
+        )
+        self.assertEqual(
+            [entry.pk for entry in response.context['legacy_news_entries']],
+            [legacy.pk],
+        )
+        html = response.content.decode('utf-8')
+        self.assertIn('Project updates', html)
+        self.assertNotIn('The library is online again', html)
+        archive_start = html.index('<details class="news-archive">')
+        self.assertLess(html.index('Latest 2026 update'), archive_start)
+        self.assertLess(html.index('First 2026 update'), archive_start)
+        self.assertGreater(html.index('Legacy milestone'), archive_start)
+
+    def test_home_renders_bilingual_news_entry_translation(self):
+        from dnd.editorial import source_digest
+        user = User.objects.create_user(username='news_translator', password='secret')
+        entry = NewsEntry.objects.create(
+            published=date(2026, 12, 3),
+            title='Psionic powers milestone',
+            body='*514/514* official powers are now live.',
+        )
+        PublishedTranslation.objects.create(
+            resource='NewsEntry',
+            target_pk=entry.pk,
+            locale='pt-br',
+            payload={
+                'title': 'Marco de poderes psiônicos',
+                'body': '*514/514* poderes oficiais publicados.',
+            },
+            source_digest=source_digest(entry, translation=True),
+            author=user,
+            reviewer=user,
+        )
+        en_response = self.client.get('/')
+        self.assertContains(en_response, 'Psionic powers milestone')
+        self.assertContains(en_response, '<strong>514/514</strong> official powers are now live.')
+        self.assertNotContains(en_response, 'Marco de poderes psiônicos')
+
+        pt_response = self.client.get('/pt-br/')
+        self.assertContains(pt_response, 'Atualizações do projeto')
+        self.assertContains(pt_response, 'Marco de poderes psiônicos')
+        self.assertContains(pt_response, '<strong>514/514</strong> poderes oficiais publicados.')
+        self.assertNotContains(pt_response, 'Psionic powers milestone')
+
     def test_conditions_and_missing_legacy_android_page(self):
         condition = RuleCondition.objects.create(name='Dazed', description='Limited actions.')
         self.assertContains(self.client.get(reverse('rule_condition_list')), condition.get_absolute_url())

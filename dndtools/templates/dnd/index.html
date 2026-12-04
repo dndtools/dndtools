@@ -24,16 +24,29 @@
   </div>
 </section>
 
+{% if recent_news_entries %}
+<section class="project-update" aria-labelledby="update-heading">
+  <h2 id="update-heading">{% translate 'Project updates' %}</h2>
+  {% for news_entry in recent_news_entries %}
+    <article class="news-entry">
+      <span class="eyebrow">{{ news_entry.published }}</span>
+      <h3>{{ news_entry.title }}</h3>
+      <div class="nice-textile">{{ news_entry.body_html|safe_catalog_html }}</div>
+    </article>
+  {% endfor %}
+</section>
+{% else %}
 <section class="project-update" aria-labelledby="update-heading">
   <span class="eyebrow">{% translate 'Project update · November 15, 2026' %}</span>
   <h2 id="update-heading">{% translate 'The library is online again' %}</h2>
   <p>{% translate 'This community fork now runs on current Python, Django and MySQL. We can resume corrections and carefully reviewed D&D 3.5 additions.' %}</p>
   <p>{% blocktranslate %}The <a href="https://github.com/lagame/dndtools-1#readme">README</a> explains how to run and host a copy with MySQL. To contribute or request the private database, <a href="https://github.com/lagame/dndtools-1/issues">open a project issue</a>; file transfer is arranged privately.{% endblocktranslate %}</p>
 </section>
+{% endif %}
 
-{% if news_entries %}<details class="news-archive"><summary>{% translate 'Original project archive' %}</summary>
+{% if legacy_news_entries %}<details class="news-archive"><summary>{% translate 'Original project archive' %}</summary>
   <p>{% translate 'These announcements are preserved from the original project. Their team and project status information may be outdated.' %}</p>
-  {% for news_entry in news_entries %}
+  {% for news_entry in legacy_news_entries %}
     <article class="news-entry"><h3>{{ news_entry.title }}</h3><p class="eyebrow">{{ news_entry.published }}</p>
       <div class="nice-textile">{{ news_entry.body_html|safe_catalog_html }}</div></article>
   {% endfor %}

@@ -1,13 +1,38 @@
 # -*- coding: utf-8 -*-
 
+from datetime import date
+
 from django.core.urlresolvers import reverse
 from django.urls import Resolver404, resolve
 from django.http import HttpResponsePermanentRedirect, HttpResponseRedirect
 from django.shortcuts import render_to_response
 from django.template.context import RequestContext
 from django.views.decorators.http import require_GET
+from dnd.localization import localize_record
 from dnd.menu import menu_item, submenu_item, MenuItem
 from dnd.models import NewsEntry
+
+
+RECENT_NEWS_CUTOFF = date(2026, 1, 1)
+
+
+def get_home_news_entries(request):
+    base_qs = NewsEntry.objects.filter(enabled=True).exclude(
+        body__icontains='dndtools.eu'
+    )
+    recent_news_entries = list(
+        base_qs.filter(published__gte=RECENT_NEWS_CUTOFF)
+        .order_by('-published', '-id')[:15]
+    )
+    legacy_news_entries = list(
+        base_qs.filter(published__lt=RECENT_NEWS_CUTOFF)
+        .order_by('-published', '-id')[:15]
+    )
+    for entry in recent_news_entries:
+        localize_record(request, entry)
+    for entry in legacy_news_entries:
+        localize_record(request, entry)
+    return recent_news_entries, legacy_news_entries
 
 
 def legacy_mobile_redirect(request, path=''):
@@ -58,12 +83,14 @@ def is_admin(request):
 @menu_item(MenuItem.CONTACTS)
 @submenu_item(MenuItem.Contacts.NEWS)
 def index(request):
-    news_entries = NewsEntry.objects.filter(enabled=True).exclude(
-        body__icontains='dndtools.eu').order_by('-published')[:15]
+    recent_news_entries, legacy_news_entries = get_home_news_entries(request)
 
     response = render_to_response('dnd/index.html',
                                   {
-                                      'request': request, 'news_entries': news_entries,
+                                      'request': request,
+                                      'recent_news_entries': recent_news_entries,
+                                      'legacy_news_entries': legacy_news_entries,
+                                      'news_entries': legacy_news_entries,
                                   },
                                   context_instance=RequestContext(request), )
 
