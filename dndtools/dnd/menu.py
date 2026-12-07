@@ -20,6 +20,7 @@ class MenuItem:
         FORGOTTEN_REALMS_3_5 = "forgotten_realms_3_5"
         BOOKS_3_0 = "books_3_0"
         RULES = "rules"
+        ALIGNMENT_DESCRIPTION = "alignment_description"
 
     CHARACTER_OPTIONS = "character_options"
 
