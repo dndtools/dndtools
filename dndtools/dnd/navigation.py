@@ -10,6 +10,7 @@ from dnd.models import DndEdition
 LABELS = {
     'Rulebooks': _('Rulebooks'), 'All rulebooks': _('All rulebooks'),
     'Editions': _('Editions'), 'Rules': _('Rules'), 'Conditions': _('Conditions'),
+    'Alignment and description': _('Alignment and description'),
     'Character Options': _('Character Options'), 'Classes': _('Classes'),
     'Feats': _('Feats'), 'Feat categories': _('Feat categories'),
     'Traits': _('Traits'), 'Flaws': _('Flaws'), 'Skill tricks': _('Skill tricks'),
@@ -60,6 +61,8 @@ def catalog_navigation(request):
             _link('Editions', 'edition_list', children=edition_groups),
             _link('Rules', 'rule_list', children=[
                 _link('Conditions', 'rule_condition_list'),
+                _link('Alignment and description', 'alignment_and_description',
+                      in_section=getattr(request, 'submenu_item', None) == MenuItem.Rulebooks.ALIGNMENT_DESCRIPTION),
             ]),
         ]),
         _link('Character Options', 'character_class_list', children=[

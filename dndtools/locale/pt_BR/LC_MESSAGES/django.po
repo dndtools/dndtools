@@ -1634,7 +1634,11 @@ msgstr "Todos os livros"
 msgid "Conditions"
 msgstr "Condições"
 
-#: dnd/navigation.py:11
+#: dnd/navigation.py:13
+msgid "Alignment and description"
+msgstr "Tendência e descrição"
+
+#: dnd/navigation.py:12
 msgid "Character Options"
 msgstr "Opções de personagem"
 

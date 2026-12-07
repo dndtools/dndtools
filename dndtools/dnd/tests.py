@@ -919,6 +919,45 @@ class CatalogSmokeTests(TestCase):
         self.assertContains(self.client.get(reverse('search'), {'q': 'Dazed'}), condition.get_absolute_url())
         self.assertContains(self.client.get(reverse('android')), 'not available in this catalog snapshot')
 
+    def test_alignment_and_description_is_bilingual_and_in_the_rules_menu(self):
+        CharacterClass.objects.create(name='Barbarian', slug='barbarian', prestige=False)
+        size = RaceSize.objects.create(name='Medium', order=1)
+        human = Race.objects.create(
+            rulebook=self.spell.rulebook, size=size, name='Human', slug='human', space=5, reach=5)
+
+        english = self.client.get(reverse('alignment_and_description'))
+        self.assertContains(english, 'Alignment and description')
+        self.assertContains(english, 'Lawful Good, “Crusader”')
+        self.assertContains(english, '4′ 10″')
+        self.assertContains(english, '120 lb.')
+        self.assertContains(english, 'href="/classes/barbarian/"')
+        self.assertContains(english, 'href="%s"' % human.get_absolute_url())
+        self.assertContains(
+            english,
+            '<a href="/rules/alignment-and-description/" aria-current="page">Alignment and description</a>',
+            html=True,
+        )
+        self.assertNotContains(english, 'Tendência e descrição')
+        self.assertNotContains(english, '1,45 m')
+
+        portuguese = self.client.get('/pt-br/rules/alignment-and-description/')
+        self.assertContains(portuguese, 'Tendência e descrição')
+        self.assertContains(portuguese, 'Leal e bom, “Cruzado”')
+        self.assertContains(portuguese, '1,45 m')
+        self.assertContains(portuguese, '54 kg')
+        self.assertContains(portuguese, '+2d10 × 2,5 cm')
+        self.assertContains(portuguese, 'href="/pt-br/classes/barbarian/"')
+        self.assertContains(portuguese, 'href="/pt-br%s"' % human.get_absolute_url())
+        self.assertContains(
+            portuguese,
+            '<a href="/pt-br/rules/alignment-and-description/" aria-current="page">Tendência e descrição</a>',
+            html=True,
+        )
+        self.assertNotContains(portuguese, 'Lawful Good, “Crusader”')
+        self.assertNotContains(portuguese, '120 lb.')
+        self.assertNotContains(portuguese, ' ft')
+        self.assertContains(self.client.get('/sitemap.xml'), '/rules/alignment-and-description/')
+
     def test_navigation_keeps_legacy_destinations_and_mobile_redirects(self):
         page = self.client.get('/spells/')
         self.assertContains(page, 'href="%s"' % reverse('admin:index'))

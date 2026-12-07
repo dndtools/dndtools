@@ -16,7 +16,8 @@ class IndexSitemap(CatalogSitemap):
     def items(self):
         return ('index', 'rulebook_list', 'spell_index', 'feat_index',
                 'character_class_list', 'skill_list', 'race_index',
-                'monster_index', 'item_index', 'rule_list')
+                'monster_index', 'item_index', 'rule_list',
+                'rule_condition_list', 'alignment_and_description')
 
     def location(self, item):
         return reverse(item)
