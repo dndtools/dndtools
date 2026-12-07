@@ -89,6 +89,18 @@ def catalog_distance_feet(value):
     return '%s ft.' % value
 
 
+@register.filter
+def catalog_weight_pounds(value):
+    """Display stored pounds using the project's 0.45 kg/pound PT-BR convention."""
+    if value is None or value == '':
+        return '—'
+    if get_language() == 'pt-br':
+        from dnd.unidades_pt_br import format_kilograms, pounds_to_kg
+        return format_kilograms(pounds_to_kg(value))
+    text = format(Decimal(str(value)).normalize(), 'f').rstrip('0').rstrip('.')
+    return '%s lb.' % text
+
+
 register.filter('boolean_as_img', _boolean_as_img)
 register.filter('plus_minus', _plus_minus)
 register.filter('empty_as_dash', _empty_as_dash)

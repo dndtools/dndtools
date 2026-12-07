@@ -48,7 +48,7 @@
                 {% if item.aura or aura_schools or item.aura_dc %}
                     {% if item.aura %}{% localized_value item.aura 'name' %}{% endif %}{% if item.aura and aura_schools %} ·{% endif %}
                     {% for school in aura_schools %}<a href="{{ school.get_absolute_url }}">{% localized_value school 'name' %}</a>{% if not forloop.last %}, {% endif %}{% endfor %}
-                    {% if item.aura_dc %}{% if item.aura or aura_schools %}({% endif %}{% translate 'DC' %} {{ item.aura_dc }}{% if item.aura or aura_schools %}){% endif %}{% endif %}
+                    {% if item.aura_dc %} <span class="item-aura-dc">{% if item.aura or aura_schools %}({% endif %}{% translate 'DC' %}&nbsp;{{ item.aura_dc }}{% if item.aura or aura_schools %}){% endif %}</span>{% endif %}
                 {% else %}
                     {% translate 'Not provided' %}
                 {% endif %}
@@ -71,7 +71,7 @@
     {% else %}
         <div>
             <dt>{% translate 'Weight:' %}</dt>
-            <dd>{% if item.weight %}{{ item.weight }} {% if request.LANGUAGE_CODE == 'pt-br' %}{% blocktranslate count weight=item.weight %}pound{% plural %}pounds{% endblocktranslate %}{% else %}lb.{% endif %}{% else %}&mdash;{% endif %}</dd>
+            <dd>{% if item.weight %}{{ item.weight|catalog_weight_pounds }}{% else %}&mdash;{% endif %}</dd>
         </div>
     {% endif %}
 </dl>

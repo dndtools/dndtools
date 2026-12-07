@@ -644,6 +644,15 @@ class CatalogSmokeTests(TestCase):
                 self.assertNotIn('Price increase:', stats)
                 self.assertNotIn('Equivalent price bonus:', stats)
 
+    def test_item_detail_shows_metric_weight_in_portuguese(self):
+        item = Item.objects.create(
+            rulebook=self.spell.rulebook, name='Weighted Harp', slug='weighted-harp',
+            type=Item.ItemType.MAGIC, weight=3.0, description='A heavy harp.',
+        )
+        path = item.get_absolute_url()
+        self.assertEqual(self._item_statistics(self.client.get(path))['Weight:'], '3 lb.')
+        self.assertEqual(self._item_statistics(self.client.get('/pt-br' + path))['Peso:'], '1,35 kg')
+
     def test_item_detail_formats_aura_with_missing_values(self):
         item = Item.objects.create(rulebook=self.spell.rulebook, name='Test Armor', slug='test-armor',
                                    type=Item.ItemType.MAGIC, description='Protective armor.')
