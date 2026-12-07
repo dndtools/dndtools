@@ -29,14 +29,19 @@ def create_links(s):
     The usage of "&quote;" instead of quote character itself is because text is escaped first and only then it is textilized.
 
     Labels can include apostrophes already escaped by Django or a typographic apostrophe.
+    Relative and absolute destinations may include a single #fragment for deep links.
     """
     label = r'&quot;((?:[-\w ():/’]|&#39;|&#x27;)+)&quot;:'
-    s = re.sub(label + r"/?(?![-a-z0-9/]+://)([-a-z0-9/]+)", r'<a href="/\2">\1</a>', s)
+    fragment = r'(?:#[-a-z0-9]+)?'
     s = re.sub(
-        label + r'(https?://(?:(?:[-A-z0-9]+)\.)+(?:[-A-z0-9]+)+/(?:[-A-z0-9/?&=%.;]+))',
+        label + r"/?(?![-a-z0-9/]+://)([-a-z0-9/]+" + fragment + r")",
+        r'<a href="/\2">\1</a>', s)
+    s = re.sub(
+        label + r'(https?://(?:(?:[-A-z0-9]+)\.)+(?:[-A-z0-9]+)+/(?:[-A-z0-9/?&=%.;]+)' + fragment + r')',
         r'<a href="\2">\1</a>', s)
-    s = re.sub(r'&quot;&quot;:(https?://(?:(?:[-A-z0-9]+)\.)+(?:[-A-z0-9]+)+/(?:[-A-z0-9/?&=%.;]+))',
-               r'<a href="\1">\1</a>', s)
+    s = re.sub(
+        r'&quot;&quot;:(https?://(?:(?:[-A-z0-9]+)\.)+(?:[-A-z0-9]+)+/(?:[-A-z0-9/?&=%.;]+)' + fragment + r')',
+        r'<a href="\1">\1</a>', s)
 
     return s
 

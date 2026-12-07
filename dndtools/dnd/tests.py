@@ -695,6 +695,18 @@ class CatalogSmokeTests(TestCase):
                 self.assertIn(f'href="{url}"', power.mechanics_html)
                 self.assertContains(self.client.get(power.get_absolute_url()), f'href="{url}"')
 
+    def test_textile_relative_links_preserve_hash_fragments(self):
+        url = '/rules/alignment-and-description/#lawful-good'
+        source = f'"lawful good":{url}'
+        power = SupplementalEntry.objects.create(
+            kind='psionics', rulebook=self.spell.rulebook,
+            name='Aligned Focus', slug='aligned-focus', mechanics=source)
+        power.refresh_from_db()
+        self.assertEqual(power.mechanics, source)
+        self.assertIn(f'href="{url}"', power.mechanics_html)
+        self.assertNotIn('</a>#lawful-good', power.mechanics_html)
+        self.assertContains(self.client.get(power.get_absolute_url()), f'href="{url}"')
+
     def test_legacy_html_is_sanitized_at_render_time(self):
         fragment = ('<table><tr><td style="text-align:center; background-image:url(javascript:alert(5))"><strong>Arcane</strong> '
                     '<a href="/feats/test/">feat</a></td></tr></table>'
