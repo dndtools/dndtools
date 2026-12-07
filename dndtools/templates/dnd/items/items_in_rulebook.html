@@ -14,8 +14,7 @@
 {% block content %}
 
     <h2>{% translate 'Items in' %} {% localized rulebook 'name' %}</h2>
-
-    {% include "dnd/filter_form.html" %}
+    {% include 'dnd/catalog_book_search.html' %}
 
     {% include "dnd/items/item_table.html" %}
 

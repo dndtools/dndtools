@@ -5,8 +5,9 @@ from django.shortcuts import get_object_or_404, render_to_response
 from django.template.context import RequestContext
 from dnd.menu import menu_item, submenu_item, MenuItem
 from dnd.dnd_paginator import DndPaginator
+from dnd.catalog_ordering import search_book_names
 from dnd.editorial import owner
-from dnd.filters import ItemFilter, ItemInRulebookFilter
+from dnd.filters import ItemFilter
 from dnd.item_requirements import active_row, presentation
 from dnd.localization import localize_record
 from dnd.models import Feat, Rulebook, Item, Spell
@@ -59,21 +60,16 @@ def items_in_rulebook(request, rulebook_slug, rulebook_id):
                                            'rulebook_slug': rulebook.slug,
                                            'rulebook_id': rulebook_id, })
 
-    f = ItemInRulebookFilter(
-        request.GET,
-        queryset=rulebook.item_set.select_related(
-            'rulebook', 'rulebook__dnd_edition', 'body_slot', 'property').distinct(),
-    )
-    paginator = DndPaginator(f.qs, request)
-    form_submitted = 1 if '_filter' in request.GET else 0
+    item_list = search_book_names(rulebook.item_set.select_related(
+        'rulebook', 'rulebook__dnd_edition', 'body_slot', 'property').all(), request)
+
+    paginator = DndPaginator(item_list, request)
 
     return render_to_response('dnd/items/items_in_rulebook.html',
                               {
                                   'rulebook': rulebook,
                                   'item_list': paginator.items(),
                                   'paginator': paginator,
-                                  'filter': f,
-                                  'form_submitted': form_submitted,
                                   'request': request,
                                   'display_3e_warning': is_3e_edition(rulebook.dnd_edition),
                               }, context_instance=RequestContext(request), )
