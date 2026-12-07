@@ -653,6 +653,32 @@ class CatalogSmokeTests(TestCase):
         self.assertEqual(self._item_statistics(self.client.get(path))['Weight:'], '3 lb.')
         self.assertEqual(self._item_statistics(self.client.get('/pt-br' + path))['Peso:'], '1,35 kg')
 
+    def test_items_in_rulebook_uses_filters_without_book_fields(self):
+        cheap = Item.objects.create(
+            rulebook=self.spell.rulebook, name='Cheap Charm', slug='cheap-charm',
+            type=Item.ItemType.MAGIC, price_gp=100, description='Inexpensive.',
+        )
+        pricey = Item.objects.create(
+            rulebook=self.spell.rulebook, name='Pricey Charm', slug='pricey-charm',
+            type=Item.ItemType.MAGIC, price_gp=20000, description='Expensive.',
+        )
+        path = '/items/%s--%s/' % (self.spell.rulebook.slug, self.spell.rulebook.pk)
+        listing = self.client.get(path)
+        self.assertEqual(listing.status_code, 200)
+        self.assertContains(listing, 'filter-panel')
+        self.assertContains(listing, 'name="name"')
+        self.assertContains(listing, 'name="type"')
+        self.assertNotContains(listing, 'name="rulebook__slug"')
+        self.assertNotContains(listing, 'name="rulebook__dnd_edition__slug"')
+        self.assertContains(listing, cheap.name)
+        self.assertContains(listing, pricey.name)
+
+        filtered = self.client.get(path, {'name': 'Pricey', 'price_gp_0': '1000', '_filter': '1'})
+        self.assertEqual(filtered.status_code, 200)
+        self.assertContains(filtered, pricey.name)
+        self.assertNotContains(filtered, cheap.name)
+        self.assertContains(filtered, '1 result found')
+
     def test_item_detail_formats_aura_with_missing_values(self):
         item = Item.objects.create(rulebook=self.spell.rulebook, name='Test Armor', slug='test-armor',
                                    type=Item.ItemType.MAGIC, description='Protective armor.')

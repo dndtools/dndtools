@@ -272,6 +272,20 @@ class ItemFilter(django_filters2.FilterSet):
                   'type', 'body_slot__slug', 'property__slug']
 
 
+class ItemInRulebookFilter(ItemFilter):
+    """Same item filters without edition/rulebook — the book is fixed by the URL."""
+
+    class Meta(ItemFilter.Meta):
+        fields = ['name', 'price_bonus', 'price_gp', 'type', 'body_slot__slug', 'property__slug']
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.filters.pop('rulebook__dnd_edition__slug', None)
+        self.filters.pop('rulebook__slug', None)
+        self.form.fields.pop('rulebook__dnd_edition__slug', None)
+        self.form.fields.pop('rulebook__slug', None)
+
+
 class LanguageFilter(django_filters2.FilterSet):
     name = CatalogCharFilter(
         lookup_type='icontains', label=_('Language name')
