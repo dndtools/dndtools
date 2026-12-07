@@ -7,7 +7,7 @@ from dnd.menu import menu_item, submenu_item
 from dnd.mobile.views import permanent_redirect_object_mobile
 from dnd.utilities import int_with_commas
 from dnd.mobile.dnd_paginator import DndMobilePaginator
-from dnd.filters import ItemFilter
+from dnd.filters import ItemFilter, ItemInRulebookFilter
 from dnd.models import Rulebook, Item
 from dnd.views import is_3e_edition, permanent_redirect_view
 
@@ -57,16 +57,21 @@ def items_in_rulebook_mobile(request, rulebook_slug, rulebook_id):
                                            'rulebook_slug': rulebook.slug,
                                            'rulebook_id': rulebook_id, })
 
-    item_list = rulebook.item_set.select_related(
-        'rulebook', 'rulebook__dnd_edition').all()
-
-    paginator = DndMobilePaginator(item_list, request)
+    f = ItemInRulebookFilter(
+        request.GET,
+        queryset=rulebook.item_set.select_related(
+            'rulebook', 'rulebook__dnd_edition', 'body_slot', 'property').distinct(),
+    )
+    paginator = DndMobilePaginator(f.qs, request)
+    form_submitted = 1 if '_filter' in request.GET else 0
 
     return render_to_response('dnd/mobile/items/items_in_rulebook.html',
                               {
                                   'rulebook': rulebook,
                                   'item_list': paginator.items(),
                                   'paginator': paginator,
+                                  'filter': f,
+                                  'form_submitted': form_submitted,
                                   'request': request,
                                   'display_3e_warning': is_3e_edition(rulebook.dnd_edition),
                               }, context_instance=RequestContext(request), )
