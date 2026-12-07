@@ -142,11 +142,17 @@ class VariantTranslationTests(TestCase):
         self.assertEqual((race.space, race.reach, speed.speed), (5, 10, 30))
 
     def test_distance_display_preserves_zero_and_missing_values(self):
-        from dnd.templatetags.custom_filters import catalog_distance_feet
+        from dnd.templatetags.custom_filters import catalog_distance_feet, catalog_weight_pounds
         with translation.override('pt-br'):
             self.assertEqual(catalog_distance_feet(0), '0 m')
             self.assertEqual(catalog_distance_feet(5), '1,5 m')
             self.assertEqual(catalog_distance_feet(None), '—')
+            self.assertEqual(catalog_weight_pounds(0), '0 kg')
+            self.assertEqual(catalog_weight_pounds(3), '1,35 kg')
+            self.assertEqual(catalog_weight_pounds(120), '54 kg')
+            self.assertEqual(catalog_weight_pounds(None), '—')
         with translation.override('en-us'):
             self.assertEqual(catalog_distance_feet(0), '0 ft.')
             self.assertEqual(catalog_distance_feet(5), '5 ft.')
+            self.assertEqual(catalog_weight_pounds(3), '3 lb.')
+            self.assertEqual(catalog_weight_pounds(3.0), '3 lb.')

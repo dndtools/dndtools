@@ -17,9 +17,9 @@
 .item-detail-actions a { display: inline-flex; align-items: center; min-height: 2.5rem; font-size: .875rem; }
 
 .item-statistics {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
-  gap: .85rem 1.15rem;
+  /* Vertical column flow avoids tall Aura cells pushing Weight down a shared grid row. */
+  columns: 15rem 3;
+  column-gap: 1.15rem;
   max-width: 52rem;
   margin: 0 0 1.5rem;
   padding: 1rem;
@@ -28,9 +28,17 @@
   background: var(--background);
 }
 
+.item-statistics > div {
+  break-inside: avoid;
+  margin: 0 0 .85rem;
+  display: inline-block;
+  width: 100%;
+}
+
 .item-statistics dt { font-size: .875rem; font-weight: 650; color: var(--ink); }
-.item-statistics dd { margin: .1rem 0 0; }
-.item-statistics, .item-detail-copy { overflow-wrap: anywhere; }
+.item-statistics dd { margin: .1rem 0 0; overflow-wrap: break-word; }
+.item-statistics .item-aura-dc { white-space: nowrap; }
+.item-detail-copy { overflow-wrap: anywhere; }
 .item-detail-copy { max-width: 72ch; }
 .item-detail-copy h2 { font-size: 1.25rem; margin: 0 0 .5rem; }
 .item-appearance { color: var(--muted); }
