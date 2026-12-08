@@ -1,0 +1,26 @@
+{
+  "rulebook": "Monster Manual",
+  "rows": [
+    {
+      "name": "Wild Elf",
+      "name_pt": "Elfo selvagem",
+      "description": "_Este humanóide é esbelto e mais baixo que um humano. Tem pele marrom-escura, orelhas pontudas e cabelo preto._\n\nElfos selvagens, também conhecidos como grugach, são bárbaros e tribais. A cor do cabelo dos elfos selvagens varia do preto ao marrom-claro, clareando para branco-prateado com a idade. Vestem-se com roupas simples de peles de animais e trançados básicos de plantas. Embora outros elfos os considerem selvagens, eles sustentam que são os verdadeiros elfos, pois os demais perderam sua essência élfica primordial ao precisarem construir. Nômades e rústicos, os elfos selvagens favorecem a classe de \"feiticeiro\":/classes/psion/ em vez de mago, embora muitos também sejam \"bárbaros\":/classes/paladin-of-tyranny/.",
+      "racial_traits": "Traços de Elfo Selvagem (Ext): Estes traços são adicionais aos traços de alto elfo (p. 101), exceto onde indicado.\n\n* +2 Destreza, -2 Inteligência. Estes ajustes substituem os ajustes de valores de habilidade do alto elfo.\n\n* Classe favorecida: Feiticeiro. Este traço substitui a classe favorecida do alto elfo.",
+      "combat": ""
+    },
+    {
+      "name": "Wood Elf",
+      "name_pt": "Elfo da floresta",
+      "description": "Também chamados de elfos silvestres, membros desta sub-raça vivem no fundo de florestas primordiais. A cor do cabelo varia do amarelo ao vermelho-acobreado, e são mais musculosos que outros elfos. Suas roupas usam tons escuros de verde e tons terrosos para se camuflar melhor no entorno natural. Seus lares às vezes são guardados por corujas gigantes ou leopardos.",
+      "racial_traits": "Traços de Elfo da Floresta (Ext): Estes traços são adicionais aos traços de alto elfo, exceto onde indicado.\n\n* +2 Força. -2 Inteligência.\n\n* Classe favorecida: \"Ranger\":/classes/ranger-96. Este traço substitui a classe favorecida do alto elfo.",
+      "combat": ""
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "name_pt": "Yuan-ti (sangue puro)",
+      "description": "_Este ser parece muito um humano de quadris estreitos e corpo ágil, com traços afiados e olhos que não piscam. Um olhar mais atento, contudo, revela uma língua bífida, dentes pontudos e manchas escamadas no pescoço e nos membros._\n\nYuan-ti sangue puro parecem humanos à primeira vista, com apenas traços ofídios muito sutis. Um sangue puro tem aproximadamente a mesma altura e peso de um humano.\n\nOs yuan-ti descendem de humanos cujas linhagens foram misturadas às de serpentes. Sua maldade, astúcia e crueldade são lendárias. Yuan-ti tramam constantemente para avançar suas próprias agendas sombrias. São calculistas e suaves o bastante para formar alianças com outras criaturas malignas quando necessário, mas sempre colocam os próprios interesses em primeiro lugar. Todos os yuan-ti possuem alguns traços ofídios, e muitos têm partes do corpo de serpente.",
+      "racial_traits": "Personagens yuan-ti sangue puro possuem os seguintes traços raciais:\n\n* +2 Destreza, +2 Inteligência, +2 Carisma.\n\n* Visão no escuro até 18 m.\n\n* Dados de Vida Raciais: Um yuan-ti sangue puro começa com quatro níveis de humanóide monstruoso, que fornecem 4d8 Dados de Vida, um bônus base de ataque de +4 e bônus base de testes de resistência de Fort +1, Ref +4, Von +4.\n\n* Perícias Raciais: Os níveis de humanóide monstruoso de um yuan-ti sangue puro concedem pontos de perícia iguais a 7 × (2 + modificador de Int). Suas perícias de classe são \"Concentração\":/skills/concentration, \"Disfarce\":/skills/disguise, \"Esconder-se\":/skills/hide, \"Conhecimento (qualquer)\":/skills/knowledge, \"Ouvir\":/skills/listen e \"Observar\":/skills/spot.\n\n* Um sangue puro recebe um bônus racial de +5 em testes de \"Disfarce\":/skills/disguise ao se passar por humano.\n\n* Talentos Raciais: Os níveis de humanóide monstruoso de um yuan-ti sangue puro concedem dois talentos. Yuan-ti sangue puro recebem \"Alerta\":/feats/players-handbook-v35--6/alertness--56/ e \"Combater às Cegas\":/feats/players-handbook-v35--6/blind-fight--224/ como talentos bônus.\n\n* Bônus de +1 de armadura natural.\n\n* Habilidades semelhantes a magia: 1/dia – \"transe animal\":/spells/animal-trance-2525, \"causar medo\":/spells/cause-fear-2716, \"encantar pessoa\":/spells/charm-person-2535, \"escuridão\":/spells/darkness-2600, \"entrelaçar\":/spells/entangle-2807; nível de conjurador 4º. As CDs dos testes são baseadas em Carisma (10 + modificador de Car + nível da magia).\n\n* _Forma Alternativa (SM)_: Todos os yuan-ti podem assumir a forma de uma víbora Mínima a Grande (veja a entrada Serpente, página 280) como uma habilidade psiônica. O yuan-ti perde suas armas naturais (se houver) e ganha a arma natural da forma de víbora que assume. Se o yuan-ti tiver uma mordida venenosa própria, usa o próprio veneno ou o da víbora, o que for mais potente.\n\n* _Detectar Veneno (SM)_: Todos os yuan-ti têm a habilidade psiônica de detectar veneno à vontade como a magia (nível de conjurador 6º).\n\n* Resistência à Magia 14 + níveis de classe.",
+      "combat": ""
+    }
+  ]
+}

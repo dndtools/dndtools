@@ -1,0 +1,12 @@
+{
+  "rulebook": "Races of Eberron",
+  "rows": [
+    {
+      "name": "Kalashtar",
+      "name_pt": "Kalashtar",
+      "description": "Os kalashtar são filhos de dois mundos, nascidos de uma simbiose espiritual entre a humanidade e espíritos renegados de Dal Quor, a Região dos Sonhos. O toque dos quori alterou sutilmente a fisiologia do hospedeiro humano e, assim, os kalashtar são uma espécie única, distinta tanto da ancestralidade humana quanto da quori. O elemento mais distintivo de um kalashtar é sua alma. Os espíritos dos quori rebeldes originais tocam as almas de seus descendentes, e isso fornece a um kalashtar um excesso de energia psíquica e um dom natural para poderes psiônicos.",
+      "racial_traits": "* Bônus racial de +2 em testes de resistência contra magias e habilidades que afetam a mente, inclusive possessão: Os espíritos duais dos kalashtar os ajudam a resistir a magias que visam suas mentes.\n\n* Bônus racial de +2 em testes de Blefar, Diplomacia e Intimidar: Kalashtar são mestres da interação social, influenciando outros por meio de presença imponente e poderes psíquicos sutis.\n\n* Bônus racial de +2 em testes de Disfarce feitos para se passar por humano: Kalashtar têm estreita semelhança física com humanos.\n\n* Kalashtar dormem, mas não sonham. Assim, têm imunidade às magias sonho e pesadelo, bem como a qualquer outro efeito que dependa da capacidade do alvo de sonhar.\n\n* Naturalmente Psiônico: Kalashtar ganham 1 ponto de poder extra por nível de personagem, independentemente de escolherem uma classe psiônica.\n\n* Habilidades Semelhantes a Psiônicos: Elo mental (1/dia). Esta habilidade é como o poder psiônico manifestado por um selvagem com metade dos Dados de Vida do kalashtar (mínimo 1º nível).\n\nSe você não estiver usando o Expanded Psionics Handbook em seu jogo, use esta descrição do poder elo mental:\n\nVocê forja um vínculo telepático com outra criatura a até 9 m, que deve ter valor de Inteligência de 3 ou maior. O vínculo só pode ser estabelecido com um sujeito disposto, que portanto não recebe teste de resistência e não se beneficia de resistência à magia. Você pode comunicar-se telepaticamente pelo vínculo mesmo sem compartilhar um idioma comum. Nenhum poder ou influência especial é estabelecido como resultado do vínculo. Uma vez formado, o vínculo funciona a qualquer distância (embora não de um plano para outro), mas dura apenas 1 rodada por nível de personagem. Esta é uma habilidade que afeta a mente.",
+      "combat": ""
+    }
+  ]
+}

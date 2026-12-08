@@ -1,0 +1,1488 @@
+{
+  "kind": "Spell",
+  "mode": "translate-only",
+  "count": 38,
+  "skip_already_pt": [
+    2664,
+    2535,
+    2601,
+    2547,
+    2676,
+    2850,
+    2423,
+    2901,
+    2515
+  ],
+  "missing_en": [
+    5027
+  ],
+  "rows": [
+    {
+      "pk": 2525,
+      "name": "Animal Trance",
+      "slug": "animal-trance",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 198,
+      "url": "/spells/players-handbook-v35--6/animal-trance--2525/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Animal Trance",
+        "casting_time": "1 standard action",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "target": "Animals or magical beasts with Intelligence 1 or 2",
+        "duration": "Concentration",
+        "saving_throw": "Will negates; see text",
+        "spell_resistance": "Yes",
+        "description": "Your swaying motions and music (or singing, or chanting) compel animals and magical beasts to do nothing but watch you.  Only a creature with an Intelligence score of 1 or 2 can be fascinated by this spell.  Roll 2d6 to determine the total number of HD worth of creatures that you fascinate.  The closest targets are selected first until no more targets within range can be affected.  For example, if Vadania affects 7 HD worth of animals and there are several 2 HD wolves within close range, only the three closest wolves are affected.\n\nA magical beast, a dire animal, or an animal trained to attack or guard is allowed a saving throw; an animal not trained to attack or guard is not.\n\n*Special: When casting _animal trance_ as a Scalykind Domain spell, only ophidian and reptilian creatures are affected.*"
+      },
+      "labels": [
+        "animal trance"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Monster Manual]",
+        "Yuan-Ti (Pureblood) [Races of Faerun]",
+        "Yuan-Ti (Pureblood) [Serpent Kingdoms]"
+      ],
+      "source_paths": [
+        "/spells/animal-trance-2525",
+        "/spells/players-handbook-v35--6/animal-trance--2525/"
+      ]
+    },
+    {
+      "pk": 2526,
+      "name": "Antipathy",
+      "slug": "antipathy",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 200,
+      "url": "/spells/players-handbook-v35--6/antipathy--2526/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Antipathy",
+        "casting_time": "1 hour",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "target": "One location (up to a 10-ft. cube/level) or one object",
+        "duration": "2 hours/level (D)",
+        "saving_throw": "Will partial",
+        "spell_resistance": "Yes",
+        "description": "You cause an object or location to emanate magical vibrations that repel either a specific kind of   intelligent creature or creatures of a particular alignment, as defined by you.  The kind of creature to be affected must be named specifically--for example, red dragons, hill giants, wererats, lammasus, cloakers, or vampires.  A creature subtype (such as goblinoid) is not specific enough.  Likewise, the specific alignment to be repelled must be named--for example, chaotic evil, chaotic good, lawful neutral, or neutral.\n\nCreatures of the designated kind or alignment feel an overpowering urge to leave the area or to avoid the affected item. A compulsion forces them to abandon the area or item, shunning it and never willingly returning to it while the spell is in effect.  A creature that makes a successful saving throw can stay in the area or touch the item but feels uncomfortable doing so.  This distracting discomfort reduces the creature's Dexterity score by 4 points.\n\n_Antipathy_ counters and dispels \"sympathy\":spells/players-handbook-v35--6/sympathy--2579/.\n\n_Arcane Material Component:_ A lump of alum soaked in vinegar."
+      },
+      "labels": [
+        "antipathy"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/antipathy--2526/"
+      ]
+    },
+    {
+      "pk": 2781,
+      "name": "Baleful Polymorph",
+      "slug": "baleful-polymorph",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 202,
+      "url": "/spells/players-handbook-v35--6/baleful-polymorph--2781/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Baleful Polymorph",
+        "casting_time": "1 standard action",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "target": "One creature",
+        "duration": "Permanent",
+        "saving_throw": "Fortitude negates, Will partial; see text",
+        "spell_resistance": "Yes",
+        "description": "You change the subject into a Small or smaller animal of no more than 1 HD (such as a dog, lizard, monkey, or toad). The subject takes on all the statistics and special abilities of an average member of the new form in place of its own except as follows:\n\n• The target retains its own alignment (and personality, within the limits of the new form's ability scores).\n• If the target has the shapechanger subtype, it retains that subtype.\n• The target retains its own hit points.\n• The target is treated has having its normal Hit Dice for purpose of adjudicating effects based on HD, such as the sleep spell, though it uses the new form's base attack bonus, base save bonuses, and all other statistics derived from Hit Dice.\n• The target also retains the ability to understand (but not to speak) the languages it understood in its original form. It can write in the languages it understands, but only the form is capable of writing in some manner (such as drawing in the dirt with a paw).\n\nWith those exceptions, the target's normal game statistics are replaced by those of the new form. The target loses all the special abilities it has in its normal form, including its class features.\n\nAll items worn or carried by the subject fall to the ground at its feet, even if they could be worn or carried by the new form.\n\nIf the new form would prove fatal to the creature (for example, if you polymorphed a landbound target into a fish, or an airborne target into a toad), the subject gets a +4 bonus on the save.\n\nIf the subject remains in the new form for 24 consecutive hours, it must attempt a Will save. If this save fails, it loses its ability to understand language, as well as all other memories of its previous form,  and its Hit Dice and hit points change to match an average creature of its new form. These abilities and  statistics return to normal if the effect is later ended.\n\nIncorporeal or gaseous creatures are immune to baleful polymorph, and a creature with the shapechanger subtype (such as a lycanthrope or a doppelganger) can revert to its natural form as a standard action (which ends the spell's effect)."
+      },
+      "labels": [
+        "baleful polymorph"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/baleful-polymorph-2781"
+      ]
+    },
+    {
+      "pk": 2305,
+      "name": "Banishment",
+      "slug": "banishment",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 203,
+      "url": "/spells/players-handbook-v35--6/banishment--2305/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Banishment",
+        "casting_time": "1 standard action",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "target": "One or more extraplanar creatures, no two of which can be more than 30 ft. apart",
+        "duration": "Instantaneous",
+        "saving_throw": "Will negates",
+        "spell_resistance": "Yes",
+        "description": "A banishment spell is a more powerful version of the dismissal spell. It enables you to force extraplanar creatures out of your home plane. As many as 2 Hit Dice of creatures per caster level can be banished. You can improve the spell's chance of success by presenting at least one object or substance that the target hates, fears, or otherwise opposes. For each such object or substance, you gain a +1 bonus on your caster level check to overcome the target's spell resistance (if any), the saving throw DC increases by 2. For example, if this spell were cast on a demon that hated light and was vulnerable to holy water and cold iron weapons, you might use iron, holy water, and a torch in the spell. The three items would give you a +3 bonus on your check to overcome the demon's spell resistance and add 6 to the spell's save DC.\n\nAt the DM's option, certain rare items might work twice as well as a normal item for the purpose of the bonuses (each providing a +2 bonus on the caster level check against spell resistance and increasing the save DC by 4).\n\nArcane Focus: Any item that is distasteful to the subject (optional, see above)."
+      },
+      "labels": [
+        "banishment"
+      ],
+      "races": [
+        "Aasimar [Forgotten Realms Campaign Setting]",
+        "Air Genasi [Forgotten Realms Campaign Setting]",
+        "Earth Genasi [Forgotten Realms Campaign Setting]",
+        "Fire Genasi [Forgotten Realms Campaign Setting]",
+        "Tiefling [Forgotten Realms Campaign Setting]",
+        "Water Genasi [Forgotten Realms Campaign Setting]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/banishment--2305/"
+      ]
+    },
+    {
+      "pk": 2715,
+      "name": "Blindness/Deafness",
+      "slug": "blindnessdeafness",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 206,
+      "url": "/spells/players-handbook-v35--6/blindnessdeafness--2715/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Blindness/Deafness",
+        "casting_time": "1 standard action",
+        "range": "Medium (100 ft. + 10 ft./level)",
+        "target": "One living creature",
+        "duration": "Permanent (D)",
+        "saving_throw": "Fortitude negates",
+        "spell_resistance": "Yes",
+        "description": "You call upon the powers of unlife to render the subject blinded or deafened, as you choose."
+      },
+      "labels": [
+        "blindness"
+      ],
+      "races": [
+        "Deep Gnome [Forgotten Realms Campaign Setting]",
+        "Deep Gnome [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/blindnessdeafness-2715"
+      ]
+    },
+    {
+      "pk": 2716,
+      "name": "Cause Fear",
+      "slug": "cause-fear",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 208,
+      "url": "/spells/players-handbook-v35--6/cause-fear--2716/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Cause Fear",
+        "casting_time": "1 standard action",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "target": "One living creature with 5 or fewer HD",
+        "duration": "1d4 rounds or 1 round; see text",
+        "saving_throw": "Will partial",
+        "spell_resistance": "Yes",
+        "description": "The affected creature becomes frightened. If the subject succeeds on a Will save, it is shaken for 1 round. Creatures with 6 or more Hit Dice are immune to this effect.\n\n_Cause fear_ counters and dispels \"_remove fear_\":spells/players-handbook-v35--6/remove-fear--2353/."
+      },
+      "labels": [
+        "cause fear"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Monster Manual]",
+        "Yuan-Ti (Pureblood) [Races of Faerun]",
+        "Yuan-Ti (Pureblood) [Serpent Kingdoms]"
+      ],
+      "source_paths": [
+        "/spells/cause-fear-2716",
+        "/spells/players-handbook-v35--6/cause-fear--2716/"
+      ]
+    },
+    {
+      "pk": 513,
+      "name": "Chameleon",
+      "slug": "chameleon",
+      "rulebook": "Complete Arcane",
+      "rulebook_id": 55,
+      "page": null,
+      "url": "/spells/complete-arcane--55/chameleon--513/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Chameleon",
+        "casting_time": "1 round",
+        "range": "Touch",
+        "target": "Creature touched",
+        "duration": "1 hour/level",
+        "saving_throw": "None",
+        "spell_resistance": "Yes (harmless)",
+        "description": "This spell alters the coloration of the recipient's body and clothing so as to blend in with the surrounding background, granting the creature a +10 circumstance bonus on any Hide checks.\nIn areas where the background changes gradually (such as stepping from forest to green field), the coloration shifts quickly enough to grant the bonus while moving at up to one-half normal speed.\nWhen the background changes abruptly (from forest to stone wall, for example), the creature loses the\ncircumstance bonus for 1 round while the coloration change takes effect.\nMaterial Component: The shed skin of a small lizard."
+      },
+      "labels": [
+        "Chameleon"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/chameleon-513"
+      ]
+    },
+    {
+      "pk": 3783,
+      "name": "Change self",
+      "slug": "change-self",
+      "rulebook": "Player's Handbook 3.0",
+      "rulebook_id": 106,
+      "page": null,
+      "url": "/spells/players-handbook-30--106/change-self--3783/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "description"
+      ],
+      "en": {
+        "name": "Change self",
+        "casting_time": "1 action",
+        "range": "Personal",
+        "target": "You",
+        "duration": "10 minutes/level (D)",
+        "description": "You make yourself-including clothing, armor, weapons, and equipment-look different. You can seem 1 foot shorter or taller, thin, fat, or in between. You cannot change your body type. For example, a human caster could look human, humanoid, or like any other generally human-shaped bipedal creature. Otherwise, the extent of the apparent change is up to you. You could add or obscure a minor feature, such as a mole or a beard, or look like an entirely different person. The spell does not provide the abilities or mannerisms of the chosen form. It does alter the perceived tactile (touch) or audible (sound) properties of you or your equipment. A battleaxe made to look like a dagger still functions as a battleaxe.\n\nIf you use this spell to create a disguise, you get a +10 bonus on the Disguise check.\n\nNote: Creatures get Will saves to recognize the glamer as an illusion if they interact with it (such as by touching you and having that not match what they see, in the case of this spell)."
+      },
+      "labels": [
+        "change self"
+      ],
+      "races": [
+        "Deep Gnome [Forgotten Realms Campaign Setting]",
+        "Deep Gnome [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-30--106/change-self--3783/"
+      ]
+    },
+    {
+      "pk": 2717,
+      "name": "Chill Touch",
+      "slug": "chill-touch",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 209,
+      "url": "/spells/players-handbook-v35--6/chill-touch--2717/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Chill Touch",
+        "casting_time": "1 standard action",
+        "range": "Touch",
+        "target": "Creature or creatures touched (up to one/level)",
+        "duration": "Instantaneous",
+        "saving_throw": "Fortitude partial or Will negates; see text",
+        "spell_resistance": "Yes",
+        "description": "A touch from your hand, which glows with blue energy, disrupts the life force of living creatures.\nEach touch channels negative energy that deals 1d6 points of damage.\nThe touched creature also takes 1 point of Strength damage unless it makes a successful Fortitude saving throw.\nYou can use this melee touch attack up to one time per level.\nAn undead creature you touch takes no damage of either sort, but it must make a successful Will saving throw or flee as if panicked for 1d4 rounds +1 round per caster level."
+      },
+      "labels": [
+        "chill touch"
+      ],
+      "races": [
+        "Kir-Lanan [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/chill-touch--2717/"
+      ]
+    },
+    {
+      "pk": 2376,
+      "name": "Create Water",
+      "slug": "create-water",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 215,
+      "url": "/spells/players-handbook-v35--6/create-water--2376/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "effect",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Create Water",
+        "casting_time": "1 standard action",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "effect": "Up to 2 gallons of water/level",
+        "duration": "Instantaneous",
+        "saving_throw": "None",
+        "spell_resistance": "No",
+        "description": "This spell generates wholesome, drinkable water, just like clean rain water.\nWater can be created in an area as small as will actually contain the liquid, or in an area three times as large--\npossibly creating a downpour or filling many small receptacles.\nNote: Conjuration spells can't create substances or objects within a creature.\nWater weighs about 8 pounds per gallon.\nOne cubic foot of water contains roughly 8 gallons and weighs about 60 pounds."
+      },
+      "labels": [
+        "create water"
+      ],
+      "races": [
+        "Water Genasi [Forgotten Realms Campaign Setting]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/create-water--2376/"
+      ]
+    },
+    {
+      "pk": 2599,
+      "name": "Dancing Lights",
+      "slug": "dancing-lights",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 216,
+      "url": "/spells/players-handbook-v35--6/dancing-lights--2599/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "effect",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Dancing Lights",
+        "casting_time": "1 standard action",
+        "range": "Medium (100 ft. + 10 ft./level)",
+        "effect": "Up to four lights, all within a 10-ft.-radius area",
+        "duration": "1 minute (D)",
+        "saving_throw": "None",
+        "spell_resistance": "No",
+        "description": "Depending on the version selected, you create up to four lights that resemble lanterns or torches (and cast that amount of light), or up to four glowing spheres of light (which look like will-o'-wisps), or one faintly glowing, vaguely humanoid shape.\nThe dancing lights must stay within a 10-foot-radius area in relation to each other but otherwise move as you desire (no concentration required): forward or back, up or down, straight or turning corners, or the like.\nThe lights can move up to 100 feet per round.\nA light winks out if the distance between you and it exceeds the spell's range.\nDancing lights can be made permanent with a permanency spell."
+      },
+      "labels": [
+        "dancing lights"
+      ],
+      "races": [
+        "Deep Gnome [Forgotten Realms Campaign Setting]",
+        "Deep Gnome [Races of Faerun]",
+        "Drow [Forgotten Realms Campaign Setting]",
+        "Drow [Races of Faerun]",
+        "Wavecrest Gnome [Stormwrack]"
+      ],
+      "source_paths": [
+        "/spells/dancing-lights-2599"
+      ]
+    },
+    {
+      "pk": 2600,
+      "name": "Darkness",
+      "slug": "darkness",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 216,
+      "url": "/spells/players-handbook-v35--6/darkness--2600/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Darkness",
+        "casting_time": "1 standard action",
+        "range": "Touch",
+        "target": "Object touched",
+        "duration": "10 min./level (D)",
+        "saving_throw": "None",
+        "spell_resistance": "No",
+        "description": "This spell causes an object to radiate shadowy illumination out to a 20-foot radius.\nAll creatures in the area gain concealment (20% miss chance).\nEven creatures that can normally see in such conditions (such as with darkvision or lowlight vision) have the miss chance in an area shrouded in magical darkness.\nNormal lights (torches, candles, lanterns, and so forth) are incapable of brightening the area, as are light spells of lower level (such as light or dancing lights).\nHigher level light spells (such as daylight) are not affected by darkness.\nIf darkness is cast on a small object that is then placed inside or under a lightproof covering, the spell's effect is blocked until the covering is removed.\nDarkness counters or dispels any light spell of equal or lower spell level.\nArcane Material Component: A bit of bat fur and either a drop of pitch or a piece of coal."
+      },
+      "labels": [
+        "darkness"
+      ],
+      "races": [
+        "Drow [Forgotten Realms Campaign Setting]",
+        "Drow [Races of Faerun]",
+        "Tiefling [Forgotten Realms Campaign Setting]",
+        "Yuan-Ti (Pureblood) [Monster Manual]",
+        "Yuan-Ti (Pureblood) [Serpent Kingdoms]"
+      ],
+      "source_paths": [
+        "/spells/darkness-2600",
+        "/spells/players-handbook-v35--6/darkness--2600/"
+      ]
+    },
+    {
+      "pk": 2602,
+      "name": "Deeper Darkness",
+      "slug": "deeper-darkness",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 217,
+      "url": "/spells/players-handbook-v35--6/deeper-darkness--2602/",
+      "translatable_fields": [
+        "name",
+        "duration",
+        "description"
+      ],
+      "en": {
+        "name": "Deeper Darkness",
+        "duration": "One day/level (D)",
+        "description": "This spell functions like \"_darkness_\":spells/players-handbook-v35--6/darkness--2600/, except that the object radiates shadowy illumination in a 60-foot radius and the darkness lasts longer.\nDaylight brought into an area of deeper darkness (or vice versa) is temporarily negated, so that the otherwise prevailing light conditions exist in the overlapping areas of effect.\nDeeper darkness counters and dispels any light spell of equal or lower level, including daylight and light."
+      },
+      "labels": [
+        "deeper darkness"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/deeper-darkness-2602"
+      ]
+    },
+    {
+      "pk": 2490,
+      "name": "Detect Poison",
+      "slug": "detect-poison",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 219,
+      "url": "/spells/players-handbook-v35--6/detect-poison--2490/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Detect Poison",
+        "casting_time": "1 standard action",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "target": "One creature, one object, or a 5-ft. cube",
+        "duration": "Instantaneous",
+        "saving_throw": "None",
+        "spell_resistance": "No",
+        "description": "You determine whether a creature, object, or area has been poisoned or is poisonous.\nYou can determine the exact type of poison with a DC 20 Wisdom check.\nA character with the Craft (alchemy) skill may try a DC 20 Craft (alchemy) check if the Wisdom check fails, or may try the Craft (alchemy) check prior to the Wisdom check.\nThe spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it."
+      },
+      "labels": [
+        "Detect Poison"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/detect-poison-2490"
+      ]
+    },
+    {
+      "pk": 2666,
+      "name": "Disguise Self",
+      "slug": "disguise-self",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 222,
+      "url": "/spells/players-handbook-v35--6/disguise-self--2666/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "description"
+      ],
+      "en": {
+        "name": "Disguise Self",
+        "casting_time": "1 standard action",
+        "range": "Personal",
+        "target": "You",
+        "duration": "10 min./level (D)",
+        "description": "You make yourself--including clothing, armor, weapons, and equipment--look different. You can seem 1 foot shorter or taller, thin, fat, or in between. You cannot change your body type. For example, a human caster could look human, humanoid, or like any other human-shaped bipedal creature. Otherwise, the extent of the apparent change is up to you. You could add or obscure a minor feature or look like an entirely different person. The spell does not provide the abilities or mannerisms of the chosen form, nor does it alter the perceived tactile (touch) or audible (sound) properties of you or your equipment. A battleaxe made to look like a dagger still functions as a battleaxe.\n\nIf you use this spell to create a disguise, you get a +10 bonus on the Disguise check.\n\nA creature that interacts with the glamer gets a Will save to recognize it as an illusion. For example, a creature that touched you and realized that the tactile sensation did not match the visual one would be entitled to such a save."
+      },
+      "labels": [
+        "disguise self"
+      ],
+      "races": [
+        "Deep Gnome [Forgotten Realms Campaign Setting]",
+        "Deep Gnome [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/disguise-self--2666/"
+      ]
+    },
+    {
+      "pk": 2805,
+      "name": "Enlarge Person",
+      "slug": "enlarge-person",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 226,
+      "url": "/spells/players-handbook-v35--6/enlarge-person--2805/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Enlarge Person",
+        "casting_time": "1 round",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "target": "One humanoid creature",
+        "duration": "1 min./level (D)",
+        "saving_throw": "Fortitude negates",
+        "spell_resistance": "Yes",
+        "description": "This spell causes instant growth of a humanoid creature, doubling its height and multiplying its weight by 8.\nThis increase changes the creature's size category to the next larger one.\nThe target gains a +2 size bonus to Strength, a -2 size penalty to Dexterity (to a minimum of 1), and a -1 penalty on attack rolls and AC due to its increased size.\nA humanoid creature whose size increases to Large has a space of 10 feet and a natural reach of 10 feet.\nThis spell does not change the target's speed.\nIf insufficient room is available for the desired growth, the creature attains the maximum possible size and may make a Strength check (using its increased Strength) to burst any enclosures in the process.\nIf it fails, it is constrained without harm by the materials enclosing it--the spell cannot be used to crush a creature by increasing its size.\nAll equipment worn or carried by a creature is similarly enlarged by the spell.\nMelee and projectile weapons affected by this spell deal more damage (see Table 2-2 in the Dungeon Master's Guide).\nOther magical properties are not affected by this spell.\nAny enlarged item that leaves an enlarged creature's possession (including a projectile or thrown weapon) instantly returns to its normal size.\nThis means that thrown weapons deal their normal damage, and projectiles deal damage based on the size of the weapon that fired them.\nMagical properties of enlarged items are not increased by this spell--an enlarged +1 sword still has only a +1 enhancement bonus, a staff-sized wand is still only capable of its normal functions, a giant-sized potion merely requires a greater fluid intake to make its magical effects operate, and so on.\nMultiple magical effects that increase size do not stack, which means (among other things) that you can't use a second casting of this spell to further increase the size of a humanoid that's still under the effect of the first casting.\nEnlarge person counters and dispels reduce person.\nEnlarge person can be made permanent with a permanency spell.\nMaterial Component: A pinch of powdered iron."
+      },
+      "labels": [
+        "enlarge"
+      ],
+      "races": [
+        "Gray Dwarf [Forgotten Realms Campaign Setting]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/enlarge-person--2805/"
+      ]
+    },
+    {
+      "pk": 2807,
+      "name": "Entangle",
+      "slug": "entangle",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 227,
+      "url": "/spells/players-handbook-v35--6/entangle--2807/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "area",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Entangle",
+        "casting_time": "1 standard action",
+        "range": "Long (400 ft. + 40 ft./level)",
+        "area": "Plants in a 40-ft.-radius spread",
+        "duration": "1 min./level (D)",
+        "saving_throw": "Reflex partial; see text",
+        "spell_resistance": "No",
+        "description": "Grasses, weeds, bushes, and even trees wrap, twist, and entwine about creatures in the area or those that enter the area, holding them fast and causing them to become entangled.\nThe creature can break free and move half its normal speed by using a full-round action to make a DC 20 Strength check or a DC 20 Escape Artist check.\nA creature that succeeds on a Reflex save is not entangled but can still move at only half speed through the area.\nEach round on your turn, the plants once again attempt to entangle all creatures that have avoided or escaped entanglement.\nNote: The DM may alter the effects of the spell somewhat, based on the nature of the entangling plants."
+      },
+      "labels": [
+        "entangle"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Monster Manual]",
+        "Yuan-Ti (Pureblood) [Races of Faerun]",
+        "Yuan-Ti (Pureblood) [Serpent Kingdoms]"
+      ],
+      "source_paths": [
+        "/spells/entangle-2807",
+        "/spells/players-handbook-v35--6/entangle--2807/"
+      ]
+    },
+    {
+      "pk": 2609,
+      "name": "Faerie Fire",
+      "slug": "faerie-fire",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 229,
+      "url": "/spells/players-handbook-v35--6/faerie-fire--2609/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "area",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Faerie Fire",
+        "casting_time": "1 standard action",
+        "range": "Long (400 ft. + 40 ft./level)",
+        "area": "Creatures and objects within a 5-ft.-radius burst",
+        "duration": "1 min./level (D)",
+        "saving_throw": "None",
+        "spell_resistance": "Yes",
+        "description": "A pale glow surrounds and outlines the subjects.\nOutlined subjects shed light as candles.\nOutlined creatures do not benefit from the concealment normally provided by darkness (though a 2nd-level or\nhigher magical darkness effect functions normally), blur, displacement, invisibility, or similar effects.\nThe light is too dim to have any special effect on undead or darkdwelling creatures vulnerable to light.\nThe faerie fire can be blue, green, or violet, according to your choice at the time of casting.\nThe faerie fire does not cause any harm to the objects or creatures thus outlined."
+      },
+      "labels": [
+        "faerie fire"
+      ],
+      "races": [
+        "Drow [Forgotten Realms Campaign Setting]",
+        "Drow [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/faerie-fire-2609"
+      ]
+    },
+    {
+      "pk": 2670,
+      "name": "Ghost Sound",
+      "slug": "ghost-sound",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 235,
+      "url": "/spells/players-handbook-v35--6/ghost-sound--2670/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "effect",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Ghost Sound",
+        "casting_time": "1 standard action",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "effect": "Illusory sounds",
+        "duration": "1 round/level (D)",
+        "saving_throw": "Will disbelief (if interacted with)",
+        "spell_resistance": "No",
+        "description": "Ghost sound allows you to create a volume of sound that rises, recedes, approaches, or remains at a fixed place.\nYou choose what type of sound ghost sound creates when casting it and cannot thereafter change the sound's basic character.\nThe volume of sound created depends on your level.\nYou can produce as much noise as four normal humans per caster level (maximum twenty humans).\nThus, talking, singing, shouting, walking, marching, or running sounds can be created.\nThe noise a ghost sound spell produces can be virtually any type of sound within the volume limit.\nA horde of rats running and squeaking is about the same volume as eight humans running and shouting.\nA roaring lion is equal to the noise from sixteen humans, while a roaring dire tiger is equal to the noise from twenty humans.\nGhost sound can enhance the effectiveness of a silent image spell.\nGhost sound can be made permanent with a permanency spell.\nMaterial Component: A bit of wool or a small lump of wax."
+      },
+      "labels": [
+        "ghost sound"
+      ],
+      "races": [
+        "Deep Gnome [Forgotten Realms Campaign Setting]",
+        "Deep Gnome [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/ghost-sound-2670"
+      ]
+    },
+    {
+      "pk": 3063,
+      "name": "Handfang",
+      "slug": "handfang",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": null,
+      "url": "/spells/races-of-faerun--23/handfang--3063/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Handfang",
+        "casting_time": "1 action",
+        "range": "Touch",
+        "target": "Creature touched",
+        "duration": "1 round/level",
+        "saving_throw": "See text",
+        "spell_resistance": "No",
+        "description": "You create a fanged, biting mouth in the palm of your hand.\nWhen you lay your hand upon a creature, the mouth deals 1d6 points of damage.\nIf the target makes a successful Reflex save, she suffers only half damage.\nIf the target fails her Reflex save, you may start a grapple as a free action without provoking an attack of opportunity.\nIf you establish a hold, the fanged mouth sinks its teeth into the target's flesh and continues to bite for an additional 1d6 points of damage each round until the hold is broken or the spell ends.\nAdditionally, the fanged mouth delivers venom to a grappled foe when you achieve a hold, dealing 1d6 points of temporary Constitution damage (initial and secondary).\nA Fortitude save negates each instance of the poison damage."
+      },
+      "labels": [
+        "handfang"
+      ],
+      "races": [
+        "Shade [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/races-of-faerun--23/handfang--3063/"
+      ]
+    },
+    {
+      "pk": 2558,
+      "name": "Hold Person",
+      "slug": "hold-person",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 241,
+      "url": "/spells/players-handbook-v35--6/hold-person--2558/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Hold Person",
+        "casting_time": "1 standard action",
+        "range": "Medium (100 ft. + 10 ft./level)",
+        "target": "One humanoid creature",
+        "duration": "1 round/level (D); see text",
+        "saving_throw": "Will negates; see text",
+        "spell_resistance": "Yes",
+        "description": "The subject becomes paralyzed and freezes in place.\nIt is aware and breathes normally but cannot take any actions, even speech.\nEach round on its turn, the subject may attempt a new saving throw to end the effect.\n(This is a full-round action that does not provoke attacks of opportunity).\nA winged creature who is paralyzed cannot flap its wings and falls.\nA swimmer can't swim and may drown.\nArcane Focus: A small, straight piece of iron."
+      },
+      "labels": [
+        "hold person"
+      ],
+      "races": [
+        "Killoren [Races of the Wild]"
+      ],
+      "source_paths": [
+        "/spells/hold-person-2558"
+      ]
+    },
+    {
+      "pk": 2503,
+      "name": "Know Direction",
+      "slug": "know-direction",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 246,
+      "url": "/spells/players-handbook-v35--6/know-direction--2503/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "description"
+      ],
+      "en": {
+        "name": "Know Direction",
+        "casting_time": "1 standard action",
+        "range": "Personal",
+        "target": "You",
+        "duration": "Instantaneous",
+        "description": "You instantly know the direction of north from your current position.\nThe spell is effective in any environment in which \"north\"\nexists, but it may not work in extraplanar settings.\nYour knowledge of north is correct at the moment of casting, but you can get lost again within moments if you\ndon't find some external reference point to help you keep track of direction."
+      },
+      "labels": [
+        "know direction"
+      ],
+      "races": [
+        "Wavecrest Gnome [Stormwrack]"
+      ],
+      "source_paths": [
+        "/spells/know-direction-2503"
+      ]
+    },
+    {
+      "pk": 2830,
+      "name": "Levitate",
+      "slug": "levitate",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 248,
+      "url": "/spells/players-handbook-v35--6/levitate--2830/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Levitate",
+        "casting_time": "1 standard action",
+        "range": "Personal or close (25 ft. + 5 ft./2 levels)",
+        "target": "You or one willing creature or one object (total weight up to 100 lb./level)",
+        "duration": "1 min./level (D)",
+        "saving_throw": "None",
+        "spell_resistance": "No",
+        "description": "Levitate allows you to move yourself, another creature, or an object up and down as you wish.\nA creature must be willing to be levitated, and an object must be unattended or possessed by a willing creature.\nYou can mentally direct the recipient to move up or down as much as 20 feet each round; doing so is a move action.\nYou cannot move the recipient horizontally, but the recipient could clamber along the face of a cliff, for example, or push against a ceiling to move laterally (generally at half its base land speed).\nA levitating creature that attacks with a melee or ranged weapon finds itself increasingly unstable; the first attack has a -1 penalty on attack rolls, the second -2, and so on, to a maximum penalty of -5.\nA full round spent stabilizing allows the creature to begin again at -1.\nFocus: Either a small leather loop or a piece of golden wire bent into a cup shape with a long shank on one end."
+      },
+      "labels": [
+        "levitate"
+      ],
+      "races": [
+        "Air Genasi [Forgotten Realms Campaign Setting]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/levitate--2830/"
+      ]
+    },
+    {
+      "pk": 2629,
+      "name": "Light",
+      "slug": "light",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 248,
+      "url": "/spells/players-handbook-v35--6/light--2629/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Light",
+        "casting_time": "1 standard action",
+        "range": "Touch",
+        "target": "Object touched",
+        "duration": "10 min./level (D)",
+        "saving_throw": "None",
+        "spell_resistance": "No",
+        "description": "This spell causes an object to glow like a torch, shedding bright light in a 20-footradius (and dim light for an additional 20 feet) from the point you touch.\nThe effect is immobile, but it can be cast on a movable object.\nLight taken into an area of magical darkness does not function.\nA light spell (one with the light descriptor) counters and dispels a darkness spell (one with the darkness descriptor) of an equal or lower level.\nArcane Material Component: A firefly or a piece of phosphorescent moss."
+      },
+      "labels": [
+        "light"
+      ],
+      "races": [
+        "Aasimar [Forgotten Realms Campaign Setting]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/light--2629/"
+      ]
+    },
+    {
+      "pk": 2633,
+      "name": "Miracle",
+      "slug": "miracle",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 254,
+      "url": "/spells/players-handbook-v35--6/miracle--2633/",
+      "translatable_fields": [
+        "name",
+        "extra_components",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Miracle",
+        "extra_components": "See text",
+        "casting_time": "1 standard action",
+        "range": "See text",
+        "target": "See text",
+        "duration": "See text",
+        "saving_throw": "See text",
+        "spell_resistance": "Yes",
+        "description": "You don't so much cast a miracle as request one. You state what you would like to have happen and request that your deity (or the power you pray to for spells) intercede. The DM then determines the particular effect of the miracle.\n\nA miracle can do any of the following things.\n* Duplicate any cleric spell of 8th level or lower (including spells to which you have access because of your domains).\n* Duplicate any other spell of 7th level or lower.\n* Undo the harmful effects of certain spells, such as feeblemind or insanity.\n* Have any effect whose power level is in line with the above effects.\nIf the miracle has any of the above effects, casting it has no experience point cost. \n\nAlternatively, a cleric can make a very powerful request. Casting such a miracle costs the cleric 5,000 XP because of the powerful divine energies involved. Examples of especially powerful miracles of this sort could include the following.\n* Swinging the tide of a battle in your favor by raising fallen allies to continue fighting.\n* Moving you and your allies, with all your and their gear, from one plane to another through planar barriers to a specific locale with no chance of error.\n* Protecting a city from an earthquake, volcanic eruption, flood, or other major natural disaster.\nIn any event, a request that is out of line with the deity's (or alignment's) nature is refused.\n\nA duplicated spell allows saving throws and spell resistance as normal, but the save DCs are as for a 9th-level spell. When a miracle duplicates a spell that has an XP cost, you must pay that cost. When a miracle spell duplicates a spell with a material component that costs more than 100 gp, you must provide that component. \n\nXP Cost: 5,000 XP (for some uses of the miracle spell; see above)."
+      },
+      "labels": [
+        "miracle"
+      ],
+      "races": [
+        "Aasimar [Forgotten Realms Campaign Setting]",
+        "Air Genasi [Forgotten Realms Campaign Setting]",
+        "Earth Genasi [Forgotten Realms Campaign Setting]",
+        "Fire Genasi [Forgotten Realms Campaign Setting]",
+        "Kir-Lanan [Races of Faerun]",
+        "Tiefling [Forgotten Realms Campaign Setting]",
+        "Water Genasi [Forgotten Realms Campaign Setting]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/miracle--2633/"
+      ]
+    },
+    {
+      "pk": 2684,
+      "name": "Mirror Image",
+      "slug": "mirror-image",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 254,
+      "url": "/spells/players-handbook-v35--6/mirror-image--2684/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "description"
+      ],
+      "en": {
+        "name": "Mirror Image",
+        "casting_time": "1 standard action",
+        "range": "Personal; see text",
+        "target": "You",
+        "duration": "1 min./level (D)",
+        "description": "Several illusory duplicates of you pop into being, making it difficult for enemies to know which target to attack.\nThe figments stay near you and disappear when struck.\nMirror image creates 1d4 images plus one image per three caster levels (maximum eight images total).\nThese figments separate from you and remain in a cluster, each within 5 feet of at least one other figment or you.\nYou can move into and through a mirror image.\nWhen you and the mirror image separate, observers can't use vision or hearing to tell which one is you and which the image.\nThe figments may also move through each other.\nThe figments mimic your actions, pretending to cast spells when you cast a spell, drink potions when you drink a potion, levitate when you levitate, and so on.\nEnemies attempting to attack you or cast spells at you must select from among indistinguishable targets.\nGenerally, roll randomly to see whether the selected target is real or a figment.\nAny successful attack against an image destroys it.\nAn image's AC is 10 + your sizemodifier + your Dex modifier.\nFigments seem to react normally to area spells (such as looking like they're burned or dead after being hit by a fireball).\nWhile moving, you can merge with and split off from figments so that enemies who have learned which image is real are again confounded.\nAn attacker must be able to see the images to be fooled.\nIf you are invisible or an attacker shuts his or her eyes, the spell has no effect.\n(Being unable to see carries the same penalties as being blinded)."
+      },
+      "labels": [
+        "mirror image"
+      ],
+      "races": [
+        "Shade [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/mirror-image--2684/"
+      ]
+    },
+    {
+      "pk": 2413,
+      "name": "Neutralize Poison",
+      "slug": "neutralize-poison",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 257,
+      "url": "/spells/players-handbook-v35--6/neutralize-poison--2413/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Neutralize Poison",
+        "casting_time": "1 standard action",
+        "range": "Touch",
+        "target": "Creature or object of up to 1 cu. ft./level touched",
+        "duration": "10 min./level",
+        "saving_throw": "Will negates (harmless, object)",
+        "spell_resistance": "Yes (harmless, object)",
+        "description": "You detoxify any sort of venom in the creature or object touched. A poisoned creature suffers no additional effects from the poison, and any temporary effects are ended, but the spell does not reverse instantaneous effects, such as hit point damage, temporary ability damage, or effects that don't go away on their own. For example, if a poison has dealt 3 points of Constitution damage to a character and threatens to deal more damage later, this spell prevents the future damage but does not repair the damage already done.\n\nThe creature is immune to any poison it is exposed to during the duration of the spell. Unlike with delay poison, such effects aren't postponed until after the duration--the creature need not make any saves against poison effects applied to it during the length of the spell.\n\nThis spell can instead neutralize the poison in a poisonous creature or object for the duration of the spell, at the caster's option.\n\nArcane Material Component: A bit of charcoal."
+      },
+      "labels": [
+        "neutralize poison"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/neutralize-poison-2413"
+      ]
+    },
+    {
+      "pk": 2341,
+      "name": "Nondetection",
+      "slug": "nondetection",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 257,
+      "url": "/spells/players-handbook-v35--6/nondetection--2341/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Nondetection",
+        "casting_time": "1 standard action",
+        "range": "Touch",
+        "target": "Creature or object touched",
+        "duration": "1 hour/level",
+        "saving_throw": "Will negates (harmless, object)",
+        "spell_resistance": "Yes (harmless, object)",
+        "description": "The warded creature or object becomes difficult to detect by divination spells such as clairaudience/clairvoyance, locate object, and detect spells. Nondetection also prevents location by such magic items as crystal balls. If a divination is attempted against the warded creature or item, the caster of  the divination must succeed on a caster level check (1d20 + caster level) against a DC of 11 + the caster level of the spellcaster who cast nondetection. If you cast nondetection on yourself or on an item currently in your possession, the DC is 15 + your caster level.\n\nIf cast on a creature, nondetection wards the creature's gear as well as the creature itself.\n\nMaterial Component: A pinch of diamond dust worth 50 gp."
+      },
+      "labels": [
+        "nondetection"
+      ],
+      "races": [
+        "Deep Gnome [Forgotten Realms Campaign Setting]",
+        "Deep Gnome [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/nondetection--2341/"
+      ]
+    },
+    {
+      "pk": 2754,
+      "name": "Poison",
+      "slug": "poison",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 262,
+      "url": "/spells/players-handbook-v35--6/poison--2754/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Poison",
+        "casting_time": "1 standard action",
+        "range": "Touch",
+        "target": "Living creature touched",
+        "duration": "Instantaneous; see text",
+        "saving_throw": "Fortitude negates; see text",
+        "spell_resistance": "Yes",
+        "description": "Calling upon the venomous powers of natural predators, you infect the subject with a horrible poison by making a successful melee touch attack. The poison deals 1d10 points of temporary Constitution damage immediately and another 1d10 points of temporary Constitution damage 1 minute later. Each instance of damage can be negated by a Fortitude save (DC 10 + 1/2 your caster level + your Wis modifier)."
+      },
+      "labels": [
+        "Poison",
+        "poison"
+      ],
+      "races": [
+        "Yuan-Ti (Tainted One) [Races of Faerun]",
+        "Yuan-Ti (Tainted One) [Serpent Kingdoms]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/poison--2754/"
+      ]
+    },
+    {
+      "pk": 2854,
+      "name": "Polymorph",
+      "slug": "polymorph",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 263,
+      "url": "/spells/players-handbook-v35--6/polymorph--2854/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Polymorph",
+        "casting_time": "1 standard action",
+        "range": "Touch",
+        "target": "Willing living creature touched",
+        "duration": "1 min./level (D)",
+        "saving_throw": "None",
+        "spell_resistance": "No",
+        "description": "This spell functions like alter self, except that you change the willing subject into another form of living creature. The new form may be of the same type as the subject or any of the following types: aberration, animal, dragon, fey, giant, humanoid, magical beast, monstrous humanoid, ooze, plant, or vermin. The assumed form can't have more Hit Dice than your caster level (or the subject's HD, whichever is lower), to a maximum of 15 HD at 15th level. You can't cause a subject to assume a form smaller than Fine, nor can you cause a subject to assume an incorporeal or gaseous form. The subject's creature type and subtype (if any) change to match the new form (see the Monster Manual for more information).\n\nUpon changing, the subject regains lost hit points as if it had rested for a night (though this healing does not restore temporary ability damage and provide other benefits of resting; and changing back does not heal the subject further). If slain, the subject reverts to its original form, though it remains dead.\n\nThe subject gains the Strength, Dexterity, and Constitution scores of the new form but retains its own Intelligence, Wisdom, and Charisma scores. It also gains all extraordinary special attacks possessed by the form (such as constrict, improved grab, and poison) but does not gain the extraordinary special qualities possessed by the new form (such as blindsense, fast healing, regeneration, and scent) or any supernatural or spell-like abilities.\n\nIncorporeal or gaseous creatures are immune to being polymorphed, and a creature with the shapechanger subtype (such as a lycanthrope or a doppelganger) can revert to its natural form as a standard action.\n\nMaterial Component: An empty cocoon."
+      },
+      "labels": [
+        "Polymorph",
+        "polymorph"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]",
+        "Yuan-Ti (Pureblood) [Races of Faerun]",
+        "Yuan-Ti (Tainted One) [Races of Faerun]",
+        "Yuan-Ti (Tainted One) [Serpent Kingdoms]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/polymorph--2854/"
+      ]
+    },
+    {
+      "pk": 2424,
+      "name": "Raise Dead",
+      "slug": "raise-dead",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 268,
+      "url": "/spells/players-handbook-v35--6/raise-dead--2424/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Raise Dead",
+        "casting_time": "1 minute",
+        "range": "Touch",
+        "target": "Dead creature touched",
+        "duration": "Instantaneous",
+        "saving_throw": "None; see text",
+        "spell_resistance": "Yes (harmless)",
+        "description": "You restore life to a deceased creature.\nYou can raise a creature that has been dead for no longer than one day per caster level.\nIn addition, the subject's soul must be free and willing to return (see Bringing Back the Dead, page 171).\nIf the subject's soul is not willing to return, the spell does not work; therefore, a subject that wants to return receives no saving throw.\nComing back from the dead is an ordeal.\nThe subject of the spell loses one level (or 1 Hit Die) when it is raised, just as if it had lost a level or a Hit Die to an energy-draining creature.\nIf the subject is 1st level, it loses 2 points of Constitution instead (if this would reduce its Con to 0 or less, it can't be raised).\nThis level/HD loss or Constitution loss cannot be repaired by any means.\nA character who died with spells prepared has a 50% chance of losing any given spell upon being raised, in addition to losing spells for losing a level.\nA spellcasting creature that doesn't prepare spells (such as a sorcerer) has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell, in addition to losing spell slots for losing a level.\nA raised creature has a number of hit points equal to its current Hit Dice.\nAny ability scores damaged to 0 are raised to 1.\nNormal poison and normal disease are cured in the process of raising the subject, but magical diseases and curses are not undone.\nWhile the spell closes mortal wounds and repairs lethal damage of most kinds, the body of the creature to be raised must be whole.\nOtherwise, missing parts are still missing when the creature is brought back to life.\nNone of the dead creature's equipment or possessions are affected in any way by this spell.\nA creature who has been turned into an undead creature or killed by a death effect can't be raised by this spell.\nConstructs, elementals, outsiders, and undead creatures can't be raised.\nThe spell cannot bring back a creature that has died of old age.\nMaterial Component: Diamonds worth a total of least 5,000 gp."
+      },
+      "labels": [
+        "raised"
+      ],
+      "races": [
+        "Aasimar [Forgotten Realms Campaign Setting]",
+        "Air Genasi [Forgotten Realms Campaign Setting]",
+        "Earth Genasi [Forgotten Realms Campaign Setting]",
+        "Fire Genasi [Forgotten Realms Campaign Setting]",
+        "Tiefling [Forgotten Realms Campaign Setting]",
+        "Water Genasi [Forgotten Realms Campaign Setting]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/raise-dead--2424/"
+      ]
+    },
+    {
+      "pk": 2755,
+      "name": "Ray of Enfeeblement",
+      "slug": "ray-of-enfeeblement",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 269,
+      "url": "/spells/players-handbook-v35--6/ray-of-enfeeblement--2755/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "effect",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Ray of Enfeeblement",
+        "casting_time": "1 standard action",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "effect": "Ray",
+        "duration": "1 min./level",
+        "saving_throw": "None",
+        "spell_resistance": "Yes",
+        "description": "A coruscating ray springs from your hand.\nYou must succeed on a ranged touch attack to strike a target.\nThe subject takes a penalty to Strength equal to 1d6+1 per two caster levels (maximum 1d6+5).\nThe subject's Strength score cannot drop below 1."
+      },
+      "labels": [
+        "Ray of Enfeeblement"
+      ],
+      "races": [
+        "Kir-Lanan [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/ray-of-enfeeblement--2755/"
+      ]
+    },
+    {
+      "pk": 2433,
+      "name": "Resurrection",
+      "slug": "resurrection",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 272,
+      "url": "/spells/players-handbook-v35--6/resurrection--2433/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "description"
+      ],
+      "en": {
+        "name": "Resurrection",
+        "casting_time": "10 minutes",
+        "description": "This spell functions like raise dead, except that you are able to restore life and complete strength to any deceased creature.\nThe condition of the remains is not a factor.\nSo long as some small portion of the creature's body still exists, it can be resurrected, but the portion receiving the spell must have been part of the creature's body at the time of death.\n(The remains of a creature hit by a disintegrate spell count as a small portion of its body).\nThe creature can have been dead no longer than 10 years per caster level.\nUpon completion of the spell, the creature is immediately restored to full hit points, vigor, and health, with no loss of prepared spells.\nHowever, the subject loses one level, or 2 points of Constitution if the subject was 1st level.\n(If this reduction would bring its Con to 0 or lower, it can't be resurrected).\nThis level loss or Constitution loss cannot be repaired by any means.\nYou can resurrect someone killed by a death effect or someone who has been turned into an undead creature and then destroyed.\nYou cannot resurrect someone who has died of old age.\nConstructs, elementals, outsiders, and undead creatures can't be resurrected.\nMaterial Component: A sprinkle of holy water and diamonds worth a total of at least 10,000 gp."
+      },
+      "labels": [
+        "resurrected"
+      ],
+      "races": [
+        "Aasimar [Forgotten Realms Campaign Setting]",
+        "Air Genasi [Forgotten Realms Campaign Setting]",
+        "Earth Genasi [Forgotten Realms Campaign Setting]",
+        "Fire Genasi [Forgotten Realms Campaign Setting]",
+        "Tiefling [Forgotten Realms Campaign Setting]",
+        "Water Genasi [Forgotten Realms Campaign Setting]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/resurrection--2433/"
+      ]
+    },
+    {
+      "pk": 3062,
+      "name": "Shadow Canopy",
+      "slug": "shadow-canopy",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": null,
+      "url": "/spells/races-of-faerun--23/shadow-canopy--3062/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "effect",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Shadow Canopy",
+        "casting_time": "1 full round",
+        "range": "Medium (100 ft. + 10 ft./level)",
+        "effect": "Cylinder 25 ft. high with diameter 100 ft. + 50 ft./level",
+        "duration": "1 hour/level",
+        "saving_throw": "Will negates or none (object)",
+        "spell_resistance": "Yes or no (object)",
+        "description": "You create a field of shadow.\nThe outer surface of the field is impenetrable to normal vision and darkvision, granting 100% concealment to creatures and objects within the spell's area.\nA creature under the effect of blacklight cannot see through the field.\nThe interior of the field casts a deep shadow on everything within, reducing normal vision to 5 feet; creatures with darkvision can see normally within the field.\nLight, including sunlight, cannot penetrate the field.\nCreatures that would normally be adversely affected by sunlight, such as shades and vampires, are able to function normally within the field.\nYou can cast the spell on a point in space, but the effect is stationary unless you cast it on a mobile object.\nYou can cast the spell on a creature, and the effect radiates from the creature and moves as it moves.\nUnattended objects and points in space do not get saving throws or benefit from spell resistance to resist this spell.\nShadow canopy counters or dispels any light spell of equal or lower level.\nLight spells of equal level have no effect on shadow canopy, but light spells of higher level counter or dispel shadow canopy.\nMaterial Component: A handful of coal dust and the dried eyeball of any diurnal creature."
+      },
+      "labels": [
+        "shadow canopy"
+      ],
+      "races": [
+        "Shade [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/shadow-canopy-3062"
+      ]
+    },
+    {
+      "pk": 3067,
+      "name": "Shape Metal",
+      "slug": "shape-metal",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": null,
+      "url": "/spells/races-of-faerun--23/shape-metal--3067/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Shape Metal",
+        "casting_time": "1 action",
+        "range": "Touch",
+        "target": "Metal or metal object touched, up to 10 cu. ft. + 1 cu. ft./level",
+        "duration": "Instantaneous",
+        "saving_throw": "Fortitude negates",
+        "spell_resistance": "Yes",
+        "description": "As stone shape, except as noted above and that you affect metal instead of stone.\nYou may employ this spell in combat with a successful melee touch attack.\nShape metal successfully used in this way against a target's armor reduces the armor's protection by 1d6 points of Armor Class (armor such as studded leather that mostly made of nonmetal materials take half damage from this spell).\nIf used against a shield, weapon, or metallic creature, the spell deals 1d6 points of damage per 2 caster levels, bypassing the target's hardness (or damage reduction in the case of a creature).\nTouching an unwilling creature or an item held by an unwilling creature requires a melee touch attack and provokes an attack of opportunity from the defender.\nYou may ready an action to touch a creature, its armor, its shield, or its weapon when it attempts to strike you; this does not provoke an attack of opportunity (you are using the creature's movement to come into contact with it).\nArcane Material Component: A piece of wire, bent approximately into the desired shape and touched to the metal while the verbal component is uttered."
+      },
+      "labels": [
+        "shape metal"
+      ],
+      "races": [
+        "Urdunnir Dwarf [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/races-of-faerun--23/shape-metal--3067/"
+      ]
+    },
+    {
+      "pk": 2881,
+      "name": "Stone Shape",
+      "slug": "stone-shape",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 284,
+      "url": "/spells/players-handbook-v35--6/stone-shape--2881/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Stone Shape",
+        "casting_time": "1 standard action",
+        "range": "Touch",
+        "target": "Stone or stone object touched, up to 10 cu. ft. + 1 cu. ft./level",
+        "duration": "Instantaneous",
+        "saving_throw": "None",
+        "spell_resistance": "No",
+        "description": "You can form an existing piece of stone into any shape that suits your purpose.\nFor example, you can make a stone weapon, a special trapdoor, or a crude idol.\nStone shape also permits you to reshape a stone door to make an exit where one didn't exist or to seal a door shut.\nWhile it's possible to make crude coffers, doors, and so forth with stone shape, fine detail isn't possible.\nThere is a 30% chance that any shape including moving parts simply doesn't work.\nArcane Material Component: Soft clay, which must be worked into roughly the desired shape of the stone object and then touched to the stone while the verbal component is uttered."
+      },
+      "labels": [
+        "Stone Shape"
+      ],
+      "races": [
+        "Urdunnir Dwarf [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/stone-shape--2881/"
+      ]
+    },
+    {
+      "pk": 2573,
+      "name": "Suggestion",
+      "slug": "suggestion",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 285,
+      "url": "/spells/players-handbook-v35--6/suggestion--2573/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Suggestion",
+        "casting_time": "1 standard action",
+        "range": "Close (25 ft. + 5 ft./2 levels)",
+        "target": "One living creature",
+        "duration": "1 hour/level or until completed",
+        "saving_throw": "Will negates",
+        "spell_resistance": "Yes",
+        "description": "You influence the actions of the target creature by suggesting a course of activity (limited to a sentence or two).\nThe suggestion must be worded in such a manner as to make the activity sound reasonable.\nAsking the creature to stab itself, throw itself onto a spear, immolate itself, or do some other obviously harmful act automatically negates the effect of the spell.\nHowever, a suggestion that a pool of acid is actually pure water and that a quick dip would be refreshing is another matter.\nUrging a red dragon to stop attacking your party so that the dragon and party could jointly loot a rich treasure elsewhere is a likewise reasonable use of the spell's power.\nThe suggested course of activity can continue for the entire duration, such as in the case of the red dragon mentioned above.\nIf the suggested activity can be completed in a shorter time, the spell ends when the subject finishes what it was asked to do.\nYou can instead specify conditions that will trigger a special activity during the duration.\nFor example, you might suggest that a noble knight give her warhorse to the first beggar she meets.\nIf the condition is not met before the spell duration expires, the activity is not performed.\nA very reasonable suggestion causes the save to be made with a penalty (such as -1 or -2) at the discretion of the DM.\nMaterial Component: A snake's tongue and either a bit of honeycomb or a drop of sweet oil."
+      },
+      "labels": [
+        "suggestion"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "source_paths": [
+        "/spells/suggestion-2573"
+      ]
+    },
+    {
+      "pk": 2902,
+      "name": "Wish",
+      "slug": "wish",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 302,
+      "url": "/spells/players-handbook-v35--6/wish--2902/",
+      "translatable_fields": [
+        "name",
+        "casting_time",
+        "range",
+        "target",
+        "duration",
+        "saving_throw",
+        "spell_resistance",
+        "description"
+      ],
+      "en": {
+        "name": "Wish",
+        "casting_time": "1 standard action",
+        "range": "See text",
+        "target": "See text",
+        "duration": "See text",
+        "saving_throw": "See text",
+        "spell_resistance": "Yes",
+        "description": "_Wish_ is the mightiest spell a wizard or sorcerer can cast. By simply speaking aloud, you can alter reality to better suit you. Even _wish_, however, has its limits.\n\nA _wish_ can produce any one of the following effects.\n\n* Duplicate any wizard or sorcerer spell of 8th level or lower, provided the spell is not of a school prohibited to you.\n* Duplicate any other spell of 6th level or lower, provided the spell is not of a school prohibited to you.\n* Duplicate any wizard or sorcerer spell of 7th level or lower even if it's of a prohibited school.\n* Duplicate any other spell of 5th level or lower even if it's of a prohibited school.\n* Undo the harmful effects of many other spells, such as _geas/quest_ or _insanity_.\n* Create a nonmagical item of up to 25,000 gp in value.\n* Create a magic item, or add to the powers of an existing magic item.\n* Grant a creature a +1 inherent bonus to an ability score. Two to five _wish_ spells cast in immediate succession can grant a creature a +2 to +5 inherent bonus to an ability score (two wishes for a +2 inherent bonus, three for a +3 inherent bonus, and so on). Inherent bonuses are instantaneous, so they cannot be dispelled. Note: An inherent bonus may not exceed +5 for a single ability score, and inherent bonuses to a particular ability score do not stack, so only the best one applies.\n* Remove injuries and afflictions. A single _wish_ can aid one creature per caster level, and all subjects are cured of the same kind of affliction. For example, you could heal all the damage you and your companions have taken, or remove all poison effects from everyone in the party, but not do both with the same _wish_. A _wish_ can never restore the experience point loss from casting a spell or the level or Constitution loss from being raised from the dead.\n* Revive the dead. A _wish_ can bring a dead creature back to life by duplicating a resurrection spell. A _wish_ can revive a dead creature whose body has been destroyed, but the task takes two _wish_, one to recreate the body and another to infuse the body with life again. A _wish_ cannot prevent a character who was brought back to life from losing an experience level.\n* Transport travelers. A _wish_ can lift one creature per caster level from anywhere on any plane and place those creatures anywhere else on any plane regardless of local conditions. An unwilling target gets a Will save to negate the effect, and spell resistance (if any) applies.\n* Undo misfortune. A _wish_ can undo a single recent event. The _wish_ forces a reroll of any roll made within the last round (including your last turn). Reality reshapes itself to accommodate the new result. For example, a _wish_ could undo an opponent's successful save, a foe's successful critical hit (either the attack roll or the critical roll), a friend's failed save, and so on. The reroll, however, may be as bad as or worse than the original roll. An unwilling target gets a Will save to negate the effect, and spell resistance (if any) applies.\n\nYou may try to use a _wish_ to produce greater effects than these, but doing so is dangerous. Such a _wish_ gives the DM the opportunity to fulfil your request without fulfilling it completely. (The _wish_ may pervert your intent into a literal but undesirable fulfillment or only a partial fulfillment). For example, wishing for a _staff of the_ magi might get you instantly transported to the presence of the staff's current owner. Wishing to be immortal could get you imprisoned in a hidden extradimensional space (as by an imprisonment spell), where you could \"live\" indefinitely.\n\nDuplicated spells allow saves and spell resistance as normal (but save DCs are for 9th-level spells).\n\n_Material Component:_ When a _wish_ duplicates a spell with a material component that costs more than 10,000 gp, you must provide that component.\n\n_XP Cost:_ The minimum XP cost for casting _wish_ is 5,000 XP. When a _wish_ duplicates a spell that has an XP cost, you must pay 5,000 XP or that cost, whichever is more. When a _wish_ creates or improves a magic item, you must pay twice the normal XP cost for crafting or improving the item, plus an additional 5,000 XP."
+      },
+      "labels": [
+        "wish"
+      ],
+      "races": [
+        "Aasimar [Forgotten Realms Campaign Setting]",
+        "Air Genasi [Forgotten Realms Campaign Setting]",
+        "Earth Genasi [Forgotten Realms Campaign Setting]",
+        "Fire Genasi [Forgotten Realms Campaign Setting]",
+        "Kir-Lanan [Races of Faerun]",
+        "Tiefling [Forgotten Realms Campaign Setting]",
+        "Water Genasi [Forgotten Realms Campaign Setting]"
+      ],
+      "source_paths": [
+        "/spells/players-handbook-v35--6/wish--2902/"
+      ]
+    }
+  ]
+}

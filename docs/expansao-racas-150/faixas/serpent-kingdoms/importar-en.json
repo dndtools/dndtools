@@ -1,0 +1,125 @@
+{
+  "rulebook": "Serpent Kingdoms",
+  "rulebook_id": 24,
+  "counts": {
+    "total": 3,
+    "create": 3,
+    "translate_only": 0,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Yuan-Ti (Broodguard)",
+      "source_reference": "Serpent Kingdoms, p. 190.",
+      "rulebook": "Serpent Kingdoms",
+      "rulebook_id": 24,
+      "page": 190,
+      "description": "Sarrukh-controlled breeding and the centuries of free-willed mating that followed have established three basic natural forms for the yuan-ti: the pureblood, the halfblood, and the abominations. Details of these three kinds of yuan-ti, which make up the bulk of the race, can be found in the yuan-ti entry on page 262 in the \"Monster Manual\":/rulebooks/monster-manual-v35. They have created two subraces of servitors as well (tainted ones and broodguards).\n\nBroodguards begin their service to the yuan-ti as low-ranked slaves. Naked and unarmed except for their claws and teeth, they stand guard in and around the brood chambers. Broodguards eat and sleep at their posts, never leaving the vicinity of the brood chambers except to move eggs and hatchlings under yuan-ti supervision when the community is threatened. See the broodguards entry in \"Monsters of Faerun\":/rulebooks/forgotten-realms-30--6/monster-compendium-monsters-of-faerun--21/ for more information.\n\nBroodguards are yuan-ti servitors created from humans who drink a distillation of yuan-ti venom mixed with certein roots and herbs. The recipe for this mixture is a closely guarded secret that, despite much energetic spying, hasn’t yet spread to every tribe of the yuan-ti.\n\nA human who drinks the mixture, willingly or not, must make a DC 16 Fortitude saving throw. Success means an immediate lapse into a coma, followed by death 1 hour later. Failure leaves the imbiber sickened and requires an immediate DC 15 Constitution check. Success on this check begins a painful and permanent change into a tainted one during the next 1d6 days. Failure means a groggy, torpid transformation into a broodguard over a period of 1d6+6 days.\n\nOnly humand can be successfully transformed with this mixture. Any other humanoid that drinks it must make the same DC 16 Fortitude saving throw, bus success leaves the imbiber sickened for 1d4 rounds, and failure results in a coma, followed by death in 1d4+1 rounds.",
+      "racial_traits": "_Note: In fact, the Broodguard is rather a *template* than a race. Thus, size, speed, automatic languages, and favored class are derived from the base creature (a human is assumed here, because only humans are possibly transformed into Broodguards). It is not specified if the Broodguard is technically an acquired or an inherited template. Both are possible. For more details on templates cf. the \"Monster Manual\":/rulebooks/monster-manual-v35, p. 291., and \"Monster Compendium: Monsters of Faerun\":/rulebooks/monster-compendium-monsters-of-faerun, p. 94._\n\nBroodguards have the following racial traits in addition to the traits of the base creature:\n\n* Racial Skill Points as base creature, but it loses 2 ranks from each skill.\n\n* Racial Feats as base creature plus \"Alertness\":/feats/players-handbook-v35--6/alertness--56/ as a bonus feat.\n\n* _Special Attack: Rage._ 1/day, +4 Strength, +4 Constitution, +2 Will save, -2 Armor Class.\n\n* Immunity versus charm spells, hold spells, and poison.\n\n* +2 Dexterity, +2 Constitution, -4 Intelligence, -4 Charisma.\n\n* Size as base creature.\n\n* Speed as base creature.\n\n* Racial Hit Dice as base creature.\n\n* Base attack bonus and base saves as base creatures.\n\n* Class Skills as base creatures.\n\n* Armor and weapon proficiencies as base creature.\n\n* Natural armor bonus as base creature.\n\n* Favored Class as base creature.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": null,
+      "racial_hit_dice_count": null,
+      "automatic_languages": [],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "are derived from the base creature",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/yuan-ti-broodguard-92",
+      "edition": "Forgotten Realms (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "source_reference": "Serpent Kingdoms, p. 190.",
+      "rulebook": "Serpent Kingdoms",
+      "rulebook_id": 24,
+      "page": 190,
+      "description": "Sarrukh-controlled breeding and the centuries of free-willed mating that followed have established three basic natural forms for the yuan-ti: the pureblood, the halfblood, and the abominations. Details of these three kinds of yuan-ti, which make up the bulk of the race, can be found in the yuan-ti entry on page 262 in the \"Monster Manual\":/rulebooks/monster-manual-v35. They have created two subraces of servitors as well (tainted ones and broodguards).\n\nYuan-ti that can pass for humans with suitable clothing, cosmetics, and magic are known as purebloods. These creatures are usually charged with infiltrating humanoid societies and managing covert operations that require direct contact with humanoids. Pureblood travel throughout Faerûn, infiltrating human societies everywhere. Most can easily disguise their snakelike features to pass for humans. Typically, purebloods serve as spies and agents, carrying out the plots of higher-ranking yuan-ti. Some, however, are ambitious enough to make their own plans, and a few even leave their fellow yuan-ti and embrace human society completely. Such purebloods can make enjoyable player characters.",
+      "racial_traits": "Yuan-Ti Purebloods have the following racial traits (basically following the entry in the \"Monster Manual\":/rulebooks/core-35--1/monster-manual-v35--5/ on page 262):\n\n* Proficiency with simple weapons, light armor, shields, longbow, and scimitar.\n\n* Spell-like abilities: 1/day – \"animal trance\":/spells/players-handbook-v35--6/animal-trance--2525/ (DC 13), \"cause fear\":/spells/players-handbook-v35--6/cause-fear--2716/ (DC 12), \"charm person\":/spells/players-handbook-v35--6/charm-person--2535/ (DC 12), \"darkness\":/spells/darkness-2600, \"entangle\":/spells/players-handbook-v35--6/entangle--2807/ (DC 12); castler level 4th.\n\n* Alternate form (Tiny to Large viper)\n\n* Darkvision 60 feet.\n\n* Detect Poison.\n\n* Spell Resistance 14\n\n* Base attack bonus and base saves: +4/+1/+4/+4\n\n* Racial skill points: (2 + Intelligence modifier) x 7\n\n* Racial class skills: \"Concentration\":/skills/concentration, \"Disguise\":/skills/disguise, \"Hide\":/skills/hide, \"Knowledge (any)\":/skills/knowledge, \"Listen\":/skills/listen, \"Spot\":/skills/spot\n\n* Racial feats: \"Alterness\":/feats/players-handbook-v35--6/alertness--56/ and \"Blind-Fight\":/feats/players-handbook-v35--6/blind-fight--224/ as bonus feats and two additional feats (usually \"Dodge\":/feats/players-handbook-v35--6/dodge--681/ and \"Improved Initiative\":/feats/players-handbook-v35--6/improved-initiative--1512/).",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/yuan-ti-pureblood-90",
+      "edition": "Forgotten Realms (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Yuan-Ti (Tainted One)",
+      "source_reference": "Serpent Kingdoms, p. 190.",
+      "rulebook": "Serpent Kingdoms",
+      "rulebook_id": 24,
+      "page": 190,
+      "description": "Sarrukh-controlled breeding and the centuries of free-willed mating that followed have established three basic natural forms for the yuan-ti: the pureblood, the halfblood, and the abominations. Details of these three kinds of yuan-ti, which make up the bulk of the race, can be found in the yuan-ti entry on page 262 in the \"Monster Manual\":/rulebooks/monster-manual-v35. They have created two subraces of servitors as well (tainted ones and broodguards).\n\nThough tainted ones serve primarily as spies and agents in human cities, they are also frequently employed as bodyguards and stealthy strike forces by pureblood yuan-ti working in human settlements.\n\nTainted Ones are yuan-ti servitors created from humans who drink a distillation of yuan-ti venom mixed with certein roots and herbs. The recipe for this mixture is a closely guarded secret that, despite much energetic spying, hasn’t yet spread to every tribe of the yuan-ti.\n\nA human who drinks the mixture, willingly or not, must make a DC 16 Fortitude saving throw. Success means an immediate lapse into a coma, followed by death 1 hour later. Failure leaves the imbiber sickened and requires an immediate DC 15 Constitution check. Success on this check begins a painful and permanent change into a tainted one during the next 1d6 days. Failure means a groggy, torpid transformation into a broodguard over a period of 1d6+6 days.\n\nOnly humans can be successfully transformed with this mixture. Any other humanoid that drinks it must make the same DC 16 Fortitude saving throw, bus success leaves the imbiber sickened for 1d4 rounds, and failure results in a coma, followed by death in 1d4+1 rounds.",
+      "racial_traits": "_Note: In fact, the Tainted One is rather a *template* than a race. Thus, size, speed, automatic languages, and favored class are derived from the base creature (a human is assumed here, because only humans are possibly transformed into Tainted Ones). It is not specified if the Tainted One is technically an acquired or an inherited template. Both are possible. For more details on templates cf. the \"Monster Manual\":/rulebooks/monster-manual-v35, p. 291., and \"Monster Compendium: Monsters of Faerun\":/rulebooks/monster-compendium-monsters-of-faerun, p. 94._\n\nTainted Ones have the following racial traits in addition to the traits of the base creature:\n\n* +2 Constitution.\n* _Poison kiss (Ex)_: While grappling, a tainted one can choose to smear her opponent with poisonous saliva instead of dealing damage. This poison “kiss” can be used only while grappling a foe with exposed skin. The tainted one makes an opposed grapple check instead of an attack and takes -4 penalty on the check. If she wins, she successfully applies the poison (contact, Fortitude DC 13 + tainted one’s Constitution modifier, initial and secondary damage 1d4 Constitution) by kissing, licking, or lightly biting her opponent. This ability replaces the poison bite ability given in \"Monster Compendium: Monsters of Faerun\":/rulebooks/monster-compendium-monsters-of-faerun.\n* _Psionics (Sp)_: 3/day – \"polymorph\":/spells/players-handbook-v35--6/polymorph--2854/ (snake forms only); 1/day – \"poison\":/spells/players-handbook-v35--6/poison--2754/ (DC 13 + Con modifier); caster level equals character level.\n* Immunity to charm spells, hold spells and poison.\n* Spell resistance 12 +1/two levels.\n* Racial Feats as base creature plus \"Alertness\":/feats/players-handbook-v35--6/alertness--56/ as a bonus feat.\n* Size as base creature.\n* Speed as base creature.\n* Racial Hit Dice as base creature.\n* Base attack and base saves as base creature.\n* Racial Skill Points as base creature.\n* Class Skills as base creatures.\n* Armor and weapon proficiencies as base creature.\n* Natural armor and natural attacks as base creature.\n* Favored Class as base creature.\n* Automatic languages as base creature.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": null,
+      "racial_hit_dice_count": null,
+      "automatic_languages": [],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "are derived from the base creature",
+      "str": 0,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/yuan-ti-tainted-one-91",
+      "edition": "Forgotten Realms (3.5)",
+      "quest_match": null
+    }
+  ]
+}

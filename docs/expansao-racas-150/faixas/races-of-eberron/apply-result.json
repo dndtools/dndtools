@@ -1,0 +1,15 @@
+{
+  "book": "Races of Eberron",
+  "book_id": 10,
+  "created": 0,
+  "translated": 1,
+  "skipped_existing_en": 1,
+  "relations": 0,
+  "results": [
+    {
+      "name": "Kalashtar",
+      "pk": 39,
+      "action": "translated"
+    }
+  ]
+}

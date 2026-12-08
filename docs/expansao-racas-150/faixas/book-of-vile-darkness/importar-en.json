@@ -1,0 +1,109 @@
+{
+  "rulebook": "Book of Vile Darkness",
+  "rulebook_id": 37,
+  "counts": {
+    "total": 2,
+    "create": 0,
+    "translate_only": 2,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Jerren",
+      "source_reference": "Book of Vile Darkness, p. 13.",
+      "rulebook": "Book of Vile Darkness",
+      "rulebook_id": 37,
+      "page": 13,
+      "description": "Jerren are halflings, although they despise that name. About two hundred years ago, the Jerren were typical nomadic halflings who inhabited a wide prairie. Every spring, they were beset by goblins and bugbears from the nearby hills. These raids cost the Jerren dearly in lives and food, eventually threatening to wipe out the halflings entirely. The leaders of the various Jerren clans gathered one winter and made a harsh decision. They called upon all the spellcasters among the Jerren and gave them access to corrupt magic secured from a secret source. They armed each warrior with terrible poisons and weapons designed to spread disease and plague among the goblinoids.\n\nThe next spring, the ensuing war between the Jerren and their enemies threatened to wipe out both sides. Blood stained the prairie. Even with their new tactics, the Jerren would have lost, except that their previous decision opened the door to further malevolence. Soon the halflings were committing atrocities against their enemies that even the goblins and bugbears found repulsive. When the latter retreated into the hills, the Jerren followed them. Soon all that remained of the goblinoids were heads upon spikes positioned throughout the hills and grisly scenes that suggested bloody sacrifices made to evil gods.\n\nToday, the plains are inhabited by terrible bands of vicious halflings who seek to overcome, feed upon, and corrupt all those they can hunt down and catch. All travelers and prairie-dwellers fear Jerren hunters.",
+      "racial_traits": "* +2 Dexterity, —2 Strength: Jerren are quick, agile, and skilled with ranged weapons, but they are Small and therefore not as strong as other humanoids.\n\n* +2 racial bonus on Intimidate, Bluff, and Move Silently checks. Jerren are scary, untruthful, and sneaky.\n\n* +1 racial bonus on all saving throws. Jerren are surprisingly capable of avoiding mishaps.\n\n* +2 morale bonus on saving throws against fear. (This bonus stacks with Jerren’s +1 bonus on saving throws in general.)\n\n* +1 racial bonus on attack rolls with a thrown weapon. Jerren delight in inflicting harm from afar.\n\n* +2 racial bonus on Listen checks. Jerren are quite skilled in overhearing secrets.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Halfling"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/jerren-36",
+      "edition": "Supplementals (3.0)",
+      "quest_match": {
+        "id": 36,
+        "name": "Jerren",
+        "slug": "jerren",
+        "book": "Book of Vile Darkness",
+        "book_slug": "book-of-vile-darkness",
+        "edition": "Supplementals (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Vashar",
+      "source_reference": "Book of Vile Darkness, p. 12.",
+      "rulebook": "Book of Vile Darkness",
+      "rulebook_id": 37,
+      "page": 12,
+      "description": "Vasharans are humans, but they are to other humans as drow are to elves. In a normal human society, evil individuals are mixed amid the neutral and good people, but Vasharans are evil as a race. Vasharans rarely call themselves evil, but they do not object to others putting that label on them. They claim to be beyond such terms.\n\nAll Vasharans are born out of rape, anger, and pain. They understand only hate, selfishness, and greed. Yet as much as they love to kill and maim, one goal fuels their souls even more strongly: deicide. The Vasharans want to kill the deities that created them. This burning hunger for goddeath keeps them bound together as a reluctant society. While Vasharans sometimes kill other Vasharans, it is a rare act despite their bloodthirsty, destructive, and utterly immoral nature.",
+      "racial_traits": "* Because they are vile to the core, Vasharans each receive 1 extra vile feat at 1st level.\n\n* A Vasharan receives 4 extra skill points at 1st level and 1 extra skill point at each additional level. Like humans, they are versatile and capable. (The 4 skill points at first level are added on as a bonus, not multiplied in.)\n\n* Automatic Language: Common. Bonus Languages: Any (other than secret languages such as Druidic).",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/vashar-37",
+      "edition": "Supplementals (3.0)",
+      "quest_match": {
+        "id": 37,
+        "name": "Vashar",
+        "slug": "vashar",
+        "book": "Book of Vile Darkness",
+        "book_slug": "book-of-vile-darkness",
+        "edition": "Supplementals (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    }
+  ]
+}

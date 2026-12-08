@@ -1,0 +1,131 @@
+{
+  "rulebook": "Monster Manual",
+  "rulebook_id": 107,
+  "counts": {
+    "total": 3,
+    "create": 3,
+    "translate_only": 0,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Wild Elf",
+      "source_reference": "Monster Manual, p. 104.",
+      "rulebook": "Monster Manual",
+      "rulebook_id": 107,
+      "page": 104,
+      "description": "_This humanoid is slender and shorter than a human. It has dark brown skin, pointed ears, and black hair._\n\nWild elves, also known as grugach, are barbaric and tribal. Wild elve’s hair color ranges from black to light brown, lightening to silvery white with age. They dress in simple clothing of animal skins and basic plant weaves. Though other elves consider them savages, they content that they are the true elves, for the rest have lost their primal elven essence in needing to build. Nomadic and rugged, wild elves favor the \"sorcerer\":/classes/psion/ class rather than wizard, although many are \"barbarians\":/classes/paladin-of-tyranny/ as well.",
+      "racial_traits": "Wild Elf Traits (Ex): These traits are in addition to the high elf traits (p. 101), except where noted.\n\n* +2 Dexterity, -2 Intelligence. These adjustments replace the high elf’s ability score adjustments.\n\n* Favored Class: Sorcerer. This trait replaces the high elf’s favored class.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Sorcerer",
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": -2,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/wild-elf-71",
+      "edition": "Core (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Wood Elf",
+      "source_reference": "Monster Manual, p. 104.",
+      "rulebook": "Monster Manual",
+      "rulebook_id": 107,
+      "page": 104,
+      "description": "Also called sylvan elves, members of this subrace live deep in primordial forests. Their hair color ranges from yellow to coppery red, and they are more muscular than other elves. Their clothing is in dark shades of green and earth tones to better blend in with their natural surroundings. Their homes are sometimes guarded by giant owls or leopards.",
+      "racial_traits": "Wood Elf Traits (Ex): These traits are in addition to the high elf traits, except where noted.\n\n* +2 Strength. -2 Intelligence.\n\n* Favored Class: \"Ranger\":/classes/ranger-96. This trait replaces the high elf’s favored class.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Ranger This trait replaces the high elf",
+      "str": 2,
+      "dex": 0,
+      "con": 0,
+      "int": -2,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/wood-elf-73",
+      "edition": "Core (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "source_reference": "Monster Manual, p. 262.",
+      "rulebook": "Monster Manual",
+      "rulebook_id": 107,
+      "page": 262,
+      "description": "_This being looks much like a slim-hipped, lithe human with sharp features and unblinking eyes. A closer look, however, reveals a forked tongue, pointed teeth, and scaly patches on the neck and limbs._\n\nYuan-ti purebloods appear human at first glance, with only very subtle snakelike features. A pureblood is about the same height and weight as a human.\n\nThe yuan-ti are descended from humans whose bloodlines have been mingled with those of snakes. Their evilness, cunning, and ruthlessness are legendary. Yuan-ti constantly scheme to advance their own dark agendas. They are calculating and suave enough to form alliances with other evil creatures when necessary, but they always put their own interests first. All yuan-ti possess some snakelike features, and many have snake body parts.",
+      "racial_traits": "Yuan-ti pureblood characters possess the following racial traits:\n\n* +2 Dexterity, +2 Intelligence, +2 Charisma.\n\n* Darkvision out to 60 feet.\n\n* Racial Hit Dice: A yuan-ti pureblood begins with four levels of monstrous humanoid , which provides 4d8 Hit Dice, a base attack bonus of +4, and base saving throws bonuses of Fort +1, Ref +4, Will +4.\n\n* Racial Skills: A yuan-ti pureblood’s monstrous humanoid levels give it skill points equal to 7 × (2 + Int modifier). Its class skills are \"Concentration\":/skills/concentration, \"Disguise\":/skills/disguise, \"Hide\":/skills/hide, \"Knowledge (any)\":/skills/knowledge, \"Listen\":/skills/listen and \"Spot\":/skills/spot.\n\n* A pureblood gains a +5 racial bonus on \"Disguise\":/skills/disguise checks when impersonating a human.\n\n* Racial Feats: A yuan-ti pureblood’s monstrous humanoid levels give it two feats. Yuan-ti purebloods receive \"Alertness\":/feats/players-handbook-v35--6/alertness--56/ and \"Blind-Fight\":/feats/players-handbook-v35--6/blind-fight--224/ as bonus feats.\n\n* +1 natural armor bonus.\n\n* Spell-like abilities: 1/day – \"animal trance\":/spells/animal-trance-2525, \"cause fear\":/spells/cause-fear-2716, \"charm person\":/spells/charm-person-2535, \"darkness\":/spells/darkness-2600, \"entangle\":/spells/entangle-2807; caster level 4th. The save DCs are Charisma based (10 + Cha modifier + spell level).\n\n* _Alternate Form (Sp)_: All yuan-ti can assume the form of a Tiny to Large viper (see the Snake entry, page 280) as a psionic ability. The yuan-ti loses its natural weapons (if any) and gains the natural weapon of the viper form it assumes. If the yuan-ti has a poisonous bite of its own, it uses its own or the viper’s poison, whichever is more potent.\n\n* _Detect Poison (Sp)_: All yuan-ti have the psionic ability to detect poison at will as the spell (caster level 6th).\n\n* Spell resistance 14 + class levels.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": 1,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 2,
+      "wis": 0,
+      "cha": 2,
+      "status": "create",
+      "href": "/races/yuan-ti-pureblood-93",
+      "edition": "Core (3.0)",
+      "quest_match": null
+    }
+  ]
+}

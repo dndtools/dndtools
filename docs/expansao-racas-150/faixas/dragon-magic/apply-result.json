@@ -1,0 +1,142 @@
+{
+  "book": "Dragon Magic",
+  "book_id": 62,
+  "created": 12,
+  "translated": 12,
+  "skipped_existing_en": 0,
+  "relations": 12,
+  "results": [
+    {
+      "name": "Deepwyrm Drow",
+      "pk": 92,
+      "action": "created",
+      "url": "/races/dragon-magic--62/deepwyrm-drow--92/"
+    },
+    {
+      "name": "Deepwyrm Drow",
+      "pk": 92,
+      "action": "translated"
+    },
+    {
+      "name": "Deepwyrm Half-Drow",
+      "pk": 93,
+      "action": "created",
+      "url": "/races/dragon-magic--62/deepwyrm-half-drow--93/"
+    },
+    {
+      "name": "Deepwyrm Half-Drow",
+      "pk": 93,
+      "action": "translated"
+    },
+    {
+      "name": "Fireblood Dwarf",
+      "pk": 94,
+      "action": "created",
+      "url": "/races/dragon-magic--62/fireblood-dwarf--94/"
+    },
+    {
+      "name": "Fireblood Dwarf",
+      "pk": 94,
+      "action": "translated"
+    },
+    {
+      "name": "Forestlord Elf",
+      "pk": 95,
+      "action": "created",
+      "url": "/races/dragon-magic--62/forestlord-elf--95/"
+    },
+    {
+      "name": "Forestlord Elf",
+      "pk": 95,
+      "action": "translated"
+    },
+    {
+      "name": "Forestlord Half-Elf",
+      "pk": 96,
+      "action": "created",
+      "url": "/races/dragon-magic--62/forestlord-half-elf--96/"
+    },
+    {
+      "name": "Forestlord Half-Elf",
+      "pk": 96,
+      "action": "translated"
+    },
+    {
+      "name": "Frostblood Half-Orc",
+      "pk": 97,
+      "action": "created",
+      "url": "/races/dragon-magic--62/frostblood-half-orc--97/"
+    },
+    {
+      "name": "Frostblood Half-Orc",
+      "pk": 97,
+      "action": "translated"
+    },
+    {
+      "name": "Frostblood Orc",
+      "pk": 98,
+      "action": "created",
+      "url": "/races/dragon-magic--62/frostblood-orc--98/"
+    },
+    {
+      "name": "Frostblood Orc",
+      "pk": 98,
+      "action": "translated"
+    },
+    {
+      "name": "Glimmerskin Halfling",
+      "pk": 99,
+      "action": "created",
+      "url": "/races/dragon-magic--62/glimmerskin-halfling--99/"
+    },
+    {
+      "name": "Glimmerskin Halfling",
+      "pk": 99,
+      "action": "translated"
+    },
+    {
+      "name": "Silverbrow Human",
+      "pk": 100,
+      "action": "created",
+      "url": "/races/dragon-magic--62/silverbrow-human--100/"
+    },
+    {
+      "name": "Silverbrow Human",
+      "pk": 100,
+      "action": "translated"
+    },
+    {
+      "name": "Stonehunter Gnome",
+      "pk": 101,
+      "action": "created",
+      "url": "/races/dragon-magic--62/stonehunter-gnome--101/"
+    },
+    {
+      "name": "Stonehunter Gnome",
+      "pk": 101,
+      "action": "translated"
+    },
+    {
+      "name": "Sunscorch Hobgoblin",
+      "pk": 102,
+      "action": "created",
+      "url": "/races/dragon-magic--62/sunscorch-hobgoblin--102/"
+    },
+    {
+      "name": "Sunscorch Hobgoblin",
+      "pk": 102,
+      "action": "translated"
+    },
+    {
+      "name": "Viletooth Lizardfolk",
+      "pk": 103,
+      "action": "created",
+      "url": "/races/dragon-magic--62/viletooth-lizardfolk--103/"
+    },
+    {
+      "name": "Viletooth Lizardfolk",
+      "pk": 103,
+      "action": "translated"
+    }
+  ]
+}

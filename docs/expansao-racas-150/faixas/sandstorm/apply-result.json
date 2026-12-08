@@ -1,0 +1,65 @@
+{
+  "book": "Sandstorm",
+  "book_id": 85,
+  "created": 5,
+  "translated": 5,
+  "skipped_existing_en": 0,
+  "relations": 8,
+  "results": [
+    {
+      "name": "Asherati",
+      "pk": 70,
+      "action": "created",
+      "url": "/races/sandstorm--85/asherati--70/"
+    },
+    {
+      "name": "Asherati",
+      "pk": 70,
+      "action": "translated"
+    },
+    {
+      "name": "Badlands Dwarf",
+      "pk": 71,
+      "action": "created",
+      "url": "/races/sandstorm--85/badlands-dwarf--71/"
+    },
+    {
+      "name": "Badlands Dwarf",
+      "pk": 71,
+      "action": "translated"
+    },
+    {
+      "name": "Bhukas",
+      "pk": 72,
+      "action": "created",
+      "url": "/races/sandstorm--85/bhukas--72/"
+    },
+    {
+      "name": "Bhukas",
+      "pk": 72,
+      "action": "translated"
+    },
+    {
+      "name": "Painted Elf",
+      "pk": 73,
+      "action": "created",
+      "url": "/races/sandstorm--85/painted-elf--73/"
+    },
+    {
+      "name": "Painted Elf",
+      "pk": 73,
+      "action": "translated"
+    },
+    {
+      "name": "Scablands Half-Orc",
+      "pk": 74,
+      "action": "created",
+      "url": "/races/sandstorm--85/scablands-half-orc--74/"
+    },
+    {
+      "name": "Scablands Half-Orc",
+      "pk": 74,
+      "action": "translated"
+    }
+  ]
+}

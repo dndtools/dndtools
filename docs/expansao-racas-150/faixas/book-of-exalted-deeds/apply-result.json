@@ -1,0 +1,15 @@
+{
+  "book": "Book of Exalted Deeds",
+  "book_id": 52,
+  "created": 0,
+  "translated": 1,
+  "skipped_existing_en": 1,
+  "relations": 0,
+  "results": [
+    {
+      "name": "Bariaur",
+      "pk": 23,
+      "action": "translated"
+    }
+  ]
+}

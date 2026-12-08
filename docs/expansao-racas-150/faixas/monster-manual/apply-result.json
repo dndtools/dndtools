@@ -1,0 +1,43 @@
+{
+  "book": "Monster Manual",
+  "book_id": 107,
+  "created": 3,
+  "translated": 3,
+  "skipped_existing_en": 0,
+  "relations": 4,
+  "results": [
+    {
+      "name": "Wild Elf",
+      "pk": 57,
+      "action": "created",
+      "url": "/races/monster-manual--107/wild-elf--57/"
+    },
+    {
+      "name": "Wild Elf",
+      "pk": 57,
+      "action": "translated"
+    },
+    {
+      "name": "Wood Elf",
+      "pk": 58,
+      "action": "created",
+      "url": "/races/monster-manual--107/wood-elf--58/"
+    },
+    {
+      "name": "Wood Elf",
+      "pk": 58,
+      "action": "translated"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "pk": 59,
+      "action": "created",
+      "url": "/races/monster-manual--107/yuan-ti-pureblood--59/"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "pk": 59,
+      "action": "translated"
+    }
+  ]
+}

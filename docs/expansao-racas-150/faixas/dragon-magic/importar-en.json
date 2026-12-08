@@ -1,0 +1,492 @@
+{
+  "rulebook": "Dragon Magic",
+  "rulebook_id": 62,
+  "counts": {
+    "total": 12,
+    "create": 12,
+    "translate_only": 0,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Deepwyrm Drow",
+      "source_reference": "Dragon Magic, p. 6.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 6,
+      "description": "Deep dragons (described in _Monsters of Faerûn_) are among the most dangerous hunters in the Underdark. Thanks to their ability to assume humanoid form, they frequently interact with other denizens of these shadowy tunnels while posing as drow. In this guise, deep dragons explore dark elf communities and forge powerful alliances, often without the drow realizing the truth about their new partners.\n\nIn some cases, these relationships produce half-dragon offspring, and these bloodlines have a way of manifesting themselves in later generations as deepwyrm drow. Such drow are typically sinuous in build, with skin that has maroon or purple highlights.",
+      "racial_traits": "* Darkvision out to 120 feet.\n\n* Dragonblood Subtype: Deepwyrm drow are of the dragonblood subtype (see page 4).\n\n* Immunity to sleep spells.\n\n* Light Blindness: Abrupt exposure to bright light (such as sunlight or a _daylight_\"\":/spells/daylight-2601 spell) blinds a deepwyrm drow for 1 round. In addition, they take a -1 circumstance penalty on attack rolls, saves, and checks when in bright light.\n\n* Spell resistance equal to 11 + class level.\n\n* Spell-Like Abilities: 3/day—_detect magic_\"\":/spells/detect-magic-2489; 1/day—_dancing lights_\"\":/spells/dancing-lights-2599, _darkness_\"\":/spells/darkness-2600, _disguise self_\"\":/spells/disguise-self-2666. The caster level for these effects is equal to the character level of the deepwyrm drow.\n\n* Weapon Proficiency: A deepwyrm drow is automatically proficient with the hand crossbow, the rapier, and the short sword.\n\n* +2 racial bonus on Bluff, Listen, Search, and Spot checks. A deepwyrm drow who merely passes within 5 feet of a secret or concealed door is entitled to a Search check to notice it as if she were actively looking for it.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven",
+        "Undercommon"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/deepwyrm-drow-48",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Deepwyrm Half-Drow",
+      "source_reference": "Dragon Magic, p. 6.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 6,
+      "description": "Deep dragons (described in _Monsters of Faerûn_) are among the most dangerous hunters in the Underdark. Thanks to their ability to assume humanoid form, they frequently interact with other denizens of these shadowy tunnels while posing as drow. In this guise, deep dragons explore dark elf communities and forge powerful alliances, often without the drow realizing the truth about their new partners.\n\nIn some cases, these relationships produce half-dragon offspring, and these bloodlines have a way of manifesting themselves in later generations as deepwyrm drow. Such drow are typically sinuous in build, with skin that has maroon or purple highlights.\n\nOtherwise, except as noted below, deepwyrm half-drow are identical to the \"half-drow\":/races/half-drow-111 described in _Races of Faerun_\"\":/rulebooks/races-of-faerun.",
+      "racial_traits": "* Darkvision up to 60 feet.\n\n* Dragonblood Subtype: Deepwyrm half-drow are of the dragonblood subtype (see page 4).\n\n* Drow Blood: For all special abilities and effects, a half-drow is considered a drow.\n\n* Immunity to sleep spells and similar magical effects.\n\n* Spell-Like Abilities: 3/day—_detect magic_\"\":/spells/detect-magic-2489; 1/day—_disguise self_\"\":/spells/disguise-self-2666. The caster level for these effects is equal to the character level of the deepwyrm half-drow.\n\n* +1 racial bonus on \"Listen\":/skills/listen, \"Search\":/skills/search, and \"Spot\":/skills/spot checks.\n\n* +2 racial bonus on \"Bluff\":/skills/bluff and \"Gather Information\":/skills/gather-information checks.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/deepwyrm-half-drow-49",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Fireblood Dwarf",
+      "source_reference": "Dragon Magic, p. 7.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 7,
+      "description": "All dwarves bore into the earth to make their homes, but few dig as deep as the ancient Fireblood clan. Particularly fond of using dormant volcanoes as the entrances to their homes, these dwarves followed volcanic trails and tunnels in search of greater access to the world’s depths. Unfortunately, this led to a horrific encounter with a nest of red dragons. Outraged at the intrusion, the greedy dragons enslaved the entire clan of dwarves. Instead of mining gold and gems for the love of beauty and creation, the dwarves now labored for the dragons.\n\nOver time, the dwarves of the Fireblood clan began to take on certain aspects that differentiated them from others of their kind. No one knows if this was due to interbreeding with dragons, natural mutation, or a magical effect. The result, however, is an offshoot of the dwarf race singularly adapted to high temperatures—and to battling dragonkind.\n\nThe Fireblood clan long ago won its freedom, but hatred of red dragons (and by extension, evil dragons in general) still burns in their souls. Descendants of these dwarves intermarried with other dwarf families, spreading the bloodline across many clans. Thus, a modern fireblood dwarf can be born to any dwarf parents. Fireblood dwarves appear much the same as standard dwarves but have dark, red-brown skin. Most are bald and have only the faintest of beards; their close proximity to the flames deep beneath their volcanic homes tends to burn excess hair away.",
+      "racial_traits": "* A fireblood dwarf’s base land speed is 20 feet. However, fireblood dwarves can move at this speed even when wearing medium or heavy armor or whose speed is reduced in such conditions).\n\n* Darkvision 60 feet.\n\n* Dragon Dodge: Fireblood dwarves gain a +4 dodge bonus to Armor Class against creatures of the dragon type. In memory of their ancestors, fireblood dwarves train from an early age to avoid surprise attacks from treacherous dragons. Any time a fireblood dwarf loses his Dexterity bonus (if any) to Armor Class, such as when he is caught flat-footed, he loses this dodge bonus too.\n\n* Dragonblood Subtype: Fireblood dwarves are of the dragonblood subtype (see page 4).\n\n* Resistance to Fire 5: Fireblood dwarves have an exceptional tolerance for heat and fire, inherited from their enslaved forefathers.\n\n* Stability: Fireblood dwarves are exceptionally stable on their feet. A fireblood dwarf gains a +4 bonus on ability checks made to resist being bull rushed or tripped when standing on the ground (but not when climbing, flying, riding, or otherwise not standing firmly on the ground).\n\n* Stonecunning: This ability grants a fireblood dwarf a +2 racial bonus on Search checks to notice unusual stonework, such as sliding walls, stonework traps, new construction (even when built to match the old), unsafe stone surfaces, shaky stone ceilings, and the like. Something that isn’t stone but that is disguised as stone also counts as unusual stonework. A fireblood dwarf who merely comes within 10 feet of unusual stonework can make a Search check as if he were actively searching, and a fireblood dwarf can use the Search skill to find stonework traps as a rogue can. A fireblood dwarf can also intuit depth, sensing his approximate depth underground as naturally as a human can sense which way is up. Fireblood dwarves have a sixth sense about stonework, an innate ability that they get plenty of opportunity to practice and hone in their underground homes.\n\n* Weapon Familiarity: Fireblood dwarves may treat dwarven waraxes and dwarven urgroshes as martial weapons, rather than exotic weapons.\n\n* +1 racial bonus to attack rolls against orcs (including half-orcs) and goblinoids (including goblins, hobgoblins, and bugbears): Fireblood dwarves are trained in the special combat techniques that allow them to fight their common enemies more effectively.\n\n* +2 racial bonus on Appraise checks that are related to stone or metal items: Fireblood dwarves are familiar with valuable items of all kinds, especially those made of stone or metal.\n\n* +2 racial bonus on Craft checks that are related to stone or metal: Fireblood dwarves are especially capable with stonework and metalwork.\n\n* +2 racial bonus on saving throws against spells and spell-like effects: Fireblood dwarves have an innate resistance to magic spells.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Dwarven"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/fireblood-dwarf-50",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Forestlord Elf",
+      "source_reference": "Dragon Magic, p. 8.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 8,
+      "description": "Like most sylvan races, elves are in tune with the natural world, and this attunement extends to dragonkind as well. In ancient times, certain elf tribes made pacts with powerful green dragons, which in turn used their magic to imbue the elves with strange new abilities. Though the forest lord elves did not worship these evil dragons, the two groups crafted peace accords that remain in force to this day, long after those who forged the treaties died.\n\nAny descendant of a forestlord elf (including half-elves) can also be a forestlord elf, even if she never agreed to the ancient pacts. However, the forestlord traits are unpredictable, and no one is ever certain if they will manifest in any given elf or half-elf child.\n\nForestlord elves are easily distinguishable from standard \"elves\":/races/elf-2 by their smooth green skin, similar to the color of a green dragon’s scales. Most also have green hair, though it ranges from brown to white on occasion.",
+      "racial_traits": "* Class Skills: \"Hide\":/skills/hide is a class skill for forestlord elves.\n\n* Dragonblood Subtype: Forestlord elves are of the dragonblood subtype (see page 4).\n\n* Forestlord Pact: Any forestlord elf who attacks or otherwise attempts to harm a green dragon loses her treewalk ability for 24 hours. During that time, the character also takes a —1 penalty on attack rolls, caster level or manifester level, and saving throws.\n\n* Immunity to sleep spells and effects.\n\n* Low-light vision.\n\n* Treewalk (Su): A forestlord elf can transport herself between trees in much the same way that dryads and druids can. Once per day, a forestlord elf can enter a tree by touching it as a move action; once inside the tree, she instantly transports to any other tree within 60 feet. The forestlord elf appears in a square adjacent to the second tree at the beginning of her next turn. When a forestlord elf reaches 5 Hit Dice, and for every 5 HD thereafter, she gains one additional use of this ability per day.\n\n* +2 racial bonus on \"Listen\":/skills/listen, \"Search\":/skills/search, and \"Spot\":/skills/spot checks. A forestlord elf who merely passes within 5 feet of a secret or concealed door is entitled to a Search check to notice it as if she were actively looking for it.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/forestlord-elf-51",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Forestlord Half-Elf",
+      "source_reference": "Dragon Magic, p. 8.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 8,
+      "description": "Like most sylvan races, elves are in tune with the natural world, and this attunement extends to dragonkind as well. In ancient times, certain elf tribes made pacts with powerful green dragons, which in turn used their magic to imbue the elves with strange new abilities. Though the forest lord elves did not worship these evil dragons, the two groups crafted peace accords that remain in force to this day, long after those who forged the treaties died.\n\nAny descendant of a forestlord elf (including half-elves) can also be a forestlord elf, even if she never agreed to the ancient pacts. However, the forestlord traits are unpredictable, and no one is ever certain if they will manifest in any given elf or half-elf child.\n\nForestlord half-elves are easily distinguishable from standard half-elves by their smooth green skin, similar to the color of a green dragon’s scales. Most also have green hair, though it ranges from brown to white on occasion.",
+      "racial_traits": "* Class Skills: \"Hide\":/skills/hide is a class skill for forestlord half-elves.\n\n* Dragonblood Subtype: Forestlord half-elves are of the dragonblood subtype (see page 4).\n\n* Elven Blood: For all effects related to race, a forestlord half-elf is considered an \"elf\":/races/elf-2. Forestlord half-elves, for example, are just as vulnerable to special effects that affect \"elves\":/races/elf-2 as their \"elf\":/races/elf-2 ancestors are, and they can use magic items that are only usable by elves. (See the _Monster Manual_ for more information about elves, and the Dungeon Master’s Guide for more on magic items.)\n\n* Forestlord Pact: Any forestlord half-elf who attacks or otherwise attempts to harm a green dragon loses her treewalk ability for 24 hours. During that time, the character also takes a —1 penalty on attack rolls, caster level or manifester level, and saving throws.\n\n* Immunity to sleep spells and similar magical effects.\n\n* Low-light Vision: A forestlord half-elf can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. She retains the ability to distinguish color and detail under these conditions.\n\n* Treewalk (Su): A forestlord half-elf can transport herself between trees in much the same way that dryads and druids can. Once per day, a forestlord half-elf can enter a tree by touching it as a move action; once inside the tree, she instantly transports to any other tree within 60 feet. The forestlord half-elf appears in a square adjacent to the second tree at the beginning of her next turn. When a forestlord half-elf reaches 5 Hit Dice, and for every 5 HD thereafter, she gains one additional use of this ability per day.\n\n* +1 racial bonus on \"Listen\":/skills/listen, \"Search\":/skills/search, and \"Spot\":/skills/spot checks.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/forestlord-half-elf-52",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Frostblood Half-Orc",
+      "source_reference": "Dragon Magic, p. 10.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 10,
+      "description": "Hailing from the frigid north and among the most savage of warriors, frostblood orcs trace their origins to barbarian hunters who both revered and hunted white dragons. In ancient times, some primitive orc tribes considered white dragons to be the supreme prey in the brutal frostfell of their homeland, valued highly due to the scarceness of other bounty. When scouts spotted a white dragon, the tribes’ fiercest warriors gathered for hunting expeditions that lasted for weeks or months at a time, after which they would return home with the dragon carcass—or wouldn’t return at all. Victorious warriors carried out rituals in which they drank the blood of the white dragon they killed, a process that somehow altered their race over generations and imbued them with the essence of the very creatures they hunted. Some half-orcs also display these traits.\n\nModern frostblood half-orcs still hail from the north but have since joined the rest of civilization, if only outlanders. They have pale white skin and catlike eyes, with stringy white or gray hair that grows quickly.",
+      "racial_traits": "* Darkvision 60 feet.\n\n* Dragonblood Subtype: Frostblood half-orcs are of the dragonblood subtype (see page 4).\n\n* Endurance: Frostblood half-orcs have \"Endurance\":/feats/players-handbook-v35--6/endurance--863/ as a bonus feat. If a frostblood half-orc would later gain \"Endurance\":/feats/players-handbook-v35--6/endurance--863/ as a bonus feat, he can select any other feat for which he qualifies.\n\n* Orc Blood: For all effects related to race, a frostblood half-orc is considered an \"orc\":/races/orc-8.\n\n* Resistance to Cold 10: Because their ancestors ingested the blood of great white dragons, all frostblood half-orcs are naturally resistant to damage from cold-based attacks.\n\n* Vulnerability to Fire: Frostblood half-orcs share the white dragon’s vulnerability to fire-based attacks.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Orc"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/frostblood-half-orc-58",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Frostblood Orc",
+      "source_reference": "Dragon Magic, p. 10.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 10,
+      "description": "Hailing from the frigid north and among the most savage of warriors, frostblood orcs trace their origins to barbarian hunters who both revered and hunted white dragons. In ancient times, some primitive orc tribes considered white dragons to be the supreme prey in the brutal frostfell of their homeland, valued highly due to the scarceness of other bounty. When scouts spotted a white dragon, the tribes’ fiercest warriors gathered for hunting expeditions that lasted for weeks or months at a time, after which they would return home with the dragon carcass—or wouldn’t return at all. Victorious warriors carried out rituals in which they drank the blood of the white dragon they killed, a process that somehow altered their race over generations and imbued them with the essence of the very creatures they hunted. Some half-orcs also display these traits.\n\nModern frostblood orcs still hail from the north but have since joined the rest of civilization, if only outlanders. They have pale white skin and catlike eyes, with stringy white or gray hair that grows quickly.",
+      "racial_traits": "* Darkvision 60 feet.\n\n* Dragonblood Subtype: Frostblood orcs are of the dragonblood subtype (see page 4).\n\n* Endurance: Frostblood orcs have \"Endurance\":/feats/players-handbook-v35--6/endurance--863/ as a bonus feat. If a frostblood orc would later gain \"Endurance\":/feats/players-handbook-v35--6/endurance--863/ as a bonus feat, he can select any other feat for which he qualifies.\n\n* Light Sensitivity: Orcs are dazzled in bright sunlight or within the radius of a \"daylight\":/spells/players-handbook-v35--6/daylight--2601/ spell.\n\n* Resistance to Cold 10: Because their ancestors ingested the blood of great white dragons, all frostblood orcs are naturally resistant to damage from cold-based attacks.\n\n* Vulnerability to Fire: Frostblood orcs share the white dragon’s vulnerability to fire-based attacks.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Orc"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/frostblood-orc-57",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Glimmerskin Halfling",
+      "source_reference": "Dragon Magic, p. 9.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 9,
+      "description": "Gold dragons hate injustice and foul play, but few things aggravate them more than the tyranny of the strong over the weak—or the small. When a gold dragon’s territory includes or is near a halfling village, the dragon quietly appoints itself the settlement’s protector, guarding it from threats too great for the \"halflings\":/races/halfling-15 to defeat. Seldom do the villagers learn of the dangers that never come to pass, and even more rarely do they discover the true identity of their guardian.\n\nThe dragon often walks among its charges, appearing as a traveler, a harmless animal, or a newly arrived halfling seeking to settle in the village. Though any serious relationships that result are short-lived (from the dragon’s point of view), the descendants of such couplings bear signs of draconic heritage for many generations.\n\nGlimmerskin halflings typically have a warm, golden sheen to their complexion, and their eyes inevitably hold metallic flecks of gold. They commonly display traits of nobility and bravery, standing up against threats of any nature.",
+      "racial_traits": "* Class Skills: \"Heal\":/skills/heal is a class skill for glimmerskin halflings.\n\n* Dragonblood Subtype: Glimmerskin halflings are of the dragonblood subtype (see page 4).\n\n* Small size. +1 bonus to Armor Class, +1 bonus on attack rolls, +4 bonus on \"Hide\":/skills/hide checks, -4 penalty on grapple checks, lifting and carrying limits ¾ those of Medium characters.\n\n* Touch of Luck: Once per day, a glimmerskin halfling can grant himself or any ally within 30 feet a +2 luck bonus on a single saving throw. Using this ability is an immediate action and must be announced before the roll is made.\n\n* +1 racial bonus on all saving throws.\n\n* +1 racial bonus on attack rolls with thrown weapons and slings.\n\n* +2 morale bonus on saving throws against fear. This bonus stacks with the glimmerskin halfling’s +1 bonus on saving throws in general.\n\n* +2 racial bonus on \"Climb\":/skills/climb, \"Listen\":/skills/listen and \"Jump\":/skills/jump checks.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Halfling"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/glimmerskin-halfling-54",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Silverbrow Human",
+      "source_reference": "Dragon Magic, p. 6.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 6,
+      "description": "Silver dragons relish humanoid form and enjoy many of the same daily pleasures as humans. Long ago, communities of humans welcomed disguised silver dragons into their villages, not knowing the truth about their new neighbors. In these communities, which were often secluded and small, half-dragon children became common as the dragon visitors married their human friends. The silver progenitors went to great lengths to hide their children from the rest of the world, citing “curses” or “deformaties” as an excuse for their physical differences. Despite the occasional discovery, they managed to hide their half-breed offspring long enough to teach them to take humanoid form magically. These children in turn became members of the the community, and thus followed generation after generation with the mixed blood of humans and silver dragons.\n\nOver time, the overtly draconic physical characteristics faded, leaving human-looking children with silver dragon bloodlines. Eventually, the dragons themselves departed these communities, leaving behind a strong draconic heritage—a silver streak or highlights in the hair—they came to be known as silverbrow humans.",
+      "racial_traits": "* Disguise Aptitude: Silverbrow humans have a +2 racial bonus on Disguise checks, and Disguise is always considered a class skill. Their ancestors’ need to guard their identities against those who feared or hated them has become second nature to silverbrow humans.\n\n* Dragonblood Subtype: Silverbrow humans are of the dragonblood subtype (see page 4).\n\n* Feather Fall (Sp): A silverbrow human can use _feather fall_\"\":/spells/feather-fall-2813 once per day, plus one additional time per day for every 5 Hit Dice he has.\n\n* 1 extra feat at 1st level, because silverbrow humans are quick to master specialized tasks and varied in their talents.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/silverbrow-human-47",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Stonehunter Gnome",
+      "source_reference": "Dragon Magic, p. 8.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 8,
+      "description": "One of the few races considered to be fast companions of any kind of drake, stonehunter gnomes are the favored people of copper dragons. Since the coppers’ love of pranks, mischief, riddles, and puzzles fits in well with the gnomes’ outlook on life, it comes as no surprise that the dragons would associate with the smaller race. The gnomes who return this sentiment are known as stonehunters, a moniker derived from the fact that the two races frequently meet to hunt together. In fact, copper dragons often make their lairs beneath stonehunter gnome villages. Over generations, the gnomes grow more dragonlike in appearance, while the dragons become fonder of the mortals.\n\nStonehunter gnomes have very dark skin that rakes on a coppery sheen in the sunlight. They build their homes in rocky hills, close to the favored environment of their dragon allies, and are renowned for their hunting skills and the extravagance of their parties and celebrations.",
+      "racial_traits": "* Dragonblood Subtype: Stonehunter gnomes are of the dragonblood subtype (see page 4).\n\n* Hunter’s Insight: As frequent hunting companions of great copper dragons, stonehunter gnomes quickly develop the skills necessary to track down their prey. They have a +2 racial bonus on \"Climb\":/skills/climb and \"Survival\":/skills/survival checks as a result of their upbringing.\n\n* Low-light vision.\n\n* Small size. +1 bonus to Armor Class, +1 bonus on attack rolls, +4 bonus on \"Hide\":/skills/hide checks, -4 penalty on grapple checks, lifting and carrying limits ¾ those of Medium characters.\n\n* Spell-Like Abilities: 1/day—_speak with animals_\"\":/spells/speak-with-animals-2515 (burrowing mammal only, duration 1 minute). A gnome with a Charisma score of at least 10 also has the following spell-like abilities: 1/day—_dancing lights_\"\":/spells/dancing-lights-2599, _ghost sound_\"\":/spells/ghost-sound-2670, _prestidigitation_\"\":/spells/prestidigitation-2901. Caster level 1st; save DC 10 + stonehunter gnome’s Cha modifier + spell level.\n\n* Weapon Familiarity: Stonehunter gnomes may treat gnome hooked hammers as martial weapons rather than exotic weapons.\n\n* +1 racial bonus on attack rolls against kobolds and goblinoids (including goblins, hobgoblins, and bugbears).\n\n* +2 racial bonus on \"Craft\":/skills/craft (alchemy) checks.\n\n* +2 racial bonus on \"Listen\":/skills/listen checks.\n\n* +4 dodge bonus to Armor Class against creatures of the giant type (such as ogres, trolls, and hill giants).",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Gnome"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/stonehunter-gnome-53",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Sunscorch Hobgoblin",
+      "source_reference": "Dragon Magic, p. 9.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 9,
+      "description": "Hobgoblins often ally with powerful dragons, supplying the drake with treasure and sometimes a lair in exchange for assistance in battle. Of all the chromatic dragons, blue dragons are the most common hobgoblin allies. Their territories often overlap, with the hobgoblins settling in hilly or broken lands adjoining deserts controlled by blue dragons, and both races recognize that alliances are more productive than rivalries. Mighty blues often “adopt” a nearby tribe of hobgoblins, while stories tell of tribes that raise wyrmling blue dragons to adulthood over many generations.\n\nAlthough physical relationships between the two races are unusual, the priests of the Sunscorch tribe of hobgoblins developed divine rituals that allowed them to take on draconic characteristics. The original tribe has long since disappeared, but the traits created by these rituals linger in the hobgoblin race. The birth of a sunscorch hobgoblin is considered a powerful omen, though whether it bodes great fortune or ill tidings depends on how threatened the tribe leaders feel about the new arrival.\n\nSunscorch hobgoblins appear much like their fellows, except for their brilliant azure eyes. They display exceptional cunning and patience, but often share the vanity of blue dragons. They have a natural love of power: when a sunscorch hobgoblin isn’t leading a warband or tribe, he is likely the voice of wisdom behind its leader.",
+      "racial_traits": "* Darkvision out to 60 feet.\n\n* Dragonblood Subtype: Sunscorch hobgoblins are of the dragonblood subtype (see page 4).\n\n* Sunscorch hobgoblins are inured to the environmental hazards of the blue dragons’ home. They have a +2 racial bonus on Fortitude saves to avoid nonlethal damage from heat (see Heat Dangers, DMG303)\n\n* Sunscorch hobgoblins have a +2 racial bonus on \"Bluff\":/skills/bluff checks because of their natural ability to deceive their enemies.\n\n* +4 racial bonus on \"Move Silently\":/skills/move-silently checks.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Goblin"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/sunscorch-hobgoblin-56",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Viletooth Lizardfolk",
+      "source_reference": "Dragon Magic, p. 9.",
+      "rulebook": "Dragon Magic",
+      "rulebook_id": 62,
+      "page": 9,
+      "description": "Many lizardfolk tribes forge alliances with black dragons because they share similar habitats. Over generations, some tribes come to worship these dragons, and this close relationship often results in a mingling of the bloodlines. The legacy of these dragons still lingers today. In some cases, entire tribes share this bloodline, while in other cases, it manifests randomly among standard lizardfolk. Regardless, these individuals are known as viletooth lizardfolk.\n\nViletooth lizardfolk are thin or even scrawny compared to others of their kind. They always have patches of black scales, and some have hides of pure ebony. Viletooth lizardfolk have large eyes and frequently grow short, curved horns resembling those of their draconic ancestors.",
+      "racial_traits": "* Acid Bite (Su): A viletooth lizardfolk’s bite attack deals 1d6 points of acid damage in addition to its normal damage.\n\n* Class Skills: Move Silently is a class skill for viletooth lizardfolk.\n\n* Dragonblood Subtype: Viletooth lizardfolk are of the dragonblood subtype (see page 4).\n\n* Natural Weapons: 2 claws (1d4) and bite (1d4).\n\n* Racial Feats: A viletooth lizardfolk’s humanoid levels give it one feat.\n\n* Racial Hit Dice: A viletooth lizardfolk begins with two levels of humanoid, which provide 2d8 Hit Dice, a base attack bonus of +1, and base saving throw bonuses of Fort +0, Ref +3, and Will +0.\n\n* Racial Skills: A viletooth lizardfolk’s humanoid levels give it skill points equal to 5 × (2 + Int modifier, minimum 1). Its class skills are Balance, Jump, and Swim. Viletooth lizardfolk have a +4 racial bonus on Balance, Jump, and Swim checks.\n\n* Water Breathing (Ex): Viletooth lizardfolk can breathe underwater indefinitely.\n\n* Weapon and Armor Proficiency: A viletooth lizardfolk is automatically proficient with simple weapons and shields.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Draconic"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/viletooth-lizardfolk-55",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    }
+  ]
+}

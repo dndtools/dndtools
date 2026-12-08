@@ -1,0 +1,21 @@
+{
+  "book": "Drow of the Underdark",
+  "book_id": 93,
+  "created": 1,
+  "translated": 1,
+  "skipped_existing_en": 0,
+  "relations": 1,
+  "results": [
+    {
+      "name": "Half-Drow",
+      "pk": 52,
+      "action": "created",
+      "url": "/races/drow-of-the-underdark--93/half-drow--52/"
+    },
+    {
+      "name": "Half-Drow",
+      "pk": 52,
+      "action": "translated"
+    }
+  ]
+}

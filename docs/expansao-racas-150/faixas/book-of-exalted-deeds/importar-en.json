@@ -1,0 +1,61 @@
+{
+  "rulebook": "Book of Exalted Deeds",
+  "rulebook_id": 52,
+  "counts": {
+    "total": 1,
+    "create": 0,
+    "translate_only": 1,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Bariaur",
+      "source_reference": "Book of Exalted Deeds, p. 165.",
+      "rulebook": "Book of Exalted Deeds",
+      "rulebook_id": 52,
+      "page": 165,
+      "description": "To those unacquainted, a bariaur was similar to a \"centaur\":/races/centaur-145, but while a \"centaur\":/races/centaur-145 appeared to be a mixture of \"human\":/races/human-5 and horse features, a bariaur was a mixture of \"human\":/races/human-5 and ram or ewe features. Below the waist, they appeared like powerful rams or ewes. Their torsos were similar to those of muscular \"humans\":/races/human-5. The males had curling horns emerging from their foreheads, but females did not have horns.span Their skin was pale tan to dark brown in color, while the coats of their lower halves were brown or golden. Their hooves were cloven.\n\nBariaurs typically weighed nearly 300 pounds (140 kilograms) for males and 260 pounds (120 kilograms) for females. They averaged a half-foot taller than most \"humans\":/races/human-5.\n\nMost bariaurs wore some form of clothing on their upper torsos, be it a blouse, shirt, vest, or girdle. They often dyed their fur a variety of colors or shaved their pelts in stylish fashions. They wore jewelry on their horns or wove it into their hair. When ready for combat, bariaurs equipped themselves with scale barding.",
+      "racial_traits": "* Darkvision out to 60 feet.\n\n* Racial Hit Dice: A bariaur begins with three levels of outsider, which provide 3d8 Hit Dice, a base attack bonus of +3, and base saving throw bonuses of Fort +3, Ref +3, and Will +3.\n\n* Racial Skills: A bariaur’s outsider levels give it skill points equal to 6 * (8 + Int modifier). Its class skills are Handle Animal, Hide, Jump, Listen, Move Silently, Sense Motive, Spot, and Survival.\n\n* A bariaur’s outsider levels give it two feats.\n\n* Skill Bonuses: Bariaurs have keen senses and gain a +2 racial bonus on Listen and Spot checks.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Celestial",
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 40,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 40
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/bariaur-23",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 23,
+        "name": "Bariaur",
+        "slug": "bariaur",
+        "book": "Book of Exalted Deeds",
+        "book_slug": "book-of-exalted-deeds",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    }
+  ]
+}

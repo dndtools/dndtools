@@ -1,0 +1,567 @@
+{
+  "hits": {
+    "Book of Exalted Deeds": [
+      {
+        "id": 52,
+        "name": "Book of Exalted Deeds",
+        "slug": "book-of-exalted-deeds",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Book of Vile Darkness": [
+      {
+        "id": 37,
+        "name": "Book of Vile Darkness",
+        "slug": "book-of-vile-darkness",
+        "dnd_edition__name": "Supplementals (3.0)",
+        "dnd_edition_id": 7
+      }
+    ],
+    "Dragon Compendium": [
+      {
+        "id": 109,
+        "name": "Dragon Compendium",
+        "slug": "dragon-compendium",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Dragon Magic": [
+      {
+        "id": 62,
+        "name": "Dragon Magic",
+        "slug": "dragon-magic",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Drow of the Underdark": [
+      {
+        "id": 93,
+        "name": "Drow of the Underdark",
+        "slug": "drow-of-the-underdark",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Eberron Campaign Setting": [
+      {
+        "id": 12,
+        "name": "Eberron Campaign Setting",
+        "slug": "eberron-campaign-setting",
+        "dnd_edition__name": "Eberron (3.5)",
+        "dnd_edition_id": 3
+      }
+    ],
+    "Forgotten Realms Campaign Setting": [
+      {
+        "id": 19,
+        "name": "Forgotten Realms Campaign Setting",
+        "slug": "forgotten-realms-campaign-setting",
+        "dnd_edition__name": "Forgotten Realms (3.0)",
+        "dnd_edition_id": 6
+      }
+    ],
+    "Magic of Incarnum": [
+      {
+        "id": 74,
+        "name": "Magic of Incarnum",
+        "slug": "magic-of-incarnum",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Monster Manual": [
+      {
+        "id": 107,
+        "name": "Monster Manual",
+        "slug": "monster-manual",
+        "dnd_edition__name": "Core (3.5)",
+        "dnd_edition_id": 1
+      }
+    ],
+    "Monster Manual III": [
+      {
+        "id": 76,
+        "name": "Monster Manual III",
+        "slug": "monster-manual-iii",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Monster Manual v.3.5": [
+      {
+        "id": 5,
+        "name": "Monster Manual v.3.5",
+        "slug": "monster-manual-v35",
+        "dnd_edition__name": "Core (3.5)",
+        "dnd_edition_id": 1
+      }
+    ],
+    "Oriental Adventures": [
+      {
+        "id": 96,
+        "name": "Oriental Adventures",
+        "slug": "oriental-adventures",
+        "dnd_edition__name": "Oriental Adventures (3.0)",
+        "dnd_edition_id": 8
+      }
+    ],
+    "Player's Handbook v.3.5": [
+      {
+        "id": 6,
+        "name": "Player's Handbook v.3.5",
+        "slug": "players-handbook-v35",
+        "dnd_edition__name": "Core (3.5)",
+        "dnd_edition_id": 1
+      }
+    ],
+    "Races of Destiny": [
+      {
+        "id": 81,
+        "name": "Races of Destiny",
+        "slug": "races-of-destiny",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Races of Eberron": [
+      {
+        "id": 10,
+        "name": "Races of Eberron",
+        "slug": "races-of-eberron",
+        "dnd_edition__name": "Eberron (3.5)",
+        "dnd_edition_id": 3
+      }
+    ],
+    "Races of Stone": [
+      {
+        "id": 82,
+        "name": "Races of Stone",
+        "slug": "races-of-stone",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Races of the Dragon": [
+      {
+        "id": 83,
+        "name": "Races of the Dragon",
+        "slug": "races-of-the-dragon",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Races of the Wild": [
+      {
+        "id": 84,
+        "name": "Races of the Wild",
+        "slug": "races-of-the-wild",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Sandstorm": [
+      {
+        "id": 85,
+        "name": "Sandstorm",
+        "slug": "sandstorm",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Savage Species": [
+      {
+        "id": 47,
+        "name": "Savage Species",
+        "slug": "savage-species",
+        "dnd_edition__name": "Supplementals (3.0)",
+        "dnd_edition_id": 7
+      }
+    ],
+    "Serpent Kingdoms": [
+      {
+        "id": 24,
+        "name": "Serpent Kingdoms",
+        "slug": "serpent-kingdoms",
+        "dnd_edition__name": "Forgotten Realms (3.5)",
+        "dnd_edition_id": 4
+      }
+    ],
+    "Stormwrack": [
+      {
+        "id": 87,
+        "name": "Stormwrack",
+        "slug": "stormwrack",
+        "dnd_edition__name": "Supplementals (3.5)",
+        "dnd_edition_id": 5
+      }
+    ],
+    "Underdark": [
+      {
+        "id": 34,
+        "name": "Underdark",
+        "slug": "underdark",
+        "dnd_edition__name": "Forgotten Realms (3.5)",
+        "dnd_edition_id": 4
+      }
+    ]
+  },
+  "missing": [
+    "Races of Faerûn"
+  ],
+  "sizes": [
+    [
+      1,
+      "Fine"
+    ],
+    [
+      2,
+      "Diminutive"
+    ],
+    [
+      3,
+      "Tiny"
+    ],
+    [
+      4,
+      "Small"
+    ],
+    [
+      5,
+      "Medium"
+    ],
+    [
+      6,
+      "Large"
+    ],
+    [
+      9,
+      "Huge"
+    ],
+    [
+      10,
+      "Gargantuan"
+    ],
+    [
+      11,
+      "Colossal"
+    ]
+  ],
+  "types": [
+    [
+      1,
+      "Aberration"
+    ],
+    [
+      2,
+      "Animal"
+    ],
+    [
+      3,
+      "Animal (good will)"
+    ],
+    [
+      4,
+      "Contruct"
+    ],
+    [
+      5,
+      "Dragon"
+    ],
+    [
+      6,
+      "Elemental (Air)"
+    ],
+    [
+      9,
+      "Elemental (Earth)"
+    ],
+    [
+      7,
+      "Elemental (Fire)"
+    ],
+    [
+      8,
+      "Elemental (Water)"
+    ],
+    [
+      10,
+      "Fey"
+    ],
+    [
+      11,
+      "Giant"
+    ],
+    [
+      12,
+      "Humanoid (good fort)"
+    ],
+    [
+      13,
+      "Humanoid (good reflex)"
+    ],
+    [
+      14,
+      "Humanoid (good will)"
+    ],
+    [
+      15,
+      "Magical Beast"
+    ],
+    [
+      16,
+      "Monstrous humanoid"
+    ],
+    [
+      17,
+      "Ooze"
+    ],
+    [
+      18,
+      "Outsider"
+    ],
+    [
+      19,
+      "Plant"
+    ],
+    [
+      20,
+      "Undead"
+    ],
+    [
+      21,
+      "Vermin"
+    ]
+  ],
+  "speed_types": [
+    {
+      "id": 1,
+      "name": "Burrow",
+      "extra": ""
+    },
+    {
+      "id": 2,
+      "name": "Climb",
+      "extra": ""
+    },
+    {
+      "id": 5,
+      "name": "Fly",
+      "extra": "Average"
+    },
+    {
+      "id": 7,
+      "name": "Fly",
+      "extra": "Clumsy"
+    },
+    {
+      "id": 4,
+      "name": "Fly",
+      "extra": "Good"
+    },
+    {
+      "id": 3,
+      "name": "Fly",
+      "extra": "Perfect"
+    },
+    {
+      "id": 6,
+      "name": "Fly",
+      "extra": "Poor"
+    },
+    {
+      "id": 9,
+      "name": "Land",
+      "extra": ""
+    },
+    {
+      "id": 12,
+      "name": "Land",
+      "extra": "in breastplate"
+    },
+    {
+      "id": 10,
+      "name": "Land",
+      "extra": "in full plate armor"
+    },
+    {
+      "id": 11,
+      "name": "Land",
+      "extra": "in scale mail barding"
+    },
+    {
+      "id": 8,
+      "name": "Swim",
+      "extra": ""
+    }
+  ],
+  "lang_count": 41,
+  "langs": [
+    [
+      14,
+      "Abyssal"
+    ],
+    [
+      22,
+      "Any"
+    ],
+    [
+      15,
+      "Aquan"
+    ],
+    [
+      32,
+      "Bakemono"
+    ],
+    [
+      8,
+      "Celestial"
+    ],
+    [
+      7,
+      "Common"
+    ],
+    [
+      17,
+      "Diabolan"
+    ],
+    [
+      18,
+      "Diaboli Tail Code"
+    ],
+    [
+      20,
+      "Diopsid"
+    ],
+    [
+      1,
+      "Draconic"
+    ],
+    [
+      35,
+      "Drow"
+    ],
+    [
+      16,
+      "Drow Sign Language"
+    ],
+    [
+      21,
+      "Dvati"
+    ],
+    [
+      2,
+      "Dwarven"
+    ],
+    [
+      3,
+      "Elven"
+    ],
+    [
+      25,
+      "Feline"
+    ],
+    [
+      9,
+      "Giant"
+    ],
+    [
+      36,
+      "Gith"
+    ],
+    [
+      24,
+      "Gnoll"
+    ],
+    [
+      4,
+      "Gnome"
+    ],
+    [
+      11,
+      "Goblin"
+    ],
+    [
+      5,
+      "Halfling"
+    ],
+    [
+      26,
+      "Hengeyokai"
+    ],
+    [
+      38,
+      "Ignan"
+    ],
+    [
+      19,
+      "Infernal"
+    ],
+    [
+      23,
+      "Lupin"
+    ],
+    [
+      39,
+      "Maenad"
+    ],
+    [
+      29,
+      "Nezumi"
+    ],
+    [
+      10,
+      "Orc"
+    ],
+    [
+      27,
+      "Quori"
+    ],
+    [
+      28,
+      "Riedran"
+    ],
+    [
+      31,
+      "Rokugani"
+    ],
+    [
+      33,
+      "Shadowlands"
+    ],
+    [
+      37,
+      "Slaad"
+    ],
+    [
+      30,
+      "Spirit Tongue"
+    ],
+    [
+      6,
+      "Sylvan"
+    ],
+    [
+      12,
+      "Terran"
+    ],
+    [
+      40,
+      "Thri-Kreen"
+    ],
+    [
+      13,
+      "Undercommon"
+    ],
+    [
+      34,
+      "Vanara"
+    ],
+    [
+      41,
+      "Xeph"
+    ]
+  ]
+}

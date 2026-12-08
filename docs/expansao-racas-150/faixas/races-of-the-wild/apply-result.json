@@ -1,0 +1,59 @@
+{
+  "book": "Races of the Wild",
+  "book_id": 84,
+  "created": 4,
+  "translated": 5,
+  "skipped_existing_en": 1,
+  "relations": 8,
+  "results": [
+    {
+      "name": "Catfolk",
+      "pk": 66,
+      "action": "created",
+      "url": "/races/races-of-the-wild--84/catfolk--66/"
+    },
+    {
+      "name": "Catfolk",
+      "pk": 66,
+      "action": "translated"
+    },
+    {
+      "name": "Centaur",
+      "pk": 67,
+      "action": "created",
+      "url": "/races/races-of-the-wild--84/centaur--67/"
+    },
+    {
+      "name": "Centaur",
+      "pk": 67,
+      "action": "translated"
+    },
+    {
+      "name": "Gnoll",
+      "pk": 68,
+      "action": "created",
+      "url": "/races/races-of-the-wild--84/gnoll--68/"
+    },
+    {
+      "name": "Gnoll",
+      "pk": 68,
+      "action": "translated"
+    },
+    {
+      "name": "Killoren",
+      "pk": 69,
+      "action": "created",
+      "url": "/races/races-of-the-wild--84/killoren--69/"
+    },
+    {
+      "name": "Killoren",
+      "pk": 69,
+      "action": "translated"
+    },
+    {
+      "name": "Raptoran",
+      "pk": 16,
+      "action": "translated"
+    }
+  ]
+}

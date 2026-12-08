@@ -1,0 +1,21 @@
+{
+  "book": "Eberron Campaign Setting",
+  "book_id": 12,
+  "created": 1,
+  "translated": 1,
+  "skipped_existing_en": 0,
+  "relations": 1,
+  "results": [
+    {
+      "name": "Warforged",
+      "pk": 53,
+      "action": "created",
+      "url": "/races/eberron-campaign-setting--12/warforged--53/"
+    },
+    {
+      "name": "Warforged",
+      "pk": 53,
+      "action": "translated"
+    }
+  ]
+}

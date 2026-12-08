@@ -1,0 +1,35 @@
+{
+  "book": "Dragon Compendium",
+  "book_id": 109,
+  "created": 0,
+  "translated": 5,
+  "skipped_existing_en": 5,
+  "relations": 0,
+  "results": [
+    {
+      "name": "Diabolus",
+      "pk": 29,
+      "action": "translated"
+    },
+    {
+      "name": "Diopsid",
+      "pk": 30,
+      "action": "translated"
+    },
+    {
+      "name": "Dvati",
+      "pk": 31,
+      "action": "translated"
+    },
+    {
+      "name": "Lupin",
+      "pk": 32,
+      "action": "translated"
+    },
+    {
+      "name": "Tibbit",
+      "pk": 33,
+      "action": "translated"
+    }
+  ]
+}

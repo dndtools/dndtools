@@ -1,0 +1,60 @@
+{
+  "rulebook": "Races of Eberron",
+  "rulebook_id": 10,
+  "counts": {
+    "total": 1,
+    "create": 0,
+    "translate_only": 1,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Kalashtar",
+      "source_reference": "Races of Eberron, p. 55.",
+      "rulebook": "Races of Eberron",
+      "rulebook_id": 10,
+      "page": 55,
+      "description": "The kalashtar are the children of two worlds, born of a spiritual symbiosis between humanity and renegade spirits from Dal Quor, the Region of Dreams. The touch of the quori subtly altered the physiology of the human host, and thus the kalashtar are a unique species, distinct from both human and quori ancestry. The most distinctive element of a kalashtar is his soul. The spirits of the original quori rebels touch the souls of their descendants, and this provides a kalashtar with an excess of psychic energy and a natural gift for psionic powers.",
+      "racial_traits": "* +2 racial bonus on saving throws against mind affecting spells and abilities, including possession: The kalashtar’s dual spirits help them resist spells that target their minds.\n\n* +2 racial bonus on Bluff, Diplomacy, and Intimidate checks: Kalashtar are masters of social interaction, influencing others through their commanding presence and subtle psychic powers.\n\n* +2 racial bonus on Disguise checks made to impersonate a human: Kalashtar have a close physical resemblance to humans.\n\n* Kalashtar sleep but they do not dream. As such, they have immunity to the dream and nightmare spells, as well as any other effect that relies on the target’s ability to dream.\n\n* Naturally Psionic: Kalashtar gain 1 extra power point per character level, regardless of whether they choose a psionic class.\n\n* Psi-Like Abilities: Mindlink (1/day). This ability is like the psionic power manifested by a wilder of 1/2 the kalashtar’s Hit Dice (minimum 1st level).\n\nIf you are not using the Expanded Psionics Handbook in your game, use this description of the mindlink power:\n\nYou forge a telepathic bond with another creature within 30 feet, which must have an Intelligence score\n\nof 3 or higher. The bond can be established only with a willing subject, who therefore receives no saving throw and gains no benefit from spell resistance. You can communicate telepathically through the bond even if you do not share a common language. No special power or influence is established as a result of the bond. Once the bond is formed, it works over any distance (although not from one plane to another), but lasts for only 1 round per character level. This is a mind-affecting ability.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/kalashtar-39",
+      "edition": "Eberron (3.5)",
+      "quest_match": {
+        "id": 39,
+        "name": "Kalashtar",
+        "slug": "kalashtar",
+        "book": "Races of Eberron",
+        "book_slug": "races-of-eberron",
+        "edition": "Eberron (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    }
+  ]
+}

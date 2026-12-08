@@ -1,0 +1,20 @@
+{
+  "book": "Book of Vile Darkness",
+  "book_id": 37,
+  "created": 0,
+  "translated": 2,
+  "skipped_existing_en": 2,
+  "relations": 0,
+  "results": [
+    {
+      "name": "Jerren",
+      "pk": 36,
+      "action": "translated"
+    },
+    {
+      "name": "Vashar",
+      "pk": 37,
+      "action": "translated"
+    }
+  ]
+}

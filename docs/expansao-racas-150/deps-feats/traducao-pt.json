@@ -1,0 +1,376 @@
+{
+  "kind": "Feat",
+  "mode": "translate-only",
+  "count": 49,
+  "rows": [
+    {
+      "pk": 78,
+      "name": "Animal Friends",
+      "name_pt": "Amigos Animais",
+      "description": "Sua capacidade de falar com animais permitiu que você fizesse amizade com um animal como aliado permanente.",
+      "benefit": "Você ganha até 2 DV de amigos animais, exatamente como se tivesse conjurado amizade com animal com nível de conjurador de 1º. Os animais com os quais você faz amizade devem ser nativos da área ao redor de sua moradia. Se esses amigos animais forem perdidos, você pode substituí-los após um mês.",
+      "special": "Você pode adquirir este talento várias vezes. Cada vez que o adquirir, ganha outros 2 DV de amigos animais. Esses DV não se acumulam com as vezes anteriores em que você adquiriu este talento; portanto, você não pode ter um companheiro animal com mais de 2 DV."
+    },
+    {
+      "pk": 87,
+      "name": "Arachnid Rider",
+      "name_pt": "Cavaleiro de Aracnídeos",
+      "description": "Você é treinado na arte de empregar aranhas como montarias. Regiões: elfo drow, anão cinzento.",
+      "benefit": "Você recebe um bônus de +2 em todos os testes de Adestrar Animais e Cavalgar (qualquer aracnídeo). Você pode usar a perícia Adestrar Animais para afetar aranhas monstruosas de tamanho Grande ou menor."
+    },
+    {
+      "pk": 165,
+      "name": "Azerblood",
+      "name_pt": "Sangue de Azer",
+      "description": "outrora governou o Reino Adamantino de Xothaerin sob o oeste de Amn. O sangue dos azer corre densamente em suas veias.",
+      "benefit": "Você recebe um bônus de +4 em Testes de Resistência contra efeitos de fogo. Você também recebe um bônus de +1 em testes de Ofício (armararia, ferraria e armeiro)."
+    },
+    {
+      "pk": 181,
+      "name": "Batrider",
+      "name_pt": "Cavaleiro de Morcego",
+      "description": "Você é altamente habilidoso na arte de voar com morcegos dire, uma forma comum de transporte entre os anões escudo das Far Hills.",
+      "benefit": "Você recebe um bônus de +2 em testes de Adestrar Animais e Cavalgar (morcego dire)."
+    },
+    {
+      "pk": 224,
+      "name": "Blind-Fight",
+      "name_pt": "Combate às Cegas",
+      "description": "Você sabe como lutar em combate corpo a corpo sem conseguir ver seus inimigos.",
+      "benefit": "Em combate corpo a corpo, toda vez que você errar por causa de camuflagem, pode rolar novamente a chance percentual de erro uma vez para ver se realmente acertou (veja Camuflagem, página 152). Um atacante invisível não obtém vantagens relacionadas a acertá-lo em combate corpo a corpo. Ou seja, você não perde seu bônus de Destreza na Classe de Armadura, e o atacante não recebe o bônus usual de +2 por estar invisível (veja Tabela 8-5: Modificadores de Jogadas de Ataque e Tabela 8-6: Modificadores de Classe de Armadura, página 151). Os bônus do atacante invisível ainda se aplicam a ataques à distância, contudo. Você sofre apenas metade da penalidade usual de deslocamento por não conseguir ver. Escuridão e má visibilidade em geral reduzem seu deslocamento a três quartos do normal, em vez da metade (veja Tabela 9-4: Movimento Prejudicado, página 163).",
+      "special": "O talento Combate às Cegas não tem utilidade contra um personagem que seja alvo de uma magia piscar (veja página 206). Um guerreiro pode selecionar Combate às Cegas como um de seus talentos bônus de guerreiro (veja página 38).",
+      "normal": "Os modificadores regulares de jogada de ataque para atacantes invisíveis tentando acertá-lo (veja Tabela 8-5: Modificadores de Jogadas de Ataque, página 151) se aplicam, e você perde seu bônus de Destreza na CA. A redução de deslocamento por escuridão e má visibilidade (veja Tabela 9-4: Movimento Prejudicado, página 163) também se aplica."
+    },
+    {
+      "pk": 235,
+      "name": "Blooded",
+      "name_pt": "Veterano",
+      "description": "Você sabe o que significa lutar pela própria vida e compreende o valor de raciocínio rápido e reações ainda mais rápidas quando as lâminas estão nuas e magias letais são entoadas.",
+      "benefit": "Você recebe um bônus de +2 em testes de iniciativa e um bônus de +2 em testes de Observar. Você não pode ficar abalado e ignora os efeitos da condição abalado. Contudo, ainda pode ficar amedrontado ou em pânico.",
+      "special": "Você só pode selecionar este talento como personagem de 1º nível. Você só pode ter um talento regional."
+    },
+    {
+      "pk": 271,
+      "name": "Breathing Link",
+      "name_pt": "Elo Respiratório",
+      "description": "Você pode permitir que uma pessoa adjacente a você respire na água.",
+      "benefit": "Como uma ação livre em seu turno, você pode selecionar uma criatura a até 1,5 m de você e conceder a essa criatura a capacidade de respirar na água tão facilmente quanto você. Essa habilidade sobrenatural se renova automaticamente para aquela criatura até que você direcione a habilidade a outra criatura ou retire seu poder dela (uma ação livre). A capacidade da criatura de respirar na água termina imediatamente se vocês se separarem por mais de 1,5 m ou se você morrer; nesse ponto, a criatura começa a se afogar se ainda estiver debaixo d'água. Essa habilidade não prejudica a capacidade da criatura de respirar ar, nem altera a capacidade (ou incapacidade) da criatura de nadar.",
+      "special": "Você pode selecionar este talento mais de uma vez. Cada vez que adquirir este talento, pode afetar uma criatura adicional com essa habilidade. Todas essas criaturas precisam permanecer a até 1,5 m de você (não umas das outras). Se uma criatura ultrapassar o alcance desta habilidade, isso não tem efeito sobre as outras criaturas que você está ajudando."
+    },
+    {
+      "pk": 520,
+      "name": "Daylight Adaptation",
+      "name_pt": "Adaptação à Luz do Dia",
+      "description": "Você se acostumou à dolorosa luz solar do mundo da superfície.",
+      "benefit": "Diferentemente de outros membros de sua raça, você não fica ofuscado nem cego por exposição a luz intensa ou luz solar. Contudo, magias ou efeitos que afetam todas as criaturas independentemente da raça, como uma magia raio solar ou explosão solar, ainda o afetam normalmente.",
+      "special": "Você só pode selecionar este talento como personagem de 1º nível. Você só pode ter um talento regional."
+    },
+    {
+      "pk": 549,
+      "name": "Deepening Darkness",
+      "name_pt": "Escuridão Aprofundada",
+      "description": "Sua habilidade inerente de criar escuridão é mais poderosa que o normal.",
+      "benefit": "A escuridão que você cria com sua habilidade racial é tratada como escuridão profunda para fins de anular ou ser anulada por magias como luz do dia. Todos os outros efeitos (duração, área de escuridão e assim por diante) são como os da magia escuridão. Você pode usar sua habilidade de escuridão duas vezes adicionais por dia; assim, se normalmente pudesse usar escuridão como habilidade similar a magia 1/dia, agora pode usá-la 3/dia."
+    },
+    {
+      "pk": 632,
+      "name": "Disentangler",
+      "name_pt": "Desembaraçador",
+      "description": "Graças aos ensinamentos de Thard Harr, você praticou a evasão aos ataques de plantas da selva.",
+      "benefit": "Você recebe um bônus de +2 em todos os testes de Arte da Fuga e um bônus de +2 em testes de agarrar opostos"
+    },
+    {
+      "pk": 764,
+      "name": "Drow Eyes",
+      "name_pt": "Olhos de Drow",
+      "description": "Você treinou seus olhos para ver no escuro tão bem quanto seus ancestrais drow plenos.",
+      "benefit": "Você ganha visão no escuro 36 m.",
+      "normal": "Um meio-drow normalmente tem visão no escuro 18 m."
+    },
+    {
+      "pk": 3320,
+      "name": "Expertise",
+      "name_pt": "Perícia em Combate",
+      "description": "Você é treinado a usar sua habilidade de combate tanto para defesa quanto para ataque",
+      "benefit": "Quando você usa a ação de ataque ou a ação de ataque completo em combate corpo a corpo, pode assumir uma penalidade de até −5 em seu ataque e adicionar o mesmo número (até +5) à sua Classe de Armadura.\n\nEsse número não pode exceder seu bônus base de ataque.\n\nAs mudanças nas jogadas de ataque e na Classe de Armadura duram até sua próxima ação.\n\nO bônus na sua Classe de Armadura é um bônus de esquiva.",
+      "normal": "Um personagem incapaz do talento Perícia em Combate pode lutar defensivamente ao usar a ação de ataque ou de ataque completo para assumir uma penalidade de −4 nos ataques e ganhar um bônus de esquiva de +2 na Classe de Armadura."
+    },
+    {
+      "pk": 1035,
+      "name": "Extra Silence",
+      "name_pt": "Silêncio Extra",
+      "description": "Você pode gerar um campo de silêncio com mais frequência do que outros gnomos sussurro.",
+      "benefit": "Você pode usar sua habilidade racial similar a magia silêncio um número de vezes por dia igual a 3 + seu bônus de Carisma.",
+      "special": "Você pode adquirir este talento mais de uma vez. Cada vez que o adquirir após a primeira, ganha três usos adicionais de sua habilidade de silêncio por dia.",
+      "normal": "Um gnomo sussurro normalmente pode usar sua habilidade similar a magia silêncio uma vez por dia."
+    },
+    {
+      "pk": 1155,
+      "name": "Flyby Attack",
+      "name_pt": "Ataque em Voo Rasante",
+      "description": "A criatura pode atacar em pleno voo.",
+      "benefit": "Ao voar, a criatura pode realizar uma ação de movimento (incluindo um mergulho) e outra ação parcial em qualquer ponto durante o movimento. A criatura não pode realizar uma segunda ação de movimento durante uma rodada em que faz um ataque em voo rasante.",
+      "normal": "Sem este talento, a criatura realiza uma ação parcial antes ou depois de seu movimento."
+    },
+    {
+      "pk": 1153,
+      "name": "Flyby Attack",
+      "name_pt": "Ataque em Voo Rasante",
+      "description": "Uma criatura com este talento pode atacar em pleno voo.",
+      "benefit": "Ao voar, a criatura pode realizar uma ação de movimento (incluindo um mergulho) e outra ação padrão em qualquer ponto durante o movimento. A criatura não pode realizar uma segunda ação de movimento durante uma rodada em que faz um ataque em voo rasante.",
+      "normal": "Sem este talento, a criatura realiza uma ação padrão antes ou depois de seu movimento."
+    },
+    {
+      "pk": 1177,
+      "name": "Forest Gnome Phantasist",
+      "name_pt": "Fantasista Gnomo da Floresta",
+      "description": "Você pode proteger seu lar florestal com uma variedade de fantasmas e padrões para confundir seus inimigos.",
+      "benefit": "Suas magias e habilidades similares a magia de Ilusão (padrão) e Ilusão (fantasma) ganham +1 de poder de magia (+1 nas CDs dos Testes de Resistência e bônus de +1 em testes para superar Resistência à Magia)."
+    },
+    {
+      "pk": 1221,
+      "name": "Gift of Tongues",
+      "name_pt": "Dom das Línguas",
+      "description": "Você tem um talento intuitivo para aprender idiomas. Regiões: elfo da lua, elfo do sol.",
+      "benefit": "Sua Inteligência é 4 pontos mais alta para fins de determinar quantos idiomas bônus você pode começar. Você não está limitado aos idiomas bônus de sua região. Falar Idioma é sempre uma perícia de classe para você. Você ganha um bônus de +1 em todos os testes de Decifrar Escrita e Sentir Motivação.",
+      "special": "Se você escolher este talento após o 1º nível, não ganha imediatamente idiomas bônus adicionais, mas todos os outros efeitos do talento se aplicam."
+    },
+    {
+      "pk": 1334,
+      "name": "Hammer Fist",
+      "name_pt": "Punho de Martelo",
+      "description": "Você é treinado em um estilo de luta desarmada que enfatiza um golpe com as duas mãos.",
+      "benefit": "Você adiciona uma vez e meia o seu bônus de Força ao dano quando acerta com um ataque desarmado. Esse dano extra não se aplica se você fizer um ataque de rajada de golpes ou se estiver segurando qualquer coisa em qualquer uma das mãos. Você deve usar ambas as mãos para realizar o ataque desarmado."
+    },
+    {
+      "pk": 1351,
+      "name": "Headlong Rush",
+      "name_pt": "Investida Impetuosa",
+      "description": "Você investe contra seus inimigos com força imensa, sem se importar com a própria segurança.",
+      "benefit": "Em vez de um ataque de investida normal, você pode realizar uma investida impetuosa. Uma investida impetuosa é uma investida que provoca ataques de oportunidade de todo inimigo que possa alcançar seu trajeto, incluindo o oponente que você ataca. Uma investida impetuosa funciona de resto como um ataque de investida (+2 no ataque, −2 na CA, movimento apenas em linha reta), exceto que um ataque bem-sucedido causa dano dobrado."
+    },
+    {
+      "pk": 1364,
+      "name": "Heat Endurance",
+      "name_pt": "Resistência ao Calor",
+      "description": "Seja por ter crescido nos ermos, seja por treinar corpo e mente para ignorar os efeitos do calor abrasador, você consegue existir com facilidade em ambientes de alta temperatura.",
+      "benefit": "Você recebe um bônus de +2 em Testes de Resistência contra efeitos de fogo. Você pode existir confortavelmente em temperaturas de até 49° C sem precisar fazer Testes de Resistência de Fortitude (veja Perigos do Calor, página 12). Sua proteção contra o calor é de nível 1 (veja Proteção contra o Calor, página 14)."
+    },
+    {
+      "pk": 1390,
+      "name": "Highborn Drow",
+      "name_pt": "Drow de Alta Linhagem",
+      "description": "Você aprendeu a aproveitar as habilidades mágicas avançadas de sua herança nobre drow.",
+      "benefit": "Você pode usar detectar o bem, detectar magia e levitação uma vez por dia como habilidades semelhantes a magia com nível de conjurador igual ao seu nível de personagem."
+    },
+    {
+      "pk": 1412,
+      "name": "Hover",
+      "name_pt": "Pairar",
+      "description": "A criatura pode interromper seu movimento para a frente enquanto voa, independentemente de sua manobrabilidade.",
+      "benefit": "Enquanto paira, a criatura pode atacar com todas as suas armas naturais, exceto ataques de asa. Algumas criaturas podem ser capazes de fazer ataques adicionais enquanto pairam, conforme indicado no texto descritivo da criatura. Se a criatura tiver uma arma de sopro, pode usá-la em vez de fazer ataques físicos.\n\nSe uma criatura pairar perto do chão em uma área com muito entulho solto, a corrente de ar de suas asas cria uma nuvem hemisférica com um raio especificado no texto descritivo da criatura. Os ventos assim gerados podem apagar tochas, fogueiras pequenas, lanternas expostas e outras chamas abertas pequenas de origem não mágica. A nuvem obscurece a visão, e criaturas apanhadas nela ficam cegas enquanto estiverem dentro e por 1 rodada após saírem. Cada criatura apanhada na nuvem deve obter sucesso em um teste de Concentração (CD 10 + 1/2 dos DV da criatura) para conjurar uma magia.",
+      "normal": "Uma criatura sem este talento não pode interromper seu movimento para a frente sem cair. Uma criatura com manobrabilidade média, ruim ou desajeitada pode reduzir seu movimento de voo a apenas metade de seu deslocamento de voo. (Veja Movimento Aéreo Tático no Capítulo 3 do Livro do Mestre.)"
+    },
+    {
+      "pk": 1493,
+      "name": "Improved Flight",
+      "name_pt": "Voo Aprimorado",
+      "description": "Você ganhou maior manobrabilidade ao voar do que teria normalmente.",
+      "benefit": "Sua manobrabilidade enquanto voa melhora em uma categoria (veja a página 312 do Livro dos Monstros). Por exemplo, se sua manobrabilidade normal for ruim, ela se torna média."
+    },
+    {
+      "pk": 1514,
+      "name": "Improved Levitation",
+      "name_pt": "Levitação Aprimorada",
+      "description": "Você aprendeu a usar parte de sua habilidade semelhante a magia de levitação de cada vez, permitindo múltiplos usos com duração mais curta.",
+      "benefit": "Você pode usar sua habilidade semelhante a magia de levitação em incrementos de 10 minutos em vez de tudo de uma vez. O número de vezes por dia em que agora pode usar a habilidade nessa duração mais curta é igual ao seu nível de conjurador. Por exemplo, se você for um genasi do ar, normalmente tem a habilidade de levitar uma vez por dia como habilidade semelhante a magia como se conjurada por um feiticeiro de 5º nível, permitindo que você levite uma vez por dia por até 50 minutos. Com este talento, você agora pode levitar cinco vezes por dia, cada vez por até 10 minutos. Se pudesse levitar mais de uma vez por dia, multiplique seu nível de conjurador pelo número de vezes por dia para obter o total de usos mais curtos de levitação que você tem. Por exemplo, uma criatura que pudesse usar levitação duas vezes por dia como habilidade semelhante a magia como se conjurada por um feiticeiro de 5º nível seria capaz de levitar 10 (2×5) vezes por dia, cada vez por até 10 minutos."
+    },
+    {
+      "pk": 1686,
+      "name": "Iron Mind",
+      "name_pt": "Mente de Ferro",
+      "description": "Você descende de duergar que escaparam da escravidão pelos illithids. O sangue desses antigos escravos resistentes a efeitos psiônicos corre espesso em suas veias.",
+      "benefit": "Você recebe um bônus de +4 em Testes de Resistência contra efeitos psiônicos, como os empregados por um illithid ou yuan-ti, e um bônus de +1 em Testes de Resistência de Vontade."
+    },
+    {
+      "pk": 1688,
+      "name": "Iron Will",
+      "name_pt": "Vontade de Ferro",
+      "description": "Você tem uma vontade mais forte que o normal.",
+      "benefit": "Você recebe um bônus de +2 em todos os Testes de Resistência de Vontade."
+    },
+    {
+      "pk": 1704,
+      "name": "Jungle Stamina",
+      "name_pt": "Vigor da Selva",
+      "description": "Você está aclimatado às selvas infestadas de doenças do sudoeste de Faerûn. Regiões: Chult, Tashalar (apenas Selvas de Mhair e Negras), anão selvagem.",
+      "benefit": "Você recebe um bônus de +2 em todos os testes de Sobrevivência e um bônus de +2 em Testes de Resistência de Fortitude contra doença."
+    },
+    {
+      "pk": 1732,
+      "name": "Landwalker",
+      "name_pt": "Andarilho Terrestre",
+      "description": "Você consegue sobreviver fora da água por um período mais longo que a maioria de sua espécie.",
+      "benefit": "Você pode sobreviver fora da água por 3 horas por ponto de Constituição. Depois desse ponto, deve fazer um Teste de Resistência de Fortitude a cada hora (CD 15, +1 para cada teste anterior) ou começa a sufocar.",
+      "normal": "Elfos aquáticos podem sobreviver fora da água por uma hora por ponto de Constituição; depois desse ponto, começam a sufocar (veja o Capítulo 3 do Livro do Mestre)."
+    },
+    {
+      "pk": 1784,
+      "name": "Lolth's Blessing",
+      "name_pt": "Bênção de Lolth",
+      "description": "A Rainha Aranha o abençoou com habilidades mágicas adicionais.",
+      "benefit": "Você pode usar clarividência/clairaudiência, detectar mentiras, dissipar magia e sugestão uma vez por dia como habilidades semelhantes a magia com nível de conjurador igual ao seu nível de personagem."
+    },
+    {
+      "pk": 1930,
+      "name": "Metallurgy",
+      "name_pt": "Metalurgia",
+      "description": "Você é habilidoso na arte da metalurgia, criando ligas metálicas tanto pela aparência quanto pelas propriedades. REGIÃO: Anão dourado.",
+      "benefit": "Você recebe um bônus de +3 em todos os testes de Ofício (armararia, ferraria ou armeiro)."
+    },
+    {
+      "pk": 2098,
+      "name": "Oral History",
+      "name_pt": "História Oral",
+      "description": "Você é versado na arte de contar histórias e na história oral de sua cultura. Regiões: As Moonshaes, O Norte, anão ártico, anão dourado, anão escudo.",
+      "benefit": "Você recebe um bônus de +2 em todos os testes de Conhecimento (história) e Atuação."
+    },
+    {
+      "pk": 2380,
+      "name": "Rapid Swimming",
+      "name_pt": "Natação Rápida",
+      "description": "Você é um com a água.",
+      "benefit": "Seu deslocamento de natação aumenta em 6 m.",
+      "normal": "Um genasi da água normalmente tem deslocamento de natação de 9 m. Um elfo aquático normalmente tem deslocamento de natação de 12 m."
+    },
+    {
+      "pk": 2466,
+      "name": "Rock Gnome Trickster",
+      "name_pt": "Trapaceiro Gnomo das Rochas",
+      "description": "Seus glamers têm chance particularmente alta de enganar os sentidos do alvo.",
+      "benefit": "Suas magias e habilidades semelhantes a magia de Ilusão (glamer) ganham +1 de poder de magia (+1 nas CDs dos Testes de Resistência e bônus de +1 em testes para superar RM)."
+    },
+    {
+      "pk": 2476,
+      "name": "Run",
+      "name_pt": "Correr",
+      "description": "Você é veloz de pé.",
+      "benefit": "Ao correr, você se move cinco vezes seu deslocamento normal (se estiver usando armadura média, leve ou nenhuma e carregando no máximo uma carga média) ou quatro vezes seu deslocamento (se estiver usando armadura pesada ou carregando uma carga pesada). Se você der um salto após uma corrida de impulso (veja a descrição da perícia Saltar, página 77), recebe um bônus de +4 em seu teste de Saltar. Enquanto corre, você mantém seu bônus de Destreza na CA.",
+      "normal": "Você se move quatro vezes seu deslocamento ao correr (se estiver usando armadura média, leve ou nenhuma e carregando no máximo uma carga leve) ou três vezes seu deslocamento (se estiver usando armadura pesada ou carregando uma carga média ou pesada), e perde seu bônus de Destreza na CA."
+    },
+    {
+      "pk": 2624,
+      "name": "Silencing Strike",
+      "name_pt": "Golpe Silenciador",
+      "description": "Você pode infundir seus ataques furtivos com a essência mágica do silêncio.",
+      "benefit": "Você pode gastar um dos usos diários de sua habilidade similar a magia silêncio para transformar um ataque furtivo em um golpe silenciador. Você deve declarar o uso deste talento antes de fazer a jogada de ataque. Se acertar o alvo com um ataque corpo a corpo e causar dano de ataque furtivo com sucesso, um campo de silêncio sobrenatural também envolve o alvo. O efeito desse campo de silêncio é idêntico ao da magia de mesmo nome, exceto que não há teste de resistência para resistir a este efeito. O silêncio dura um número de rodadas igual ao seu nível de personagem. Você pode dispensar o campo como uma ação padrão."
+    },
+    {
+      "pk": 2638,
+      "name": "Skill Focus",
+      "name_pt": "Foco em Perícia",
+      "description": "Escolha uma perícia, como Mover-se Silenciosamente. Você tem um talento especial com essa perícia.",
+      "benefit": "Você recebe um bônus de +3 em todos os testes envolvendo essa perícia.",
+      "special": "Você pode adquirir este talento várias vezes. Seus efeitos não se acumulam. Cada vez que adquirir o talento, ele se aplica a uma nova perícia."
+    },
+    {
+      "pk": 2643,
+      "name": "Skyrider",
+      "name_pt": "Cavaleiro Celeste",
+      "description": "Você treinou e serviu com a cavalaria de hipogrifos que guarda a Grande Fenda.",
+      "benefit": "Você recebe um bônus de +2 em testes de Adestrar Animais e Cavalgar (hipogrifo)."
+    },
+    {
+      "pk": 2733,
+      "name": "Spirited Charge",
+      "name_pt": "Investida Espirituosa",
+      "description": "Você é treinado em realizar uma investida montada devastadora.",
+      "benefit": "Quando montado e usando a ação de investida, você causa dano dobrado com uma arma corpo a corpo (ou dano triplo com uma lança).",
+      "special": "Um guerreiro pode selecionar Investida Espirituosa como um de seus talentos bônus de guerreiro (veja a página 38)."
+    },
+    {
+      "pk": 2765,
+      "name": "Stealthy",
+      "name_pt": "Furtivo",
+      "description": "Você é particularmente bom em passar despercebido.",
+      "benefit": "Você recebe um bônus de +2 em todos os testes de Esconder-se e Mover-se Silenciosamente."
+    },
+    {
+      "pk": 2780,
+      "name": "Stoneblood",
+      "name_pt": "Sangue de Pedra",
+      "description": "Seu sangue é espesso como lava em resfriamento, tornando difícil você morrer depois de cair por ferimentos.",
+      "benefit": "Quando estiver morrendo, você tem 50% de chance por rodada de se estabilizar e parar de sangrar até a morte.",
+      "normal": "Um personagem normalmente tem 10% de chance de se estabilizar quando está morrendo."
+    },
+    {
+      "pk": 2781,
+      "name": "Stoneshaper",
+      "name_pt": "Moldador de Pedra",
+      "description": "Você tem um vínculo profundo e duradouro com a terra e a pedra.",
+      "benefit": "Você recebe um bônus de +2 em testes de Ofício (alvenaria) e um bônus de +2 em testes de conhecimento da pedra."
+    },
+    {
+      "pk": 2782,
+      "name": "Stonewalker Fist",
+      "name_pt": "Punho do Andarilho de Pedra",
+      "description": "Você é treinado em um estilo de luta desarmada que se apoia na sua capacidade de atravessar minerais como se fossem ar.",
+      "benefit": "Ao alterar a estrutura elemental de seus punhos para golpear através da armadura de uma criatura, você pode ignorar até um bônus de armadura de +4 devido a armadura ou escudo de metal ou pedra. (Isso de modo algum afeta ou danifica a armadura.) Você não pode usar esta habilidade em criaturas com o subtipo terra. Usar esta habilidade é uma ação livre.",
+      "special": "Um personagem pode adquirir este talento no máximo duas vezes, mas os efeitos se acumulam."
+    },
+    {
+      "pk": 2832,
+      "name": "Summon Earth Elemental",
+      "name_pt": "Convocar Elemental da Terra",
+      "description": "Como muitos gnomos profundos experientes, você desenvolveu a capacidade de convocar elementais da terra para ajudá-lo em tarefas.",
+      "benefit": "Uma vez por dia, você pode convocar um elemental da terra. Se agir sozinho, só pode convocar um elemental da terra Pequeno. Para cada gnomo profundo adicional empregando este talento em conjunto com você, pode convocar um elemental da terra uma categoria de tamanho maior (veja a tabela na página 83 do Livro dos Monstros). Por exemplo, um grupo de quatro gnomos profundos com este talento pode convocar um elemental da terra Enorme, e um grupo de seis gnomos profundos pode convocar um elemental da terra ancião. Trabalhar juntos dessa forma gasta o uso desta habilidade no dia para todos os gnomos envolvidos. Esta é uma habilidade similar a magia e é tratada como se os personagens envolvidos estivessem conjurando uma magia convocar monstro do nível apropriado, com a exceção de que só podem convocar elementais da terra. Diferentemente da magia, você não pode usar esta habilidade para convocar múltiplos elementais de uma vez."
+    },
+    {
+      "pk": 2855,
+      "name": "Survivor",
+      "name_pt": "Sobrevivente",
+      "description": "Seu povo prospera em lugares que outros consideram quase inhabitáveis, e você conhece muitos dos segredos da natureza selvagem.",
+      "benefit": "Você recebe um bônus de +2 em testes de resistência de Fortitude e um bônus de +2 em testes de Sobrevivência.",
+      "special": "Você só pode selecionar este talento como personagem de 1º nível. Você só pode ter um talento regional."
+    },
+    {
+      "pk": 2862,
+      "name": "Swarmfighting",
+      "name_pt": "Combate em Enxame",
+      "description": "Você e aliados com este talento podem coordenar ataques corpo a corpo contra um único alvo e são hábeis em lutar lado a lado em espaços apertados.",
+      "benefit": "Você pode ocupar o mesmo quadrado de 1,5 m em combate com qualquer outra criatura aliada de tamanho Pequeno ou menor que também possua o talento Combate em Enxame. Até quatro criaturas de tamanho Pequeno podem ocupar um quadrado de 1,5 m (criaturas uma categoria de tamanho menor contam como meia criatura). Quando você ataca uma criatura de tamanho Médio ou maior com um ataque corpo a corpo, e pelo menos um outro aliado com o talento Combate em Enxame ameaça o alvo, você recebe um bônus de moral de +1 na jogada de ataque. Este bônus aumenta em +1 para cada aliado adicional além do primeiro com o talento Combate em Enxame que ameace o mesmo alvo. O bônus de moral total concedido à sua jogada de ataque não pode exceder seu bônus de Destreza."
+    },
+    {
+      "pk": 2948,
+      "name": "Toughness",
+      "name_pt": "Robustez",
+      "description": "Você é mais resistente que o normal.",
+      "benefit": "Você ganha +3 pontos de vida.",
+      "special": "Um personagem pode adquirir este talento várias vezes. Seus efeitos se acumulam."
+    },
+    {
+      "pk": 2952,
+      "name": "Track",
+      "name_pt": "Rastrear",
+      "description": "Você pode seguir os rastros de criaturas e personagens na maioria dos tipos de terreno.",
+      "benefit": "Encontrar rastros ou segui-los por 1 milha exige um teste bem-sucedido de Sobrevivência. Você deve fazer outro teste de Sobrevivência toda vez que os rastros se tornarem difíceis de seguir, como quando outros rastros os cruzam ou quando os rastros voltam e divergem.\nVocê se move com metade do seu deslocamento normal (ou com o deslocamento normal com uma penalidade de –5 no teste, ou com até o dobro do deslocamento normal com uma penalidade de –20 no teste). A CD depende da superfície e das condições predominantes, conforme a tabela abaixo:.\n\n\n|_. Superfície |_. CD de Sobrevivência |_. \n| Solo muito macio | 5 |\n| Solo macio | 10 |\n| Solo firme | 15 |\n| Solo duro | 20 |\n\n_Solo Muito Macio:_ Qualquer superfície (neve fresca, poeira espessa, lama molhada) que retenha impressões profundas e nítidas de pegadas. \n_Solo Macio:_ Qualquer superfície macia o bastante para ceder à pressão, mas mais firme que lama molhada ou neve fresca, na qual uma criatura deixa pegadas frequentes, porém rasas. \n_Solo Firme:_ A maioria das superfícies externas normais (como gramados, campos, bosques e similares) ou superfícies internas excepcionalmente macias ou sujas (tapetes espessos e pisos muito sujos ou empoeirados). A criatura pode deixar alguns vestígios (galhos quebrados ou tufos de pelo), mas deixa apenas pegadas ocasionais ou parciais. \n_Solo Duro:_ Qualquer superfície que não retenha pegadas de forma alguma, como rocha nua ou um piso interno. A maioria dos leitos de córrego se enquadra nesta categoria, pois quaisquer pegadas deixadas são obscurecidas ou lavadas. A criatura deixa apenas vestígios (marcas de arrasto ou pedrinhas deslocadas). \nVários modificadores podem se aplicar ao teste de Sobrevivência, conforme a tabela abaixo. Condição Modificador de CD de Sobrevivência A cada três criaturas no grupo sendo rastreado –1. \n\n|_. Condição Sobrevivência |_. Modificador de CD  |_.\n| A cada três criaturas no grupo sendo rastreado | –1  |\n|\\2. Tamanho da criatura ou criaturas sendo rastreadas ^1^: |\n|{padding-left:20px}.  Minúsculo | +8  |\n|{padding-left:20px}. Diminuto | +4  |\n|{padding-left:20px}. Miúdo | +2  |\n|{padding-left:20px}. Pequeno | +1  |\n|{padding-left:20px}. Médio | +0  |\n|{padding-left:20px}. Grande | –1  |\n|{padding-left:20px}. Enorme | –2  |\n|{padding-left:20px}. Imenso | –4  |\n|{padding-left:20px}. Colossal | –8  |\n| A cada 24 horas desde que o rastro foi feito | +1  |\n| A cada hora de chuva desde que o rastro foi feito | +1  |\n| Cobertura de neve fresca desde que o rastro foi feito | +10  |\n|\\2. Má visibilidade ^2^:   |\n|{padding-left:20px}. Noite nublada ou sem lua | +6  |\n|{padding-left:20px}. Clarão da lua | +3  |\n|{padding-left:20px}. Névoa ou precipitação | +3  |\n|{padding-left:20px}. Grupo rastreado oculta o rastro (e se move com metade do deslocamento) | +5  |\n\n^1^ Para um grupo de tamanhos mistos, aplique apenas o modificador da maior categoria de tamanho. \n^2^ Aplique apenas o maior modificador desta categoria. Se falhar em um teste de Sobrevivência, você pode tentar novamente após 1 hora (ao ar livre) ou 10 minutos (em interiores) de procura.",
+      "special": "Um ranger automaticamente possui Rastrear como talento bônus. Ele não precisa selecioná-lo. Este talento não permite encontrar ou seguir os rastros feitos por um sujeito de uma magia passar sem rastros.",
+      "normal": "Sem este talento, você pode usar a perícia Sobrevivência para encontrar rastros, mas só pode segui-los se a CD da tarefa for 10 ou menor. Alternativamente, você pode usar a perícia Procurar para encontrar uma pegada ou sinal similar da passagem de uma criatura usando as CDs dadas acima, mas não pode usar Procurar para seguir rastros, mesmo se alguém já os tiver encontrado."
+    },
+    {
+      "pk": 2954,
+      "name": "Trample",
+      "name_pt": "Pisotear",
+      "description": "Você é treinado em usar sua montaria para derrubar oponentes.",
+      "benefit": "Quando você tenta atropelar um oponente enquanto montado, seu alvo não pode escolher evitá-lo. Sua montaria pode fazer um ataque de casco contra qualquer alvo que você derrube, ganhando o bônus padrão de +4 nas jogadas de ataque contra alvos caídos (veja Atropelar, página 157).",
+      "special": "Um guerreiro pode selecionar Pisotear como um de seus talentos bônus de guerreiro (veja a página 38)."
+    },
+    {
+      "pk": 3093,
+      "name": "Water Adaptation",
+      "name_pt": "Adaptação Aquática",
+      "description": "Você favorece seu genitor élfico aquático e desenvolveu a capacidade de respirar e se mover na água com facilidade.",
+      "benefit": "Você pode respirar água e ar. Você ganha um deslocamento de natação de 6 m, o que significa que pode se mover pela água nessa velocidade sem fazer testes de Natação. Você recebe um bônus racial de +8 em qualquer teste de Natação. Você pode sempre optar por 10 em testes de Natação, mesmo se apressado ou ameaçado ao nadar. Você pode usar a ação de correr enquanto nada, desde que nade em linha reta."
+    }
+  ]
+}

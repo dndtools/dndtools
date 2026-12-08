@@ -1,0 +1,197 @@
+{
+  "before": {
+    "total": 55,
+    "pt": 21,
+    "by_book": {
+      "Races of Destiny": 7,
+      "Book of Exalted Deeds": 1,
+      "Dragon Compendium": 5,
+      "Expanded Psionics Handbook": 9,
+      "Monster Manual v.3.5": 3,
+      "Player's Handbook v.3.5": 7,
+      "Races of Stone": 3,
+      "Monster Manual III": 2,
+      "Drow of the Underdark": 1,
+      "Forgotten Realms Campaign Setting": 1,
+      "Savage Species": 2,
+      "Oriental Adventures": 7,
+      "Book of Vile Darkness": 2,
+      "Races of Eberron": 1,
+      "Underdark": 1,
+      "Races of the Wild": 1,
+      "Magic of Incarnum": 1,
+      "Eberron Campaign Setting": 1
+    }
+  },
+  "races": [
+    {
+      "slug": "savage-species",
+      "created": 1,
+      "translated": 2,
+      "skipped_existing_en": 1,
+      "failed": []
+    },
+    {
+      "slug": "monster-manual",
+      "created": 3,
+      "translated": 3,
+      "skipped_existing_en": 0,
+      "failed": []
+    },
+    {
+      "slug": "races-of-the-dragon",
+      "created": 3,
+      "translated": 3,
+      "skipped_existing_en": 0,
+      "failed": []
+    },
+    {
+      "slug": "serpent-kingdoms",
+      "created": 3,
+      "translated": 3,
+      "skipped_existing_en": 0,
+      "failed": []
+    },
+    {
+      "slug": "dragon-compendium",
+      "created": 0,
+      "translated": 5,
+      "skipped_existing_en": 5,
+      "failed": []
+    },
+    {
+      "slug": "races-of-the-wild",
+      "created": 4,
+      "translated": 5,
+      "skipped_existing_en": 1,
+      "failed": []
+    },
+    {
+      "slug": "sandstorm",
+      "created": 5,
+      "translated": 5,
+      "skipped_existing_en": 0,
+      "failed": []
+    },
+    {
+      "slug": "monster-manual-v-3-5",
+      "created": 3,
+      "translated": 3,
+      "skipped_existing_en": 3,
+      "failed": [
+        {
+          "name": "Minotaur",
+          "pk": 1,
+          "action": "translate-failed",
+          "errors": "{\"combat\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+        },
+        {
+          "name": "Orc",
+          "pk": 8,
+          "action": "translate-failed",
+          "errors": "{\"combat\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+        }
+      ]
+    },
+    {
+      "slug": "races-of-stone",
+      "created": 3,
+      "translated": 6,
+      "skipped_existing_en": 3,
+      "failed": []
+    },
+    {
+      "slug": "oriental-adventures",
+      "created": 0,
+      "translated": 7,
+      "skipped_existing_en": 7,
+      "failed": []
+    },
+    {
+      "slug": "player-s-handbook-v-3-5",
+      "created": 0,
+      "translated": 6,
+      "skipped_existing_en": 7,
+      "failed": []
+    },
+    {
+      "slug": "stormwrack",
+      "created": 8,
+      "translated": 8,
+      "skipped_existing_en": 0,
+      "failed": []
+    },
+    {
+      "slug": "races-of-destiny",
+      "created": 3,
+      "translated": 8,
+      "skipped_existing_en": 7,
+      "failed": [
+        {
+          "name": "Aasimar",
+          "pk": 17,
+          "action": "translate-failed",
+          "errors": "{\"combat\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+        },
+        {
+          "name": "Tiefling",
+          "pk": 20,
+          "action": "translate-failed",
+          "errors": "{\"combat\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+        }
+      ]
+    },
+    {
+      "slug": "dragon-magic",
+      "created": 12,
+      "translated": 12,
+      "skipped_existing_en": 0,
+      "failed": []
+    },
+    {
+      "slug": "forgotten-realms-campaign-setting",
+      "created": 22,
+      "translated": 23,
+      "skipped_existing_en": 1,
+      "failed": []
+    },
+    {
+      "slug": "races-of-faerun",
+      "created": 35,
+      "translated": 35,
+      "skipped_existing_en": 0,
+      "failed": []
+    }
+  ],
+  "after": {
+    "total": 160,
+    "pt": 155,
+    "by_book": {
+      "Forgotten Realms Campaign Setting": 23,
+      "Races of Destiny": 10,
+      "Races of Faerun": 35,
+      "Stormwrack": 8,
+      "Sandstorm": 5,
+      "Book of Exalted Deeds": 1,
+      "Monster Manual v.3.5": 6,
+      "Races of the Wild": 5,
+      "Races of Stone": 6,
+      "Dragon Magic": 12,
+      "Dragon Compendium": 5,
+      "Races of the Dragon": 3,
+      "Expanded Psionics Handbook": 9,
+      "Player's Handbook v.3.5": 7,
+      "Monster Manual III": 2,
+      "Drow of the Underdark": 1,
+      "Savage Species": 3,
+      "Oriental Adventures": 7,
+      "Book of Vile Darkness": 2,
+      "Races of Eberron": 1,
+      "Underdark": 1,
+      "Magic of Incarnum": 1,
+      "Eberron Campaign Setting": 1,
+      "Monster Manual": 3,
+      "Serpent Kingdoms": 3
+    }
+  }
+}

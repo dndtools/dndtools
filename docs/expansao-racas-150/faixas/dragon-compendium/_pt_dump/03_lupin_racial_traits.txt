@@ -1,0 +1,29 @@
+* *Humanóide Monstruoso:* Como humanóides monstruosos, lupins são imunes a magias que só afetam humanóides, como _encantar pessoa_ e _imobilizar pessoa._
+
+* *Médio:* Como criaturas Médias, lupins não têm bônus ou penalidades especiais devido ao tamanho.
+
+* O deslocamento terrestre base do lupin é 9 m.
+
+* *Visão no escuro:* Lupins podem ver no escuro a até 18 m. Visão no escuro é apenas em preto e branco, mas fora isso é como a visão normal, e lupins funcionam bem sem luz alguma.
+
+* *Olfato Aguçado:* De muitas formas, o olfato aguçado de um lupin funciona como a habilidade faro, mas sem a natureza automática do faro. O nariz de um lupin permite-lhe localizar e identificar certas raças e criaturas pelo cheiro, e auxiliá-lo no rastreamento.
+
+Um lupin automaticamente tem direito a tentar um teste de Sabedoria CD 10 para detectar um licantropo a até 9 m, independentemente da forma que a criatura assuma. Se o licantropo estiver a favor do vento, o alcance em que um lupin pode detectá-lo dobra. Se estiver contra o vento, o alcance é reduzido pela metade.
+
+Um lupin tem melhor capacidade de detectar e distinguir os cheiros de criaturas do que um humano. Isso dá ao lupin um bônus racial de +5 em testes de Observar feitos para opor-se ao teste de Disfarce de um indivíduo conhecido se o indivíduo chegar a 1,5 m.
+
+Um lupin a 1,5 m de uma criatura invisível ou oculta tem direito a um teste de Sabedoria CD 10 como uma ação livre para precisarar essa criatura.
+
+Um lupin ganha um bônus racial de +2 em todos os testes de Sobrevivência feitos para seguir rastros. Lupins não podem rastrear apenas pelo cheiro, mas as pistas olfativas que encontram auxiliam suas técnicas de rastreamento.
+
+* Lupins sofrem uma penalidade de -2 em todos os Testes de Resistência contra ataques baseados em odor (como uma magia nuvem nauseante ou o fedor de um ghast).
+
+* *Cavaleiro Experiente:* Lupins sempre consideram Cavalgar uma perícia de classe, e ganham um bônus de +2 em todos os testes de Cavalgar. Lupins dependem de montarias fortes ao fazer seus deslocamentos nômades anuais, e mesmo lupins estabelecidos compram um cavalo assim que podem.
+
+* Bônus de +1 nas jogadas de ataque e jogadas de dano contra lobisomens. Assim que são desmamados, lupins começam a aprender técnicas para lutar contra seus antigos inimigos.
+
+* Bônus de +2 em testes de Ouvir: Lupins têm um senso de audição aguçado.
+
+* *Idiomas Automáticos:* Comum e Lupin. Idiomas bônus: Élfico, Gnoll, Gnomo, Goblin, Halfling e Silvestre. Lupins tendem a aprender os idiomas tanto de seus inimigos quanto de seus amigos.
+
+* *Classe favorecida:* Ranger. A classe de ranger de um lupin multiclasse não conta ao determinar se ele sofre uma penalidade de pontos de experiência por multiclasse. Os sentidos aguçados dos lupins os tornam rastreadores naturais. Rangers lupin podem escolher humanóide (metamorfo) como um inimigo predileto.

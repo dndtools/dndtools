@@ -1,0 +1,124 @@
+[
+  {
+    "batch": "book-of-exalted-deeds",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "book-of-vile-darkness",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "dragon-compendium",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "dragon-magic",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "drow-of-the-underdark",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "eberron-campaign-setting",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "forgotten-realms-campaign-setting",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "magic-of-incarnum",
+    "fields_changed": 0,
+    "leftover_samples": [
+      "tentam soulborns, paladinos, r"
+    ]
+  },
+  {
+    "batch": "monster-manual",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "monster-manual-iii",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "monster-manual-v-3-5",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "oriental-adventures",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "player-s-handbook-v-3-5",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "races-of-destiny",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "races-of-eberron",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "races-of-faerun",
+    "fields_changed": 15,
+    "leftover_samples": []
+  },
+  {
+    "batch": "races-of-stone",
+    "fields_changed": 1,
+    "leftover_samples": []
+  },
+  {
+    "batch": "races-of-the-dragon",
+    "fields_changed": 2,
+    "leftover_samples": []
+  },
+  {
+    "batch": "races-of-the-wild",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "sandstorm",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "savage-species",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "serpent-kingdoms",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "stormwrack",
+    "fields_changed": 0,
+    "leftover_samples": []
+  },
+  {
+    "batch": "underdark",
+    "fields_changed": 0,
+    "leftover_samples": []
+  }
+]

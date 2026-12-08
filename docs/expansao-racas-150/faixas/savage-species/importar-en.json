@@ -1,0 +1,101 @@
+{
+  "rulebook": "Savage Species",
+  "rulebook_id": 47,
+  "counts": {
+    "total": 2,
+    "create": 1,
+    "translate_only": 1,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Half-ogre",
+      "source_reference": "Savage Species, p. 217.",
+      "rulebook": "Savage Species",
+      "rulebook_id": 47,
+      "page": 217,
+      "description": "Half-ogres are taller than humans or half-orcs, but not as tall as pure-blood ogres. Their skin color ranges from dull yellow to dull brown. Their thick hides sport patches of dark, warty bumps, and they generally have dark hair.",
+      "racial_traits": "* Darkvision: Half-ogres have darkvision with a range of 60 feet.\n\n* Giant Blood: For all special abilities and effects, a half-ogre is considered a giant. Half-ogres can use giant weapons and magic items with racially specific giant powers as if they were giants.",
+      "combat": "",
+      "size": "Large",
+      "space": 10,
+      "reach": 10,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Giant",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Giant"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/half-ogres-40",
+      "edition": "Supplementals (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Pixie (Sprite)",
+      "source_reference": "Savage Species, p. 190.",
+      "rulebook": "Savage Species",
+      "rulebook_id": 47,
+      "page": 190,
+      "description": "Pixies are pranksters and greatly enjoy leading travelers astray, but some break out of this simple mentality and try to learn more about their world, seek great treasures, or avenge a particular insult to themselves, their people, or their homeland. With their natural ability to fly, sense thoughts, disrupt enemy magic, and become invisible, pixies are formidable creatures when angered. They are good choices for players who like to play mischievous characters and want some magic to carry out their plans.\n\nDespite their size, full-grown pixies can be very dangerous. Their magical powers and high number of skill points and feats are responsible for their total ECL of 5, but their low Hit Dice are their greatest drawback. The class is built around scaling the spell-like abilities, and their natural invisibility isn’t introduced until 4th level. At the highest level of the class are the most powerful spell-like abilities and spell resistance.",
+      "racial_traits": "* As Small creatures, pixies gain a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on Hide checks, but they must use smaller weapons than Medium-size creatures do, and their lifting and carrying limits are three-quarters of those of Medium-size characters.\n\n* Low-Light Vision: Pixies can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.\n\n* Skills: +2 racial bonus on Listen, Search, and Spot checks.\n\n* Automatic Languages: Common and Sylvan.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Fey",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Sylvan"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/pixie-sprite-22",
+      "edition": "Supplementals (3.0)",
+      "quest_match": {
+        "id": 22,
+        "name": "Pixie (Sprite)",
+        "slug": "pixie-sprite",
+        "book": "Savage Species",
+        "book_slug": "savage-species",
+        "edition": "Supplementals (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    }
+  ]
+}

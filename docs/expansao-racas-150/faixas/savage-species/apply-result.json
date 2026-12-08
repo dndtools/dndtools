@@ -1,0 +1,26 @@
+{
+  "book": "Savage Species",
+  "book_id": 47,
+  "created": 1,
+  "translated": 2,
+  "skipped_existing_en": 1,
+  "relations": 1,
+  "results": [
+    {
+      "name": "Half-ogre",
+      "pk": 56,
+      "action": "created",
+      "url": "/races/savage-species--47/half-ogre-2--56/"
+    },
+    {
+      "name": "Half-ogre",
+      "pk": 56,
+      "action": "translated"
+    },
+    {
+      "name": "Pixie (Sprite)",
+      "pk": 22,
+      "action": "translated"
+    }
+  ]
+}

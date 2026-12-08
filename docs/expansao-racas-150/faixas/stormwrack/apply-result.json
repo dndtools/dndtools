@@ -1,0 +1,98 @@
+{
+  "book": "Stormwrack",
+  "book_id": 87,
+  "created": 8,
+  "translated": 8,
+  "skipped_existing_en": 0,
+  "relations": 12,
+  "results": [
+    {
+      "name": "Aquatic Elf",
+      "pk": 81,
+      "action": "created",
+      "url": "/races/stormwrack--87/aquatic-elf--81/"
+    },
+    {
+      "name": "Aquatic Elf",
+      "pk": 81,
+      "action": "translated"
+    },
+    {
+      "name": "Aquatic Half-Elf",
+      "pk": 82,
+      "action": "created",
+      "url": "/races/stormwrack--87/aquatic-half-elf--82/"
+    },
+    {
+      "name": "Aquatic Half-Elf",
+      "pk": 82,
+      "action": "translated"
+    },
+    {
+      "name": "Aventi",
+      "pk": 83,
+      "action": "created",
+      "url": "/races/stormwrack--87/aventi--83/"
+    },
+    {
+      "name": "Aventi",
+      "pk": 83,
+      "action": "translated"
+    },
+    {
+      "name": "Darfellan",
+      "pk": 84,
+      "action": "created",
+      "url": "/races/stormwrack--87/darfellan--84/"
+    },
+    {
+      "name": "Darfellan",
+      "pk": 84,
+      "action": "translated"
+    },
+    {
+      "name": "Hadozee",
+      "pk": 85,
+      "action": "created",
+      "url": "/races/stormwrack--87/hadozee--85/"
+    },
+    {
+      "name": "Hadozee",
+      "pk": 85,
+      "action": "translated"
+    },
+    {
+      "name": "Seacliff Dwarf",
+      "pk": 86,
+      "action": "created",
+      "url": "/races/stormwrack--87/seacliff-dwarf--86/"
+    },
+    {
+      "name": "Seacliff Dwarf",
+      "pk": 86,
+      "action": "translated"
+    },
+    {
+      "name": "Shoal Halfling",
+      "pk": 87,
+      "action": "created",
+      "url": "/races/stormwrack--87/shoal-halfling--87/"
+    },
+    {
+      "name": "Shoal Halfling",
+      "pk": 87,
+      "action": "translated"
+    },
+    {
+      "name": "Wavecrest Gnome",
+      "pk": 88,
+      "action": "created",
+      "url": "/races/stormwrack--87/wavecrest-gnome--88/"
+    },
+    {
+      "name": "Wavecrest Gnome",
+      "pk": 88,
+      "action": "translated"
+    }
+  ]
+}

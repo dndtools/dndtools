@@ -1,0 +1,395 @@
+{
+  "book": "Races of Faerun",
+  "book_id": 23,
+  "created": 35,
+  "translated": 35,
+  "skipped_existing_en": 0,
+  "relations": 51,
+  "results": [
+    {
+      "name": "Aquatic Elf",
+      "pk": 126,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/aquatic-elf-2--126/"
+    },
+    {
+      "name": "Aquatic Elf",
+      "pk": 126,
+      "action": "translated"
+    },
+    {
+      "name": "Aquatic Half-Elf",
+      "pk": 127,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/aquatic-half-elf-2--127/"
+    },
+    {
+      "name": "Aquatic Half-Elf",
+      "pk": 127,
+      "action": "translated"
+    },
+    {
+      "name": "Arctic Dwarf",
+      "pk": 128,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/arctic-dwarf--128/"
+    },
+    {
+      "name": "Arctic Dwarf",
+      "pk": 128,
+      "action": "translated"
+    },
+    {
+      "name": "Avariel",
+      "pk": 129,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/avariel--129/"
+    },
+    {
+      "name": "Avariel",
+      "pk": 129,
+      "action": "translated"
+    },
+    {
+      "name": "Bugbear",
+      "pk": 130,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/bugbear-2--130/"
+    },
+    {
+      "name": "Bugbear",
+      "pk": 130,
+      "action": "translated"
+    },
+    {
+      "name": "Deep Gnome",
+      "pk": 131,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/deep-gnome-2--131/"
+    },
+    {
+      "name": "Deep Gnome",
+      "pk": 131,
+      "action": "translated"
+    },
+    {
+      "name": "Dekanter Goblin",
+      "pk": 132,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/dekanter-goblin--132/"
+    },
+    {
+      "name": "Dekanter Goblin",
+      "pk": 132,
+      "action": "translated"
+    },
+    {
+      "name": "Drow",
+      "pk": 133,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/drow-3--133/"
+    },
+    {
+      "name": "Drow",
+      "pk": 133,
+      "action": "translated"
+    },
+    {
+      "name": "Forest Gnome",
+      "pk": 134,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/forest-gnome--134/"
+    },
+    {
+      "name": "Forest Gnome",
+      "pk": 134,
+      "action": "translated"
+    },
+    {
+      "name": "Ghostwise Halfling",
+      "pk": 135,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/ghostwise-halfling-2--135/"
+    },
+    {
+      "name": "Ghostwise Halfling",
+      "pk": 135,
+      "action": "translated"
+    },
+    {
+      "name": "Goblin",
+      "pk": 136,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/goblin-2--136/"
+    },
+    {
+      "name": "Goblin",
+      "pk": 136,
+      "action": "translated"
+    },
+    {
+      "name": "Gold Dwarf",
+      "pk": 137,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/gold-dwarf-2--137/"
+    },
+    {
+      "name": "Gold Dwarf",
+      "pk": 137,
+      "action": "translated"
+    },
+    {
+      "name": "Gray Dwarf",
+      "pk": 138,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/gray-dwarf-2--138/"
+    },
+    {
+      "name": "Gray Dwarf",
+      "pk": 138,
+      "action": "translated"
+    },
+    {
+      "name": "Gray Orc",
+      "pk": 139,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/gray-orc--139/"
+    },
+    {
+      "name": "Gray Orc",
+      "pk": 139,
+      "action": "translated"
+    },
+    {
+      "name": "Half-Drow",
+      "pk": 140,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/half-drow-2--140/"
+    },
+    {
+      "name": "Half-Drow",
+      "pk": 140,
+      "action": "translated"
+    },
+    {
+      "name": "Half-Elf",
+      "pk": 141,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/half-elf-3--141/"
+    },
+    {
+      "name": "Half-Elf",
+      "pk": 141,
+      "action": "translated"
+    },
+    {
+      "name": "Half-Orc",
+      "pk": 142,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/half-orc-3--142/"
+    },
+    {
+      "name": "Half-Orc",
+      "pk": 142,
+      "action": "translated"
+    },
+    {
+      "name": "Hobgoblin",
+      "pk": 143,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/hobgoblin-2--143/"
+    },
+    {
+      "name": "Hobgoblin",
+      "pk": 143,
+      "action": "translated"
+    },
+    {
+      "name": "Kir-Lanan",
+      "pk": 144,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/kir-lanan--144/"
+    },
+    {
+      "name": "Kir-Lanan",
+      "pk": 144,
+      "action": "translated"
+    },
+    {
+      "name": "Lizardfolk",
+      "pk": 145,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/lizardfolk--145/"
+    },
+    {
+      "name": "Lizardfolk",
+      "pk": 145,
+      "action": "translated"
+    },
+    {
+      "name": "Lycanthrope",
+      "pk": 146,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/lycanthrope--146/"
+    },
+    {
+      "name": "Lycanthrope",
+      "pk": 146,
+      "action": "translated"
+    },
+    {
+      "name": "Moon Elf",
+      "pk": 147,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/moon-elf-2--147/"
+    },
+    {
+      "name": "Moon Elf",
+      "pk": 147,
+      "action": "translated"
+    },
+    {
+      "name": "Mountain Orc",
+      "pk": 148,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/mountain-orc--148/"
+    },
+    {
+      "name": "Mountain Orc",
+      "pk": 148,
+      "action": "translated"
+    },
+    {
+      "name": "Orog",
+      "pk": 149,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/orog--149/"
+    },
+    {
+      "name": "Orog",
+      "pk": 149,
+      "action": "translated"
+    },
+    {
+      "name": "Rock Gnome",
+      "pk": 150,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/rock-gnome-2--150/"
+    },
+    {
+      "name": "Rock Gnome",
+      "pk": 150,
+      "action": "translated"
+    },
+    {
+      "name": "Shade",
+      "pk": 151,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/shade--151/"
+    },
+    {
+      "name": "Shade",
+      "pk": 151,
+      "action": "translated"
+    },
+    {
+      "name": "Shield Dwarf",
+      "pk": 152,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/shield-dwarf-2--152/"
+    },
+    {
+      "name": "Shield Dwarf",
+      "pk": 152,
+      "action": "translated"
+    },
+    {
+      "name": "Sun Elf",
+      "pk": 153,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/sun-elf-2--153/"
+    },
+    {
+      "name": "Sun Elf",
+      "pk": 153,
+      "action": "translated"
+    },
+    {
+      "name": "Urdunnir Dwarf",
+      "pk": 154,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/urdunnir-dwarf--154/"
+    },
+    {
+      "name": "Urdunnir Dwarf",
+      "pk": 154,
+      "action": "translated"
+    },
+    {
+      "name": "Wemic",
+      "pk": 155,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/wemic--155/"
+    },
+    {
+      "name": "Wemic",
+      "pk": 155,
+      "action": "translated"
+    },
+    {
+      "name": "Wild Dwarf",
+      "pk": 156,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/wild-dwarf--156/"
+    },
+    {
+      "name": "Wild Dwarf",
+      "pk": 156,
+      "action": "translated"
+    },
+    {
+      "name": "Wild Elf",
+      "pk": 157,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/wild-elf-3--157/"
+    },
+    {
+      "name": "Wild Elf",
+      "pk": 157,
+      "action": "translated"
+    },
+    {
+      "name": "Wood Elf",
+      "pk": 158,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/wood-elf-3--158/"
+    },
+    {
+      "name": "Wood Elf",
+      "pk": 158,
+      "action": "translated"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "pk": 159,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/yuan-ti-pureblood-3--159/"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "pk": 159,
+      "action": "translated"
+    },
+    {
+      "name": "Yuan-Ti (Tainted One)",
+      "pk": 160,
+      "action": "created",
+      "url": "/races/races-of-faerun--23/yuan-ti-tainted-one-2--160/"
+    },
+    {
+      "name": "Yuan-Ti (Tainted One)",
+      "pk": 160,
+      "action": "translated"
+    }
+  ]
+}

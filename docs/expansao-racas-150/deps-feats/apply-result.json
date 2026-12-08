@@ -1,0 +1,276 @@
+{
+  "kind": "Feat",
+  "translated": 23,
+  "skipped": 26,
+  "failed": 0,
+  "results": [
+    {
+      "pk": 78,
+      "name": "Animal Friends",
+      "action": "translated",
+      "url": "/feats/races-of-faerun--23/animal-friends--78/"
+    },
+    {
+      "pk": 87,
+      "name": "Arachnid Rider",
+      "action": "pt-already"
+    },
+    {
+      "pk": 165,
+      "name": "Azerblood",
+      "action": "pt-already"
+    },
+    {
+      "pk": 181,
+      "name": "Batrider",
+      "action": "pt-already"
+    },
+    {
+      "pk": 224,
+      "name": "Blind-Fight",
+      "action": "translated",
+      "url": "/feats/players-handbook-v35--6/blind-fight--224/"
+    },
+    {
+      "pk": 235,
+      "name": "Blooded",
+      "action": "translated",
+      "url": "/feats/players-guide-to-faerun--22/blooded--235/"
+    },
+    {
+      "pk": 271,
+      "name": "Breathing Link",
+      "action": "translated",
+      "url": "/feats/races-of-faerun--23/breathing-link--271/"
+    },
+    {
+      "pk": 520,
+      "name": "Daylight Adaptation",
+      "action": "translated",
+      "url": "/feats/players-guide-to-faerun--22/daylight-adaptation--520/"
+    },
+    {
+      "pk": 549,
+      "name": "Deepening Darkness",
+      "action": "pt-already"
+    },
+    {
+      "pk": 632,
+      "name": "Disentangler",
+      "action": "pt-already"
+    },
+    {
+      "pk": 764,
+      "name": "Drow Eyes",
+      "action": "translated",
+      "url": "/feats/races-of-faerun--23/drow-eyes--764/"
+    },
+    {
+      "pk": 3320,
+      "name": "Expertise",
+      "action": "translated",
+      "url": "/feats/players-handbook-30--106/expertise--3320/"
+    },
+    {
+      "pk": 1035,
+      "name": "Extra Silence",
+      "action": "translated",
+      "url": "/feats/races-of-stone--82/extra-silence--1035/"
+    },
+    {
+      "pk": 1155,
+      "name": "Flyby Attack",
+      "action": "translated",
+      "url": "/feats/monster-compendium-monsters-of-faerun--21/flyby-attack--1155/"
+    },
+    {
+      "pk": 1153,
+      "name": "Flyby Attack",
+      "action": "translated",
+      "url": "/feats/monster-manual-v35--5/flyby-attack--1153/"
+    },
+    {
+      "pk": 1177,
+      "name": "Forest Gnome Phantasist",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1221,
+      "name": "Gift of Tongues",
+      "action": "translated",
+      "url": "/feats/races-of-faerun--23/gift-of-tongues--1221/"
+    },
+    {
+      "pk": 1334,
+      "name": "Hammer Fist",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1351,
+      "name": "Headlong Rush",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1364,
+      "name": "Heat Endurance",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1390,
+      "name": "Highborn Drow",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1412,
+      "name": "Hover",
+      "action": "translated",
+      "url": "/feats/monster-manual-ii--45/hover--1412/"
+    },
+    {
+      "pk": 1493,
+      "name": "Improved Flight",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1514,
+      "name": "Improved Levitation",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1686,
+      "name": "Iron Mind",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1688,
+      "name": "Iron Will",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1704,
+      "name": "Jungle Stamina",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1732,
+      "name": "Landwalker",
+      "action": "translated",
+      "url": "/feats/races-of-faerun--23/landwalker--1732/"
+    },
+    {
+      "pk": 1784,
+      "name": "Lolth's Blessing",
+      "action": "pt-already"
+    },
+    {
+      "pk": 1930,
+      "name": "Metallurgy",
+      "action": "pt-already"
+    },
+    {
+      "pk": 2098,
+      "name": "Oral History",
+      "action": "pt-already"
+    },
+    {
+      "pk": 2380,
+      "name": "Rapid Swimming",
+      "action": "translated",
+      "url": "/feats/races-of-faerun--23/rapid-swimming--2380/"
+    },
+    {
+      "pk": 2466,
+      "name": "Rock Gnome Trickster",
+      "action": "pt-already"
+    },
+    {
+      "pk": 2476,
+      "name": "Run",
+      "action": "translated",
+      "url": "/feats/players-handbook-v35--6/run--2476/"
+    },
+    {
+      "pk": 2624,
+      "name": "Silencing Strike",
+      "action": "pt-already"
+    },
+    {
+      "pk": 2638,
+      "name": "Skill Focus",
+      "action": "translated",
+      "url": "/feats/players-handbook-v35--6/skill-focus--2638/"
+    },
+    {
+      "pk": 2643,
+      "name": "Skyrider",
+      "action": "pt-already"
+    },
+    {
+      "pk": 2733,
+      "name": "Spirited Charge",
+      "action": "translated",
+      "url": "/feats/players-handbook-v35--6/spirited-charge--2733/"
+    },
+    {
+      "pk": 2765,
+      "name": "Stealthy",
+      "action": "pt-already"
+    },
+    {
+      "pk": 2780,
+      "name": "Stoneblood",
+      "action": "translated",
+      "url": "/feats/races-of-faerun--23/stoneblood--2780/"
+    },
+    {
+      "pk": 2781,
+      "name": "Stoneshaper",
+      "action": "pt-already"
+    },
+    {
+      "pk": 2782,
+      "name": "Stonewalker Fist",
+      "action": "translated",
+      "url": "/feats/races-of-faerun--23/stonewalker-fist--2782/"
+    },
+    {
+      "pk": 2832,
+      "name": "Summon Earth Elemental",
+      "action": "pt-already"
+    },
+    {
+      "pk": 2855,
+      "name": "Survivor",
+      "action": "translated",
+      "url": "/feats/players-guide-to-faerun--22/survivor--2855/"
+    },
+    {
+      "pk": 2862,
+      "name": "Swarmfighting",
+      "action": "pt-already"
+    },
+    {
+      "pk": 2948,
+      "name": "Toughness",
+      "action": "translated",
+      "url": "/feats/players-handbook-v35--6/toughness--2948/"
+    },
+    {
+      "pk": 2952,
+      "name": "Track",
+      "action": "translated",
+      "url": "/feats/players-handbook-v35--6/track--2952/"
+    },
+    {
+      "pk": 2954,
+      "name": "Trample",
+      "action": "translated",
+      "url": "/feats/players-handbook-v35--6/trample--2954/"
+    },
+    {
+      "pk": 3093,
+      "name": "Water Adaptation",
+      "action": "pt-already"
+    }
+  ]
+}

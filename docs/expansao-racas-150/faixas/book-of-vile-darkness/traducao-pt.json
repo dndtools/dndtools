@@ -1,0 +1,19 @@
+{
+  "rulebook": "Book of Vile Darkness",
+  "rows": [
+    {
+      "name": "Jerren",
+      "name_pt": "Jerren",
+      "description": "Jerren são halflings, embora detestem esse nome. Há cerca de duzentos anos, os Jerren eram halflings nômades típicos que habitavam uma ampla pradaria. Toda primavera, eram atacados por goblins e bugbears das colinas próximas. Essas investidas custavam caro aos Jerren em vidas e comida, ameaçando eventualmente destruir os halflings por completo. Os líderes dos vários clãs Jerren reuniram-se em um inverno e tomaram uma decisão cruel. Convocaram todos os conjuradores entre os Jerren e deram-lhes acesso a magia corrupta obtida de uma fonte secreta. Armaram cada guerreiro com venenos terríveis e armas feitas para espalhar doença e peste entre os goblinoides.\n\nNa primavera seguinte, a guerra entre os Jerren e seus inimigos ameaçou aniquilar ambos os lados. Sangue manchou a pradaria. Mesmo com as novas táticas, os Jerren teriam perdido, não fosse a decisão anterior abrir a porta a ainda mais malevolência. Em breve os halflings cometiam atrocidades contra os inimigos que até goblins e bugbears achavam repulsivas. Quando estes se retiraram para as colinas, os Jerren os seguiram. Logo tudo o que restava dos goblinoides eram cabeças em estacas espalhadas pelas colinas e cenas macabras que sugeriam sacrifícios sangrentos feitos a deuses malignos.\n\nHoje, as planícies são habitadas por bandos terríveis de halflings cruéis que buscam superar, alimentar-se e corromper todos aqueles que conseguem caçar e capturar. Todos os viajantes e habitantes da pradaria temem os caçadores Jerren.",
+      "racial_traits": "* +2 Destreza, —2 Força: Jerren são rápidos, ágeis e hábeis com armas de longo alcance, mas são Pequenos e, portanto, não tão fortes quanto outros humanóides.\n\n* Bônus racial de +2 em testes de Intimidar, Blefar e Furtividade. Jerren são assustadores, mentirosos e furtivos.\n\n* Bônus racial de +1 em todos os testes de resistência. Jerren são surpreendentemente capazes de evitar contratempos.\n\n* Bônus de moral de +2 em testes de resistência contra medo. (Este bônus se acumula com o bônus de +1 dos Jerren em testes de resistência em geral.)\n\n* Bônus racial de +1 nas jogadas de ataque com arma de arremesso. Jerren se deleitam em causar dano à distância.\n\n* Bônus racial de +2 em testes de Ouvir. Jerren são bastante hábeis em ouvir segredos.",
+      "combat": ""
+    },
+    {
+      "name": "Vashar",
+      "name_pt": "Vashar",
+      "description": "Vasharans são humanos, mas estão para os outros humanos como os drow estão para os elfos. Em uma sociedade humana normal, indivíduos malignos se misturam entre pessoas neutras e boas, mas os Vasharans são malignos como raça. Raramente se chamam de malignos, mas não se opõem a que outros lhes apliquem esse rótulo. Afirmam estar além de tais termos.\n\nTodos os Vasharans nascem do estupro, da raiva e da dor. Entendem apenas ódio, egoísmo e ganância. Ainda assim, por mais que amem matar e mutilar, um objetivo alimenta suas almas com ainda mais força: o deicídio. Os Vasharans querem matar as divindades que os criaram. Essa fome ardente pela morte dos deuses os mantém unidos como uma sociedade relutante. Embora Vasharans às vezes matem outros Vasharans, isso é um ato raro apesar de sua natureza sanguinária, destrutiva e totalmente imoral.",
+      "racial_traits": "* Por serem abjetos até o âmago, cada Vasharan recebe 1 talento abjeto extra no 1º nível.\n\n* Um Vasharan recebe 4 pontos de perícia extras no 1º nível e 1 ponto de perícia extra em cada nível adicional. Como os humanos, são versáteis e capazes. (Os 4 pontos de perícia no primeiro nível são adicionados como bônus, não multiplicados.)\n\n* Idioma Automático: Comum. Idiomas Bônus: Qualquer (exceto idiomas secretos como o Druídico).",
+      "combat": ""
+    }
+  ]
+}

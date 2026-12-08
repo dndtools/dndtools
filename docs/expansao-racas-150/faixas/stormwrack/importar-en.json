@@ -1,0 +1,330 @@
+{
+  "rulebook": "Stormwrack",
+  "rulebook_id": 87,
+  "counts": {
+    "total": 8,
+    "create": 8,
+    "translate_only": 0,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Aquatic Elf",
+      "source_reference": "Stormwrack, p. 39.",
+      "rulebook": "Stormwrack",
+      "rulebook_id": 87,
+      "page": 39,
+      "description": "Aquatic elves are very striking in appearance, with skin that ranges between a light blue to a dark green. They usually have black hair and their eyes are oddly colored, ranging from an iridescent blue to gold to a white-silver hue that shines like mother-of-pearl. Their hands and feet are webbed and they boast a set of gills that runs along their collarbones and down their rib cages.",
+      "racial_traits": "* +2 Dexterity, —2 Intelligence. These adjustments replace the high elf’s ability score adjustments. Aquatic elves are as swift and coordinated in their movements as their land-based kin. While more sturdily built than most of the other elf subraces, they have little use for study.\n\n* Aquatic: An aquatic elf is a humanoid with the aquatic and elf subtypes.\n\n* An aquatic elf has a swim speed of 40 feet. An aquatic elf has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. It can always choose to take 10 on a Swim check, even if distracted or endangered. It can use the run action while swimming, provided it swims in a straight line.\n\n* Immunity to magic sleep effects, and a +2 racial saving throw bonus against enchantment spells or effects.\n\n* Gills: Aquatic elves can survive out of the water for 1 hour per point of Constitution (after that, refer to the suffocation rules on page 304 of the Dungeon Master’s Guide).\n\n* Proficient with trident, longspear, and net. This replaces the standard elf profi ciency with longsword, rapier, and bow.\n\n* Superior Low-Light Vision (Ex): Aquatic elves can see four times as far as a human in starlight, moonlight, torchlight, and similar conditions of low illumination. This trait replaces the high elf’s low-light vision.\n\n* +2 racial bonus on Listen, Search, and Spot checks. An aquatic elf who merely passes within 5 feet of a secret or concealed door is entitled to a Search check to notice it as if she were actively looking for it. An elf’s senses are so keen that she practically has a sixth sense about hidden portals.\n\n* Favored Class: \"Fighter\":/classes/fighter-93.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 40,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 40
+        }
+      ],
+      "favored": "Fighter",
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/aquatic-elf-125",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Aquatic Half-Elf",
+      "source_reference": "Stormwrack, p. 45.",
+      "rulebook": "Stormwrack",
+      "rulebook_id": 87,
+      "page": 45,
+      "description": "Coastal communities found near aquatic elf settlements occasionally have one or more half-elves. Despite the greenish or blue coloration inherited from their aquatic elf parents, the human blood runs strong, and these halfelves aren’t able to breathe water. Aquatic half-elves can also sometimes be found among the raft folk, humans who live intimately with the sea around them and might come into contact with the aquatic elves.\n\nSuch children might long for the sights of their aquatic heritage, perhaps even taking up the study of magic in order to one day experience those things and visit their elf parent’s home. They prefer to live near the ocean when they can, so that they might hear the roar of the waves.",
+      "racial_traits": "* An aquatic half-elf has a swim speed of 15 feet. An aquatic half-elf has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. He can always choose to take 10 on a Swim check, even if distracted or endangered. He can use the run action while swimming, provided he swims in a straight line.\n\n* An aquatic half-elf does not receive any bonus on Diplomacy or Gather Information checks. Unlike other half-elves, who move easily between many other folk, aquatic half-elves are more comfortable with their own company and are not as affable and outgoing as their fellows.\n\n* Sea Longing: An aquatic half-elf who remains out of sight of the sea for more than a week longs for the sea, taking a —1 penalty on Wisdom-based checks until he returns to the shore.\n\n* Automatic Languages: Common and Elven. Bonus Languages: Any (except secret languages, such as Druidic).\n\n* Favored Class: Any.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 15,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 15
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/aquatic-half-elf-128",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Aventi",
+      "source_reference": "Stormwrack, p. 34.",
+      "rulebook": "Stormwrack",
+      "rulebook_id": 87,
+      "page": 34,
+      "description": "Citizens of an ancient empire that sank beneath the ocean, the aventi adapted to their new home and now adventure both at sea and on land. A proud people who hold personal honor in high regard, the aventi can be found anywhere from the human-settled coasts to the deepest trenches of the ocean floor.\n\nAventi are little different from humans in appearance. Aventi usually stand from 5 feet to a little over 6 feet in height and weigh from 125 to 250 pounds, with men noticeably taller and heavier than women. Aventi coloration tends toward very pale, almost bluish skin to a lighter tan, with blue and green eyes and hair that ranges between a light brown to a very pale blonde. The calves and forearms of aventi feature small swimming fins that fold almost flat when the venti leaves the water. Aventi dress is very plain and sparse—most wear just enough to maintain their modesty, and some wear less than that. They are fond of pearls and soft metals that can be worked without heat, such as gold. Aventi, like humans, reach adulthood at about age 15 and rarely live more than a century.",
+      "racial_traits": "* Aquatic: Aventi are aquatic humanoids, and have the aquatic and human subtypes.\n\n* Amphibious (Ex): Aventi can breathe water or air equally well, without limitation.\n\n* Aventi have a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. They can always choose to take 10 on a Swim check, even if distracted or endangered. Aventi can use the run action while swimming, provided they swim in a straight line.\n\n* Water Spell Power (Ex): The magical ties that connect the aventi to Aventernus (see page 49) persist, untold ages since the sea god saved the aventi from extinction. As a result, spellcasting aventi have enchanced ability with water magic. An aventi’s effective caster level is +1 for spells with the water descriptor.\n\n* Human Blood: For all effects related to race, an aventi is considered a human. Aventi are just as vulnerable to special effects that affect humans as humans are, and they can use magic items that are only usable by humans.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/aventi-43",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Darfellan",
+      "source_reference": "Stormwrack, p. 37.",
+      "rulebook": "Stormwrack",
+      "rulebook_id": 87,
+      "page": 37,
+      "description": "The darfellans were once a peaceful race of hunter-gatherers who lived among the surf and sea stacks of forbidding coastlines. Then the sahuagin discovered them, beginning a century-long struggle that almost ended in the extinction of the darfellan race. The remaining darfellans are brooding wanderers who crave the chance to exact a final measure of vengeance against the sahuagin who wiped out their kin.\n\nA typical darfellan has a hulking, muscular build with a broad back, powerful arms, and a wide neck and head. A darfellan stands not much over 6 feet tall and weighs nearly 200 pounds.\n\nA darfellan’s most striking feature is his or her jetblack skin, glossy and hairless, broken by varied white markings. The size, shape, and location of the white areas distinguish family groups and quickly identify an individual’s heritage to other darfellans and those who know how to read darfellan markings. Occasionally individuals are born who are entirely black or, much more rarely, wholly white. Such births are always seen as portentous, and the children are destined to hold positions of importance among the people—whether they are so inclined or not. The appearance of an entirely white darfellan is taken as a sign of great events, and the people’s history is filled with stories of the upheavals that followed such births.",
+      "racial_traits": "*\n\n+2 Strength, -2 Dexterity: Darfellans have a powerful physique but are somewhat clumsy, especially out of the water.\n\n*\n\nA darfellan’s base land speed is 20 feet; darfellan webbed feet are more suited for moving through water than on land.\n\n*\n\nA darfellan’s base swim speed is 40 feet. A darfellan has a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. A darfellan can always choose to take 10 on a Swim check, even if distracted or endangered. A darfellan can use the run action while swimming, provided he swims in a straight line.\n\n*\n\nHold Breath (Ex): A darfellan can hold his breath for a number of rounds equal to 8 × his Constitution score before he risks drowning. For a typical darfellan, this is 96 rounds, or almost 10 minutes.\n\n*\n\nNatural Attack: A darfellan has a natural bite attack that deals 1d6 points of damage. If fighting without a weapon, a darfellan uses his bite as a primary attack, adding 1-1/2 times his Strength bonus to damage. If armed with a weapon, he can use his bite or weapon, as he chooses. When making a full attack, a darfellan normally uses the weapon as his primary attack along with the bite as a natural secondary attack (at -5 attack). If the darfellan gets extra attacks by virtue of a base attack bonus of +6 or higher, he gets them only with his primary attack.\n\n*\n\nEcholocation: In the water, a darfellan can emit a series of whistles, then instinctively pinpoint nearby creatures by hearing the echo. Darfellans have blindsense out to 20 feet, but the blindsense doesn’t extend beyond the water.\n\n*\n\nRacial Hatred: A darfellan normally exudes a brooding calm, but the mere presence of a sahuagin is enough to send the darfellan into a blood-mad fury. Darfellans gain a +2 racial bonus on attack rolls and damage rolls when fighting sahuagin.\n\n*\n\nAutomatic Languages: Darfellan. Bonus Languages: Aquan, Common.\n\n*\n\nFavored Class: Barbarian.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [],
+      "bonus_languages": [
+        "Aquan",
+        "Common"
+      ],
+      "speed": 40,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 40
+        }
+      ],
+      "favored": "Barbarian",
+      "str": 2,
+      "dex": -2,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/darfellan-44",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Hadozee",
+      "source_reference": "Stormwrack, p. 41.",
+      "rulebook": "Stormwrack",
+      "rulebook_id": 87,
+      "page": 41,
+      "description": "A race of simianlike humanoids, hadozee are often referred to as “winged deck apes.” It’s easy to see where they would come by such a moniker: they are covered in light brown fur, with a slightly stooped posture, a shaggy mane, and a fanged muzzle. And they have flaps of skin that hang beneath their arms that enable gliding, if not true flight. Because they’re also good climbers and balancers, hadozee are particularly suited for life aboard a ship sailing the seas of adventure.\n\nHadozee stand at about 5—1/2 to 6 feet tall, though they always seem slightly shorter due to their natural stooped posture. They tend to weigh between 200 and 250 pounds, most of that weight being solid muscle. Their eyes are black and glitter brightly, and their fur can range in color from a light tawny golden brown to a deep chocolate. Hadozee do not really need clothing due to their fur covering, though many who work aboard ships wear harnesses and belts for their tools and weapons. Hadozee generally have about the same life as humans, though they are considered adults a little earlier.\n\nMost fascinating of all, however, is a hadozee’s patagial flaps—flaps of skin between legs and arms, similar to those of a flying squirrel. With these patagia, the hadozee can launch herself into the air and glide for significant distances. It is not uncommon for hadozee in the rigging of ships not to bother climbing down, but simply throw themselves into the air and glide to another part of the ship.",
+      "racial_traits": "* Gliding: Hadozee can use their arm-flaps to glide, negating damage from a fall of any height and allowing them to travel 20 feet horizontally for every 5 feet of descent. A hadozee glides at a speed of 40 feet (average maneuverability).\n\n* +4 racial bonus on Balance and Climb checks: Hadozee are natural climbers and have no fear of narrow pathways. A hadozee does not lose her Dexterity bonus to AC while climbing and can climb unimpeded while holding something in one hand.\n\n* Favored Class: \"Rogue\":/classes/rogue-97.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Rogue",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/hadozee-124",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Seacliff Dwarf",
+      "source_reference": "Stormwrack, p. 44.",
+      "rulebook": "Stormwrack",
+      "rulebook_id": 87,
+      "page": 44,
+      "description": "Some clans of dwarves settled not in the mountain delves favored by most of their race but in the tall, impregnable cliffs that overlook the sea. These seacliff dwarves are considered by other dwarves to all be salt beards, though in truth most of them prefer the safety and security of their subterranean homes as much as any other dwarf. The difference is that those rare few among them who would be salt beards don’t have far to go.\n\nAll seacliff dwarves are good swimmers, as behooves folk whose lower passages can fill with seawater during major storms. Living areas and the like are always situated well above even the highest such waterline.",
+      "racial_traits": "* +2 Constitution, —2 Charisma: Seacliff dwarves are stout and tough but tend to be gruff and reserved.\n\n* Medium: As Medium creatures, Seacliff dwarves have no special bonuses or penalties due to their size.\n\n* A seacliff dwarf’s base land speed is 20 feet. However, they can move at this speed even when wearing medium or heavy armor or whose speed is reduced in such conditions).\n\n* Darkvision: Seacliff dwarves can see in the dark up to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and dwarves can function just fine with no light at all.\n\n* Stonecunning: This ability grants a seacliff dwarf a +2 racial bonus on Search checks to notice unusual stonework, such as sliding walls, stonework traps, new construction (even when built to match the old), unsafe stone surfaces, shaky stone ceilings, and the like. Something that isn’t stone but that is disguised as stone also counts as unusual stonework. A seacliff dwarf who merely comes within 10 feet of unusual stonework can make a Search check as if he were actively searching, and a dwarf can use the Search skill to find stonework traps as a rogue can. A seacliff dwarf can also intuit depth, sensing his approximate depth underground as naturally as a human can sense which way is up. Seacliff Dwarves have a sixth sense about stonework, an innate ability that they get plenty of opportunity to practice and hone in their underground homes.\n\n* Weapon Familiarity: Seacliff Dwarves may treat dwarven waraxes and dwarven urgroshes (see Chapter 7:Equipment) as martial weapons, rather than exotic weapons.\n\n* Stability: Seacliff Dwarves are exceptionally stable on their feet. A Seacliff dwarf gains a +4 bonus on ability checks made to resist being bull rushed or tripped when standing on the ground (but not when climbing, flying, riding, or otherwise not standing firmly on the ground).\n\n* \u0001+2 racial bonus on saving throws against poison: Seacliff Dwarves are hardy and resistant to toxins.\n\n* +2 racial bonus on saving throws against spells and spell-like effects: Seacliff dwarves have an innate resistance to magic spells.\n\n* Strong Swimmers: Seacliff dwarves gain a +2 racial bonus on \"Swim\":/skills/swim checks. Additionally, a seacliff dwarf doubles his Constitution score for the purposes of determining how long he can hold his breath before he must begin making checks against suffocation (see the \"Dungeon Master’s Guide\":/rulebooks/dungeon-masters-guide-v35, page 304 for details on holding one’s breath).\n\n* +4 dodge bonus to Armor Class against monsters of the giant type (such as ogres, trolls, and hill giants): This bonus represents special training that seacliff dwarves undergo, during which they learn tricks that previous generations developed in their battles with giants. Any time a creature loses its Dexterity bonus (if any) to Armor Class, such as when it’s caught flat-footed, it loses its dodge bonus, too. The Monster Manual has information on which creatures are of the giant type.\n\n* +2 racial bonus on \"Appraise\":/skills/appraise checks that are related to stone or metal items: Seacliff Dwarves are familiar with valuable items of all kinds, especially those made of stone or metal.\n\n* +2 racial bonus on \"Craft\":/skills/craft checks that are related to stone or metal: Seacliff Dwarves are especially capable with stonework and metalwork.\u0001\n\n* Favored Class: \"Fighter\":/classes/spellcaster/ . A multiclass Seacliff dwarf’s fighter class does not count when determining whether he takes an experience point penalty for multiclassing. (see XP for Multiclass Characters, page 60). Dwarven culture extols the virtues of battle, and the vocation comes easily to Seacliff dwarves.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Dwarven"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": "Fighter",
+      "str": 0,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/seacliff-dwarf-126",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Shoal Halfling",
+      "source_reference": "Stormwrack, p. 45.",
+      "rulebook": "Stormwrack",
+      "rulebook_id": 87,
+      "page": 45,
+      "description": "In the greenwater parts of the sea, those middle areas between land and true bluewater deep ocean, there can be found communities of shoal halflings, a subrace of amphibious half ling folk. Capable of breathing both water and air, shoal halflings dwell in the waters that lie between sandbars off a coast. Their homes are constructed of natural building materials along the bottom of these areas. The homes themselves are constructed as domes that end up covered in sand and coral, disguising them quite well.\n\nShoal halflings are a freckled tan, allowing them to blend quite well with sand patterns in the shallows where they dwell. Their hair is dark, ranging between a deep black to a dark greenish hue, and their eyes tend to be bright blue. Other than a slight webbing between their toes and fingers, shoal halflings can easily pass for normal \"halflings\":/races/halfling-15.\n\nShoal halflings are identical to the \"halflings\":/races/halfling-15 described in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, except as noted below.",
+      "racial_traits": "* Aquatic: Shoal halflings are humanoids with the aquatic and halfling subtypes.\n\n* Shoal halfling swim speed is 20 feet. A shoal halfling has a +8 racial bonus on any \"Swim\":/skills/swim check to perform some special action or avoid a hazard. He can always choose to take 10 on a \"Swim\":/skills/swim check, even if distracted or endangered. He can use the run action while swimming, provided he swims in a straight line.\n\n* Amphibious (Ex): Shoal halflings are amphibious, capable of breathing water and air equally.\n\n* Shoal halflings do not gain the +1 racial bonus on attack rolls with thrown weapons and slings of other halflings, since such things aren’t common among shoal halflings.\n\n* Shoal halflings do not gain any racial bonus on \"Climb\":/skills/climb, \"Jump\":/skills/jump, or \"Move Silently\":/skills/move-silently checks, since they have little opportunity to become proficient in these skills in their aquatic homes.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Halfling"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/shoal-halfling-129",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Wavecrest Gnome",
+      "source_reference": "Stormwrack, p. 44.",
+      "rulebook": "Stormwrack",
+      "rulebook_id": 87,
+      "page": 44,
+      "description": "Unlike their \"cousins\":/races/gnome-12, wavecrest gnomes are naturally drawn to the sea. Dwelling on small islands and beside hidden lagoons, wavecrest gnomes consider the sea their natural heritage. Though they love ships, as a people they rarely craft anything larger than a barge. Wavecrest gnomes would rather sign aboard one of the mighty, majestic ships of the larger folk.\n\nWavecrest gnome settlements are made up of roundtopped buildings half buried in the sand of a secluded coast or shore. When threatened, these gnomes are skilled fighters with gaff hooks and thin-bladed daggers, but they prefer to go about their lives peaceably. Rare is the wavecrest gnome settlement that needs regular patrols, for the sea birds that live among them have learned that the gnomes reward with tasty treats those birds who warn them of approaching strangers.\n\nWavecrest gnomes are identical to the \"gnomes\":/races/gnome-12 described in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, except as noted below.",
+      "racial_traits": "* +1 racial bonus on attack rolls against locathah and sahuagin. Wavecrest gnomes have had to fight off raiding parties of these creatures for generations, and have developed skills against such creatures. This bonus replaces the gnomes’ normal racial attack bonus against kobolds and goblinoids described in the \"Player’s Handbook\":/rulebooks/players-handbook-v35.\n\n* Spell-Like Abilities: 1/day — \"speak with animals\":/spells/players-handbook-v35--6/speak-with-animals--2515/ (sea birds only, duration 1 minute). A gnome with a Charisma score of at least 10 also has the following spell-like abilities: 1/day—\"dancing lights\":/spells/dancing-lights-2599, \"know direction\":/spells/know-direction-2503, \"prestidigitation\":/spells/prestidigitation-2901. Caster level 1st; save DC 10 + wavecrest gnome’s Cha modifier + spell level. See the spell descriptions on pages 216, 246, and 264 of the \"Player’s Handbook\":/rulebooks/players-handbook-v35, respectively. These replace the normal spell-like abilities of gnomes in the \"Player’s Handbook\":/rulebooks/players-handbook-v35.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Gnome"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/wavecrest-gnome-127",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    }
+  ]
+}

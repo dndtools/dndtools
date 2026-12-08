@@ -1,0 +1,508 @@
+{
+  "rulebook": "Races of Destiny",
+  "rulebook_id": 81,
+  "counts": {
+    "total": 10,
+    "create": 3,
+    "translate_only": 7,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Aasimar",
+      "source_reference": "Races of Destiny, p. 209.",
+      "rulebook": "Races of Destiny",
+      "rulebook_id": 81,
+      "page": 209,
+      "description": "Graced with a touch of the holy, aasimars are usually tall, good-looking, and generally pleasant. Some have a minor physical trait suggesting their heritage, such as silver hair, golden eyes, or an unnaturally intense stare. Most Aasimars are decidedly good aligned. They fight against evil causes and attempt to sway others to do the right thing. Occasionally they take on the vengeful, judgmental aspect of their celestial ancestor, but this is rare. They are rarely found in leadership positions and often live as loners due to their absolute dedication to goodness. Others are less fanatical and fit seamlessly into normal human society.",
+      "racial_traits": "* Darkvision 60ft.\n\n* +2 on Spot and Listen checks.\n\n* gains feats according to class\n\n* Daylight 1/day as a 1st level caster or a caster of his class levels, whichever is higher.\n\n* Automatic Languages: Common, Celestial\n\n* Bonus Languages: Draconic, Dwarven, Elven, Gnome, Halfling, Sylvan\n\n* Resistance to acid 5, cold 5, and electricity 5",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Celestial"
+      ],
+      "bonus_languages": [
+        "Draconic",
+        "Dwarven",
+        "Elven",
+        "Gnome",
+        "Halfling"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/aasimar-17",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 17,
+        "name": "Aasimar",
+        "slug": "aasimar",
+        "book": "Races of Destiny",
+        "book_slug": "races-of-destiny",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Doppelganger",
+      "source_reference": "Races of Destiny, p. 93.",
+      "rulebook": "Races of Destiny",
+      "rulebook_id": 81,
+      "page": 93,
+      "description": "Scholars have debated for centuries about the origin of the doppelgangers. Shadowy, mysterious, and enigmatic, these shapeshifters learned long ago how to integrate themselves into human society. For this reason, learned men and women believe that doppelgangers were once human. How doppelgangers gained their unique abilities is unknown, even to themselves.\n\nDoppelgangers do not have a society of their own. They fill any desire for companionship and social interaction through their association with other races.Although doppelgangers act independently, following their own motivations and goals, rumors persist of a “secret cabal” of elder doppelgangers who dersire nothing less than control of the world. Little evidence corroborates these rumors, which may have been perpetuated by the doppelgangers themselves to lend even more mystery to their race’s reputation.",
+      "racial_traits": "* +2 Strength, +2 Dexterity, +2 Constitution, +2 Intel- ligence, +4 Wisdom, +2 Charisma: Doppelgangers have improved their minds and bodies through centuries of mimicking humanoid forms.\n* Monstrous Humanoid (Shapechanger): Doppelgang- ers are monstrous humanoids with the shapechanger subtype. They retain this type and subtype regardless of any humanoid form they may assume.\n* Medium: As Medium creatures, doppelgangers have no special bonuses or penalties due to size.\n* Doppelganger base land speed is 30 feet.\n* Darkvision: Doppelgangers can see in the dark out to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and doppelgangers can function just fine with no light at all.\n* Racial Hit Dice: A doppelganger begins with four levels of monstrous humanoid, which provide 4d8 Hit Dice, a base attack bonus of +4, and base saving throw bonuses of Fort +1, Ref +4, and Will +4\n* Racial Skills: A doppelganger’s monstrous humanoid levels give it skill points equal to 7 × (2 + Int modifier). Its class skills are Bluff (Cha), Diplomacy (Cha), Disguise (Cha), Intimidate (Cha), Listen (Wis), Sense Motive (Wis), and Spot (Wis).\n* Racial Feats: A doppelganger’s monstrous humanoid levels give it two feats.\n* +4 natural armor bonus: Doppelganger skin is resilient and tough.\n* +4 racial bonus on Bluff and Disguise checks: Dop- pelgangers have a talent for deception. When using its change shape ability, a doppelganger gets an additional +10 circumstance bonus on Disguise checks. If it can read an opponent’s mind, it gets a further +4 circumstance bonus on Bluff and Disguise checks.\n* Detect Thoughts (Su): A doppelganger uses detect thoughts as the spell (caster level 18th; Will DC 13 negates). It can suppress or resume this ability as a free action.\n* Change Shape (Su): A doppelganger can assume the shape of any Small or Medium humanoid. In humanoid form, the doppelganger loses its natural attacks. A doppelganger can remain in its humanoid form until it chooses to assume a new one. A change in form cannot be dispelled, but a doppelganger reverts to its natural form when killed. A true seeing spell or ability reveals its natural form.\n* Immunities: A doppelganger is immune to sleep and charm effects.\n* Automatic Language: Common. Bonus Languages: Auran, Dwarven, Elven, Gnome, Halfling, Giant, and Terran.\n* Favored Class: Rogue. A multiclass doppelganger’s rogue class does not count when determining whether it takes an experience point penalty for multiclassing.\n* Level adjustment: +4.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 4,
+      "natural_armor": 4,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [
+        "Dwarven",
+        "Elven",
+        "Gnome",
+        "Halfling",
+        "Giant",
+        "Terran"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Rogue",
+      "str": 2,
+      "dex": 2,
+      "con": 2,
+      "int": 0,
+      "wis": 4,
+      "cha": 2,
+      "status": "translate-only",
+      "href": "/races/doppelganger-9",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 9,
+        "name": "Doppleganger",
+        "slug": "doppleganger",
+        "book": "Races of Destiny",
+        "book_slug": "races-of-destiny",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Half-ogre",
+      "source_reference": "Races of Destiny, p. 96.",
+      "rulebook": "Races of Destiny",
+      "rulebook_id": 81,
+      "page": 96,
+      "description": "Half-ogres are taller than humans or half-orcs, but not as tall as ogres. Adults are typically closer to the height and weight of an ogre than of a human. Their skin color ranges from dull yellow to dull brown. Their thick hides sport patches of dark, warty bumps, and their heads are topped by a mop of dark hair.",
+      "racial_traits": "* +6 Strength, -2 Dexterity, +2 Constitution, -2 Intelligence, -2 Charisma: Half-ogres are big, brawny creatures without a great deal of intelligence or couth.\n\n* \"Giant\":/monsters?type=Giant: Half-ogres are creatures with the giant type.\n\n* Large: As large creatures, half-ogres take a -1 penalty to Armor Class and a -1 penalty on all attack rolls. They also have a reach of 10 feet.\n\n* Half-ogre base land speed is 30 feet.\n\n* Darkvision: Half-ogres can see in the dark out to 60 feet. Darkvision is black and white only, but is otherwise like normal sight, and half-ogres can function just fine with no light at all.\n\n* Natural Armor: Half-ogres have a +4 natural armor due to their tough, thick skin.\n\n* Automatic Languages: Giant and Common. Bonus Languages: Draconic, Gnoll, Goblin, Orc, and Abyssal. Smart half-ogres (who are rare) learn the languages of their allies or rivals.\n\n* Favored Class: Barbarian. A multiclass half-orge’s barbarian class does not count when determining whether he takes an experience point penalty for multiclassing.\n\n* Level adjustment +2",
+      "combat": "",
+      "size": "Large",
+      "space": 10,
+      "reach": 10,
+      "level_adjustment": 0,
+      "natural_armor": 4,
+      "race_type": "Giant",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Giant",
+        "Common"
+      ],
+      "bonus_languages": [
+        "Draconic",
+        "Gnoll",
+        "Goblin",
+        "Orc",
+        "Abyssal"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Barbarian",
+      "str": 6,
+      "dex": -2,
+      "con": 2,
+      "int": -2,
+      "wis": 0,
+      "cha": -2,
+      "status": "translate-only",
+      "href": "/races/half-ogre-11",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 11,
+        "name": "Half-ogre",
+        "slug": "half-ogre",
+        "book": "Races of Destiny",
+        "book_slug": "races-of-destiny",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Illumian",
+      "source_reference": "Races of Destiny, p. 51.",
+      "rulebook": "Races of Destiny",
+      "rulebook_id": 81,
+      "page": 51,
+      "description": "Illumians look like the humans who first learned the Ritual of Words Made Flesh—paleskinned and somewhat taller than average. More than half of all illumians are bald, while the rest have blond or red hair. Facial hair is almost unheard of.\n\nOf course, their most significant features are the luminous sigils that float above their heads, endlessly circling. These sigils are described in detail below.\n\nIllumians—even poor ones—favor the most expensive dress they can afford, with fine embroidery, long robes and capes, and multiple layers. Their bulky dress makes illumians look bigger and more muscular than they actually bare. Illumians have a great distaste for dirt and take pains to keep their clothes clean, even in a wilderness or dungeon setting.\n\nElaborate facial makeup is also common among illumians, particularly older ones who have already mated for their cabal. While some humans wear makeup to make themselves appear more attractive, illumians wear it for the opposite reason: to keep others at a distance. The more garish and outlandish an individual’s makeup, the more likely it is that she wishes to be left alone.",
+      "racial_traits": "* Luminous Sigils (Su): The sigils that orbit an illumian’s head glow softly, providing illumination equal to that of a candle. Illumians can make their sigils disappear by concentrating for a moment (a standard action), but they don’t receive the sigils’ benefits and can’t use any special abilities granted by illumian words (see below) while they’re doused. Restoring the sigils to visibility is a free action. Luminous sigils (including power sigils; see below) are insubstantial and disappear into any matter they touch. An illumian’s sigils remain present and in effect even when the illumian takes another form, unless she would lose her supernatural abilities as a result of the form change. An illumian wizard who casts a polymorph spell on herself retains her sigils, but an illumian who becomes a zombie loses them.\n\n* Glyphic Resonance (Ex): Illumians are the physical embodiment of a magical language, so they interact strangely with symbol-based spells. This group includes all spells whose names contain the word glyph, rune, sigil, or symbol (such spells in the Player’s Handbook include explosive runes, glyph of warding, greater glyph of warding, sepia snake sigil, and the various symbol spells). When an illumian encounters such magic, one of two things happens: Either the illumian’s resonance overpowers the spell, or the foreign magic corrupts the mystical language that defines the illumian. Illumians have a —4 racial penalty on saving throws against these effects if their level is less than the caster level of the spell. If an illumian’s level equals or exceeds the spell’s caster level, she is immune to the effect.\n\n* Power Sigils (Su): In addition to the array of dimly glowing luminous sigils that orbits her head, a 1st-level illumian has a single brightly glowing power sigil that grants her certain bonuses (see below). A power sigil can be discerned from other sigils surrounding an illumian with a DC 10 Spot check, and identified with a DC 15 Knowledge (arcana) check. On attaining 2nd level in any class, an illumian gains a second different power sigil, and the bonus granted by each power sigil increases to +2. Depending on the combination of power sigils she chooses, an illumian gains one or more extra special abilities (see Illumian Words, below). The benefit of each power sigil is given below, along with the Common translation of each sigil’s Illumian name.\n\n_Aesh_ (“vigor”): +1 bonus on Strength checks and Strength-based skill checks.\n\n_Hoon_ (“life”): +1 bonus on Wisdom checks, Constitution checks, and Wisdom- or Constitution-based skill checks.\n\n_Krau_ (“magic”): +1 bonus to caster level for all spells and spell-like abilities (up to a maximum value equal to the illumian’s character level).\n\n_Naen_ (“mind”): +1 bonus on Intelligence checks andIntelligence-based skill checks.\n\n_Uur_ (“grace”): +1 bonus on Dexterity checks and Dexterity-based skill checks.\n\n_Vaul_ (“soul”): +1 bonus on Charisma checks and Charisma-based skill checks.\n\n* Illumian Words (Su): Each combination of two power sigils’ names makes an Illumian word of great power, and thus grants extra abilities to a character who possesses those two power sigils. The benefit of each word of power is described below.\n\n_Aeshkrau_: The illumian can use her Strength score to determine the bonus spells she gains for a high ability score, instead of the normal ability score used by her class to determine this feature. If she has more than one spellcasting class, she may use her Strength score in place of any or all of the ability scores used by those classes for this purpose.\n\n_Aeshoon_: Twice per day, the illumian can spend a turn or rebuke attempt as a swift action to gain a bonus on weapon damage rolls equal to her Wisdom bonus. This effect lasts until the beginning of her next turn, and it applies only to weapons with which she has selected the Weapon Focus feat.\n\n_Aeshuur_: When the illumian deals damage to a target with a sneak attack or a critical hit, she gains a +2 dodge bonus to her AC against that target until the beginning of her next turn.\n\n_Hoonkrau_: The illumian can spend a turn undead attempt as a swift action to add 1d8 points to the damage healed by any cure spell she casts before the end of her next turn, or a rebuke undead attempt as a swift action to add 1d8 points to the damage dealt by any inflict spell she casts before the end of her next turn. The illumian may use this ability twice per day.\n\n_Hoonvaul_: Twice per day, the illumian can expend a spell slot (but not a slot holding a prepared spell) as a swift action to gain a bonus equal to the spell’s level on turning checks, turning damage rolls, and on attack and damage rolls when making a smite attack. This effect lasts until the beginning of the illumian’s next turn.\n\n_Naenaesh_: During the time when the illumian prepares spells, she can choose to leave up to two spell slots unfilled to gain the ability to cast any other prepared spell (or spells) of the same level as if it had been prepared with the Still Spell feat. This effect lasts until the next time the illumian prepares spells. She cannot fill the vacant spell slot (or slots) until the next time she prepares spells.\n\n_Naenhoon_: Twice per day, the illumian can spend one or more turn or rebuke undead attempts as a swift action to add a metamagic effect to a spell she is casting, with no effect on the spell’s casting time or effective level. She must have the metamagic feat whose effect she wants to apply. The illumian must expend a number of turn or rebuke undead attempts equal to the normal level adjustment of the metamagic feat (for example, it costs two turn or rebuke attempts to apply an Empower Spell effect). If she chooses to apply the Heighten Spell effect, it costs her one turn attempt per level that she heightens the spell, up to a maximum of 9th level.\n\n_Naenkrau_: During the time when the illumian prepares spells, she can choose to leave up to two spell slots unfilled to add +1 to the save DCs of all her other spells of that level (including spells from different classes). If she leaves two spell slots unfilled, they must be at different spell levels. This effect lasts until the next time the illumian prepares spells. She cannot fill the vacant spell slot (or slots) until the next time she prepares spells.\n\n_Uurhoon_: Twice per day, the illumian can expend a spell slot (but not a slot holding a prepared spell) as a swift action to gain an insight bonus equal to her Wisdom bonus on Reflex saves and her Dexterity bonus on caster level checks to overcome spell resistance. This effect lasts for 1 minute per level of the spell slot expended.\n\n_Uurkrau_: The illumian can use her Dexterity score to determine the bonus spells she gains for a high ability score, instead of the normal ability score used by her class to determine this feature. If she has more than one spellcasting class, she may use her Dexterity score in place of any or all of the ability scores used by her classes for this purpose.\n\n_Uurnaen_: During the time when the illumian prepares spells, she can choose to leave a 1st-level or 2nd-level spell slot unfilled to add an insight bonus equal to the spell slot’s level on attack rolls when making an unarmed strike or a sneak attack. This effect lasts until the next time the illumian prepares spells. She cannot fill the vacant spell slot until the next time she prepares spells.\n\n_Vaulaesh_: Twice per day, the illumian can expend a spell slot (but not a slot holding a prepared spell) as a swift action to gain an insight bonus equal to the spell’s level to AC and on weapon damage rolls. This effect lasts until the beginning of the illumian’s next turn, and the damage bonus applies only to weapons with which she has selected the Weapon Focus feat.\n\n_Vaulkrau_: Twice per day, the illumian can expend a spell slot (but not a slot holding a prepared spell) as an immediate action to gain an insight bonus equal to the spell’s level on the next saving throw she makes before the start of her next turn.\n\n_Vaulnaen_: Twice per day, the illumian can use a spell slot (but not a slot holding a prepared spell) to spontaneously cast any of her prepared spells of the same spell level. For example, a 3rd-level bard/1st-level wizard who had prepared burning hands as a wizard spell could use one of her 1st-level bard spell slots to cast burning hands. The spell is cast using the caster level at which it is prepared (the bard/wizard in the above example would cast burning hands as a 1st-level caster).\n\n_Vauluur_: The illumian may expend a spell slot (but not a prepared spell) as a swift action to add 1d6 per spell level to her unarmed strike damage rolls and her sneak attack damage rolls. This effect lasts until the beginning of her next turn, and she may use it twice per day.\n\n* Final Utterance (Ex): When an illumian dies, her body releases the stored Illumian language within it. For 1 round per Hit Die of the illumian, anyone within earshot hears ululating Illumian syllables—usually gibberish, but occasionally a prophetic phrase or a final curse on the illumian’s enemies. The illumian’s body need not remain intact for the final utterance to occur. Even if an illumian succumbs to a disintegrate spell, her disembodied voice still utters strange gibberish for several rounds.\n\n* +2 racial bonus on saves against spells with the shadow descriptor: The illumians’ magical heritage is tied to the Plane of Shadow.\n\n* Superior Literacy: Illumians are always literate, regardless of their character class. Speak Language is always a class skill for illumians, regardless of class.\n\n* Automatic Languages: Common and Illumian. Bonus Languages: Any except for secret languages (such as Druidic). Illumians love languages and travel far and wide to learn new languages from other races.\n\n* Favored Class: Any. When determining whether a multiclass illumian takes an experience point penalty, her highest-level class does not count. (See XP for Multiclass Characters, page 60 of the Player’s Handbook.) Illumians hold versatility in high esteem, and most members of the race are multiclass characters. Furthermore, illumian paladins and monks can leave those classes and return to them without penalty.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/illumian-10",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 10,
+        "name": "Illumian",
+        "slug": "illumian",
+        "book": "Races of Destiny",
+        "book_slug": "races-of-destiny",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Mongrelfolk",
+      "source_reference": "Races of Destiny, p. 98.",
+      "rulebook": "Races of Destiny",
+      "rulebook_id": 81,
+      "page": 98,
+      "description": "Mongrelfolk range in height from a little under 5 feet to almost 6 feet tall, and they weigh between 125 and 230 pounds. Their skin ranges from pale to dark, perhaps with gray or pink undertones, and their hair ranges from fine to coarse and black to white-blond. They usually have large green or brown eyes, which can be dark or pale or (as is often the case) indeterminate enough to look dark in shadow but pale in bright light. Their ears are slightly upswept and come to mild points at the upper tips, and they usually have heavy brows and jaws. Mongrelfolk favor simple, functional clothing and rarely wear jewelry.",
+      "racial_traits": "* Low-Light Vision: Mongrelfolk can see twice as far as a human in starlight, moonlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.\n\n* Emulate Race (Ex): Because of their radically mixed heritage, mongrelfolk can use magic items that only function for a user of a certain race. This ability works like the emulate race function of the Use Magic Device skill. A mongrelfolk can automatically emulate any humanoid race, with no need for a skill check. Mongrelfolk who have the Use Magic Device skill have a +4 racial bonus on attempts to emulate nonhumanoid races using that skill.\n\n* Sound Imitation (Ex): A mongrelfolk can mimic any voice or sound she has heard. Listeners must succeed on a DC 16 Will save to detect the ruse.\n\n* Immunity to sleep spells and similar magical effects.\n\n* Diffuse Blood: Mongrelfolk gain a +2 racial bonus on saving throws against any spell that targets a particular race or ignores a particular race, provided the selected race is part of their general ancestry (human, halfling, dwarf, elf, gnome, goblin, or orc).\n\n* +1 racial bonus on saving throws against enchantment spells or effects and illusion spells or effects.\n\n* +1 racial bonus on saving throws against poison.\n\n* +1 racial bonus on Appraise, Climb, Jump, Listen, Move Silently, Search, and Spot checks.\n\n* +4 racial bonus on Hide and Sleight of Hand checks.\n\n* Automatic Language: Common. Bonus Languages: Any.\n\n* Favored Class: Rogue. A multiclass mongrelfolk’s rogue class does not count when determining whether she takes an experience point penalty for multiclassing.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [
+        "Any"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Rogue",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/mongrelfolk-142",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Sea Kin",
+      "source_reference": "Races of Destiny, p. 100.",
+      "rulebook": "Races of Destiny",
+      "rulebook_id": 81,
+      "page": 100,
+      "description": "To a casual observer, a sea kin looks like a regular human. On closer examination, however, the differences between the races become more apparent. The skin of sea kin is slightly shiny and slippery; it exudes a protective layer of oil that keeps them warm as well as helping, them move through water. The hands and feet of sea kin are longer than those of a human and have tough webbing between their fingers and toes. Sea kin eyes are pitch black and have a secondary transparent eyelid that allows them to see unhindered underwater. Their hair is either pitch black or a metallic hue—shining silver, glimmering gold, or tawny copper. The most disturbing aspect of sea kin is their mouths, which can open wider than a human’s and are filled with small, needle-sharp fangs suited for tearing apart food rather than chewing it.\n\nSea kin wear clothing made from natural elements, particularly seaweed, although they love clothes made by humans and other land-dwelling races. Because they spend a large amount of time on land, sea kin carry weapons and equipment similar to that used by land-dwelling humanoids.",
+      "racial_traits": "* Sea kin base land speed is 30 feet. Their base swim speed is 30 feet.\n\n* Low-Light Vision: Sea kin can see twice as far as a human in starlight, moonlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.\n\n* 4 extra skill points at 1st level and 1 extra skill point at each additional level: Sea kin (like their human ancestors) are versatile and capable. (The 4 skill points at 1st level are added on as a bonus, not multiplied in.)\n\n* +2 racial bonus on Escape Artist checks: Sea kin naturally secrete a slippery oil to facilitate swimming. This secretion also makes it easy for them to slip out of restraints.\n\n* Hold Breath (Ex): A sea kin can hold his breath for a number of rounds equal to 8 × his Constitution score before he risks drowning.\n\n* Weapon Familiarity: Sea kin treat tridents and nets as simple weapons.\n\n* Water Dependency: A sea kin must immerse his entire body in water at least once a week or suffer ill effects. After a week has passed, a sea kin must make a Constitution check every day thereafter (DC 10 + 1 per additional day) or take 1 point of Constitution damage. Once a sea kin immerses his body in water, he immediately regains 1d4 points of Constitution per hour that he remains in water.\n\n* Favored Class: Druid. A multiclass sea kin’s druid class does not count when determining whether he takes an experience point penalty for multiclassing.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 30
+        }
+      ],
+      "favored": "Druid",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/sea-kin-143",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Sharakim",
+      "source_reference": "Races of Destiny, p. 102.",
+      "rulebook": "Races of Destiny",
+      "rulebook_id": 81,
+      "page": 102,
+      "description": "Sharakim stand between 5 feet and 6 feet tall and weigh 140 to 275 pounds. Their skin ranges from light gray to coal black; their hair is thick but not coarse, and such a deep black it seems almost blue, though some sharakim sport silver or white streaks. They usually have either jet-black or slate-gray eyes, and more rarely eyes of dark blue or dark green. Small, curved horns protrude from both temples, and their lower canines are sharp tusks that jut up past their upper lips. Sharakim noses are usually short and snubbed, with wide nostrils.\n\nSharakim dress as well as their circumstances allow, to distinguish themselves from orcs. They prefer finely made shirts and pants, with soft leather boots and gloves. Many wear hats with broad brims, pulled low to cover their horns, while others prefer cloaks with deep hoods. Sharakim keep their thick fingernails trimmed, and their tusks and horns polished. They decorate their horns and tusks, carving them like ivory, capping them with precious metals, or even imbedding gems in them. Their hair is braided or pulled back and held by a fine metal clip. Sharakim hate to expose their feet and hands, because both are oversized and feature thick, talonlike nails.",
+      "racial_traits": "* +2 Strength, -2 Dexterity, +2 Intelligence, -2 Charisma: Sharakim are naturally strong but their size makes them clumsy. Their monstrous appearance works against them in social settings, but their culture forces them to be well educated.\n\n* Darkvision: Sharakim can see in the dark out to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and sharakim can function just fine with no light at all.\n\n* +1 natural armor bonus: Sharakim skin is tough and difficult to pierce.\n\n* Shadow Affinity (Ex): Sharakim are born to darkness, and despite their claims they operate best in night and shadow. In areas of darkness or shadowy illumination, a sharakim gains a +2 racial bonus on Hide, Move Silently, Search, and Spot checks.\n\n* Light Sensitivity (Ex): Sharakim take a -1 penalty to attack rolls in bright sunlight or within the radius of a daylight spell.\n\n* +1 racial bonus on attack rolls against orcs (including half-orcs): Sharakim despise orcs, and learn special combat techniques that enable them to fight them more effectively.\n\n* Automatic Language: Common. Bonus Languages: Dwarven, Elven, Gnome, and Orc.\n\n* Favored Class: Wizard. A multiclass sharakim’s wizard class does not count when determining whether he takes an experience point penalty for multiclassing.\n\n* Level adjustment +1.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": 1,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [
+        "Dwarven",
+        "Elven",
+        "Gnome",
+        "Orc"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Wizard",
+      "str": 2,
+      "dex": -2,
+      "con": 0,
+      "int": 2,
+      "wis": 0,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/sharakim-144",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Skulk",
+      "source_reference": "Races of Destiny, p. 105.",
+      "rulebook": "Races of Destiny",
+      "rulebook_id": 81,
+      "page": 105,
+      "description": "Skulks stand between 5 feet and 6 feet tall and weigh 120 to 180 pounds. They are completely hairless and wear little or no clothing. It is difficult to determine, at first glance, whether a skulk is male or female. Their skin is usually dull gray, but an individual can change its color on a whim, from a subdued brown to a lurid red or yellow. Skulks are capable of assuming any “natural” human flesh tone to better blend in. They have pupilless blue eyes, regardless of their skin coloration.",
+      "racial_traits": "* Racial Hit Dice: A skulk begins with two levels of humanoid, which provide 2d8 Hit Dice, a base attack bonus of +1, and base saving throw bonuses of Fort +0, Ref +3, and Will +0.\n\n* Racial Skills: A skulk’s humanoid levels give it skill points equal to 5 × (2 + Int modifier). Its class skills are Hide (Dex) and Move Silently (Dex).\n\n* Racial Feats: A skulk’s humanoid levels give it one feat.\n\n* +8 racial bonus on Move Silently checks and a +15 racial bonus on Hide checks: Skulks excel at keeping to the shadows. These bonuses apply only when a skulk is wearing light armor or no armor.\n\n* Innate Nondetection (Su): Skulks are difficult to detect by divination spells such as clairaudience/clairvoyance, locate creature, detect spells, and items such as a crystal ball. If a divination is attempted upon a skulk, the caster of the divination must succeed on a DC 20 caster level check.\n\n* Peerless Camouflage (Ex): Skulks can move at full speed (and can even run) while hiding, taking no penalties on Hide checks due to movement.\n\n* Trackless Path (Ex): The DC of any Survival check to follow the trail of a skulk is increased by 10.\n\n* Automatic Language: Common. Bonus Languages: Dwarven, Elven, Gnome, Goblin, Halfling, and Orc.\n\n* Favored Class: Rogue. A multiclass skulk’s rogue class does not count when determining whether he takes an experience point penalty for multiclassing.\n\n* Level adjustment +1.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [
+        "Dwarven",
+        "Elven",
+        "Gnome",
+        "Goblin",
+        "Halfling",
+        "Orc"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Rogue",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/skulk-42",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 42,
+        "name": "Skulk",
+        "slug": "skulk",
+        "book": "Races of Destiny",
+        "book_slug": "races-of-destiny",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Tiefling",
+      "source_reference": "Races of Destiny, p. 107.",
+      "rulebook": "Races of Destiny",
+      "rulebook_id": 81,
+      "page": 107,
+      "description": "Tieflings appear human at a glance, although they all possess one unnatural feature that reveals there infernal heritage. At the least, tieflings have a disturbing demeanor or carry a whiff of brimstone about them, but most also possess small horns, red eyes, or needle-sharp teeth. In extreme cases tieflings may have a barbed tail or cloven feet. No two tieflings have the same appearance.",
+      "racial_traits": "* +2 Dexterity, +2 Intelligence, -2 Charisma: Tieflings’ infernal heritage grants them quickness and cleverness, but others find their sinister aura unsettling.\n\n* Outsider(native):Tieflings are outsiders who are native to the Material Plane. Unlike true outsiders, native outsiders need to eat and sleep.\n\n* Medium: As Medium creatures, tieflings have no special bonuses or penalties due to size.\n\n* Tiefling base land speed is 30 feet.\n\n* Darvision: Tieflings can see in the dark out to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and tieflings can fuction just fine with no light at all.\n\n* +2 bonus on bluff and hide checks: Tieflings are deceptive and stealthy.\n\n* Darkness (Sp): A tiefling can use darkness once per day as a 1st-level caster or a caster of her class level, whichever is higher.\n\n* Automatic Languages: Common and Infernal. Bonus Languages: Draconic, Dwarven, Eleven, Gnome, Goblin, Halfling, and Orc.\n\n* Favored Class: Rogue. A multiclass tiefling’s rogue class does not count when determining whether she takes an experience point penalty for multiclassing.\n\n* Level adjustment +1",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Infernal"
+      ],
+      "bonus_languages": [
+        "Draconic",
+        "Dwarven",
+        "Gnome",
+        "Goblin",
+        "Halfling",
+        "Orc"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Rogue",
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 2,
+      "wis": 0,
+      "cha": -2,
+      "status": "translate-only",
+      "href": "/races/tiefling-20",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 20,
+        "name": "Tiefling",
+        "slug": "tiefling",
+        "book": "Races of Destiny",
+        "book_slug": "races-of-destiny",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Underfolk",
+      "source_reference": "Races of Destiny, p. 108.",
+      "rulebook": "Races of Destiny",
+      "rulebook_id": 81,
+      "page": 108,
+      "description": "Underfolk are both short and slight, with builds similar to elves. They typically stand between 5 and 5-1/2 feet tall, weighing 100-150 lbs. There eyes and ears are proportionally larger than those of humans, having evolved to enable underfolk to see in pitch blackness and make out the quietest sounds. Underfolk have thick body hair to keep them warm in the chill of their tunnels, and the wear their typically black or silvery-white tresses long.\n\nUnderfolk depend for survival on their ability to blend into the surrounding terrain. Their skin has evolved special pigmentation that can mimic the various rocky hues found in the underground, allowing them to seemingly disappear into a nearby wall.",
+      "racial_traits": "* Darkvision: Underfolk can see in the dark out to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and underfolk can function just fine with no light at all.\n\n* 4 extra skill points at 1st level and 1 extra skill point at each additional level, since underfolk (like their human ancestors) are versitile and capable. (The 4 skill points at 1st level are added on as a bonus, not multiplied in,)\n\n* +2 racial bonus on Listen checks: living as underground hunters for generations has given underfolk keen hearing.\n\n* Weapon Familiarity: Underfolk treat light and heavy picks as simple weapons rather than martial weapons.\n\n* Camouflage (Ex): Underfolk can change their skin coloration at will to mimic the surrounding terrain, giving them a +4 racial bonus to Hide checks. In rocky terrain, this bonus increases to +10. This ability works even if an underfolk is viewed with darkvision, although _true seeing_ negates the bonus.\n\n* Light Sensitivity (Ex): Underfolk are dazzled in bright sunlight or within the radius of a _daylight_\"\":/spells/daylight-2601 spell",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/underfolk-41",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 41,
+        "name": "Underfolk",
+        "slug": "underfolk",
+        "book": "Races of Destiny",
+        "book_slug": "races-of-destiny",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    }
+  ]
+}

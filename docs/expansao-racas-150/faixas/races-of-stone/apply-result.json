@@ -1,0 +1,58 @@
+{
+  "book": "Races of Stone",
+  "book_id": 82,
+  "created": 3,
+  "translated": 6,
+  "skipped_existing_en": 3,
+  "relations": 6,
+  "results": [
+    {
+      "name": "Chaos Gnome",
+      "pk": 78,
+      "action": "created",
+      "url": "/races/races-of-stone--82/chaos-gnome--78/"
+    },
+    {
+      "name": "Chaos Gnome",
+      "pk": 78,
+      "action": "translated"
+    },
+    {
+      "name": "Dream Dwarf",
+      "pk": 79,
+      "action": "created",
+      "url": "/races/races-of-stone--82/dream-dwarf--79/"
+    },
+    {
+      "name": "Dream Dwarf",
+      "pk": 79,
+      "action": "translated"
+    },
+    {
+      "name": "Feral gargan",
+      "pk": 14,
+      "action": "translated"
+    },
+    {
+      "name": "Goliath",
+      "pk": 13,
+      "action": "translated"
+    },
+    {
+      "name": "Stonechild",
+      "pk": 80,
+      "action": "created",
+      "url": "/races/races-of-stone--82/stonechild--80/"
+    },
+    {
+      "name": "Stonechild",
+      "pk": 80,
+      "action": "translated"
+    },
+    {
+      "name": "Whisper Gnome",
+      "pk": 35,
+      "action": "translated"
+    }
+  ]
+}

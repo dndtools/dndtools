@@ -1,0 +1,653 @@
+{
+  "races": [
+    {
+      "slug": "book-of-exalted-deeds",
+      "created": 0,
+      "translated": 1,
+      "skipped_existing_en": 1,
+      "failed": []
+    },
+    {
+      "slug": "drow-of-the-underdark",
+      "created": 1,
+      "translated": 1,
+      "skipped_existing_en": 0,
+      "failed": []
+    },
+    {
+      "slug": "eberron-campaign-setting",
+      "created": 1,
+      "translated": 1,
+      "skipped_existing_en": 0,
+      "failed": []
+    },
+    {
+      "slug": "magic-of-incarnum",
+      "created": 0,
+      "translated": 1,
+      "skipped_existing_en": 1,
+      "failed": []
+    },
+    {
+      "slug": "races-of-eberron",
+      "created": 0,
+      "translated": 1,
+      "skipped_existing_en": 1,
+      "failed": []
+    },
+    {
+      "slug": "underdark",
+      "created": 0,
+      "translated": 1,
+      "skipped_existing_en": 1,
+      "failed": []
+    },
+    {
+      "slug": "book-of-vile-darkness",
+      "created": 0,
+      "translated": 2,
+      "skipped_existing_en": 2,
+      "failed": []
+    },
+    {
+      "slug": "monster-manual-iii",
+      "created": 2,
+      "translated": 2,
+      "skipped_existing_en": 0,
+      "failed": []
+    },
+    {
+      "slug": "savage-species",
+      "error": "Remote exit 1: Traceback (most recent call last):\n  File \"/app/dndtools/manage.py\", line 10, in <module>\n    execute_from_command_line(sys.argv)\n    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^\n  File \"/usr/local/lib/python3.14/site-packages/django/core/management/__init__.py\", line 442, in execute_from_command_line\n    utility.execute()\n    ~~~~~~~~~~~~~~~^^\n  File \"/usr/local/lib/python3.14/site-packages/django/core/management/__init__.py\", line 436, in execute\n    self.fetch_command(subcommand).run_fr"
+    }
+  ],
+  "feats": {
+    "kind": "Feat",
+    "translated": 26,
+    "skipped": 0,
+    "failed": 23,
+    "results": [
+      {
+        "pk": 78,
+        "name": "Animal Friends",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 87,
+        "name": "Arachnid Rider",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/arachnid-rider--87/"
+      },
+      {
+        "pk": 165,
+        "name": "Azerblood",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/azerblood--165/"
+      },
+      {
+        "pk": 181,
+        "name": "Batrider",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/batrider--181/"
+      },
+      {
+        "pk": 224,
+        "name": "Blind-Fight",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}], \"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 235,
+        "name": "Blooded",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 271,
+        "name": "Breathing Link",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 520,
+        "name": "Daylight Adaptation",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 549,
+        "name": "Deepening Darkness",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/deepening-darkness--549/"
+      },
+      {
+        "pk": 632,
+        "name": "Disentangler",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/disentangler--632/"
+      },
+      {
+        "pk": 764,
+        "name": "Drow Eyes",
+        "action": "translate-failed",
+        "errors": "{\"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 3320,
+        "name": "Expertise",
+        "action": "translate-failed",
+        "errors": "{\"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 1035,
+        "name": "Extra Silence",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}], \"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 1155,
+        "name": "Flyby Attack",
+        "action": "translate-failed",
+        "errors": "{\"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 1153,
+        "name": "Flyby Attack",
+        "action": "translate-failed",
+        "errors": "{\"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 1177,
+        "name": "Forest Gnome Phantasist",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/forest-gnome-phantasist--1177/"
+      },
+      {
+        "pk": 1221,
+        "name": "Gift of Tongues",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 1334,
+        "name": "Hammer Fist",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/hammer-fist--1334/"
+      },
+      {
+        "pk": 1351,
+        "name": "Headlong Rush",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/headlong-rush--1351/"
+      },
+      {
+        "pk": 1364,
+        "name": "Heat Endurance",
+        "action": "translated",
+        "url": "/feats/sandstorm--85/heat-endurance--1364/"
+      },
+      {
+        "pk": 1390,
+        "name": "Highborn Drow",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/highborn-drow--1390/"
+      },
+      {
+        "pk": 1412,
+        "name": "Hover",
+        "action": "translate-failed",
+        "errors": "{\"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 1493,
+        "name": "Improved Flight",
+        "action": "translated",
+        "url": "/feats/races-of-the-wild--84/improved-flight--1493/"
+      },
+      {
+        "pk": 1514,
+        "name": "Improved Levitation",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/improved-levitation--1514/"
+      },
+      {
+        "pk": 1686,
+        "name": "Iron Mind",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/iron-mind--1686/"
+      },
+      {
+        "pk": 1688,
+        "name": "Iron Will",
+        "action": "translated",
+        "url": "/feats/players-handbook-v35--6/iron-will--1688/"
+      },
+      {
+        "pk": 1704,
+        "name": "Jungle Stamina",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/jungle-stamina--1704/"
+      },
+      {
+        "pk": 1732,
+        "name": "Landwalker",
+        "action": "translate-failed",
+        "errors": "{\"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 1784,
+        "name": "Lolth's Blessing",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/lolths-blessing--1784/"
+      },
+      {
+        "pk": 1930,
+        "name": "Metallurgy",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/metallurgy--1930/"
+      },
+      {
+        "pk": 2098,
+        "name": "Oral History",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/oral-history--2098/"
+      },
+      {
+        "pk": 2380,
+        "name": "Rapid Swimming",
+        "action": "translate-failed",
+        "errors": "{\"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 2466,
+        "name": "Rock Gnome Trickster",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/rock-gnome-trickster--2466/"
+      },
+      {
+        "pk": 2476,
+        "name": "Run",
+        "action": "translate-failed",
+        "errors": "{\"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 2624,
+        "name": "Silencing Strike",
+        "action": "translated",
+        "url": "/feats/races-of-stone--82/silencing-strike--2624/"
+      },
+      {
+        "pk": 2638,
+        "name": "Skill Focus",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 2643,
+        "name": "Skyrider",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/skyrider--2643/"
+      },
+      {
+        "pk": 2733,
+        "name": "Spirited Charge",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 2765,
+        "name": "Stealthy",
+        "action": "translated",
+        "url": "/feats/players-handbook-v35--6/stealthy--2765/"
+      },
+      {
+        "pk": 2780,
+        "name": "Stoneblood",
+        "action": "translate-failed",
+        "errors": "{\"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 2781,
+        "name": "Stoneshaper",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/stoneshaper--2781/"
+      },
+      {
+        "pk": 2782,
+        "name": "Stonewalker Fist",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 2832,
+        "name": "Summon Earth Elemental",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/summon-earth-elemental--2832/"
+      },
+      {
+        "pk": 2855,
+        "name": "Survivor",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 2862,
+        "name": "Swarmfighting",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/swarmfighting--2862/"
+      },
+      {
+        "pk": 2948,
+        "name": "Toughness",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 2952,
+        "name": "Track",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}], \"normal\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 2954,
+        "name": "Trample",
+        "action": "translate-failed",
+        "errors": "{\"special\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+      },
+      {
+        "pk": 3093,
+        "name": "Water Adaptation",
+        "action": "translated",
+        "url": "/feats/races-of-faerun--23/water-adaptation--3093/"
+      }
+    ]
+  },
+  "spells": {
+    "kind": "Spell",
+    "translated": 39,
+    "skipped": 0,
+    "failed": 0,
+    "results": [
+      {
+        "pk": 2525,
+        "name": "Animal Trance",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/animal-trance--2525/"
+      },
+      {
+        "pk": 2526,
+        "name": "Antipathy",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/antipathy--2526/"
+      },
+      {
+        "pk": 2781,
+        "name": "Baleful Polymorph",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/baleful-polymorph--2781/"
+      },
+      {
+        "pk": 2305,
+        "name": "Banishment",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/banishment--2305/"
+      },
+      {
+        "pk": 2715,
+        "name": "Blindness/Deafness",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/blindnessdeafness--2715/"
+      },
+      {
+        "pk": 2716,
+        "name": "Cause Fear",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/cause-fear--2716/"
+      },
+      {
+        "pk": 513,
+        "name": "Chameleon",
+        "action": "translated",
+        "url": "/spells/complete-arcane--55/chameleon--513/"
+      },
+      {
+        "pk": 3783,
+        "name": "Change self",
+        "action": "translated",
+        "url": "/spells/players-handbook-30--106/change-self--3783/"
+      },
+      {
+        "pk": 2717,
+        "name": "Chill Touch",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/chill-touch--2717/"
+      },
+      {
+        "pk": 2376,
+        "name": "Create Water",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/create-water--2376/"
+      },
+      {
+        "pk": 2599,
+        "name": "Dancing Lights",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/dancing-lights--2599/"
+      },
+      {
+        "pk": 2600,
+        "name": "Darkness",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/darkness--2600/"
+      },
+      {
+        "pk": 2602,
+        "name": "Deeper Darkness",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/deeper-darkness--2602/"
+      },
+      {
+        "pk": 2490,
+        "name": "Detect Poison",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/detect-poison--2490/"
+      },
+      {
+        "pk": 2666,
+        "name": "Disguise Self",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/disguise-self--2666/"
+      },
+      {
+        "pk": 2805,
+        "name": "Enlarge Person",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/enlarge-person--2805/"
+      },
+      {
+        "pk": 2807,
+        "name": "Entangle",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/entangle--2807/"
+      },
+      {
+        "pk": 2609,
+        "name": "Faerie Fire",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/faerie-fire--2609/"
+      },
+      {
+        "pk": 2670,
+        "name": "Ghost Sound",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/ghost-sound--2670/"
+      },
+      {
+        "pk": 3063,
+        "name": "Handfang",
+        "action": "translated",
+        "url": "/spells/races-of-faerun--23/handfang--3063/"
+      },
+      {
+        "pk": 2558,
+        "name": "Hold Person",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/hold-person--2558/"
+      },
+      {
+        "pk": 2503,
+        "name": "Know Direction",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/know-direction--2503/"
+      },
+      {
+        "pk": 2830,
+        "name": "Levitate",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/levitate--2830/"
+      },
+      {
+        "pk": 2629,
+        "name": "Light",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/light--2629/"
+      },
+      {
+        "pk": 2633,
+        "name": "Miracle",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/miracle--2633/"
+      },
+      {
+        "pk": 2684,
+        "name": "Mirror Image",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/mirror-image--2684/"
+      },
+      {
+        "pk": 2413,
+        "name": "Neutralize Poison",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/neutralize-poison--2413/"
+      },
+      {
+        "pk": 2341,
+        "name": "Nondetection",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/nondetection--2341/"
+      },
+      {
+        "pk": 2754,
+        "name": "Poison",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/poison--2754/"
+      },
+      {
+        "pk": 2854,
+        "name": "Polymorph",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/polymorph--2854/"
+      },
+      {
+        "pk": 2424,
+        "name": "Raise Dead",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/raise-dead--2424/"
+      },
+      {
+        "pk": 2755,
+        "name": "Ray of Enfeeblement",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/ray-of-enfeeblement--2755/"
+      },
+      {
+        "pk": 2433,
+        "name": "Resurrection",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/resurrection--2433/"
+      },
+      {
+        "pk": 3062,
+        "name": "Shadow Canopy",
+        "action": "translated",
+        "url": "/spells/races-of-faerun--23/shadow-canopy--3062/"
+      },
+      {
+        "pk": 3067,
+        "name": "Shape Metal",
+        "action": "translated",
+        "url": "/spells/races-of-faerun--23/shape-metal--3067/"
+      },
+      {
+        "pk": 2881,
+        "name": "Stone Shape",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/stone-shape--2881/"
+      },
+      {
+        "pk": 2573,
+        "name": "Suggestion",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/suggestion--2573/"
+      },
+      {
+        "pk": 2902,
+        "name": "Wish",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/wish--2902/"
+      },
+      {
+        "pk": 2462,
+        "name": "Teleport, Greater",
+        "action": "translated",
+        "url": "/spells/players-handbook-v35--6/teleport-greater--2462/"
+      }
+    ]
+  },
+  "verify_before": {
+    "total": 51,
+    "pt": 11,
+    "by_book": {
+      "Races of Destiny": 7,
+      "Book of Exalted Deeds": 1,
+      "Dragon Compendium": 5,
+      "Expanded Psionics Handbook": 9,
+      "Monster Manual v.3.5": 3,
+      "Player's Handbook v.3.5": 7,
+      "Races of Stone": 3,
+      "Forgotten Realms Campaign Setting": 1,
+      "Savage Species": 2,
+      "Oriental Adventures": 7,
+      "Book of Vile Darkness": 2,
+      "Races of Eberron": 1,
+      "Underdark": 1,
+      "Races of the Wild": 1,
+      "Magic of Incarnum": 1
+    }
+  },
+  "verify_after": {
+    "total": 55,
+    "pt": 21,
+    "by_book": {
+      "Races of Destiny": 7,
+      "Book of Exalted Deeds": 1,
+      "Dragon Compendium": 5,
+      "Expanded Psionics Handbook": 9,
+      "Monster Manual v.3.5": 3,
+      "Player's Handbook v.3.5": 7,
+      "Races of Stone": 3,
+      "Monster Manual III": 2,
+      "Drow of the Underdark": 1,
+      "Forgotten Realms Campaign Setting": 1,
+      "Savage Species": 2,
+      "Oriental Adventures": 7,
+      "Book of Vile Darkness": 2,
+      "Races of Eberron": 1,
+      "Underdark": 1,
+      "Races of the Wild": 1,
+      "Magic of Incarnum": 1,
+      "Eberron Campaign Setting": 1
+    }
+  }
+}

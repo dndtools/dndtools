@@ -1,0 +1,101 @@
+{
+  "rulebook": "Monster Manual III",
+  "rulebook_id": 76,
+  "counts": {
+    "total": 2,
+    "create": 2,
+    "translate_only": 0,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Githzerai",
+      "source_reference": "Monster Manual III, p. 129.",
+      "rulebook": "Monster Manual III",
+      "rulebook_id": 76,
+      "page": 129,
+      "description": "*Personality:* Githzerai rarely use two words when one will do. They tend to be cynical and suspicious, and they generally expect the worst in people. Githzerai don't waste time on fools, and are rarely moved to help those unprepared to help themselves. They are pragmatic to a fault, slow to give trust, and cautious in their dealings with others. Many githzerai disdain creature comforts and live their lives in ascetic discipline. Their settlements and strongholds resemble monasteries more than villages.\n\n*Physical Description:* Githzerai closely resemble githyanki. Like their kin, they are tall, gaunt humanoids averaging a little over 6 feet tall and typically weighing around 160 pounds. They have rough, yellow skin and russet hair, although they habitually shave their heads. Their noses are almost flat, their eyes are dull yellow or gray, and their ears are pointed. Githzerai favor drab robes and avoid ostentatious dress.\n\n*Relations:* Unlike githyanki, githzerai are not particularly contemptuous of Material Plane races and rarely trouble Material Plane inhabitants. They simply view Material Plane folk as irrelevant and don't waste much time on them. Those Material Plane natives who demonstrate discipline, resolve, and an understanding of the planes are given the respect their abilities merit. While githzerai are usually calm and disciplined in their conduct, they feel nothing but cold, purposeful hatred for githyanki and mind flayers. They also have a bitter rivalry with the slaadi; despite that, the two races cooperate sometimes when faced with a common danger.\n\n*Alignment:* Githzerai tend to be pragmatic and selfserving, but they are not malicious and do not look to get ahead at the expense of others. Most are neutral with respect to good or evil.\n\n*Githzerai Lands:* Githzerai are native to the plane of Limbo, where they dwell in drifting cities and monasteries amid the swirling protomatter. Like githyanki, they must use psionic plane shift or similar dimension-crossing effects to come to the Material Plane (it is assumed that any githzerai player character has already done so at the beginning of his career).\n\n*Religion:* Githzerai are not particularly religious and rarely venerate any deity. Instead, they seek enlightenment within their own minds. They revere the immortal wizard-king of their race, but they do not worship him and do not gain divine spells from their reverence.\n\n*Language:* Githzerai speak Gith, a language they share with the githyanki. They also speak Common.\n\n*Names:* Githzerai do not place much importance on family or clan, preferring to organize their society by merit. They have developed a wealth of traditional titles and ranks that are awarded to individuals as they become warranted, and they refer to one another by simple names in daily life.\n\n*Adventurers:* Githzerai are self-sufficient and form few attachments to home or family. As a result, many are noted wanderers who need little reason to set off on journeys across the planes. To a githzerai, the physical journey is a metaphor for the inner one, and many adventurers are content to pass year after year in remote Material Plane lands.",
+      "racial_traits": "* +6 Dexterity, +2 Wisdom, –2 Intelligence: Githzerai are incredibly quick and agile, and they trust intuition more than logic.\n\n* Medium: As Medium creatures, githzerai have no special bonuses or penalties due to their size.\n\n* A githzerai's base land speed is 30 feet.\n\n* Darkvision out to 60 feet.\n\n* Naturally Psionic: Githzerai gain 2 bonus power points at 1st level. This benefit does not grant them the ability to manifest powers unless they gain that ability through another source, such as levels in a psionic class.\n\n* Psi-Like Abilities: 3/day - inertial armor, psionic daze, catfall, concussion. Githzerai of 11th level also gain plane shift 1/day. Manifester level is equal to 1/2 Hit Dice (minimum 1st). The save DCs are Charisma-based.\n\n* Power Resistance (Ex): A githzerai has power resistance equal to her Hit Dice +5.\n\n* Automatic Languages: Common, Gith. Bonus Languages: Abyssal, Celestial, Draconic, Slaad, Undercommon.\n\n* Favored Class: Monk.\n\n* Level Adjustment: +2.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 2,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Gith"
+      ],
+      "bonus_languages": [
+        "Abyssal",
+        "Celestial",
+        "Draconic",
+        "Slaad",
+        "Undercommon"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Monk",
+      "str": 0,
+      "dex": 6,
+      "con": 0,
+      "int": 0,
+      "wis": 2,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/githzerai",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Poison Dusk Lizardfolk",
+      "source_reference": "Monster Manual III, p. 96.",
+      "rulebook": "Monster Manual III",
+      "rulebook_id": 76,
+      "page": 96,
+      "description": "While smaller than their lizardfolk cousins, the poison dusk lizardfolk are just as dangerous when provoked. A poison dusk lizardfolk is between 3 to 4 feet in height, weighing 42—52 pounds. Its tail is 2 to 3 feet long, and its scales shift color with its mood. The eyes of a poison dusk lizardfolk are larger than those of the other species, and males have a crest running down the back of the head that can lie fl at or extend based on mood.\n\nPoison dusk lizardfolk speak Draconic. A lizardfolk with an Intelligence score of 12 or greater will also speak Common. Most poison dusks encountered in the wild are rangers; exceptional individuals usually become adepts and sorcerers serving dragons.",
+      "racial_traits": "* +2 Dexterity, +2 Constitution, —2 Charisma.\n\n* Small size. +1 bonus to Armor Class, +1 bonus on attack rolls, +4 bonus on Hide checks, —4 penalty on grapple checks, lifting and carrying limits 3/4 those of Medium characters.\n\n* Racial Skills: A poison dusk lizardfolk has a +4 racial bonus on \"Balance\":/skills/balance, \"Jump\":/skills/jump, and \"Swim\":/skills/swim checks.\n\n* Poison Use: Due to their long tradition of working with venoms, poison dusks are never at risk when applying poisons to weapons. Common poisons include black adder venom and blue whinnis.\n\n* Chameleon Skin (Ex): Poison dusks can adjust the colors of their scales to blend in with their surroundings. When it is not wearing armor, robes or other covering clothing, a poison dusk lizardfolk gains a +5 racial bonus on Hide checks.\n\n* Hold Breath (Ex): A poison dusk lizardfolk can hold its breath for a number of rounds equal to 4 × its Constitution score before it risks drowning (see page 304 of the Dungeon Master’s Guide).\n\n* Natural Weapons: 2 claws (1d3) and bite (1d3).\n\n* Low Light Vision\n\n* Weapon Familiarity: Poison dusk lizardfolk treat bolas and nets as martial weapons rather than exotic weapons.\n\n* Automatic Languages: Draconic, Common. Bonus Languages: Halfling, Sylvan.\n\n* Favored Class: \"Ranger\":/classes/ranger-96. A multiclassed poison dusk’s ranger class does not count when determining whether it takes an XP penalty.\n\n* Level adjustment +1.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Draconic",
+        "Common"
+      ],
+      "bonus_languages": [
+        "Halfling",
+        "Sylvan"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Ranger A multiclassed poison dusk",
+      "str": 0,
+      "dex": 2,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/poison-dusk-lizardfolk-148",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    }
+  ]
+}
