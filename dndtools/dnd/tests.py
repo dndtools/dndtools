@@ -1222,7 +1222,7 @@ class CatalogSmokeTests(TestCase):
         Race.objects.filter(pk=race.pk).update(image='race/missing.jpg')
         race.refresh_from_db()
         race.racial_traits = 'Corrected racial rule.'
-        with patch('dnd.catalog_images.Image.open', side_effect=AssertionError('Text update touched image')):
+        with patch('dnd.models.Image.open', side_effect=AssertionError('Text update touched image')):
             race.save()
         race.refresh_from_db()
         self.assertEqual(race.image.name, 'race/missing.jpg')
@@ -1274,7 +1274,7 @@ class CatalogSmokeTests(TestCase):
         Monster.objects.filter(pk=monster.pk).update(image='monster/missing.jpg')
         monster.refresh_from_db()
         monster.description = 'Corrected monster lore.'
-        with patch('dnd.catalog_images.Image.open', side_effect=AssertionError('Text update touched image')):
+        with patch('dnd.models.Image.open', side_effect=AssertionError('Text update touched image')):
             monster.save()
         monster.refresh_from_db()
         self.assertEqual(monster.image.name, 'monster/missing.jpg')
