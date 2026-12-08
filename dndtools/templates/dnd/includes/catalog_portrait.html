@@ -1,0 +1,18 @@
+{% load i18n %}
+{# Shared catalog portrait: click opens full media URL (no CSS resize). #}
+{# Expects: portrait_url, portrait_class, alt_text #}
+<figure class="{{ portrait_class }}">
+  {% if portrait_url %}
+    <a class="catalog-portrait-trigger"
+       href="{{ portrait_url }}"
+       data-catalog-lightbox="{{ portrait_url }}"
+       aria-haspopup="dialog"
+       aria-label="{% translate 'View full-size illustration' %}">
+      <img data-theme-src="{{ portrait_url }}" loading="lazy" alt="{{ alt_text }}">
+    </a>
+    <span class="image-placeholder theme-image-placeholder">{% translate 'Illustration hidden in Simple' %}</span>
+    <noscript><img src="{{ portrait_url }}" alt="{{ alt_text }}"></noscript>
+  {% else %}
+    <span class="image-placeholder" role="img" aria-label="{% translate 'Illustration unavailable' %}">{% translate 'Illustration unavailable' %}</span>
+  {% endif %}
+</figure>

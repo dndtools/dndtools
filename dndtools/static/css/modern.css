@@ -95,6 +95,63 @@ pre { max-width: 100%; overflow-x: auto; }
 .race-portrait, .monster-portrait { margin: 0 0 1rem; text-align: center; }
 .race-portrait img, .monster-portrait img { max-height: 13rem; vertical-align: top; }
 .race-portrait .image-placeholder, .monster-portrait .image-placeholder { width: fit-content; min-height: 0; }
+.catalog-portrait-trigger {
+  display: inline-block;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  line-height: 0;
+  text-decoration: none;
+  cursor: zoom-in;
+}
+.catalog-portrait-trigger:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+.catalog-portrait-trigger img { display: block; max-width: 100%; height: auto; }
+.catalog-lightbox {
+  position: relative;
+  width: min(96vw, 56rem);
+  max-width: 96vw;
+  max-height: 96vh;
+  margin: auto;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 18px 48px rgba(16, 32, 48, .35);
+}
+.catalog-lightbox::backdrop { background: rgba(10, 18, 28, .72); }
+.catalog-lightbox-figure { margin: 0; text-align: center; }
+.catalog-lightbox-image {
+  display: block;
+  max-width: min(92vw, 52rem);
+  max-height: calc(96vh - 4rem);
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+}
+.catalog-lightbox-close {
+  position: absolute;
+  top: .55rem;
+  right: .55rem;
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1.4rem;
+  line-height: 1;
+}
+.catalog-lightbox-close:hover,
+.catalog-lightbox-close:focus-visible {
+  border-color: var(--blue);
+  color: var(--blue);
+}
 .race-details, .monster-details { min-width: 0; }
 @media (min-width: 48rem) {
   html:not([data-theme="simple"]) .race-profile-illustrated,

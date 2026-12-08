@@ -16,15 +16,7 @@
     <br/>
     <br/>
     {% if monster.image %}
-      <figure class="monster-portrait">
-        {% if portrait_url %}
-          <img data-theme-src="{{ portrait_url }}" loading="lazy" alt="{{ monster.name }}">
-          <span class="image-placeholder theme-image-placeholder">{% translate 'Illustration hidden in Simple' %}</span>
-          <noscript><img src="{{ portrait_url }}" alt="{{ monster.name }}"></noscript>
-        {% else %}
-          <span class="image-placeholder" role="img" aria-label="{% translate 'Illustration unavailable' %}">{% translate 'Illustration unavailable' %}</span>
-        {% endif %}
-      </figure>
+      {% include 'dnd/includes/catalog_portrait.html' with portrait_url=portrait_url portrait_class='monster-portrait' alt_text=monster.name only %}
     {% endif %}
 
     <div class="close-paragraphs">

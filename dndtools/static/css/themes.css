@@ -31,6 +31,7 @@
 .site-header .header-search { order: 4; }
 .theme-image-placeholder, img[data-theme-src]:not([src]) { display: none; }
 html[data-theme="simple"] img[data-theme-src] { display: none; }
+html[data-theme="simple"] .catalog-portrait-trigger { display: none; }
 html[data-theme="simple"] .theme-image-placeholder { display: inline-block; }
 
 .lore-mark {

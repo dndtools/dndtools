@@ -27,15 +27,8 @@
     <p>(<a href="{{ rulebook.get_absolute_url }}">{% localized rulebook 'name' %}</a>{% if race.page != None %}, p. {{ race.page }}{% endif %})</p>
   </header>
     {% if race.image %}
-      <figure class="race-portrait">
-        {% if portrait_url %}
-          <img data-theme-src="{{ portrait_url }}" loading="lazy" alt="{% localized race 'name' %}">
-          <span class="image-placeholder theme-image-placeholder">{% translate 'Illustration hidden in Simple' %}</span>
-          <noscript><img src="{{ portrait_url }}" alt="{% localized race 'name' %}"></noscript>
-        {% else %}
-          <span class="image-placeholder" role="img" aria-label="{% translate 'Illustration unavailable' %}">{% translate 'Illustration unavailable' %}</span>
-        {% endif %}
-      </figure>
+      {% localized race 'name' as portrait_alt %}
+      {% include 'dnd/includes/catalog_portrait.html' with portrait_url=portrait_url portrait_class='race-portrait' alt_text=portrait_alt only %}
     {% endif %}
   <div class="race-details">
     <h3>{% translate 'Attributes' %}</h3>

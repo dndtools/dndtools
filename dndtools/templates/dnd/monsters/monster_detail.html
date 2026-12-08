@@ -27,15 +27,8 @@
     )</p>
   </header>
     {% if monster.image %}
-      <figure class="monster-portrait">
-        {% if portrait_url %}
-          <img data-theme-src="{{ portrait_url }}" loading="lazy" alt="{% localized monster 'name' %}">
-          <span class="image-placeholder theme-image-placeholder">{% translate 'Illustration hidden in Simple' %}</span>
-          <noscript><img src="{{ portrait_url }}" alt="{% localized monster 'name' %}"></noscript>
-        {% else %}
-          <span class="image-placeholder" role="img" aria-label="{% translate 'Illustration unavailable' %}">{% translate 'Illustration unavailable' %}</span>
-        {% endif %}
-      </figure>
+      {% localized monster 'name' as portrait_alt %}
+      {% include 'dnd/includes/catalog_portrait.html' with portrait_url=portrait_url portrait_class='monster-portrait' alt_text=portrait_alt only %}
     {% endif %}
   <div class="monster-details">
     <div class="close-paragraphs">
