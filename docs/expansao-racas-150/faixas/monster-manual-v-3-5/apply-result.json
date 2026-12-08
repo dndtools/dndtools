@@ -1,0 +1,60 @@
+{
+  "book": "Monster Manual v.3.5",
+  "book_id": 5,
+  "created": 3,
+  "translated": 3,
+  "skipped_existing_en": 3,
+  "relations": 6,
+  "results": [
+    {
+      "name": "Bugbear",
+      "pk": 75,
+      "action": "created",
+      "url": "/races/monster-manual-v35--5/bugbear--75/"
+    },
+    {
+      "name": "Bugbear",
+      "pk": 75,
+      "action": "translated"
+    },
+    {
+      "name": "Drow",
+      "pk": 6,
+      "action": "pt-already"
+    },
+    {
+      "name": "Goblin",
+      "pk": 76,
+      "action": "created",
+      "url": "/races/monster-manual-v35--5/goblin--76/"
+    },
+    {
+      "name": "Goblin",
+      "pk": 76,
+      "action": "translated"
+    },
+    {
+      "name": "Hobgoblin",
+      "pk": 77,
+      "action": "created",
+      "url": "/races/monster-manual-v35--5/hobgoblin--77/"
+    },
+    {
+      "name": "Hobgoblin",
+      "pk": 77,
+      "action": "translated"
+    },
+    {
+      "name": "Minotaur",
+      "pk": 1,
+      "action": "translate-failed",
+      "errors": "{\"combat\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+    },
+    {
+      "name": "Orc",
+      "pk": 8,
+      "action": "translate-failed",
+      "errors": "{\"combat\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+    }
+  ]
+}

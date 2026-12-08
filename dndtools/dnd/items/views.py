@@ -1,11 +1,16 @@
 # Create your views here.
 from math import ceil
+from django.db.models import Prefetch
 from django.shortcuts import get_object_or_404, render_to_response
 from django.template.context import RequestContext
 from dnd.menu import menu_item, submenu_item, MenuItem
 from dnd.dnd_paginator import DndPaginator
+from dnd.catalog_ordering import search_book_names
+from dnd.editorial import owner
 from dnd.filters import ItemFilter
-from dnd.models import Rulebook, Item
+from dnd.item_requirements import active_row, presentation
+from dnd.localization import localize_record
+from dnd.models import Feat, Rulebook, Item, Spell
 from dnd.utilities import int_with_commas
 from dnd.views import is_3e_edition, permanent_redirect_view, permanent_redirect_object
 
@@ -55,8 +60,8 @@ def items_in_rulebook(request, rulebook_slug, rulebook_id):
                                            'rulebook_slug': rulebook.slug,
                                            'rulebook_id': rulebook_id, })
 
-    item_list = rulebook.item_set.select_related(
-        'rulebook', 'rulebook__dnd_edition', 'school').all()
+    item_list = search_book_names(rulebook.item_set.select_related(
+        'rulebook', 'rulebook__dnd_edition', 'body_slot', 'property').all(), request)
 
     paginator = DndPaginator(item_list, request)
 
@@ -74,8 +79,11 @@ def items_in_rulebook(request, rulebook_slug, rulebook_id):
 @submenu_item(MenuItem.Items.MAGICAL)
 def item_detail(request, rulebook_slug, rulebook_id, item_slug, item_id):
     item = get_object_or_404(Item.objects.select_related(
-        'rulebook', 'rulebook__dnd_edition', 'body_slot', 'aura', 'spellschool_set',
-        'activation', 'required_feats', 'required_spells', 'property', 'synergy_prerequisite',
+        'rulebook', 'rulebook__dnd_edition', 'body_slot', 'aura',
+        'activation', 'property', 'synergy_prerequisite', 'creation_requirements',
+    ).prefetch_related(
+        Prefetch('required_feats', queryset=Feat.objects.select_related('rulebook')),
+        Prefetch('required_spells', queryset=Spell.objects.select_related('rulebook')),
     ), pk=item_id)
     assert isinstance(item, Item)
 
@@ -84,8 +92,15 @@ def item_detail(request, rulebook_slug, rulebook_id, item_slug, item_id):
                 item.rulebook.slug != rulebook_slug):
         return permanent_redirect_object(request, item)
 
-    required_feats = item.required_feats.select_related('rulebook').all()
-    required_spells = item.required_spells.select_related('rulebook').all()
+    structured = active_row(item)
+    localize_record(request, item)
+    required_feats = item.required_feats.all()
+    required_spells = item.required_spells.all()
+    prerequisites = [(feat, False) for feat in required_feats]
+    prerequisites.extend((spell, True) for spell in required_spells)
+    # Free text can encode alternatives and citations. Only explicit relations become links.
+    required_extra = item.required_extra.strip()
+    prerequisites_end = '' if required_extra.endswith(('.', '!', '?', '…')) else '.'
 
     cost_to_create = item.cost_to_create
     # calculate CTC
@@ -96,13 +111,20 @@ def item_detail(request, rulebook_slug, rulebook_id, item_slug, item_id):
                 ceil(item.price_gp / 1000.0))
         elif not item.price_gp and item.price_bonus:
             cost_to_create = "Varies"
+    if cost_to_create:
+        cost_to_create = cost_to_create.removesuffix('.')
 
     return render_to_response('dnd/items/item_detail.html',
                               {
                                   'item': item,
                                   'aura_schools': item.aura_schools.all(),
-                                  'required_feats': required_feats,
-                                  'required_spells': required_spells,
+                                  'structured_requirements': presentation(
+                                      structured, include_portuguese=request.LANGUAGE_CODE == 'pt-br',
+                                  ) if structured else None,
+                                  'prerequisites': prerequisites,
+                                  'required_extra': required_extra,
+                                  'prerequisites_end': prerequisites_end,
+                                  'can_edit_item': owner(request.user),
                                   'cost_to_create': cost_to_create,
                                   'rulebook': item.rulebook,
                                   'request': request,

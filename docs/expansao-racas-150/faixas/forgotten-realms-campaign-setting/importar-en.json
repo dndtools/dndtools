@@ -1,0 +1,930 @@
+{
+  "rulebook": "Forgotten Realms Campaign Setting",
+  "rulebook_id": 19,
+  "counts": {
+    "total": 23,
+    "create": 22,
+    "translate_only": 1,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Aasimar",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 18.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 18,
+      "description": "Carrying the blood of a celestial, an aasimar is usually good-aligned and fights against evil in the world. Some have a minor physical trait suggesting their heritage, such as silver hair, golden eyes, or an unnaturally intense stare. Those descended from a celestial minion of a Faerûnian deity often carry a birthmark in the shape of the deity’s holy symbol or some other mark significant to that faith.\n\nRegions\n\nAasimar are relatively common in Mulhorand because the Mulhorandi deities have a legacy of begetting offspring with mortals.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Aasimar have the following traits:\n\n* +2 Wisdom, +2 Charisma: Aasimar are blessed with insight and personal magnetism.\n\n* Acid, cold, and electricity resistance 5.\n\n* _Light (Sp)_: Aasimar can use \"light\":/spells/players-handbook-v35--6/light--2629/ once per day as cast by a sorcerer of their character level.\n\n* +2 racial bonus on \"Listen\":/skills/listen and \"Spot\":/skills/spot checks.\n\n* Darkvision up to 60 feet.\n\n* Outsider: Aasimar are native outsiders.\n\n* Favored Class: \"Paladin\":/classes/paladin-95.\n\n* Level Adjustment +1: Aasimar are slightly more powerful and gain levels more slowly than most of the other common races of Faerûn.\n\n* Any languages are allowed as bonus languages, exccept secret languages, such as \"Druidic\":/druidic-46.\n\nNative Outsider\n\nDue to the strength of their divine or infernal bloodlines, each of the planetouched races possess the unusual characteristics of being an outsider native to Faerûn, not a humanoid. This has three principal effects:\n\n* First, spells or effects that affect only humanoids, such as a \"charm person\":/spells/players-handbook-v35--6/charm-person--2535/ or a \"dominate person\":/spells/players-handbook-v35--6/dominate-person--2547/ spell, do not affect planetouched characters.\n\n* Second, spells and effects that target extraplanar creatures may affect planetouched characters. For example, the \"mace of smiting\":/items/mace-smiting-352 and the \"sword of the planes\":/items/sword-planes-474 are more effective against outsiders, and are correspondingly more dangerous to a planetouched character. A spell that drives outsiders back to their home planes does not affect planetouched characters, but \"banishment\":/spells/players-handbook-v35--6/banishment--2305/ – a spell that removes an outsider from the caster’s plane without specifying a return to the outsider’s native plane – would work just finde.\n\n* Finally, Faerûn’s planetouched have lived on Toril long enough for Toril to become, in effect, their native plane. This means that planetouched characters can be \"raised\":/spells/players-handbook-v35--6/raise-dead--2424/ or \"resurrected\":/spells/players-handbook-v35--6/resurrection--2433/ normally, whereas most outsiders cannot be brought back from the dead without the use of a \"miracle\":/spells/players-handbook-v35--6/miracle--2633/ or \"wish\":/spells/players-handbook-v35--6/wish--2902/ spell.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Paladin",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 2,
+      "cha": 2,
+      "status": "create",
+      "href": "/races/aasimar-92",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Air Genasi",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 19.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 19,
+      "description": "Genasi are descended from elemental-related creatures, such as efreet, dao, djinn, jann, and marids, among others. Most of them have had no direct contact with their elemental forebears, but the signs of their heritage are apparent. Genasi take great pride in their distinctive features and abilities.\n\nAir genasi see themselves as the inheritors of the sky, the wind, and the very air of the world. They are most often neutral, They appear mostly human, with one or two unusual traits reflecting their quasi-elemental nature, such as a light blue color to their skin or hair, a slight breeze in their presence at all times, or flesh that is cool to the touch. They care little for their appearance and tend to have wind-tossed hair and much-mended clothes. Their emotions vary quickly between calm reserve and great intensity.\n\nRegions\n\nAir genasi are common in Calimshan, for much of that land was long ago ruled by djinn.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Air genasi have the following traits:\n\n* +2 Dexterity, +2 Intelligence, -2 Wisdom, -2 Charisma: Air genasi are quick of hand and sharp of wit, but easily distracted and arrogant.\n\n* Darkvision up to 60 feet.\n\n* _Levitate (Sp)_: Air genasi can use \"levitate\":/spells/players-handbook-v35--6/levitate--2830/ once per day as cast by a 5th-level sorcerer.\n\n* Clerical Focus: An air genasi cleric must choose a deity who grant access to the \"Air domain\":/domains/air-113 and select Air as one of her two domains.\n\n* +1 racial bonus on saving throws against all air spells and effects. This bonus increases by +1 for every five class levels the genasi attains.\n\n* Breathless: Air genasi do not breathe, so they are immune to drowning, suffocation, and attacks that require inhalation (such as some types of poisons).\n\n* Outsider: Air genasi are native outsiders.\n\n* Any languages are allowed as bonus languages, exccept secret languages, such as \"Druidic\":/druidic-46.\n\nNative Outsider\n\nDue to the strength of their divine or infernal bloodlines, each of the planetouched races possess the unusual characteristics of being an outsider native to Faerûn, not a humanoid. This has three principal effects:\n\n* First, spells or effects that affect only humanoids, such as a \"charm person\":/spells/players-handbook-v35--6/charm-person--2535/ or a \"dominate person\":/spells/players-handbook-v35--6/dominate-person--2547/ spell, do not affect planetouched characters.\n\n* Second, spells and effects that target extraplanar creatures may affect planetouched characters. For example, the \"mace of smiting\":/items/mace-smiting-352 and the \"sword of the planes\":/items/sword-planes-474 are more effective against outsiders, and are correspondingly more dangerous to a planetouched character. A spell that drives outsiders back to their home planes does not affect planetouched characters, but \"banishment\":/spells/players-handbook-v35--6/banishment--2305/ – a spell that removes an outsider from the caster’s plane without specifying a return to the outsider’s native plane – would work just fine.\n\n* Finally, Faerûn’s planetouched have lived on Toril long enough for Toril to become, in effect, their native plane. This means that planetouched characters can be \"raised\":/spells/players-handbook-v35--6/raise-dead--2424/ or \"resurrected\":/spells/players-handbook-v35--6/resurrection--2433/ normally, whereas most outsiders cannot be brought back from the dead without the use of a \"miracle\":/spells/players-handbook-v35--6/miracle--2633/ or \"wish\":/spells/players-handbook-v35--6/wish--2902/ spell.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 2,
+      "wis": -2,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/air-genasi-83",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Deep Gnome",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 15.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 15,
+      "description": "Hidden in the depths of the Underdark live the svirfneblin, or deep gnomes. Reclusive, suspicious, and resentful of intrusion into their cavern homes, the deep gnomes share little of the humor or openness of their surface cousins. Where a rock gnome community bursts with energy, excitement, and laughter, a svirfneblin city is a dull and colorless place of echoing silence and furtive motion in the shadows. All hands are raised against the svirfneblin – or so the deep gnomes believe, anyway.\n\nThe deep gnomes may be the world’s stealthiest and most elusive folk. Centuries upon centuries of surviving the deadly perils of the Underdark have bred in this race an amazing gift for avoiding attention. In their cavern homes they are nearly undetectable with magic, and even in the strange and threatening (to them) surface world, the deep gnomes’ natural stealth makes them difficult to spot or catch.\n\nSvirfneblin have gnarled physiques, brown or gray skin, gray eyes, and gray hair (although males are bald). They tend to be sullen, withdrawn, and suspicious to a fault.\n\nRegions\n\nVery few of the Underdark towns and strongholds of the deep gnomes are knwon to the surface world. Most svirfneblin characters can be described accurately enough by the deep gnome entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30).\n\nTwo years ago, several hundred svirfneblin from the city of Blingdenstone were driven to the surface in the Silver Marches when their city was overrun by drow-summoned demons. These exiles sought refuge in the lands of Silverymoon and are occasionally seen in the North.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Svirfneblin have all the \"gnome\":/races/gnome-12 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except as follows:\n\n* -2 Strength, +2 Dexterity, +2 Wisdom, -4 Charisma. Wuick and perceptive, svirfneblin are suspicious and retiring to an extreme.\n\n* Darkvision up to 120 feet. This replaces gnome low-light vision.\n\n* Spell-like Abilities: 1/day – \"blindness\":/spells/blindnessdeafness-2715, \"blur\":/spells/blur-2664, and \"change self\":/spells/players-handbook-30--106/change-self--3783/ (\"disguise self\":/spells/players-handbook-v35--6/disguise-self--2666/ in DD 3.5). These abilities are as the spells cast by a wizard of the svirfneblin’s character level (save DC 10 + spell level). This abilitiy replaces the gnome ability to cast the 0-level spells \"dancing lights\":/spells/dancing-lights-2599, \"ghost sound\":/spells/ghost-sound-2670, and \"prestidigitation\":/spells/prestidigitation-2901.\n\n* Stonecunning: Like \"dwarfes\":/races/dwarf-4, svirfneblin receive a +2 racial bonus on checks to notice unusual stonework. Something that isn’t stone but that is disguised as stone also counts as unusual stonework. A deep gnome who merely comes within 10 feet of unusual stonework can make a check as though actively searching and can use the \"Search\":/skills/search skill to find stonework traps as a \"rogue\":/classes/wilderness-rogue/ can. A svirfneblin can also intuit depth, sensing the approximate distance underground as naturally as a human can sense which way is up.\n\n* Nondetection (Su): Svirfneblin have a continuous \"nondetection\":/spells/players-handbook-v35--6/nondetection--2341/ supernatural ability as the spell cast by a wizard of their character level.\n\n* Spell resistance of 11 + character level.\n\n* +4 dodge bonus against all creatures (no special bonus against giants).\n\n* +2 racial bonus on all saving throws.\n\n* +2 racial bonus on \"Hide\":/skills/hide checks, which improves to +4 in darkened areas underground.\n\n* Automatic and bonus languages as mentioned above.\n\n* Level adjustment +3: Svirfneblin are more powerful and gain levels more slowly than most of the other common races of Faerûn.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Gnome",
+        "Undercommon"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": -2,
+      "dex": 2,
+      "con": 0,
+      "int": 0,
+      "wis": 2,
+      "cha": -4,
+      "status": "create",
+      "href": "/races/deep-gnome-75",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Drow",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 13.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 13,
+      "description": "Faerûn is home to six major subraces of elves, which some sages believe were brought to this plane long ago by their gods. The moon elves, sun elves, and wood elves are joined in loose allegiance to the traditions and authority represented by the Elven Court, now located on the island of Evermeet, and in the person of Queen Amlaruil. Most drow elves treat other elves as despised enemies, and the wild elves usually ignore the decrees of the civilized elves of Evermeet. The sea elves are an aquatic people who rarely interact with their surface kindred.\n\nDescended from the original dark-skinned elven subrace called the Illythiiri, the drow were cursed into their present appearance by the good elven deities (the Seldarine) for following the goddess Lloth down the path to evil and corruption. Also called dark elves, the drow have black skin that resembles polished obsidian and stark white or pale yellow hair. They commonly have very pale eyes in shades of lilac, silver, pink, and blue. They also tend to be smaller and thinner than most elves. Most drow on the surface are evil and worship Vhaeraun, but some outcasts and renegades have a more neutral attitude.\n\nDrow have a unique sign language, Drow Sign Language, that allows them to communicate silently with hand gestures at distances of up to 120 ft. as long as they can see each other. Drow Sign Language is a bonus language for drow; others have spend skill points to learn it. It has no alphabet or written form.\n\nRegions\n\nMenzoberranzan, home city of the famed exile Drizzt Do’Urden, is the most famous drow realm. The drow elf entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) describes any character from Menzoberranzan or a similar Underdark city. Drow hailing from Cormanthor or the High Forest may instead choose the wood elf region and its associated feats and equipment.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Drow have all the \"elven\":/races/elf-2 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except as follows:\n\n* +2 Dexterity, -2 Constitution, +2 Intelligence, +2 Charisma. The drow have ruthlessly selected for agility, intelligence, and force of personality over generations.\n\n* Spell-Like Abilities: 1/day – \"dancing lights\":/spells/dancing-lights-2599, \"darkness\":/spells/darkness-2600, and \"faerie fire\":/spells/faerie-fire-2609. These abilities are as the spells cast by a sorcerer of the drow’s character level.\n\n* Darkvision up to 120 feet. This replaces elven low-light vision.\n\n* Proficient with either rapier or shortsword; proficient with hand crossbow and light crossbow. This replaces the standard elven weapon proficiencies.\n\n* Light Blindness (Ex): Abrupt exposure to bright light (such as sunlight or a \"daylight\":/spells/players-handbook-v35--6/daylight--2601/ spell) blinds a drow for 1 round. In addition, drow suffer a -1 circumstance bonus penalty on all attack rolls, saves, and checks while operating in bright light.\n\n* Spell resistance of 11+ character level.\n\n* +2 racial bonus on Will saves against spells and spell-like abilities.\n\n* Favored Class: Wizard (male) or cleric (female).\n\n* Level Adjustment +2: Drow are more powerful and gain levels more slowly than most of the other common races of Faerûn. See the Powerful Races sidebar (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 21) for more information.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Elven",
+        "Undercommon"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Wizard",
+      "str": 0,
+      "dex": 2,
+      "con": -2,
+      "int": 2,
+      "wis": 0,
+      "cha": 2,
+      "status": "create",
+      "href": "/races/drow-68",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Earth Genasi",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 19.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 19,
+      "description": "Genasi are descended from elemental-related creatures, such as efreet, dao, djinn, jann, and marids, among others. Most of them have had no direct contact with their elemental forebears, but the signs of their heritage are apparent. Genasi take great pride in their distinctive features and abilities.\n\nEarth genasi are slow to act, ponderous in thought, and set in their ways. They are most often neutral. They appear mostly human, with one or two unusual traits reflecting their quasi-elemental nature, such as earthlike skin, rough facial features, or eyes like black pits. They favor neutral colors and simple clothing, and while some appear to inadvertently collect dirt on their clothes, others keep a neat and polished appearance.\n\nRegions\n\nEarth genasi are more common in the North, near the Spine of the World, where deep caves in the heart of the mountains sometimes manifest _portals_ to the plane of Earth.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Earth genasi have the following traits:\n\n* +2 Strength, +2 Constitution, -2 Wisdom, -2 Charisma: Earth genasi are strong and tough, but somewhat oblivious and stubborn..\n\n* Darkvision up to 60 feet.\n\n* _Pass without Trace (Sp)_: Earth genasi can use \"pass without trace\":/spells/players-handbook-v35--6/pass-without-trace--2850/ once per day as cast by a 5th-level druid.\n\n* +1 racial bonus on saving throws against earth spells and effects. This bonus increases by +1 for every five class levels the genasi attains.\n\n* Clerical Focus: An earth genasi cleric must choose a deity who grant access to the \"Earth domain\":/domains/earth-109 and select Earth as one of her two domains.\n\n* Outsider: Air genasi are native outsiders.\n\n* Any languages are allowed as bonus languages, exccept secret languages, such as \"Druidic\":/druidic-46.\n\nNative Outsider\n\nDue to the strength of their divine or infernal bloodlines, each of the planetouched races possess the unusual characteristics of being an outsider native to Faerûn, not a humanoid. This has three principal effects:\n\n* First, spells or effects that affect only humanoids, such as a \"charm person\":/spells/players-handbook-v35--6/charm-person--2535/ or a \"dominate person\":/spells/players-handbook-v35--6/dominate-person--2547/ spell, do not affect planetouched characters.\n\n* Second, spells and effects that target extraplanar creatures may affect planetouched characters. For example, the \"mace of smiting\":/items/mace-smiting-352 and the \"sword of the planes\":/items/sword-planes-474 are more effective against outsiders, and are correspondingly more dangerous to a planetouched character. A spell that drives outsiders back to their home planes does not affect planetouched characters, but \"banishment\":/spells/players-handbook-v35--6/banishment--2305/ – a spell that removes an outsider from the caster’s plane without specifying a return to the outsider’s native plane – would work just fine.\n\n* Finally, Faerûn’s planetouched have lived on Toril long enough for Toril to become, in effect, their native plane. This means that planetouched characters can be \"raised\":/spells/players-handbook-v35--6/raise-dead--2424/ or \"resurrected\":/spells/players-handbook-v35--6/resurrection--2433/ normally, whereas most outsiders cannot be brought back from the dead without the use of a \"miracle\":/spells/players-handbook-v35--6/miracle--2633/ or \"wish\":/spells/players-handbook-v35--6/wish--2902/ spell.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 2,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": -2,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/earth-genasi-84",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Fire Genasi",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 20.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 20,
+      "description": "Genasi are descended from elemental-related creatures, such as efreet, dao, djinn, jann, and marids, among others. Most of them have had no direct contact with their elemental forebears, but the signs of their heritage are apparent. Genasi take great pride in their distinctive features and abilities.\n\nFire genasi are hot-tempered and quick to anger, proud and unafraid to take action. They are most often neutral. They appear mostly human, with one or two unusual traits reflecting their, quasi-elemental nature, such as skin the color of burnt coal, red hair that waves like flames, or eyes that glow when the genasi is angry. They prefer to dress simply and elegantly, although their fashions can be more flamboyant than the most outrageous trend.\n\nRegions\n\nFire genasi are most common in Calimshan, for much of that land was long ago ruled by efreet. They are also found in Chult, the Lake of Steam, and Unther, which are all lands near volcanoes.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Racial Traits\n\nFire genasi have the following traits:\n\n* +2 Intelligence, -2 Charisma: Fire genasi have bright minds, but are impatient and quick to anger.\n\n* Darkvision up to 60 feet.\n\n* +1 racial bonus on saving throws against all fire spells and effects. This bonus increases by +1 for every five class levels the genasi attains.\n\n* _Control Flame (Sp)_: Fire genasi can cause a nonmagical fire within 10 feet of them to diminish to the level of coals or flare to the brightness of daylight and double the normal radius of its illumination. This ability does not change the heat output or fuel consumption of the dire source, lasts 5 minutes, and may be done one per day. They use this ability as 5th-levels sorcerers.\n\n* Clerical Focus: A fire genasi cleric must choose a deity who grant access to the \"Fire domain\":/domains/fire-107 and select Fire as one of her two domains.\n\n* Outsider: Air genasi are native outsiders.\n\n* Any languages are allowed as bonus languages, exccept secret languages, such as \"Druidic\":/druidic-46.\n\nNative Outsider\n\nDue to the strength of their divine or infernal bloodlines, each of the planetouched races possess the unusual characteristics of being an outsider native to Faerûn, not a humanoid. This has three principal effects:\n\n* First, spells or effects that affect only humanoids, such as a \"charm person\":/spells/players-handbook-v35--6/charm-person--2535/ or a \"dominate person\":/spells/players-handbook-v35--6/dominate-person--2547/ spell, do not affect planetouched characters.\n\n* Second, spells and effects that target extraplanar creatures may affect planetouched characters. For example, the \"mace of smiting\":/items/mace-smiting-352 and the \"sword of the planes\":/items/sword-planes-474 are more effective against outsiders, and are correspondingly more dangerous to a planetouched character. A spell that drives outsiders back to their home planes does not affect planetouched characters, but \"banishment\":/spells/players-handbook-v35--6/banishment--2305/ – a spell that removes an outsider from the caster’s plane without specifying a return to the outsider’s native plane – would work just fine.\n\n* Finally, Faerûn’s planetouched have lived on Toril long enough for Toril to become, in effect, their native plane. This means that planetouched characters can be \"raised\":/spells/players-handbook-v35--6/raise-dead--2424/ or \"resurrected\":/spells/players-handbook-v35--6/resurrection--2433/ normally, whereas most outsiders cannot be brought back from the dead without the use of a \"miracle\":/spells/players-handbook-v35--6/miracle--2633/ or \"wish\":/spells/players-handbook-v35--6/wish--2902/ spell.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 2,
+      "wis": 0,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/fire-genasi-85",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Ghostwise Halfling",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 17.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 17,
+      "description": "Three major subraces of halflings dwell in Faerûn: the lightfoot halflings, the rare ghostwise, and the strongheart halflings of Luiren in the south. Like the rock gnomes, many halflings live among Big Folk in the human lands. They are resourceful and quick, perfectly at home among the sprawling human lands or living apart in their own settled communities.\n\nThe halflings’ name for their race in Faerûn is the _hin_, although most accept “halfling” with a shrug and a smile.\n\nThe wild, nearly feral ghostwise halflings rarely leave the confines of the deep forsts. Strange and reclusive, they form close-knit communities because of their amazing talents and are uncomfortable with strangers. Like other halflings, they refer to themselves as the _hin_. They do not have a name for their subrace, because their culture is almost entirely cut off from the outside world and their awareness of other kinds of halflings is very low.\n\nRegions\n\nThe Chondalwood, south of the Vilhon Reach, is home to a number of ghostwise settlements. Other forests inhabited by these reclusive folk include the Methwood between Chessenta and Unther, and the Forest of Amtar south of the plains of the Shaar.\n\nThe ghostwise halfling entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) describes a ghostwise halfling from one of these deep forest communities.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Ghostwise halflings have all the \"halfling\":/races/halfling-15 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except as follows:\n\n* Speak without Sound (Su): A ghostwise halfling, unlike other halflings, can communicate telepathically with any creature within 20 feet, just as if speaking to him or her. The halfling can only speak and listen to one person at a time, and he must share a common language with the other person or creature he speaks to telepathically, or the telepathic link fails.\n\n* Ghostwise halflings do not receive the standard halfling +1 racial bonus on all saving throws. They simply are not as lucky as their lightfoot cousins.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Halfling"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/ghostwise-halfling-79",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Gold Dwarf",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 11.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 11,
+      "description": "Unlike the sield dwarves, the gold dwarves maintained their great kingdom in the Great Rift and did not decline in terrible wars against evil humanoids. While they practiced some magic, they never acquired the hubris that caused the downfall of some human nations. Confident and secure in their remote home, the gold dwarves gained a reputation for haughtiness and pride.\n\nSince the Thunder Blessing, many young gold dwarves have left the Great Rift and are exploring the rest of Faerûn. The folk of other lands have learned that while some gold dwarves are aloof and suspicious, for the most part they are forthright warriors and shrewd traders.\n\nRegions\n\nThe ancestral home of the gold dwarves is the Great Rift, located in the dry plains of the Shaar. Gold dwarven outposts can also be found in the Smoking Mountains of Unther and in the Giant’s Run Mountains west of the Vilhon Reach. The gold dwarf entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) describes characters raised in the Rift.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Gold dwarves have all the \"dwarven\":/races/dwarf-4 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 14) except as follows:\n\n* +2 Constitution, -2 Dexterity (see above): Gold dwarves are stout and tough, but not as quick or agile as other races.\n\n* +1 racial bonus on attack rolls against aberrations: Gold dwarves are trained in special combat techniques against the many bizarre creatures that live in the Underdark. (This replaces the attack bonus against orcs and goblinoids.)\n\n* Automatic and bonus languages as listed above.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Dwarven"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": -2,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/gold-dwarf-65",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Gray Dwarf",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 11.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 11,
+      "description": "Long ago, mind flayers conquered the strongholds of clan Duergar of the dwarven kingdom of Shanatar. After generations of enslavement and cruel experimentation at the hands of the ilithids, the duergar rose against their masters and regained their freedom. They emerged as a new subrace of dwarf with limited mental powers.\n\nThe gray dwarves are an evil and bitter race, but retain the superior skill and workmanship of dwarvenkind. They have found a niche for themselves in the Underdark, creating armor and weapons to trade with the warring races of that realm. They seem to have been denied the Thunder Blessing.\n\nDuergar on the whole are evil, but some turn their backs on their fellows and seek a different sort of life. For some, this means abandoning the evil gods of the duergar and embracing the traditional dwarven pantheon, while for others it is a more practical betrayal, usually involving stealing from other gray dwarves. When discovered, an outcast is typically stripped of his possessions, tattooed on the face and arms to mark him as a criminal, and cast out under penalty of death. Some clans secretly aid their outcasts – or encourage them to leave before they are found out. To return is to die.\n\nThis grim fate drives most outcasts to the surface, where they struggle to survive in an unwelcoming world. The surface dwarves hate the duergar because they turned to evil, and no other surface races hold much love for the gray dwarves. Most of the gray dwarves met by surface dwellers are tattooed exiles, although a small number were lucky or smart enough to leave before being discovered.\n\nMale and female duergar are bald, and women do not grow beards. They are much thinner than other dwarves, with severe facial expressions, gray hair, and gray skin.\n\nRegions\n\nThe gray dwarven strongholds are all located in the Underdark. The gray dwarf entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) describes the traits of this kind of duergar culture.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Gray dwarves have all the \"dwarven\":/races/dwarf-4 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 14) except as follows:\n\n* +2 Constitution, -4 Charisma. Duergar are extremly withdrawn and guarded.\n\n* Darkvision up to 120 feet.\n\n* Immune to paralysis, phantasms, and magic or alchemical poisons (but not normal poisons). Duergar acquired immunity to some illusions and many toxic substances during their servitude to mind flayers.\n\n* +4 racial bonus on \"Move Silently\":/skills/move-silently checks. Gray dwarves excel in stealthy movement.\n\n* +1 racial bonus on \"Listen\":/skills/listen and \"Spot\":/skills/spot checks.\n\n* Spell-like Abilities: 1/day – \"enlarge\":/spells/players-handbook-v35--6/enlarge-person--2805/ and \"invisibility\":/spells/players-handbook-v35--6/invisibility--2676/ as a wizard twice the duergar’s level (minimum 3rd level). These affect only the duergar and whatever it carries.\n\n* Ligh Sensitivity: Duergar suffer a -2 circumstance penalty to attack rolls, saves, and checks in bright sunlight or within the radius of a \"daylight\":/spells/players-handbook-v35--6/daylight--2601/ spell.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Dwarven",
+        "Undercommon"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": -4,
+      "status": "create",
+      "href": "/races/gray-dwarf-66",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Half-Elf",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 16.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 16,
+      "description": "Faerûnian half-elves are nearly identical to the half-elves presented in the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (p. 18). The only exception is that their elven parentage gives them distinctive features. Drow half-elves tend to have dusky skin, silver or white hair, and human eye color. (They have 60-foot darkvision, but they do not gain any other drow traits.) Moon half-elves tend toward pale skin with a tinge of blue around the ears and chin. Sea half-elves tend to blend the flesh tones of their human and elven parents (but cannot breathe water). Sun half-elves have bronzed skin. Wild half-elves have medium-brown skin. Wood half-elves have coppery skin tinged with green.\n\nRegions\n\nMost half-elves are loners because of their unique parentage. However, a few stable communities of half-elves are sprinkled around the landscape of Faerûn. Aglarond, Cormyr, the Dalelands, the High Forest, and Silverymoon possess relatively high populations of half-elves and are appropriate homelands for half-elven characters. Half-elves from these areas generally find more acceptance than their solitary counterparts. Half-elves can also select the racial entry of their elven parent on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) as to represent them of they were raised in a mainly elven culture.\n\nReligion\n\nUnlike stated in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Half-elves have all the \"half-elven\":/races/half-elf-3 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 18) except as automatic and bonus languages as mentioned above. Any languages are allowed as bonus languages, except secret languages, such as \"Druidic\":/druidic-46.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/half-elf-77",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Half-Orc",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 17.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 17,
+      "description": "Even in the tolerant lands of Faerûn, a half-orc’s life is hardly ever easy. Some human areas tolerate half-orcs, making their lives no harder than the lives of other settlers in the area. Other human areas despise half-orcs and persecute them, making life in the open with savage orc tribes look survivable by comparison.\n\nRegions\n\nEven more so than \"half-elves\":/races/half-elf-3, half-orcs tend to be loners. Most remain among the orc tribes, where their human intelligence and leadership offers a hope of advancement. The half-orc entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) describes a character who strikes out on her own or who is raised primarily among orcs.\n\nAmong human lands, Amn, Chessenta, Damara, the Moonsea, the North, Vaasa, and Waterdeep are regions in which half-orcs are commonplace enough to be accepted – within a certain limit. Aside from these places, most small cities possess enough of a half-orc population to create a small community of this race.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Half-orcs have all the \"half-orc\":/races/half-orc-7 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 18) except automatic and bonus languages as mentioned above.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Orc"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/half-orc-78",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Half-moon elf",
+      "source_reference": "Forgotten Realms Campaign Setting.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": null,
+      "description": "",
+      "racial_traits": "",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": null,
+      "racial_hit_dice_count": null,
+      "automatic_languages": [],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/half-moon-elf-19",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": {
+        "id": 19,
+        "name": "Half-moon elf",
+        "slug": "half-moon-elf",
+        "book": "Forgotten Realms Campaign Setting",
+        "book_slug": "forgotten-realms-campaign-setting",
+        "edition": "Forgotten Realms (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Human",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 9.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 9,
+      "description": "Compared to most of the nonhuman races, who tend to get along with others of their own race reasonably well, the humans of Faerûn are divided into innumerable competing nations, states, sects, religions, bandit kingdoms, and tribes. Humans argue about anything, fight about most things they argue about, and hold dear among their many deities quite a few who actively encourage that type of behavior.\n\nThe longer-lived races of elves and dwarves tend to have respect for individual humans who deserve it without necessarily respecting the entire race. The elves have difficulty forgetting that the first human empires of Netheril, Raumathar, Narfell, and other ancient lands were built upon magical secrets borrowed or looted from the elves. The fact that those early human empires invariably corrupted themselves with evil magic does not reassure the elves. The dwarfes, particularly the shield dwarves of northern Faerûn, respect humans as fierce warriors, but fear that there would be little room for their race in a world dominated by humankind.\n\nHumans don’t see it that way, of course. Their greatest heroes outshine the deities themselves, or become deities in their own right. Unfortunately, the same could be said of humanity’s greatest villains, and that is the challenge facing any human adventurer. Power comes at a cost.\n\nPersonality\n\nHumans are the most adaptable, flexible, and ambitious people among the common races. They are diverse in their tastes, morals, customs, and habits. Others accuse them of having little respect for history, but it’s only natural that humans, with their relatively short life spans and constantly changing cultures, would have a shorter collective memory than dwarves, elves, gnomes, or halflings.\n\nPhysical Description\n\nHumans typically stand from 5 feet to a little over 6 feet tall and weigh from 125 to 250 pounds, with men noticeably taller and heavier than women. Thanks to their penchant for migration and conquest, and to their short life spans, humans are more physically diverse than other common races. Their skin shades range from nearly black to very pale, their hair from black to blond (curly, kinky, or straight), and their facial hair (for men) from sparse to thick. Plenty of humans have a dash of nonhuman blood, and they may demonstrate hints of elf, orc, or other lineages. Members of this race are often ostentatious or unorthodox in their grooming and dress, sporting unusual hairstyles, fanciful clothes, tattoos, body piercings, and the like. Humans have short life spans, reaching adulthood at about age 15 and rarely living even a single century.\n\nAlignment\n\nHumans tend toward no particular alignment, not even neutrality. The best and the worst are found among them.\n\nRegions\n\nHumans can be found in almost every corner of Faerûn. Decide what character class you wish to play and pick a region listed in the class description, consult Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) or browse through Chapter 4: Geography (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, pp. 98) for a region that seems appropriate to your character.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "* Medium: As Medium creatures, humans have no special bonuses or penalties due to their size.\n\n* Human base land speed is 30 feet.\n\n* 1 extra feat at 1st level, because humans are quick to master specialized tasks and varied in their talents. See Chapter 5: Feats (\"PHB\":/rulebooks/players-handbook-v35, p. 87)\n\n* 4 extra skill points at 1st level and 1 extra skill point at each additional level, since humans are versatile and capable. (The 4 skill points at 1st level are added on as a bonus, not multiplied in; see Chapter 4: Skills; \"PHB\":/rulebooks/players-handbook-v35, pp. 61.)\n\n* Favored Class: Any. When determining whether a multiclass human takes an experience point penalty, her highest-level class does not count. (See XP for Multiclass Characters, \"PHB\":/rulebooks/players-handbook-v35, p. 60.)",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/human-64",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Lightfoot Halfling",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 18.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 18,
+      "description": "Three major subraces of halflings dwell in Faerûn: the lightfoot halflings, the rare ghostwise, and the strongheart halflings of Luiren in the south. Like the rock gnomes, many halflings live among Big Folk in the human lands. They are resourceful and quick, perfectly at home among the sprawling human lands or living apart in their own settled communities.\n\nThe halflings’ name for their race in Faerûn is the _hin_, although most accept “halfling” with a shrug and a smile.\n\nThe most common type of halflings seen in Faerûn, the lightfoots are the most likely to give in to their desire to wander. They are at home living side by side with folk of many different races and cultures. Lightfoot halflings are more likely to worship nonhalfling deities than any other halfling subrace.\n\nRegions\n\nSome lightfoot halflings are wandering traders, craftsfolk, and entertainers. A clan of several extended families may settle in a human town for a year or two, working and trading, and then pick up their stakes and move on for reasons known only to themselves. The lightfoot halfling entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) describes a lightfoot halfling of this seminomadic sort.\n\nMany lightfoot halflings prefer a more sedentary existence. The kingdom of Luiren is the ancestral homeland of the halfling race, and some lightfoots live there. Other lightfoots settle permanently in just about any land in which humans live. Any region entry for a human land is acceptable for a lightfoot character.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Lightfoot halflings have all the \"halfling\":/races/halfling-15 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except automatic and bonus languages as mentioned above.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Halfling"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/lightfoot-halfling-80",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Moon Elf",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 13.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 13,
+      "description": "Moon elves are the most common sort of elves in FAerûn. Also called silver elves, they have fair skin (sometimes tinged with blue) and hair of silver-white, black, or blue. (Humanlike colors are rare, but possible.) Their eyes are blue or green, with gold flecks. They are the elven subrace most tolerant of humankind, and most half-elves are descended from moon elves.\n\nRegions\n\nMoon elven domains can be found in the woodlands of the Dalelands (Cormanthor), Evermeet, the High Forest, the North, Silverymoon, and the Western Heartlands. Evereska, on the western edges of Anauroch, is the strongest elven domain remaining in Faerûn. The moon elf entry on table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) describes characters from any small elven forest comunity.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Moon elves have all the \"elven\":/races/elf-2 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except automatic and bonus languages as mentioned above.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/moon-elf-69",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Rock Gnome",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 16.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 16,
+      "description": "Rock gnomes are the most common type of gnomes in Faerûn and are usually just called gnomes, since they are the only sort that surface dwellers ever see. The rock gnomes of Faerûn are nearly identical to the \"gnomes\":/races/gnome-12 portrayed in the \"Player’s Handbook\":/rulebooks/players-handbook-v35. They are inquisitive, irrepressible, and at times insincere.\n\nEquipped by nature with keen curiosity and a knack for mechanical workings, gnomes ecxel at intricate crafts such as gemcutting, toymaking, and clockwork engineering. They happen to be the finest gunsmiths in Faerûn, and they are the most likely of any race to arm themselves with smokepowder firearms.\n\nRegions\n\nIf the rock gnomes have a homeland, they would propably count it as the half-mythical island of Lantan. The rock gnome entry on Table 1-4: Character Regions describes mainly these Lantanese gnomes. Other than in Lantan, rock gnomes do not dwell in quantity in any particular country or city. Instead, small communities of a dozen families or so might be found almost anywhere, well hidden in wild terrain or sometimes in their own urban neighborhood. They favor temperate climates, and a number of gnomes settlements are known to exist in the Western Heartlands, the Dalelands, and the woodlands of the Great Dale and Thesk.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Rock gnomes have all the \"gnome\":/races/gnome-12 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 16) except automatic and bonus languages as mentioned above.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Gnome"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/rock-gnome-76",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Shield Dwarf",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 13.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 13,
+      "description": "The sculpted halls and echoing chambers of dwarven kingdoms are scattered through the Underdark like forgotten necklaces of semiprecious stones. Dwarven kingdoms such as Xonathanur, Oghrann, and Garraghaur taught the less civilized races of Faerûn what it meant to hold and wield power. Unlike the ancient human empires, the dwarves distrusted magic, so they were never seduced to the heights of magical folly that toppled Netheril and Imaskar. Instead, the dwarves became locked in eternal wars with goblin-kind and the other dwellers in the Underdark. One by one, the dwarven empires of the north failed, leaving only scattered survivors in the mountains or unconquered sections of the Underdark.\n\nThe clans that survived these battles are the shield dwarves. For many human generations they were divided into two types: the Hidden, given to reclusion and secrecy, and the Wanderers, comfortable with other races and inclined to exploration. Since the Thunder Blessing, the older members of Hidden clans are beginning to change their hearts. Within a few decades the differences between Hidden and Wanderer may become meaningless.\n\nRegions\n\nShield dwarven holds exist in Damara, Impiltur, the North, the Silver Marches, Vaasa, the Vast, and the Western Heartlands. Citadel Adbar (north and east of Silverymoon, but counted as in that region for these purposes) is the most famous shield dwarven city. Most shield dwarven characters select one of these homelands or the shield dwarf entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) as their native region.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Shield dwarves have all the \"dwarven\":/races/dwarf-4 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 14) except automatic and bonus languages which are mentioned above.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Dwarven"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/shield-dwarf-67",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Strongheart Halfling",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 18.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 18,
+      "description": "Three major subraces of halflings dwell in Faerûn: the lightfoot halflings, the rare ghostwise, and the strongheart halflings of Luiren in the south. Like the rock gnomes, many halflings live among Big Folk in the human lands. They are resourceful and quick, perfectly at home among the sprawling human lands or living apart in their own settled communities.\n\nThe halflings’ name for their race in Faerûn is the _hin_, although most accept “halfling” with a shrug and a smile.\n\nWhile the lightfoot halflings value the experience of travel and the sight of new lands and peoples, the stronghearts are a more organized, oderly, and industrious race. They build to last, and fiercely defend their homelands against threats that their lightfoot kin would simply flee. Northland humans familiar with the easygoing ways of the lightfoot halflings are surprised to learn that some halflings are capable of a warrior tradition and aren’t afraid to show a hint of arrogance or confidence in their own abilities and strenghts. Strongheart halflings enjoy athletic contest and value exceptional skills of all kinds.\n\nRegions\n\nStringheart halflings make up most of the population of the land of Luiren. They are uncommon in other lands. The strongheart halfling entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) describes a strongheart halfling from Luiren.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Strongheart halflings have all the \"halfling\":/races/halfling-15 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except as follows:\n\n* Strongheart halflings gain one extra feat at 1st level, because they have a strong drive to compete and many opportunities to practice their skills.\n\n* Strongheart halflings do not receinve the halfling racial +1 bonus on all saving throws. They have not experienced the same kind of adversity that the lightfoot halflings have survived.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Halfling"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/strongheart-halfling-81",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Sun Elf",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 15.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 15,
+      "description": "Sun elves are less common across Faerûn than \"moon elves\":/races/moon-elf-69, because most live on Evermeet, where nonelves are not allowed. Also called gold elves, they have bronze skin, golden blond, copper, or black hair, and green or gold eyes. These are seen as the most civilized and haughty elves, preferring to remain separate from nonelven races.\n\nRegions\n\nAside from Evermeet, where they are most common, sun elves can be found in the woodlands of the North, Silverymoon, and the Western Heartlands. The realm of Evereska is home to a number of powerful sun elven families. The sun elf entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) describes the scions of sun elven families.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Sun elves have all the \"elven\":/races/elf-2 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except as follows:\n\n* +2 Intelligence, -2 Constitution. Sun elves value study and contemplation over the feats of agility learned by most other elves.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": -2,
+      "int": 2,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/sun-elf-70",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Tiefling",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 20.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 20,
+      "description": "Because they are descended from evil outsiders, those who know of their ancestry immediately consider most tieflings evil and untrustworthy. Not all tieflings are evil or untrustworthy, but enough are that the prejudice tends to cling. Some tieflings have a minor physical trait suggesting their heritage, such as pointed teeth, red eyes, small horns, the odor of brimstone, cloven feet, or just an unnatural aura of wrongness. Those descended from an infernal minion of a Ferûnian deity often carry a birthmark of the deity’s holy symbol or another trait related to that evil faith.\n\nRegions\n\nTieflings are most common in Mulhorand because the Mulhorandi deities sometimes beget offsprings with mortals. They are also found in Unther and Thay, lands with long, dark traditions of infernal dealings.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Tieflings have the following racial traits:\n\n* +2 Dexterity, +2 Intelligence, -2 Charisma: Tieflings are gifted with heightened reflexes and cunning, but tend to disturb people with whom they interact.\n\n* Fire, cold, and electricity resistance 5.\n\n* _Darkness (Sp)_: Tieflings can use \"darkness\":/spells/players-handbook-v35--6/darkness--2600/ once per day as cast by a sorcerer of their character level.\n\n* +2 racial bonus on \"Bluff\":/skills/bluff and \"Hide\":/skills/hide checks.\n\n* Darkvision up to 60 feet.\n\n* Outsider: Aasimar are native outsiders.\n\n* Any languages are allowed as bonus languages, exccept secret languages, such as \"Druidic\":/druidic-46.\n\n* Favored Class: Rogue\n\nNative Outsider\n\nDue to the strength of their divine or infernal bloodlines, each of the planetouched races possess the unusual characteristics of being an outsider native to Faerûn, not a humanoid. This has three principal effects:\n\n* First, spells or effects that affect only humanoids, such as a \"charm person\":/spells/players-handbook-v35--6/charm-person--2535/ or a \"dominate person\":/spells/players-handbook-v35--6/dominate-person--2547/ spell, do not affect planetouched characters.\n\n* Second, spells and effects that target extraplanar creatures may affect planetouched characters. For example, the \"mace of smiting\":/items/mace-smiting-352 and the \"sword of the planes\":/items/sword-planes-474 are more effective against outsiders, and are correspondingly more dangerous to a planetouched character. A spell that drives outsiders back to their home planes does not affect planetouched characters, but \"banishment\":/spells/players-handbook-v35--6/banishment--2305/ – a spell that removes an outsider from the caster’s plane without specifying a return to the outsider’s native plane – would work just finde.\n\n* Finally, Faerûn’s planetouched have lived on Toril long enough for Toril to become, in effect, their native plane. This means that planetouched characters can be \"raised\":/spells/players-handbook-v35--6/raise-dead--2424/ or \"resurrected\":/spells/players-handbook-v35--6/resurrection--2433/ normally, whereas most outsiders cannot be brought back from the dead without the use of a \"miracle\":/spells/players-handbook-v35--6/miracle--2633/ or \"wish\":/spells/players-handbook-v35--6/wish--2902/ spell.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Rogue",
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 2,
+      "wis": 0,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/tiefling-87",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Water Genasi",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 20.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 20,
+      "description": "Genasi are descended from elemental-related creatures, such as efreet, dao, djinn, jann, and marids, among others. Most of them have had no direct contact with their elemental forebears, but the signs of their heritage are apparent. Genasi take great pride in their distinctive features and abilities.\n\nWater genasi are patient and slow to change, preferring to wear away opposition slowly, but are capable of great violence in extreme situations. They are most often neutral. All have one or more traits that reflect their quasi-elemental nature, such as lightly scaled skin, clammy flesh, blue-green skin or hair, or hair that waves as if underwater. They dress sparsely, preferring clothing that won’t bind when in the water and ripples like waves when dry.\n\nRegions\n\nWater genasi are most often found in the lands near the Sea of the Fallen Stard – the Vilhon Reach, the Dragon Coast, Sembia, Aglarond, and Chessenta – where the extraplanar entities of the sea mingle with mortals.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Water genasi have the following traits:\n\n* +2 Constitution, -2 Charisma: Water genasi have high endurance, but are cold and emotionally distant.\n\n* _Create Water (Sp)_: Water genasi can use \"create water\":/spells/players-handbook-v35--6/create-water--2376/ once per day as cast by a 5th-level druid.\n\n* +1 racial bonus on saving throws against all water spells and effects. This bonus increases by +1 for every five class levels the genasi attains.\n\n* _Breathe Water (Ex)_: Water genasi breathe water as an extraordinary ability.\n\n* Clerical Focus: A water genasi cleric must choose a deity who grant access to the \"Water domain\":/domains/water-110 and select Water as one of her two domains.\n\n* Outsider: Water genasi are native outsiders.\n\n* Any languages are allowed as bonus languages, except secret languages, such as \"Druidic\":/druidic-46.\n\nNative Outsider\n\nDue to the strength of their divine or infernal bloodlines, each of the planetouched races possess the unusual characteristics of being an outsider native to Faerûn, not a humanoid. This has three principal effects:\n\n* First, spells or effects that affect only humanoids, such as a \"charm person\":/spells/players-handbook-v35--6/charm-person--2535/ or a \"dominate person\":/spells/players-handbook-v35--6/dominate-person--2547/ spell, do not affect planetouched characters.\n\n* Second, spells and effects that target extraplanar creatures may affect planetouched characters. For example, the \"mace of smiting\":/items/mace-smiting-352 and the \"sword of the planes\":/items/sword-planes-474 are more effective against outsiders, and are correspondingly more dangerous to a planetouched character. A spell that drives outsiders back to their home planes does not affect planetouched characters, but \"banishment\":/spells/players-handbook-v35--6/banishment--2305/ – a spell that removes an outsider from the caster’s plane without specifying a return to the outsider’s native plane – would work just fine.\n\n* Finally, Faerûn’s planetouched have lived on Toril long enough for Toril to become, in effect, their native plane. This means that planetouched characters can be \"raised\":/spells/players-handbook-v35--6/raise-dead--2424/ or \"resurrected\":/spells/players-handbook-v35--6/resurrection--2433/ normally, whereas most outsiders cannot be brought back from the dead without the use of a \"miracle\":/spells/players-handbook-v35--6/miracle--2633/ or \"wish\":/spells/players-handbook-v35--6/wish--2902/ spell.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/water-genasi-86",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Wild Elf",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 15.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 15,
+      "description": "The very rare wild elves are rarely seen by others, because they live in the heart of thick forests and they have incredible skill at keeping hidden. Also called green elves, their skin tends to be dark brown, and their hair ranges from black to light brown, lightening to silvery white with age.\n\nRegions\n\nWild elves favor warm southern forests and jungles, such as the Chondalwood, the Methwood, the Forest of Amtar, and the Misty Vale. Wild elven characters may use the wild elf entry on Table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) or choose the Chondalwood, Chessenta, Chult, or the Shaar as their home region.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Wild elves correspond exactly to the \"wild elves\":/races/wild-elf-71 presented in the \"Monster Manual\":/rulebooks/core-35--1/monster-manual-v35--5/ (p. 104). They have all the elven racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except as follows:\n\n* +2 Dexterity, -2 Intelligence. Wild elves are hardier than other elves, but favor physical action and feats of athleticism instead of learning to solve problems.\n\n* Favord class: \"Sorcerer\":/classes/sorcerer-98.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": -2,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/wild-elf-72",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Wood Elf",
+      "source_reference": "Forgotten Realms Campaign Setting, p. 15.",
+      "rulebook": "Forgotten Realms Campaign Setting",
+      "rulebook_id": 19,
+      "page": 15,
+      "description": "Wood elves are reclusive, but less so than the almost feral wild elves. Also called copper elves, they have coppery skin tinged with green, and brown, green, or hazel eyes. Their hair is usually brown or black, with blond and coppery-red occasionally found.\n\nRegions\n\nThe High Forest is home to many wood elves. Smaller communities can be found in the forests of the Dalelands (especially Cormanthor), the Great Dale, the North, Tethyr, and the Western Heartlands. The wood elf entry on table 1-4: Character Regions (\"FRCS\":/rulebooks/forgotten-realms-campaign-setting, p. 30) is appropriate for characters from any of these places.\n\nReligion\n\nUnlike statet in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, characters in the Forgotten Realms almost always have a patron deity. See \"FRCS\":/rulebooks/forgotten-realms-30--6/forgotten-realms-campaign-setting--19/ p. 39 for more details.",
+      "racial_traits": "Wood elves are very similar to the wood elves presented in the \"Monster Manual\":/races/wood-elf-73 (p. 104). They have all the elven racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except as follows:\n\n* +2 Strength, +2 Dexterity, -2 Constitution, -2 Intelligence, -2 Charisma. Wood elves are strong but slight, and tend to be less cerebral and intuitive than other elves.\n\n* Favored Class: Ranger.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Ranger",
+      "str": 2,
+      "dex": 2,
+      "con": -2,
+      "int": -2,
+      "wis": 0,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/wood-elf-74",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    }
+  ]
+}

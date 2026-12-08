@@ -1,0 +1,354 @@
+{
+  "rulebook": "Oriental Adventures",
+  "rulebook_id": 96,
+  "counts": {
+    "total": 7,
+    "create": 0,
+    "translate_only": 7,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Hengeyokai",
+      "source_reference": "Oriental Adventures, p. 10.",
+      "rulebook": "Oriental Adventures",
+      "rulebook_id": 96,
+      "page": 10,
+      "description": "Hengeyokai are intelligent, shapechanging animals, able to shift freely between human and animal forms, as well as a bipedal, animalistic form. Several subraces exist, defined by the kind of animal form they can assume. They are typically found on the fringes of human-settled lands, where they can mingle in human form but retreat to solitude when they desire. Hengeyokai are not found in Rokugan.\n\nIn animal form, hengeyokai are almost indistinguishable from normal animals except through magic. Naturally, their behavior often provides proof of their intelligence, so careful observation of a hengeyokai in animal form can reveal that it is not what it appears to be.\n\nHengeyokai can also assume a bipedal, animalistic (“hybrid”) form. They stand on their hind legs (or similar appendages) to the height of their human form. The front paws, wings, or fins change into hands, capable of gripping and using normal equipment. The rest of the body retains the general appearance of the animal, including fur, feathers, wings, tail, and other characteristic features, but in the overall shape of a humanoid head and torso.\n\nIn human form, hengeyokai look exactly like normal humans, though (like lycanthropes) they often display some feature associated with their animal form. For example, a sparrow hengeyokai might have a sharply pointed nose, while a rat hengeyokai might have beady eyes and a long mustache.",
+      "racial_traits": "*\n\n-2 Wisdom. Hengeyokai tend to be flighty and weak-willed. A hengeyokai’s physical ability scores vary widely in its animal and hybrid forms; the character’s generated ability scores apply to its human form. In hybrid form, a hengeyokai gains a +2 adjustment to one physical ability score, as shown on Table 1—2: Hengeyokai Hybrid Forms. Its physical ability scores in animal form are average for its animal type, as shown on Table\n\n\t\t\t\tAnimal\n\n\t\t\t\tAbility Modifier\n\n\t\t\t\tSpecial\n\n\t\t\t\tBadger\n\n\t\t\t\t+2 Con\n\n\t\t\t\tSpeed 20 ft., burrow 30 ft.\n\n\t\t\t\tCarp\n\n\t\t\t\t+2 Dex\n\n\t\t\t\tSpeed 20 ft., Swim 30 ft.\n\n\t\t\t\tCat\n\n\t\t\t\t+2 Dex\n\n\t\t\t\t+4 balance\n\n\t\t\t\tCrab\n\n\t\t\t\t—\n\n\t\t\t\t+1 natural armor, +4 Swim\n\n\t\t\t\tCrane\n\n\t\t\t\t+2 Dex\n\n\t\t\t\tSpeed 20 ft., Fly 20 ft., (average)\n\n\t\t\t\tDog\n\n\t\t\t\t+2 Con\n\n\t\t\t\t+4 Wilderness Lore when tracking by scent\n\n\t\t\t\tFox\n\n\t\t\t\t+2 Dex\n\n\t\t\t\t+4 Escape Artist\n\n\t\t\t\tHare\n\n\t\t\t\t+2 Dex\n\n\t\t\t\tSpeed 40 ft.\n\n\t\t\t\tMonkey\n\n\t\t\t\t+2 Dex\n\n\t\t\t\t+4 Climb\n\n\t\t\t\tRaccoon dog\n\n\t\t\t\t+2 Str\n\n\t\t\t\t+4 Wilderness Lore when tracking by scent\n\n\t\t\t\tRat\n\n\t\t\t\t+2 Dex\n\n\t\t\t\t+4 Hide\n\n\t\t\t\tSparrow\n\n\t\t\t\t+2 Dex\n\n\t\t\t\tSpeed 20 ft., fly 20 ft., (average)\n\n\t\t\t\tWeasel\n\n\t\t\t\tTiny\n\n\t\t\t\t+4 Move Silently\n\n\tli\n\nAlternate Form: Hengeyokai can change shape, assuming one of three possible forms. This supernatural ability functions like the _polymorph other_\"\":/spells/polymorph-other-3421 spell, but a hengeyokai can change form a number of times per day equal to 1 plus his character level. Thus, a 1st-level hengeyokai can switch from human form to animal form and back again in a single day. Changing form is a full-round action that does provoke attacks of opportunity, as with the polymorph self spell. A hengeyokai’s animal form is a normal animal of Small or smaller size. Possible animal forms include badger, carp, cat, crab, crane, dog, fox, hare, monkey, raccoon dog, rat, sparrow, and weasel. Equipment the hengeyokai is wearing or carrying transforms to become part of the animal form (as with _polymorph other_\"\":/spells/polymorph-other-3421), and magic items cease functioning while the hengeyokai remains in animal form. In animal form, hengeyokai has low-light vision and the supernatural ability to communicate with other animals of its kind. This is the same as a familiar’s ability to speak with animals of its type. Hengeyokai have the size, speed, AC, damage rating, and physical ability scores shown on Table 1—3: Hengeyokai Animal Forms. In animal form, a hengeyokai is effectively disguised as an animal, gaining a +10 bonus on Disguise checks while in this form.\n\n \t \t\t \t\t\tAnimal \t\t\tSize \t\t\tSpeed \t\t\tAC \t\t\tDamage \t\t\tStr \t\t\tDex \t\t\tCon \t\t \t\t \t\t\tBadger \t\t\tTiny \t\t\t30 ft., burrow 10ft. \t\t\t15 (+2 size, +3 Dex) \t\t\t2 claws 1d2-1, bite 1d3-1 \t\t\t8 \t\t\t17 \t\t\t15 \t\t \t\t \t\t\tCarp \t\t\tDiminutive \t\t\tSwim 10ft. \t\t\t19 (+4, size, +5 dex) \t\t\t— \t\t\t1 \t\t\t20 \t\t\t10 \t\t \t\t \t\t\tCat \t\t\tTiny \t\t\t30 ft. \t\t\t14 (+2 size, +2 Dex) \t\t\t2 claws 1d2 -4, bite 1d3-4 \t\t\t3 \t\t\t15 \t\t\t10 \t\t \t\t \t\t\tCrab \t\t\tDiminutive \t\t\t15ft. \t\t\t18 (+4 size, +3 Dex, +1 natural) \t\t\t2 claws 1d2-5 \t\t\t1 \t\t\t17 \t\t\t10 \t\t \t\t \t\t\tCrane \t\t\tSmall \t\t\t5 ft., fly 60 ft. \t\t\t14 (+1 size, +3 Dex) \t\t\tBite 1d4-2 \t\t\t6 \t\t\t16 \t\t\t10 \t\t \t\t \t\t\tDog \t\t\tSmall \t\t\t40 ft. \t\t\t15 (+1 size, +3 Dex, +1 natural) \t\t\tBite 1d4+1 \t\t\t13 \t\t\t17 \t\t\t15 \t\t \t\t \t\t\tFox \t\t\tSmall \t\t\t40ft. \t\t\t15 (+1 size, +4 Dex) \t\t\tBite 1d4 \t\t\t11 \t\t\t19 \t\t\t11 \t\t \t\t \t\t\tHare \t\t\tTiny \t\t\t40ft. \t\t\t16 (+2 size, +4 Dex) \t\t\tBite 1d3-5 \t\t\t1 \t\t\t19 \t\t\t10 \t\t \t\t \t\t\tMonkey \t\t\tTiny \t\t\t30 ft., climb 30 ft. \t\t\t14 (+2 size, +4 Dex) \t\t\tBite 1d3-4 \t\t\t3 \t\t\t15 \t\t\t10 \t\t \t\t \t\t\tRaccoon dog \t\t\tSmall \t\t\t30 ft. \t\t\t13 (+1 size, +2 Dex, +1 natural) \t\t\tBite 1d4 +1 \t\t\t12 \t\t\t13 \t\t\t12 \t\t \t\t \t\t\tRat \t\t\tTiny \t\t\t15 ft., climb 15 ft. \t\t\t14 (+2 size, +2 Dex) \t\t\tBite 1d3-4 \t\t\t2 \t\t\t15 \t\t\t10 \t\t \t\t \t\t\tSparrow \t\t\tFine \t\t\t1 ft., fly 50 ft. \t\t\t14 (+8 size, +6 Dex) \t\t\t— \t\t\t1 \t\t\t23 \t\t\t10 \t\t \t\t \t\t\tWeasel \t\t\tTiny \t\t\t20 ft., climb 20 ft. \t\t\t14 (+2 size, +2 Dex) \t\t\tBite 1d3-4 \t\t\t3 \t\t\t15 \t\t\t10\n\nHengeyokai in hybrid form retain their low-light vision and the ability to communicate with animals of their type. Their physical characteristics are based on their abilities in human form, modified as shown on Table 1—2: Hengeyokai Hybrid Forms. In this form, a hengeyokai can typically wear light or medium armor without modification, but wearing heavy armor is impossible. Equipment worn or carried by a hengeyokai in human form does not transform when the hengeyokai assumes hybrid form. When a hengeyokai in animal form assumes hybrid form, her equipment returns to its normal form and magic items resume functioning.\n\n/li\n\n*\n\nShapechanger: Hengeyokai are shapechangers, not humanoids. As such, they are immune to spells that specifically target humanoids (including _charm person_\"\":/spells/charm-person-2535 and _hold person_\"\":/spells/hold-person-2558), but are susceptible to any spells that target shapechangers.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": 1,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Hengeyokai"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": -2,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/hengeyokai-38",
+      "edition": "Oriental Adventures (3.0)",
+      "quest_match": {
+        "id": 38,
+        "name": "Hengeyokai",
+        "slug": "hengeyokai",
+        "book": "Oriental Adventures",
+        "book_slug": "oriental-adventures",
+        "edition": "Oriental Adventures (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Korobukuru",
+      "source_reference": "Oriental Adventures, p. 11.",
+      "rulebook": "Oriental Adventures",
+      "rulebook_id": 96,
+      "page": 11,
+      "description": "Korobokurus are dwarflike humanoids that live in barren wilderness areas where they seldom come into contact with humans. They live in simple villages, tending small farms in secluded areas. They typically avoid any contact or involvement in the affairs of the world outside their farms, but occasional individuals, driven by wanderlust or inspired by some contact with human civilization, find their way into human lands. Korobokurus are not found in Rokugan.\n\n*Physical Description:* Korobokurus stand about 4 feet tall. Their arms and legs are slightly longer in proportion to their bodies than those of a human. They are leaner than dwarves, averaging 120 to 140 pounds. Most are bowlegged. They have big, bright eyes, usually blue, green, or brown. Their ears are small and somewhat pointed. Their noses are round with flaring nostrils, and their lips are wide and full. Thick hair, usually light brown or blond, covers their arms and legs and grows in wild tangles from their heads. Most adult males have sparse beards, and even a few women have short whiskers sprouting beneath their chins.",
+      "racial_traits": "* Small: As Small creatures, korobokurus gain a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on Hide checks, but they must use smaller weapons than humans use, and their lifting and carrying limits are three-quarters of those of Medium-size characters.\n\n* Darkvision: Korobokurus can see in the dark up to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and korobokurus can function just fine with no light at all.\n\n* +2 racial bonus on saving throws against poison: Korobokurus are hardy and resistant to toxins.\n\n* +2 racial bonus on saving throws against spells and spell-like effects.\n\n* +1 racial bonus on attack rolls against goblinoids (goblins, hobgoblins, bugbears, bakemono, and goblin rats): Korobokurus are trained in the special combat techniques that allow them to fight their common enemies more effectively.\n\n* +4 dodge bonus against giants: This bonus represents special training that korobokurus undergo, during which they learn tricks that previous generations developed in their battles with ogres. Note that any time a character loses his positive Dexterity bonus to Armor Class, such as when he’s caught flat-footed, he loses his dodge bonus, too.\n\n* +2 racial bonus on Wilderness Lore checks: Korobokurus are familiar with the wild lands in which they dwell.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Dwarven"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/korobukuru-34",
+      "edition": "Oriental Adventures (3.0)",
+      "quest_match": {
+        "id": 34,
+        "name": "Korobukuru",
+        "slug": "korobukuru",
+        "book": "Oriental Adventures",
+        "book_slug": "oriental-adventures",
+        "edition": "Oriental Adventures (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Nezumi",
+      "source_reference": "Oriental Adventures, p. 13.",
+      "rulebook": "Oriental Adventures",
+      "rulebook_id": 96,
+      "page": 13,
+      "description": "The nezumi, or “ratlings” as they are often called by humans, are a race of bipedal ratlike humanoids. In Rokugan, they are an ancient race native to the Shadowlands.\n\n*Physical Description:* Nezumi look like nothing so much as humanoid rats. They stand upright, roughly as tall as a human (averaging about 5 1/2 feet tall and 155 pounds). They have long snouts, pink ears, and pronounced incisors, like ordinary rodents. Their bodies are covered with rough fur, ranging in shade from white through gray and brown to black, sometimes solid and sometimes patterned. Fur patterns tend to run in ratling families. The nezumi have five-fingered hands, opposable thumbs, and sharp claws. Their long tails are mostly hairless and have the same pink coloration as their ears and palms. Their legs are bent like those of rats and have only three toes. Like human barbarians, nezumi often wear earrings in their pierced ears, necklaces made of bone or teeth, and similar ornamentation that humans usually consider savage.",
+      "racial_traits": "* Low-light Vision: Nezumi can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.\n\n* +2 racial bonus on Hide and Move Silently checks\n\n* +2 racial bonus on saving throws against poison and disease\n\n* Immune to the Shadowlands Taint: Nezumi can never acquire a Taint score, and suffer no ill effects from exposure to the Shadowlands. Effects such as the cloud of Taint spell or the special attacks of Shadowlands creatures can still harm them, however. A ratling’s sharp claws and teeth deal 1d4 points of normal damage with a successful unarmed strike. A ratling can make only one unarmed attack per round, using either claw or a bite attack.\n\n\tliKeen Scent: Nezumi have a better sense of smell than humans do, and are often more able to distinguish humans from each other by scent than by sight. As a feat, a nezumi with a Wisdom of 11 or higher can take Scent. This feat lets a nezumi detect approaching enemies, sniff out hidden foes, and track by sense of smell.\n\nA nezumi with the Scent feat can detect opponents by sense of smell as a free action, generally within 30 feet. If the opponent is upwind, the range is 60 feet. If it is downwind, the range is 15 feet. The nezumi can detect strong scents, such as smoke or rotting garbage, at twice these ranges.The nezumi can detect overpowering scents, such as skunk musk or troglodyte stench, at three times these ranges.\n\nThe nezumi detects another creature’s presence but not its specific location. Noting the direction of the scent is a move-equivalent action. If he moves within s feet of the scent’s source, the nezumi can pinpoint that source.\n\nA nezumi with the Scent feat can follow tracks by smell, making a Wisdom check to find or follow a track. The typical DC for a fresh trail is 10. The DC increases or decreases depending on how strong the quarry’s odor is, the number of creatures, and the age of the trail. For each hour that the trail is cold, the DC increases by 2. The ability otherwise follows the rules for the Track feat. Nezumi tracking by scent ignore the effects of surface conditions and poor visibility.\n\nNezumi with the Scent feat can identify familiar odors just as humans do familiar sights.\n\nWater, particularly running water, ruins a trail.\n\nFalse, powerful odors can easily mask other scents. The presence of such an odor completely spoils the ability to properly detect or identify creatures, and the base Wilderness Lore DC to track becomes 20 rather than 10.\n\n/li",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Nezumi",
+        "Rokugani"
+      ],
+      "bonus_languages": [],
+      "speed": 40,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 40
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/nezumi-25",
+      "edition": "Oriental Adventures (3.0)",
+      "quest_match": {
+        "id": 25,
+        "name": "Nezumi",
+        "slug": "nezumi",
+        "book": "Oriental Adventures",
+        "book_slug": "oriental-adventures",
+        "edition": "Oriental Adventures (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Spirit Folk, Bamboo",
+      "source_reference": "Oriental Adventures, p. 14.",
+      "rulebook": "Oriental Adventures",
+      "rulebook_id": 96,
+      "page": 14,
+      "description": "Spirit folk are the descendants of humans and various spirits of nature . Spirit folk have three distinct races-bamboo, river, and sea spirit folk . All tie very strongly to the natural world as well as to the society of humans. Spirit folk are not found in Rokugan.\n\n*Physical Description:* Spirit folk look human. Their eyes are slender and their mouths are small. Their eyebrows are very thin and their complexions are very pale or golden . They have no facial or body hair, but the hair on their heads is thick and luxurious. They appear in all the diversity of humans, and many come close to the ideal of human beauty in their society.",
+      "racial_traits": "* +2 racial bonus on Wilderness Lore checks.\n\n* +4 racial bonus on Hide checks when in woods or forest.\n\n* Trackless Step: Bamboo spirit folk leave no trail in natural surroundings and cannot be tracked.\n\n* +2 racial bonus on saving throws against spells and spell-like effects with the words “earth,” “rock,” “stone,” or “wood” in the name of the effect, shugenja spells of the earth element, and wu jen spells connected to earth or wood.\n\n* Low-light Vision: Spirit folk can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination . They retain the ability to distinguish color and detail under these conditions.\n\n* Once per day a bamboo spirit folk can use _speak with animals_\"\":/spells/speak-with-animals-2515 to speak with any animal . This ability is innate to bamboo spirit folk . It has a duration of 1 minute (the spirit folk is considered a 1st-level caster when using this ability, regardless of actual level) .\n\n* Low-light Vision: Spirit folk can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination . They retain the ability to distinguish color and detail under these conditions.\n\n* Favored Class: Any. When determining whether a multiclass spirit folk suffers an XP penalty, her highest-level class does not count.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Spirit Tongue"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/spirit-folk-bamboo-26",
+      "edition": "Oriental Adventures (3.0)",
+      "quest_match": {
+        "id": 26,
+        "name": "Spirit Folk, Bamboo",
+        "slug": "spirit-folk-bamboo",
+        "book": "Oriental Adventures",
+        "book_slug": "oriental-adventures",
+        "edition": "Oriental Adventures (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Spirit Folk, River",
+      "source_reference": "Oriental Adventures, p. 14.",
+      "rulebook": "Oriental Adventures",
+      "rulebook_id": 96,
+      "page": 14,
+      "description": "Spirit folk are the descendants of humans and various spirits of nature . Spirit folk have three distinct races- bamboo, river, and sea spirit folk . All tie very strongly to the natural world as well as to the society of humans. Spirit folk are not found in Rokugan.\n\nSpirit folk look human. Their eyes are slender and their mouths are small. Their eyebrows are very thin and their complexions are very pale or golden. They have no facial or body hair, but the hair on their heads is thick and luxurious. They appear in all the diversity of humans, and many come close to the ideal of human beauty in their society.",
+      "racial_traits": "* Water Breathing: River spirit folk can breathe water as easily as they breathe air.\n\n* River spirit folk have a base swimming speed of 30 feet. They do not need to make Swim checks to swim normally. They gain a +8 racial bonus on any Swim check to perform some special action or avoid a hazard, and they can always choose to take 10 on these checks, even if rushed or threatened when swimming. They can use the run action while swimming, provided they swim in a straight line.\n\n* +2 racial bonus on saving throws against spells and spell-like effects with the word “water” in the name of the effect, shugenja spells of the water element, and wu jen spells connected to water.\n\n* Once per day a river spirit folk can use _speak with animals_\"\":/spells/speak-with-animals-2515 to speak with any fish . This ability is innate to river spirit folk. It has a duration of 1 minute (the spirit folk is considered a 1st-level caster when using this ability, regardless of actual level).\n\n* Favored Class: Any. When determining whether a multiclass spirit folk suffers an XP penalty, her highest-level class does not count.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Spirit Tongue"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/spirit-folk-river-27",
+      "edition": "Oriental Adventures (3.0)",
+      "quest_match": {
+        "id": 27,
+        "name": "Spirit Folk, River",
+        "slug": "spirit-folk-river",
+        "book": "Oriental Adventures",
+        "book_slug": "oriental-adventures",
+        "edition": "Oriental Adventures (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Spirit Folk, Sea",
+      "source_reference": "Oriental Adventures.",
+      "rulebook": "Oriental Adventures",
+      "rulebook_id": 96,
+      "page": null,
+      "description": "Spirit folk are the descendants of humans and various spirits of nature . Spirit folk have three distinct races-bamboo, river, and sea spirit folk . All tie very strongly to the natural world as well as to the society of humans. Spirit folk are not found in Rokugan.\n\n*Physical Description:* Spirit folk look human. Their eyes are slender and their mouths are small. Their eyebrows are very thin and their complexions are very pale or golden. They have no facial or body hair, but the hair on their heads is thick and luxurious. They appear in all the diversity of humans, and many come close to the ideal of human beauty in their society.",
+      "racial_traits": "* Water Breathing: Sea spirit folk can breathe water as easily as they breathe air.\n\n* They do not need to make Swim checks to swim normally. They gain a +8 racial bonus on any Swim check to perform some special action or avoid a hazard, and they can always choose to take 10 on these checks, even if rushed or threatened when swimming. They can use the run action while swimming, provided they swim in a straight line.\n\n* +2 racial bonus on saving throws against spells and spell-like effects with the fire descriptor.\n\n* A sea spirit folk can make a Knowledge (nature) check (or an untrained intelligence check) with a +2 racial bonus to predict the weather for the next 24 hours. The DC is 15 .\n\n* Low-light Vision: Spirit folk can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination . They retain the ability to distinguish color and detail under these conditions.\n\n* Spirit Subtype: Spirit folk have the spirit subtype, which means they can be affected by spells that specifically target spirits, such as _protection from spirits_\"\":/spells/protection-from-spirits-2023 and _invisibility to spirits_\"\":/spells/invisibility-to-spirits-2019. Their human ancestry makes them humanoids, however, so they are also affected by spells such as _hold person_\"\":/spells/hold-person-2558 and _charm person_\"\":/spells/charm-person-2535.\n\n* Favored Class: Any. When determining whether a multiclass spirit folk suffers an XP penalty, her highest level class does not count.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Spirit Tongue"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/spirit-folk-sea-28",
+      "edition": "Oriental Adventures (3.0)",
+      "quest_match": {
+        "id": 28,
+        "name": "Spirit Folk, Sea",
+        "slug": "spirit-folk-sea",
+        "book": "Oriental Adventures",
+        "book_slug": "oriental-adventures",
+        "edition": "Oriental Adventures (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Vanara",
+      "source_reference": "Oriental Adventures, p. 15.",
+      "rulebook": "Oriental Adventures",
+      "rulebook_id": 96,
+      "page": 15,
+      "description": "Vanaras are slightly shorter than humans, standing 4 1/2 to 5 1/2 feet tall and typically weighing 90 to 140 pounds. Their bodies are covered with light fur, ranging from white through light blue to brown and black.",
+      "racial_traits": "* Special: +8 on Climb checks, Use Str or Dex whichever is higher. May chose to take 10, even if rushed or threatened when climbing. If climbing quickly, he moves at 30 feet and makes a single Climb check each round at a -5 penalty.\n\n* Low-light Vision: Vanaras can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.\n\n* +4 racial bonus on Balance and jump checks\n\n* +2 racial bonus on Hide and Move Silently checks",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good will)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Climb",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/vanara-24",
+      "edition": "Oriental Adventures (3.0)",
+      "quest_match": {
+        "id": 24,
+        "name": "Vanara",
+        "slug": "vanara",
+        "book": "Oriental Adventures",
+        "book_slug": "oriental-adventures",
+        "edition": "Oriental Adventures (3.0)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    }
+  ]
+}

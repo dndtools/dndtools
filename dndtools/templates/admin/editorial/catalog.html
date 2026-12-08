@@ -1,0 +1,66 @@
+{% extends 'admin/base_site.html' %}
+{% load i18n %}
+{% load catalog_sort %}
+{% block breadcrumbs %}
+    <div class="breadcrumbs"><a href="{% url 'editorial_dashboard' %}">{% translate "Editorial workspace" %}</a> › {{ title }}</div>
+{% endblock %}
+{% block content %}
+<div class="editorial-workspace">
+    <section class="editorial-section" aria-label="{% translate 'Catalog resources' %}">
+        {% if can_import or can_create or resource == 'Item' and can_correct %}
+            <div class="editorial-actions">
+                {% if can_import %}
+                    <a class="button" href="{% url 'editorial_import' resource %}{% if kind %}?kind={{ kind|urlencode }}{% endif %}">{% translate "Import records directly" %}</a>
+                {% endif %}
+                {% if can_create %}
+                    <a {% if not can_import %}class="button" {% endif %}href="{% url 'editorial_create' resource %}{% if kind %}?kind={{ kind|urlencode }}{% endif %}">{% translate "Propose an addition" %}</a>
+                {% endif %}
+                {% if resource == 'Item' and can_correct %}
+                    <a href="{% url 'editorial_item_requirements_import' %}">{% translate "Upload prerequisite groups" %}</a>
+                {% endif %}
+            </div>
+        {% endif %}
+        <form class="editorial-search" method="get">
+            <label for="catalog-query">{% translate "Find by name or ID" %}</label>
+            <div class="editorial-actions">
+                <input id="catalog-query" type="search" name="q" value="{{ query }}">
+                {% if kind %}<input type="hidden" name="kind" value="{{ kind }}">{% endif %}
+                {% if order %}<input type="hidden" name="order" value="{{ order }}">{% endif %}
+                <button class="button" type="submit">{% translate "Find" %}</button>
+            </div>
+        </form>
+        {% if entries %}
+            <div class="editorial-table" tabindex="0">
+                <table class="editorial-catalog-table">
+                    <thead><tr>{% editorial_sort_header 'id' 'ID' order %}{% editorial_sort_header 'name' 'Current record' order %}<th scope="col">{% translate "Actions" %}</th></tr></thead>
+                    <tbody>
+                        {% for entry in entries %}
+                            <tr>
+                                <td>{{ entry.pk }}</td>
+                                <th scope="row">{{ entry }}</th>
+                                <td>
+                                    <div class="editorial-row-actions">
+                                        {% if can_correct %}<a href="{% url 'editorial_correct' resource entry.pk %}{% if kind %}?kind={{ kind|urlencode }}{% endif %}">{% translate "Propose correction" %}</a>{% endif %}
+                                        {% if resource == 'Item' and can_correct %}<a href="{% url 'editorial_item_requirements' entry.pk %}">{% translate "Structure creation prerequisites" %}</a>{% endif %}
+                                        {% if can_translate %}<a href="{% url 'editorial_translate' resource entry.pk %}{% if kind %}?kind={{ kind|urlencode }}{% endif %}">{% translate "Propose PT-BR translation" %}</a>{% endif %}
+                                        {% if can_delete %}<a href="{% url 'editorial_delete' resource entry.pk %}{% if kind %}?kind={{ kind|urlencode }}{% endif %}">{% translate "Propose removal" %}</a>{% endif %}
+                                    </div>
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% if entries.has_other_pages %}
+                <nav class="editorial-actions editorial-pagination" aria-label="{% translate 'Pagination' %}">
+                    {% if entries.has_previous %}<a href="?q={{ query|urlencode }}&amp;kind={{ kind|urlencode }}&amp;order={{ order|urlencode }}&amp;page={{ entries.previous_page_number }}">{% translate "Previous" %}</a>{% endif %}
+                    <span>{% blocktranslate with number=entries.number total=entries.paginator.num_pages %}Page {{ number }} of {{ total }}{% endblocktranslate %}</span>
+                    {% if entries.has_next %}<a href="?q={{ query|urlencode }}&amp;kind={{ kind|urlencode }}&amp;order={{ order|urlencode }}&amp;page={{ entries.next_page_number }}">{% translate "Next" %}</a>{% endif %}
+                </nav>
+            {% endif %}
+        {% else %}
+            <p>{% translate "No matching records." %}</p>
+        {% endif %}
+    </section>
+</div>
+{% endblock %}

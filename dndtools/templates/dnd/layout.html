@@ -1,192 +1,108 @@
-{% load custom_tags %}<!DOCTYPE HTML>
-<html>
+{% load static versioned_static i18n seo_tags discussion_tags %}<!doctype html>
+<html lang="{% if request.LANGUAGE_CODE == 'pt-br' %}pt-BR{% else %}en{% endif %}">
 <head>
-  <title>{% block title %}Home{% endblock %} &ndash; D&amp;D Tools</title>
-  <link href="{% static "favicon.ico" %}" rel="SHORTCUT ICON"/>
-  <meta name="description" content="Complete list of all D&amp;D spells, rulebooks, feats, classes and more!"/>
-  <meta name="keywords" content="D&amp;D, Spells, Feats, Classes"/>
-  <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
-  <meta name="google-site-verification" content="T0e3C-V9mijfHz3l51TYGDuvtf14Oz7MWKTxtUbT8Gs" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{% block meta_description %}{% translate 'Browse D&D spells, feats, classes, creatures, items and rulebooks.' %}{% endblock %}">
+  {% if request.GET or translation_fallback %}<meta name="robots" content="noindex, follow">{% endif %}
+  {% if translation_fallback %}<link rel="canonical" href="{{ seo_english_url }}">
+  {% elif not use_canonical_link %}<link rel="canonical" href="{{ seo_canonical_url }}">{% endif %}
+  {% if seo_bilingual and not request.GET %}<link rel="alternate" hreflang="en" href="{{ seo_english_url }}"><link rel="alternate" hreflang="pt-BR" href="{{ seo_portuguese_url }}">{% endif %}
+  <title>{% block title %}{% translate 'Home' %}{% endblock %} | D&amp;D Tools</title>
+  <link id="site-icon" rel="icon" href="data:," data-href="{% static 'favicon.ico' %}">
+  <link rel="stylesheet" href="{% versioned_static 'css/modern.css' %}">
+  <link id="identity-stylesheet" rel="stylesheet" data-href="{% versioned_static 'css/identity.css' %}">
+  <script src="{% versioned_static 'js/theme.js' %}"></script>
+  <noscript><link rel="stylesheet" href="{% versioned_static 'css/identity.css' %}"><link rel="icon" href="{% static 'favicon.ico' %}"></noscript>
+  <link rel="stylesheet" href="{% versioned_static 'css/privacy.css' %}">
+  <link rel="stylesheet" href="{% versioned_static 'css/themes.css' %}">
+  {% if forum_enabled %}<link rel="stylesheet" href="{% versioned_static 'css/discussions.css' %}">{% endif %}
   {% block extra_meta %}{% endblock %}
-  <link rel="stylesheet" type="text/css" href="{% static "css/style.css" %}" title="style"/>
-  <link rel="stylesheet" type="text/css" href="{% static "css/chosen.css" %}" title="style"/>
-  <script type="text/javascript" src="{% static "js/jquery-1.7.min.js" "no-timestamp" %}"></script>
-  <script type="text/javascript" src="{% static "js/jquery.cookie.js" "no-timestamp" %}"></script>
-  <script type="text/javascript" src="{% static "js/chosen.jquery.min.js" "no-timestamp" %}"></script>
-  {# google search engine #}
-  {% if not debug  %}
-  <link rel="stylesheet" href="//www.google.com/cse/style/look/default.css" type="text/css" />
   {% block extra_link %}{% endblock %}
-  <script type="text/javascript">
-
-    var _gaq = _gaq || [];
-    _gaq.push(['_setAccount', 'UA-27000767-1']);
-    _gaq.push(['_trackPageview']);
-
-    (function() {
-      var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-      ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-    })();
-  </script>
-  {% endif %}
-  {% if not debug and not disable_social %}
-  <script type="text/javascript">
-      (function() {
-          var s = document.createElement('script'), t = document.getElementsByTagName('script')[0];
-          s.type = 'text/javascript';
-          s.async = true;
-          s.src = 'http://api.flattr.com/js/0.6/load.js?mode=auto';
-          t.parentNode.insertBefore(s, t);
-      })();
-  </script>
-  {% endif %}
+  {% catalog_breadcrumb_json_ld %}
 </head>
-
 <body>
-<div id="fb-root"></div>
-{% if not debug and not disable_social %}
-<script>(function(d, s, id) {
-  var js, fjs = d.getElementsByTagName(s)[0];
-  if (d.getElementById(id)) {return;}
-  js = d.createElement(s); js.id = id;
-  js.src = "//connect.facebook.net/en_US/all.js#xfbml=1";
-  fjs.parentNode.insertBefore(js, fjs);
-}(document, 'script', 'facebook-jssdk'));</script>
-{% endif %}
-{% comment %}<div class="flash">
-  Please check the home page, I've added some news. Thanks.
-</div>{% endcomment %}
-<div id="main">
-    <div id="header">
-        <div id="logo">
-            <div id="logo_text">
-                <h1>
-                    <a href="{% url 'index' %}">D&amp;D<span class="logo_colour">tools</span></a>{% if unread_news_count %}<span id="counter" title="{{ unread_news_count }} unread news">{{ unread_news_count }}</span>{% endif %}
-                </h1>
-
-                <h2>Feats. Spells. Prestige Classes. And more!</h2>
-            </div>
-            {# Google search engine  #}
-            {% if not debug %}
-                <div id="google-search-holder">
-                    <div id="cse-search-form" style="width: 100%">Loading</div>
-                    <script src="http://www.google.com/jsapi" type="text/javascript"></script>
-                    <script type="text/javascript">
-                        google.load('search', '1', {language: 'en'});
-                        google.setOnLoadCallback(function () {
-                            var customSearchControl = new google.search.CustomSearchControl('010918785989085430250:jd6tjgonwfu');
-                            customSearchControl.setResultSetSize(google.search.Search.FILTERED_CSE_RESULTSET);
-                            var options = new google.search.DrawOptions();
-                            options.setAutoComplete(true);
-                            options.enableSearchboxOnly("http://www.google.com/cse?cx=010918785989085430250:jd6tjgonwfu");
-                            customSearchControl.draw('cse-search-form', options);
-                        }, true);
-                    </script>
-                </div>
-            {% endif %}
-        </div>
-        {% include "dnd/menu.html" %}
+  <a class="skip-link" href="#content">{% translate 'Skip to content' %}</a>
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <button id="navigation-toggle" class="navigation-toggle" type="button" aria-label="{% translate 'Toggle catalog menu' %}" aria-controls="catalog-sidebar" aria-expanded="true"><span aria-hidden="true">☰</span><span class="navigation-toggle-label">{% translate 'Menu' %}</span></button>
+      {% if forum_enabled %}<a class="forum-nav-link" href="/forum/">{% translate 'Forum' %}</a>{% endif %}
+      <a class="brand" href="{% url 'index' %}" aria-label="{% translate 'D&D Tools home' %}">
+        <span class="brand-symbol" aria-hidden="true">D20</span>
+        <span><strong>D&amp;D<span>tools</span></strong><small>{% translate 'Explore the worlds of 3.5' %}</small></span>
+      </a>
+      <nav class="language-picker" aria-label="{% translate 'Language' %}"><a href="{% url 'switch_language' %}?language=en-us&amp;next={{ request.get_full_path|urlencode }}" {% if request.LANGUAGE_CODE == 'en-us' %}aria-current="page"{% endif %}>EN</a><a href="{% url 'switch_language' %}?language=pt-br&amp;next={{ request.get_full_path|urlencode }}" {% if request.LANGUAGE_CODE == 'pt-br' %}aria-current="page"{% endif %}>PT-BR</a></nav>
+      <label class="theme-picker" for="theme-select" hidden><span class="theme-picker-label">{% translate 'Theme' %}</span><select id="theme-select" aria-label="{% translate 'Site theme' %}"><option value="standard">Standard</option><option value="modern">Modern</option><option value="simple">Simple</option><option value="dark">Petroleo</option><option value="oled">Dark</option></select></label>
+      <form class="header-search" role="search" action="{% url 'search' %}" method="get" data-search-suggest data-suggest-url="{% url 'search_suggest' %}">
+        <label class="visually-hidden" for="site-search">{% translate 'Search the catalog' %}</label>
+        <div class="search-input-wrap"><input id="site-search" type="search" name="q" value="{{ request.GET.q }}" placeholder="{% translate 'Search spells, feats, books…' %}" maxlength="100" required autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="site-suggestions" aria-describedby="site-search-status" aria-expanded="false">
+          <ul id="site-suggestions" class="search-suggestions" role="listbox" hidden></ul>
+          <div id="site-search-status" class="search-suggestion-status" role="status" hidden></div></div>
+        <button type="submit">{% translate 'Search' %}</button>
+      </form>
     </div>
-  <div id="site_content">
-    {% if display_3e_warning %}
-      <div id="warning-bar">
-          Warning: This is 3.0 Edition material. It is possible that there is more recent 3.5 Edition version.
+  </header>
+
+  <div id="navigation-backdrop" class="navigation-backdrop" hidden></div>
+  <div class="site-frame">
+  <aside id="catalog-sidebar" class="catalog-sidebar" aria-label="{% translate 'Browse catalog' %}">
+    {% include 'dnd/menu.html' %}
+  </aside>
+  <div id="main" class="site-shell">
+    {% if display_3e_warning %}<div class="edition-warning" role="note">{% translate 'This page describes D&D 3.0 material. Check whether a 3.5 edition version exists.' %}</div>{% endif %}
+    <nav id="breadcrumbs" class="breadcrumbs" aria-label="{% translate 'Breadcrumbs' %}"><a href="{% url 'index' %}">{% translate 'Home' %}</a> {% block breadcrumbs %}{% endblock %}</nav>
+    <div id="site_content" class="content-grid">
+      <main id="content" class="main-content">
+        {% if translation_fallback %}<p class="translation-fallback" role="note">{% translate 'This record is still available only in its original English version.' %}</p>{% endif %}
+        {% block record_actions %}
+          {% if inaccurate_url %}<a class="report-link" href="{% url 'inaccurate_content' %}?url={{ inaccurate_url|urlencode }}">{% translate 'Report an issue with this page' %}</a>{% endif %}
+          {% if is_admin %}<div class="edit">{% block admin_edit %}{% endblock %}</div>{% endif %}
+        {% endblock %}
+        {% block content %}{% endblock %}
+        {% record_discussions %}
+      </main>
+      <aside class="sidebar" aria-label="{% translate 'Related information' %}">
+        {% block sidebar %}{% endblock %}
+        <div class="sidebar-card"><span class="eyebrow">{% translate 'Open project' %}</span>
+          <h2>{% translate 'Help improve the catalog' %}</h2>
+          <p>{% translate 'Found an error or want to contribute? Open an issue in the project repository.' %}</p>
+          <a href="https://github.com/lagame/dndtools-1/issues">{% translate 'Visit project issues' %} →</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+  </div>
+
+  <footer class="site-footer" id="footer">
+    <div><strong>D&amp;D Tools</strong><p>{% translate 'A community maintained reference for tabletop adventurers.' %}</p></div>
+    <nav aria-label="{% translate 'Footer' %}"><a href="{% url 'help' %}">{% translate 'Help' %}</a><a href="{% url 'contact' %}">{% translate 'Contact' %}</a><a href="{% url 'privacy' %}">{% translate 'Privacy and cookies' %}</a><a href="https://github.com/lagame/dndtools-1">{% translate 'Source and setup' %}</a></nav>
+  </footer>
+  <a class="lore-mark" href="{% url 'admin:index' %}" rel="nofollow noopener" aria-label="Oghma">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M8 21h12a2 2 0 0 0 2-2v-2H10v2a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v3h4"/>
+      <path d="M19 17V5a2 2 0 0 0-2-2H4"/>
+    </svg>
+  </a>
+  <section class="privacy-notice" id="privacy-notice" lang="{% if privacy_language == 'pt' %}pt-BR{% else %}en{% endif %}" aria-labelledby="privacy-notice-heading">
+    <div class="privacy-notice-inner">
+      <span class="privacy-notice-icon" aria-hidden="true">D20</span>
+      <div class="privacy-notice-copy">
+        <h2 id="privacy-notice-heading">{% if privacy_language == 'pt' %}Sua privacidade{% else %}Your privacy{% endif %}</h2>
+        {% if privacy_language == 'pt' %}
+          <p>Usamos cookies para segurança, acesso administrativo e para lembrar o idioma que você escolher. Se dispensar este aviso, guardaremos essa escolha no navegador por até 180 dias. Não usamos cookies de publicidade ou análise de audiência.</p>
+          <a href="{% url 'privacy' %}?lang=pt">Como tratamos seus dados</a>
+        {% else %}
+          <p>We use cookies for security, admin access and to remember your chosen language. If you dismiss this notice, we will remember that choice in your browser for up to 180 days. We do not use advertising or analytics cookies.</p>
+          <a href="{% url 'privacy' %}?lang=en">How we handle your data</a>
+        {% endif %}
       </div>
-    {% endif %}
-    <div id="breadcrumbs">
-      {% block breadcrumbs %}{% endblock %}
+      <button class="privacy-notice-dismiss" id="privacy-notice-dismiss" type="button">{% if privacy_language == 'pt' %}Entendi{% else %}Got it{% endif %}</button>
     </div>
-    <div class="sidebar">
-        <form action="." method="get">
-            <label for="disable_social">
-                <input id="disable_social" name="disable_social" type="checkbox" {% if disable_social %}checked="checked"{% endif %}/> All social disabled (faster)
-            </label>
-        </form>
-        <script type="text/javascript">
-            var resetMenuTimer;
-            $("#menu").find("li").mouseenter(function() {
-                $('#menu').find('li').removeClass('arrow');
-                $(this).addClass('arrow');
-                $('#submenubar').find('ul').hide();
-                $('#sub' + $(this).attr('id')).show();
-            });
-            var $menus = $('#menus');
-            $menus.mouseleave(function() {
-                window.clearTimeout(resetMenuTimer);
-                resetMenuTimer = window.setTimeout(resetMenu, 500);
-            });
-            $menus.mouseenter(function () {
-                window.clearTimeout(resetMenuTimer);
-            });
-            function resetMenu() {
-                var $menu = $('#menu');
-                $menu.find('li').removeClass('arrow');
-                $menu.find('li.selected').addClass('arrow');
-                var $submenubar = $('#submenubar');
-                $submenubar.find('ul').hide();
-                $submenubar.find('ul.enabled').show();
-            }
-
-            $("#disable_social").change(function(){
-                        if (this.checked) {
-                            $.cookie("disable_social", 1, { expires : 3650, path : '/'});
-                        } else {
-                            $.cookie("disable_social", null, {path: '/'});
-                        }
-                        location.reload();
-                    }
-            );
-        </script>
-      {% if not debug and not disable_social %}
-      ({% if i_like_it_url %}Rank this page{% else %}Rank whole site{% endif %})
-          <ul class="buttons">
-            <li><div class="g-plusone" data-size="tall" data-href="{% if i_like_it_url %}{{ i_like_it_url }}{% else %}http://{{ request.get_host}}/{% endif %}"></div>
-            <script type="text/javascript">
-              (function() {
-                var po = document.createElement('script'); po.type = 'text/javascript'; po.async = true;
-                po.src = 'https://apis.google.com/js/plusone.js';
-                var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(po, s);
-              })();
-            </script></li>
-
-            <li><div class="fb-like" data-href="{% if i_like_it_url %}{{ i_like_it_url }}{% else %}http://{{ request.get_host}}/{% endif %}" data-send="true" data-layout="box_count" data-width="50" data-show-faces="true"></div></li>
-
-            <li><a class="FlattrButton" style="display:none;" href="http://dndtools.eu"></a>
-                <noscript><a href="http://flattr.com/thing/1021848/DnDTools" target="_blank">
-                    <img src="http://api.flattr.com/button/flattr-badge-large.png" alt="Flattr this" title="Flattr this" /></a></noscript></li>
-          </ul>
-      {% endif %}
-      {% block sidebar %}{% endblock %}
-    </div>
-    <div id="content">
-      {% if inaccurate_url  %}
-        <div id="inaccurate"><a href="{% url 'inaccurate_content' %}?url={{ inaccurate_url|urlencode }}"><img src="{% static "images/inaccurate.png" %}" alt="Inaccurate?"/></a></div>
-      {% endif %}
-      {% if is_admin %}
-          <span class="edit">{% block admin_edit %}{% endblock %}</span>
-          <script type="text/javascript">
-            $('.edit:empty').hide();
-          </script>
-      {% endif %}
-      {% block content %}{% endblock %}
-    </div>
-    {% if not debug and not disable_social %}
-        <div id="fb-comments-holder">
-          <h3>Comments on {% if i_like_it_url %}this single page only{% else %}the whole site{% endif %}</h3>
-          <div class="fb-comments" data-href="{% if i_like_it_url %}{{ i_like_it_url }}{% else %}{{ request.get_host}}{% endif %}" data-num-posts="10" data-width="790"></div>
-        </div>
-    {% endif %}
-  </div>
-  <div id="content_footer"></div>
-  <div id="footer">
-      {% if is_mobile %}<a href="{% url 'return_to_mobile_version' %}">Return to mobile version</a>{% endif %}
-    {% comment %}Copyright &copy; colour_blue |
-    <a href="http://validator.w3.org/check?uri=referer">HTML5</a> |
-    <a href="http://jigsaw.w3.org/css-validator/check/referer">CSS</a> |
-    <a href="http://www.html5webtemplates.co.uk">design from
-      HTML5webtemplates.co.uk</a>{% endcomment %}
-  </div>
-</div>
+  </section>
+  <script defer src="{% versioned_static 'js/navigation.js' %}"></script>
+  <script defer src="{% versioned_static 'js/search_suggest.js' %}"></script>
+  <script defer src="{% versioned_static 'js/privacy_notice.js' %}"></script>
+  <script defer src="{% versioned_static 'js/catalog_lightbox.js' %}"></script>
+  {% if forum_enabled %}<script defer src="{% versioned_static 'js/discussions.js' %}"></script>{% endif %}
 </body>
 </html>

@@ -1,11 +1,10 @@
 {% extends "dnd/contacts/contact_layout.html" %}
-
+{% load i18n %}
+{% block title %}{% translate 'Project maintainer' %}{% endblock %}
 {% block content %}
-
-<div class="nice-textile">
-{{ page_body.body_html|safe }}
-</div>
-
-    <p>Do you want to be part of this project? Contact us using the <a href="{% url 'contact' %}">contact form</a>!</p>
-
+<header class="page-heading"><span class="eyebrow">{% translate 'D&D Tools fork' %}</span><h1>{% translate 'Project maintainer' %}</h1>
+<p>{% translate 'Ronassic currently maintains this fork.' %}</p></header>
+<p>{% translate "Ronassic has been part of Brazil's RPG community for 37 years and formerly administered SpellBrasil, once the country's largest RPG website. Today he runs a WhatsApp community of 270 members focused on D&D 3.5." %}</p>
+<p>{% translate 'Email:' %} <a class="text-link" href="mailto:ronassic@gmail.com">ronassic@gmail.com</a></p>
+<p>{% translate 'For corrections or contributions,' %} <a class="text-link" href="https://github.com/lagame/dndtools-1/issues/new">{% translate 'open a project issue' %}</a>.</p>
 {% endblock %}

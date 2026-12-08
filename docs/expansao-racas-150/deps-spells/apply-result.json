@@ -1,0 +1,242 @@
+{
+  "kind": "Spell",
+  "translated": 39,
+  "skipped": 0,
+  "failed": 0,
+  "results": [
+    {
+      "pk": 2525,
+      "name": "Animal Trance",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/animal-trance--2525/"
+    },
+    {
+      "pk": 2526,
+      "name": "Antipathy",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/antipathy--2526/"
+    },
+    {
+      "pk": 2781,
+      "name": "Baleful Polymorph",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/baleful-polymorph--2781/"
+    },
+    {
+      "pk": 2305,
+      "name": "Banishment",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/banishment--2305/"
+    },
+    {
+      "pk": 2715,
+      "name": "Blindness/Deafness",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/blindnessdeafness--2715/"
+    },
+    {
+      "pk": 2716,
+      "name": "Cause Fear",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/cause-fear--2716/"
+    },
+    {
+      "pk": 513,
+      "name": "Chameleon",
+      "action": "translated",
+      "url": "/spells/complete-arcane--55/chameleon--513/"
+    },
+    {
+      "pk": 3783,
+      "name": "Change self",
+      "action": "translated",
+      "url": "/spells/players-handbook-30--106/change-self--3783/"
+    },
+    {
+      "pk": 2717,
+      "name": "Chill Touch",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/chill-touch--2717/"
+    },
+    {
+      "pk": 2376,
+      "name": "Create Water",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/create-water--2376/"
+    },
+    {
+      "pk": 2599,
+      "name": "Dancing Lights",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/dancing-lights--2599/"
+    },
+    {
+      "pk": 2600,
+      "name": "Darkness",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/darkness--2600/"
+    },
+    {
+      "pk": 2602,
+      "name": "Deeper Darkness",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/deeper-darkness--2602/"
+    },
+    {
+      "pk": 2490,
+      "name": "Detect Poison",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/detect-poison--2490/"
+    },
+    {
+      "pk": 2666,
+      "name": "Disguise Self",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/disguise-self--2666/"
+    },
+    {
+      "pk": 2805,
+      "name": "Enlarge Person",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/enlarge-person--2805/"
+    },
+    {
+      "pk": 2807,
+      "name": "Entangle",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/entangle--2807/"
+    },
+    {
+      "pk": 2609,
+      "name": "Faerie Fire",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/faerie-fire--2609/"
+    },
+    {
+      "pk": 2670,
+      "name": "Ghost Sound",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/ghost-sound--2670/"
+    },
+    {
+      "pk": 3063,
+      "name": "Handfang",
+      "action": "translated",
+      "url": "/spells/races-of-faerun--23/handfang--3063/"
+    },
+    {
+      "pk": 2558,
+      "name": "Hold Person",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/hold-person--2558/"
+    },
+    {
+      "pk": 2503,
+      "name": "Know Direction",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/know-direction--2503/"
+    },
+    {
+      "pk": 2830,
+      "name": "Levitate",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/levitate--2830/"
+    },
+    {
+      "pk": 2629,
+      "name": "Light",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/light--2629/"
+    },
+    {
+      "pk": 2633,
+      "name": "Miracle",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/miracle--2633/"
+    },
+    {
+      "pk": 2684,
+      "name": "Mirror Image",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/mirror-image--2684/"
+    },
+    {
+      "pk": 2413,
+      "name": "Neutralize Poison",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/neutralize-poison--2413/"
+    },
+    {
+      "pk": 2341,
+      "name": "Nondetection",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/nondetection--2341/"
+    },
+    {
+      "pk": 2754,
+      "name": "Poison",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/poison--2754/"
+    },
+    {
+      "pk": 2854,
+      "name": "Polymorph",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/polymorph--2854/"
+    },
+    {
+      "pk": 2424,
+      "name": "Raise Dead",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/raise-dead--2424/"
+    },
+    {
+      "pk": 2755,
+      "name": "Ray of Enfeeblement",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/ray-of-enfeeblement--2755/"
+    },
+    {
+      "pk": 2433,
+      "name": "Resurrection",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/resurrection--2433/"
+    },
+    {
+      "pk": 3062,
+      "name": "Shadow Canopy",
+      "action": "translated",
+      "url": "/spells/races-of-faerun--23/shadow-canopy--3062/"
+    },
+    {
+      "pk": 3067,
+      "name": "Shape Metal",
+      "action": "translated",
+      "url": "/spells/races-of-faerun--23/shape-metal--3067/"
+    },
+    {
+      "pk": 2881,
+      "name": "Stone Shape",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/stone-shape--2881/"
+    },
+    {
+      "pk": 2573,
+      "name": "Suggestion",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/suggestion--2573/"
+    },
+    {
+      "pk": 2902,
+      "name": "Wish",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/wish--2902/"
+    },
+    {
+      "pk": 2462,
+      "name": "Teleport, Greater",
+      "action": "translated",
+      "url": "/spells/players-handbook-v35--6/teleport-greater--2462/"
+    }
+  ]
+}

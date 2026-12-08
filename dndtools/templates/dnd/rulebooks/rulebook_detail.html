@@ -1,45 +1,74 @@
 {% extends "dnd/rulebooks/rulebooks_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
 
 {% load custom_tags %}
+{% load seo_tags %}
 
-{% block title %}{{ rulebook.name }} &ndash; Rulebooks{% endblock %}
+{% block title %}{% localized rulebook 'name' %} &ndash; Rulebooks{% endblock %}
+{% block meta_description %}{% localized rulebook 'description' as seo_summary %}{% if seo_summary %}{{ seo_summary|striptags|truncatechars:155 }}{% else %}{% localized rulebook 'name' %} · {% localized dnd_edition 'name' %} · D&amp;D Tools{% endif %}{% endblock %}
+{% block extra_meta %}{% if not translation_fallback %}{% catalog_book_json_ld rulebook seo_canonical_url %}{% endif %}{% endblock %}
 
 {% block breadcrumbs %}
-    &raquo; <a href="{% url 'rulebook_list' %}">Rulebooks</a>
-    &raquo; <a href="{{ dnd_edition.get_absolute_url }}">{{ dnd_edition.name }}</a>
-    &raquo; <a href="{{ rulebook.get_absolute_url }}">{{ rulebook.name }}</a>
+    &raquo; <a href="{% url 'rulebook_list' %}">{% translate 'Rulebooks' %}</a>
+    &raquo; <a href="{{ dnd_edition.get_absolute_url }}">{% localized dnd_edition 'name' %}</a>
+    &raquo; <a href="{{ rulebook.get_absolute_url }}">{% localized rulebook 'name' %}</a>
 {% endblock %}
 
 {% block sidebar %}
 {{ block.super }}
-<h3>In this rulebook</h3>
+<h3>{% translate 'In this rulebook' %}</h3>
 
 <ul>
-  <li><a href="{% url 'spells_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">Spells</a></li>
-  <li><a href="{% url 'feats_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">Feats</a></li>
-  <li><a href="{% url 'character_classes_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">Classes</a></li>
-  <li><a href="{% url 'skills_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">Skills</a></li>
-  <li><a href="{% url 'items_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">Items</a></li>
-  <li><a href="{% url 'races_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">Races</a></li>
+  <li><a href="{% url 'spells_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">{% translate 'Spells' %}</a></li>
+  <li><a href="{% url 'feats_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">{% translate 'Feats' %}</a></li>
+  <li><a href="{% url 'character_classes_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">{% translate 'Classes' %}</a></li>
+  <li><a href="{% url 'skills_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">{% translate 'Skills' %}</a></li>
+  <li><a href="{% url 'items_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">{% translate 'Items' %}</a></li>
+  <li><a href="{% url 'races_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">{% translate 'Races' %}</a></li>
 </ul>
 
 {% endblock %}
 
-{% block admin_edit %}<a href="{% url 'admin:dnd_rulebook_change' rulebook.id %}">EDIT</a>{% endblock %}
+{% block admin_edit %}<a href="{% url 'admin:dnd_rulebook_change' rulebook.id %}">{% translate 'EDIT' %}</a>{% endblock %}
 
 {% block content %}
 
 
-<h2>{{ rulebook.name }}</h2>
-{% if rulebook.year %}({{ rulebook.year }}{% endif %}
+<article class="rulebook-detail">
+  <header class="rulebook-heading">
+    {% if rulebook.publication_type %}<span class="eyebrow">{{ rulebook.get_publication_type_display }}</span>{% endif %}
+    <h1>{% localized rulebook 'name' %}</h1>
+    <p><a href="{{ dnd_edition.get_absolute_url }}">{% localized dnd_edition 'name' %}</a>{% if rulebook.publication_year %} · {{ rulebook.publication_year }}{% endif %}</p>
+  </header>
+  <div class="rulebook-detail-grid{% if rulebook.slug == 'web' %} rulebook-detail-grid--text-only{% endif %}">
+    <div class="rulebook-detail-copy">
+      <h2>{% translate 'About this book' %}</h2>
+      {% localized rulebook 'description' as description %}
+      {% if description %}<div class="nice-textile">{{ description|linebreaks }}</div>
+      {% else %}<p class="rulebook-pending">{% translate 'A verified summary is not available yet. You can still browse the catalog entries linked to this book.' %}</p>{% endif %}
 
-<div class="nice-textile">
-<p>
-  {% if rulebook.image %}
-        <span class="right"><img src="{% static rulebook.image.name "timestamp" %}" alt="{{ rulebook.name }}" /></span>
-  {% endif %}
-  {{ rulebook.description|linebreaksbr }}
-</p>
-</div>
+      {% if rulebook.isbn or rulebook.authors or rulebook.cover_artist or rulebook.publisher or rulebook.pages or rulebook.format or rulebook.bibliography_url %}
+      <section class="rulebook-bibliography" aria-labelledby="rulebook-bibliography-heading">
+        <h2 id="rulebook-bibliography-heading">{% translate 'Publication details' %}</h2>
+        <dl>
+          {% if rulebook.authors %}<div><dt>{% translate 'Authors' %}</dt><dd>{{ rulebook.authors }}</dd></div>{% endif %}
+          {% if rulebook.cover_artist %}<div><dt>{% translate 'Cover artist' %}</dt><dd>{{ rulebook.cover_artist }}</dd></div>{% endif %}
+          {% if rulebook.publisher %}<div><dt>{% translate 'Publisher' %}</dt><dd>{{ rulebook.publisher }}</dd></div>{% endif %}
+          {% if rulebook.isbn %}<div><dt>ISBN</dt><dd>{{ rulebook.isbn }}</dd></div>{% endif %}
+          {% if rulebook.pages %}<div><dt>{% translate 'Pages' %}</dt><dd>{{ rulebook.pages }}</dd></div>{% endif %}
+          {% if rulebook.format %}<div><dt>{% translate 'Format' %}</dt><dd>{{ rulebook.format }}</dd></div>{% endif %}
+        </dl>
+        {% if rulebook.bibliography_url %}<p><a href="{{ rulebook.bibliography_url }}" rel="noopener noreferrer" target="_blank">{% translate 'Bibliographic source' %} ↗</a></p>{% endif %}
+      </section>
+      {% endif %}
+    </div>
+    {% if rulebook.slug != 'web' %}<figure class="rulebook-detail-cover">
+      {% available_catalog_image rulebook.image as cover_url %}
+      {% if cover_url %}<img data-theme-src="{{ cover_url }}" loading="lazy" alt="{% blocktranslate with title=rulebook.name %}Cover of {{ title }}{% endblocktranslate %}"><noscript><img src="{{ cover_url }}" alt="{% blocktranslate with title=rulebook.name %}Cover of {{ title }}{% endblocktranslate %}"></noscript>
+      {% else %}<div class="rulebook-cover-fallback" aria-hidden="true">D&amp;D</div><figcaption>{% translate 'Cover unavailable' %}</figcaption>{% endif %}
+    </figure>{% endif %}
+  </div>
+</article>
 
 {% endblock %}

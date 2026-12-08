@@ -1,0 +1,1469 @@
+{
+  "rulebook": "Races of Faerun",
+  "rulebook_id": 23,
+  "counts": {
+    "total": 35,
+    "create": 35,
+    "translate_only": 0,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Aquatic Elf",
+      "source_reference": "Races of Faerun, p. 28.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 28,
+      "description": "Rarely encountered by the landbound races, the aquatic elves are a civilized and good-hearted people who inhabit the seas surrounding Faerûn. Most aquatic elves hail from underwater cities in the Sea of Fallen Stars or in the Great Sea south of Faerûn, but small settlements of this race can be found in the seas along Faerûn’s western coasts as well.\n\nThe aquatic elves are tall, standing 6 feet or more in height. They have long limbs with strong swimming muscles, and their fingers and toes are long with thick webbing. Their most striking features are sets of gills along the collarbone and ribcage. Aquatic elves are nowhere near as thin as their landbound cousins, and their hair is usually stringy and thick, cut short for warriors but otherwise worn long. Great Sea aquatic elves have radiant skin of deep green with irregular thin brown stripes and patches. Aquatic elves from the Sea of Fallen Stars have skin in many shades of blue with white patches and stripes. Eye colors for both types of aquatic elf come in every shade seen among gold, moon, or wild elves. Their clothing is made of various undersea plants in shades of green, black, and brown, although aquatic elves usually go about lightly clad, if dressed at all, while underwater.\n\nAquatic elves have the life expectancy and age categories defined for elves in Tables 6—4 and 6—5 of the Player’s Handbook, but use the following random height and weight characteristics instead of those described on Table 6—6:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tAquatic elf, male\n\n\t\t\t4’10″\n\n\t\t\t+2d10\n\n\t\t\t100 lb.\n\n\t\t\tx (2d4) lb.\n\n\t\t\tAquatic elf, female\n\n\t\t\t4’5″\n\n\t\t\t+2d10\n\n\t\t\t80 lb.\n\n\t\t\tx (2d4) lb.\n\nRegions: Aglarond, Dragon Coast, Impiltur, Sembia, Vilhon Reach, Aquatic elf.\n\nRacial Feats: \"Breathing Link\":/feats/races-of-faerun--23/breathing-link--271/, \"Landwalker\":/feats/races-of-faerun--23/landwalker--1732/, \"Rapid Swimming\":/feats/races-of-faerun--23/rapid-swimming--2380/.",
+      "racial_traits": "Aquatic elves have all the \"elven\":/races/elf-2 racial traits listed in the Player’s Handbook, except as follows:\n\n* +2 Dexterity, —2 Intelligence. This replaces the standard bonuses and penalties most elves receive. Aquatic elves are as fleet of foot and coordinated as their land-based kin, and while they are more sturdily built than most of the other elven subraces, they have little use for study.\n\n* Proficient with trident, longspear, and net. This replaces the standard elven proficiency with longsword, rapier, and bow.\n\n* Swim speed 40 feet. An aquatic elf gains a +8 racial bonus on all Swim checks and can always choose to take 10 with Swim checks, even if rushed or threatened. Aquatic elves can use the run action while swimming, as long as they swim in a straight line.\n\n* Improved Low-Light Vision (Ex): An aquatic elf can see four times as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.\n\n* Gills (Ex): Aquatic elves breathe salt water with ease. They can also breathe fresh water, but most find the experience to be very uncomfortable and are treated as fatigued while doing so and for 10 minutes afterward. Aquatic elves can survive out of the water for 1 hour per point of Constitution (after that, refer to the suffocation rule in Chapter 3 of the DUNGEON MASTER‘S Guide).\n\n* Automatic Languages: Common, Elven, home region. Bonus Languages: Aquan, Draconic, Giant.\n\n* Favored Class: Fighter.\n\n* Level Adjustment: +1. Aquatic elves are more powerful and gain levels more slowly than most of the other common races of Faerûn.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 1,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [
+        "Aquan",
+        "Draconic",
+        "Giant"
+      ],
+      "speed": 40,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 40
+        }
+      ],
+      "favored": "Fighter",
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/aquatic-elf-94",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Aquatic Half-Elf",
+      "source_reference": "Races of Faerun, p. 60.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 60,
+      "description": "Half-aquatic elves have no real society of their own. Born of human and sea elf blood, they are extremely rare, since sea elves rarely venture into human lands. Normally they live alone or in small groups along the shore, or they simply take up life in a human coastal community.\n\nHalf-aquatic elves have pale green skin. Their hair can be any human color, but it usually has a faint green or blue cast to it. As they age, their hair becomes blue-silver. They have slight webbing between their fingers and toes, making them excellent swimmers.\n\nAlthough they cannot breathe water like their aquatic elf ancestors, half-aquatic elves feel drawn to the sea. If they seem distant or aloof, it’s not because they’re ignoring someone on purpose. They’re always listening to the roar of the nearby surf, or imagining its sound if they travel far from the sea.\n\nHalf-aquatic elves reach the age of majority at 20 years old and can live over to be over 180 years in age. Since aquatic elves are larger and heavier than most elves, half-aquatic elves have the same height and weight characteristics as a full-blooded \"human\":/races/human-64.\n\n*Regions*: Aglarond, Dragon Coast, Impiltur, Sembia, Vilhon Reach.\n\n*Racial Feats*: \"Water Adaptation\":/feats/races-of-faerun--23/water-adaptation--3093/.",
+      "racial_traits": "Half-aquatic elves have all the \"half-elven\":/races/half-elf-3 racial traits listed in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, except as follows:\n\n* Swim speed 15 feet. An aquatic half-elf gains a +8 racial bonus on all Swim checks and can always choose to take 10 with Swim checks, even if rushed or threatened. Aquatic half-elves can use the run action while swimming, as long as they swim in a straight line.\n\n* Sea Longing: A half-aquatic elf who remains out of sight of the sea for more than a tenday longs for the sea, suffering a -1 penalty on Wisdom-based checks until she returns to the shore.\n\n* Favored Class: Any.\n\n* Automatic Languages: Elven, Common, Home Region. Bonus Languages: Any (except secret languages, such as Druidic).",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Elven",
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 15,
+      "speeds": [
+        {
+          "type": "Swim",
+          "speed": 15
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/aquatic-half-elf-110",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Arctic Dwarf",
+      "source_reference": "Races of Faerun, p. 9.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 9,
+      "description": "Arctic dwarves, who call themselves the Inugaakalikurit, are the isolated inhabitants of Faerûn’s northernmost reaches. Native to the mountains at the heart of the Great Glacier and other northerly regions, arctic dwarves are little known to the outside world. Many arctic dwarves are rangers, barbarians, or fighters, for they hold little interest in the spellcasting arts or godly worship.\n\nArctic dwarves are unique among the Stout Folk in that they do not trace their ancestry back to Bhaerynden, the great cavern that later fell to the drow of Telantiwar and now lies open as the Great Rift. As such, they have little in common with other Stout Folk, lacking any common political, religious, craft, or magical traditions. In recent years, a handful of arctic dwarves have migrated across the icy northern wastes to establish new settlements along the shores of the Great Ice Sea and in the Silver Marches, but for the most part the Inugaakalikurit have dwelt in splendid isolation for uncounted generations, wholly content with their lot in life.\n\nArctic dwarves are squat and hardy, with blocky bodies, pinched faces, and stubby legs. They rarely exceed 3 feet in height and are nearly as broad as they are tall. Their eyes are bright blue, their cheeks as ruddy as apples. Their skin is white, almost bluish, but because of their fondness for basking under the bright sun, many of them are sunburned red from head to toe, a condition that causes them no discomfort or other ill effects. Their fingers and toes are thick and blunt and their feet flat and wide. Curly white hair covers their heads and tumbles down their backs nearly to their waists. Males sport short beards and twisting mustaches. Both sexes favor simple tunics of polar bear fur and generally go barefoot.\n\nArctic dwarves are open and friendly and can be quite sociable with neighboring races, with the exception of frost giants, whom they despise. Unlike other dwarves, Inugaakalikurit have little interest in mining or crafts, instead devoting themselves to hunting, raising children, and leisure. Traditional dwarven strictures, such as those imposed by family and clan, hold little weight in arctic dwarf society, and history and the past achievements of one’s ancestors are seen as little more than a source of enjoyable tales. Arctic dwarves are quite curious about the outside world, although they have little inclination to go and see it.\n\nArctic dwarves have the life expectancy and age categories defined for \"dwarves\":/races/dwarf-4 in Tables 6—4 and 6—5 of the Player’s Handbook, but use the following random height and weight characteristics instead of those described on Table below:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tArctic dwarf, male\n\n\t\t\t2’8″\n\n\t\t\t+2d4\n\n\t\t\t50 lb.\n\n\t\t\tx (1d4) lb.\n\n\t\t\tArctic dwarf, female\n\n\t\t\t2’4″\n\n\t\t\t+2d4\n\n\t\t\t40 lb.\n\n\t\t\tx (1d4) lb.\n\nRegions: Damara, the North, Vaasa, _Arctic Dwarf_.\n\nRacial Feats: \"Oral History\":/feats/races-of-faerun--23/oral-history--2098/, \"Survivor\":/feats/players-guide-to-faerun--22/survivor--2855/, \"Swarmfighting\":/feats/races-of-faerun--23/swarmfighting--2862/.",
+      "racial_traits": "Arctic dwarves have all the \"dwarven\":/races/dwarf-4 racial traits listed in the Player’s Handbook, except as follows:\n\n* +4 Strength, —2 Dexterity, +2 Constitution, —2 Charisma. Arctic dwarves are incredibly strong, but shorter and more stout than other dwarven subraces.\n\n* Small: As Small creatures, arctic dwarves gain a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on Hide checks, but they must use smaller weapons than humans use, and their lifting and carrying limits are threequarters of those of Medium-size characters.\n\n* Immune to cold.\n\n* Automatic Languages: Dwarven, Common, home region. Bonus Languages: By region.\n\n* Favored Class: Ranger.\n\n* Level Adjustment: +2. Arctic dwarves are significantly stronger on average than most Stout Folk, and they possess an immunity to cold. They are slightly more powerful and gain levels more slowly than the common races of Faerûn. See Table 1 in the Introduction.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 2,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Dwarven",
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": "Ranger",
+      "str": 4,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/arctic-dwarf-46",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Avariel",
+      "source_reference": "Races of Faerun, p. 31.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 31,
+      "description": "The avariels, or winged elves, are without a doubt the most reclusive and least numerous of the elven subraces on Faerûn. Many scholars have long dismissed them as creatures of myth. In truth, small numbers of avariels still dwell in Faerûn, concealed in hidden enclaves and remote regions.\n\nThe most striking feature of the avariels is their soft, feathered wings. These wings have spans of anywhere from twelve to sixteen feet and are usually white, but may also be gray, brown, black, or speckled. Avariels take great pride in their wings and spend long hours grooming them. Their skin is pale, often porcelain white, with tinges of blue or faint silver. They have silverwhite or black hair, with other shades being rare but not unheard of. The avariels’ eyes are rather large and more expressive than those of other elves, and they tend to be brilliant shades of blue or green. A few avariel have scintillating violet eyes as pure as amethysts. Avariels stand 5’9″ tall on average, with thin, graceful limbs and angular facial features. They are the most beautiful and striking of the elven races, although too often this beauty is marred by haughtiness and condescension toward their landbound kin, whom they often pity.\n\nAvariels are even more delicate than other elves, and their movements are quick, calculated, and graceful. They prefer to wear loose fitting, diaphanous clothing that catches the wind in flight and ripples and weaves in the air. Armor is almost never worn, because it tends to weigh the avariels down and hinder their graceful motion. Avariels cannot fly while wearing heavy armor.\n\nAvariels age more quickly than most elves, having the starting age and life expectancy defined for \"gnomes\":/races/gnome-12 in Tables 6—4 and 6—5 of the Player’s Handbook. Avariels use the following random height and weight characteristics instead of those described on Table 6—6:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tAvariel, male\n\n\t\t\t5’0″\n\n\t\t\t+2d8\n\n\t\t\t70 lb.\n\n\t\t\tx (1d6) lb.\n\n\t\t\tAvariel, female\n\n\t\t\t4’8″\n\n\t\t\t+2d8\n\n\t\t\t65 lb.\n\n\t\t\tx (1d6) lb.\n\nRegions: Most avariel choose the Avariel region, but other valid regions include Damara, the High Forest, Narfell, the North, Silverymoon, the Vast, and the Western Heartlands.\n\nRacial Feats: \"Flyby Attack\":/feats/monster-compendium-monsters-of-faerun--21/flyby-attack--1155/ (see Monster Manual), \"Hover\":/feats/monster-manual-ii--45/hover--1412/ (see Monster Manual), \"Improved Flight\":/feats/races-of-the-wild--84/improved-flight--1493/, Rapid Flight.\n\nRacial Prestige Class: \"Bladesinger\":/classes/bladesinger-839.",
+      "racial_traits": "Avariels have all the \"elven\":/races/elf-2 racial traits listed in the Player’s Handbook, except as follows:\n\n* +4 Dexterity, —2 Constitution, +2 Intelligence, +2 Wisdom. Avariels have hollow bones and, as a result, are more fragile than humans. At the same time, they are gifted with a keen intuition and intellect, and an almost otherworldly grace.\n\n* Keen Sight (Ex): Avariels gain a +4 racial bonus on all Spot checks; this replaces the standard +2 racial bonus that most elves gain.\n\n* Avariels gain a +4 racial bonus on Jump checks. They are strong for their weight.\n\n* Proficient with either rapier or longsword; proficient with lasso and bolas. This replaces the standard elven weapon proficiency with longswords or rapiers and proficiency with shortbow, longbow, composite longbow, and composite shortbows.\n\n* Flight (Ex): Avariels have a flying speed of 50 feet with average maneuverability, as long as they do not carry more than a Medium load, are not wearing Heavy armor, and are not fatigued or exhausted. Avariel wings have a span of 12 feet on average; they cannot fly in an area that does not allow them to fully extend their wings. An avariel may make a dive attack. A dive attack works just like a charge, but the avariel must descend a minimum of 30 feet and attack with a piercing weapon; if she hits, she deals double damage. An avariel can use the run action while flying, provided she flies in a straight line. For more information on flight, see the Tactical Aerial Movement section in Chapter 3 of the DUNGEON MASTER‘s Guide.\n\n* Automatic Languages: Common, Elven, home region. Bonus Languages: by region.\n\n* Favored Class: Cleric.\n\n* Level Adjustment: +3. Avariels are more powerful and gain levels more slowly than most of the other common races of Faerûn.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 3,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Cleric",
+      "str": 0,
+      "dex": 4,
+      "con": 0,
+      "int": 2,
+      "wis": 2,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/avariel-95",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Bugbear",
+      "source_reference": "Races of Faerun, p. 134.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 134,
+      "description": "The largest of the goblinoids, bugbears stand about 7 feet tall and often atop 300 pounds. Their hides are usually yellowish, ranging from brownish to mustard yellow. Their coarse haire runs from brown to brick red. Their eyes are green-white with crimson pupils, and their ears are more wedge-shaped than those of their smaller kin.\n\nWhatever the subrace, goblinoids are universally bullies. They pick on smaller creatures whenever they can, and when faced with a superior force they turn tail and run. Because of their smaller size, goblins prefer to strike from ambush, using every fighting trick they know to gain an edge. While tactically canny, the larger hobgoblins and bugbears usually prefer a more direct approach, often driving weaker troops before them into any perceived danger.\n\nGoblinoids are all short-lived. Most meet a violent end long before they reach old age. They are pressed into service as adults at just 10 years of age. They rarely live to be older than 40, although some few lucky or wily individuals have been known to make it to 60 years of age.\n\nGoblinoids have the same life expectancy and age categories as \"half-orcs\":/races/half-orc-7.\n\nRegions: Anaurach, Chult, Cormyr, Moonsea, the North, Vaasa, the Vast, Western Heartlands.",
+      "racial_traits": "Bugbears have the following racial traits:\n\n* +4 Strength, +2 Dexterity, +2 Constitution, -2 Charisma. Strong, fast, and tough, bugbears seem to be built for combat, but they are crude and coarse.\n\n* Medium sized: Bugbears have no special bonuses or penalties due to their size.\n\n* Bugbear land speed is 30 ft.\n\n* Darkvision 60 feet.\n\n* +3 natural armor.\n\n* Proficient with all simple weapons and the goblin stick (\"Races of Faerun\":/rulebooks/races-of-faerun, pp. 154). Proficient with light armor and shields.\n\n* Humanoid Hit Dice: A bugbear had 3d8 racial Hit Dice. A bugbear character receives the maximum hit points for his first humanoid Hit Die and rolls his other humanoid Hit Dice normally. He rolls all Hit Dice from class levels and does not automatically get maximum hit points on his first class-level Hit Die. A bugbear’s racial Hit Dice also provide a +2 base attack bonus and saving throw of Fort +1, Ref +3, and Will +1. Bugbears with class levels add their class attack bonus and save bonuses to their racial attack bonuses and saves.\n\n* Humanoid Skills: A bugbear’s humanoid Hit Dice grant him skill points equal to (2 + Int modifier, minimum 1) x6. Class skills for these skill points are \"Climb\":/skills/climb, \"Hide\":/skills/hide, \"Listen\":/skills/listen, \"Move Silently\":/skills/move-silently, and \"Spot\":/skills/spot. A bugbear does not get the x4 multiplier for skill points acquired from first class level.\n\n* Humanoid Feats: A typical bugbear’s humanoid Hit Dice grant him two feats. A typical bugbear chooses \"Alertness\":/feats/players-handbook-v35--6/alertness--56/ and \"Weapon Focus\":/feats/players-handbook-v35--6/weapon-focus--3105/ (\"morningstar\":/items/morningstar-351). A bugbear with class levels gains feats based on his total Hit Dice, as shown on Table 2 in the Introduction (\"Races of Faerun\":/rulebooks/races-of-faerun, p. 7).\n\n* Favored Class: Rogue.\n\n* Level Adjustment: +1. Due to his racial Hit Dice and physical ability bonuses, a bugbear has an effective character level of 4 plus his class levels. Thus, a 3rd-level bugbear rogue would have an ECL of 7.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 1,
+      "natural_armor": 3,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Goblin"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Rogue",
+      "str": 4,
+      "dex": 2,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/bugbear-120",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Deep Gnome",
+      "source_reference": "Races of Faerun, p. 49.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 49,
+      "description": "The deep gnomes are closest thing the gnome family has to “black sheep.” Many surface dwellers count the deep gnomes along with their evil neighbors, the drow and the duergar, believing them to be little more than dark reflections of the friendly rock gnomes with whom they are more familiar. In fact, the svirfneblin are just as good-hearted as their sunnier kin. However, after centuries of dealing with the everyday perils of living in the Underdark, they have become understandably distrustful of all outsiders.\n\nCompared to their better-known kin, the rock gnomes, the deep gnomes are as gray and lifeless as the subterranean caverns in which they choose to make their homes. They keep to themselves out of fear of outsiders—a fear born from numerous poor experiences with such people. To a deep gnome, the only people you can trust are other deep gnomes from your village, and preferably from your family. All others are best avoided.\n\nWith strangers, most deep gnomes are sullen, reserved, and suspicious, almost to a fault. However, when they are alone with their own kind, they are friendly and respectful to each other. Few people from outside a svirfneblin community have ever seen this more pleasant side of the deep gnomes. For their part, the deep gnomes would be horrified to find themselves observed by outsiders, and they find such a person staring at them—or even looking directly at them—quite rude. Deep gnomes are gnarled and callused folk, with little fat at all on their wiry bodies. Their skin is the color of the rocks among which they live, almost as if they sprang directly from the stones themselves. They have dark gray eyes, tending toward black. Their hair is of a similar color, although it’s only seen on the woman, as the men are entirely bald and beardless.\n\nDeep gnomes are short-lived for gnomes and reach adulthood at an age of 20 years. Use the following aging effect characteristics instead of the ones in Table 6—5 in the \"Player’s Handbook\":/rulebooks/players-handbook-v35:\n\n\t\t\tRace Age Information\n\n\t\t\tGnome, deep\n\n\t\t\t80\n\n\t\t\t120\n\n\t\t\t160\n\n\t\t\t+2d% years\n\nLike their lives, svirfneblin are also short and hard. They stand between 3 and 3 1/2 feet tall on average. They are thinner than their surface cousins, but they weigh just as much— about 40 to 45 pounds—due to the density of their muscles. They are little more than wiry sinews and rocklike bones.\n\n*Regions*: Gnome (deep), The North, Silverymoon.\n\n*Racial Feats*: \"Animal Friends\":/feats/races-of-faerun--23/animal-friends--78/, \"Summon Earth Elemental\":/feats/races-of-faerun--23/summon-earth-elemental--2832/.\n\n*Racial Prestige Class*: \"Breachgnome\":/classes/breachgnome-696.",
+      "racial_traits": "Svirfneblin have all the \"gnome\":/races/gnome-12 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except as follows:\n\n* -2 Strength, +2 Dexterity, +2 Wisdom, -4 Charisma. Wuick and perceptive, svirfneblin are suspicious and retiring to an extreme.\n\n* Darkvision up to 120 feet. This replaces gnome low-light vision.\n\n* Spell-like Abilities: 1/day – \"blindness\":/spells/blindnessdeafness-2715, \"blur\":/spells/blur-2664, and \"change self\":/spells/players-handbook-30--106/change-self--3783/ (\"disguise self\":/spells/players-handbook-v35--6/disguise-self--2666/ in DD 3.5). These abilities are as the spells cast by a wizard of the svirfneblin’s character level (save DC 10 + spell level). This abilitiy replaces the gnome ability to cast the 0-level spells \"dancing lights\":/spells/dancing-lights-2599, \"ghost sound\":/spells/ghost-sound-2670, and \"prestidigitation\":/spells/prestidigitation-2901.\n\n* Stonecunning: Like \"dwarfes\":/races/dwarf-4, svirfneblin receive a +2 racial bonus on checks to notice unusual stonework. Something that isn’t stone but that is disguised as stone also counts as unusual stonework. A deep gnome who merely comes within 10 feet of unusual stonework can make a check as though actively searching and can use the \"Search\":/skills/search skill to find stonework traps as a \"rogue\":/classes/wilderness-rogue/ can. A svirfneblin can also intuit depth, sensing the approximate distance underground as naturally as a human can sense which way is up.\n\n* Nondetection (Su): Svirfneblin have a continuous \"nondetection\":/spells/players-handbook-v35--6/nondetection--2341/ supernatural ability as the spell cast by a wizard of their character level.\n\n* Spell resistance of 11 + character level.\n\n* +4 dodge bonus against all creatures (no special bonus against giants).\n\n* +2 racial bonus on all saving throws.\n\n* +2 racial bonus on \"Hide\":/skills/hide checks, which improves to +4 in darkened areas underground.\n\n* Automatic and bonus languages as mentioned above.\n\n* Level adjustment +3: Svirfneblin are more powerful and gain levels more slowly than most of the other common races of Faerûn.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Gnome",
+        "Undercommon"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": -2,
+      "dex": 2,
+      "con": 0,
+      "int": 0,
+      "wis": 2,
+      "cha": -4,
+      "status": "create",
+      "href": "/races/deep-gnome-106",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Dekanter Goblin",
+      "source_reference": "Races of Faerun, p. 134.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 134,
+      "description": "Dekanter Goblins were created from regular goblins by the alhoon (ilithid lich) known as the Beast Lord in the mines of Dekanter (Faerûn). They are larger than the race from which they sprang, ranging in height from 4 to 5 feet. Their tough hides are orange-red, and they have manes of wiry black hair that tumble down past their shoulders. Their heads squat atop thick, powerful necks, and they have a sharp, rhinolike horn at the tip of their elongated snouts.\n\nDekanter goblins, in contrast to their usually coward goblinoid kin, are aggressive and fearless. They never met a foe they didn’t want to impale on their horns. They are cunning enough to not charge directly into battle against a clearly superior foe, but they rarely run away from a fight.\n\nDekanter goblins are basically killing machines, so they favor the barbarian class. They value strength and ferocity in battle too much to make up less militant pursuits.\n\nGoblinoids are all short-lived. Most meet a violent end long before they reach old age. They are pressed into service as adults at just 10 years of age. They rarely live to be older than 40, although some few lucky or wily individuals have been known to make it to 60 years of age.\n\nGoblinoids have the same life expectancy and age categories as \"half-orcs\":/races/half-orc-7.\n\nRegions: Anaurach, Chult, Cormyr, Moonsea, the North, Vaasa, the Vast, Western Heartlands.",
+      "racial_traits": "Dekanter Goblins have the following racial traits:\n\n* +6 Strengt, +2 Dexterity, +4 Constitution, +2 Intelligence, +2 Wisdom, -2 Charisma. Physically powerful and cunning, Dekanter goblins have literally been made for battle.\n\n* Dekanter goblin land speed is 20 feet.\n\n* Darkvision 60 ft.\n\n* +4 natural armor.\n\n* Fast Healing 3.\n\n* Cold Resistance 5.\n\n* Proficient with all simple weapons.\n\n* Monstrous Humanoid Hit Dice: A Dekanter goblin has 2d8 racial Hit Dice. He receives the maximum hit points for his first monstrous humanoid Hit Die and rolls his other monstrous and class Hit Dice normally. A Dekanter goblin’s racial Hit Dice also provides + +2 base attack bonus and saving throws of Fort +0, Ref +3, and Will +3. Dekanter goblins with class level add their class attack bonus and save bonuses to their racial attack bonus.\n\n* Monstrous Humanoid Skills: A Dekanter goblin’s monstrous humanoid Hit Dice grant him skill points equal to “2 + Int modifier, minimum 1) x 5. Class skills for these skill points are \"Climb\":/skills/climb, \"Intimidate\":/skills/intimidate, \"Jump\":/skills/jump, \"Listen\":/skills/listen, \"Sense Motive\":/skills/sense-motive, and \"Spot\":/skills/spot. A Dekanter goblin does not get the x4 multiplier for skill points acquired from first class level.\n\n* Monstrous Humanoid Feats: A Dekanter goblin’s monstrous humanoid Hit Dice grant him one feat. A typical Dekanter goblin chooses \"Power Attack\":/feats/players-handbook-v35--6/power-attack--2208/. A Dekanter goblin with class levels gains feats based on his total Hit Dice, as shown on Table 2 in the Introduction (\"Races of Faerun\":/rulebooks/races-of-faerun, p. 7).\n\n* Natural Attacks: A Dekanter goblin can attack with his horn and 2 claws. The horn deals 1d6 points of damage plus the character’s Strength bonus, with x3 damage on a critical hit. The claws are secondary attacks (-5 penalty on attack rolls, and half Strength bonus on damage rolls), and deal 1d4 points of damage. The character can attack with a weapon at his normal attack bonus, and make a horn or single claw attack as a secondary attack.\n\n* Level Adjustment: +4. Due to his racial Hit Dice plus his ability bonuses, fast healing ability, natural weapons, and cold resistance, a Dekanter Goblin has an effective character level of 6 plus his class level. Thus, a 5th-level Dekanter goblin barbarian would have an ECL of 11. See Table 1 in the Introduction (\"Races of Faerun\":/rulebooks/races-of-faerun, p. 5).",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 4,
+      "natural_armor": 4,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Goblin",
+        "Undercommon"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 2,
+      "con": 4,
+      "int": 2,
+      "wis": 2,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/dekanter-goblin-117",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Drow",
+      "source_reference": "Races of Faerun, p. 34.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 34,
+      "description": "Of the various elven subraces, none are more notorious than the drow. Descended from the original dark-skinned elven subrace called the Ssri-tel-quessir, the drow were cursed into their present appearance by the good elven deities for following the goddess Lolth down the path to evil and corruption.\n\nAlso called dark elves, the drow have black skin that resembles polished obsidian and stark white or pale yellow hair. They commonly have blood-red eyes, although pale eyes (so pale as to be\n\noften mistaken for white) in shades of pale lilac, silver, pink, and blue are not unknown. They also tend to be smaller and thinner than most Faerûnian elves. Most drow on the surface are evil and worship Vhaeraun, but some outcasts and renegades have a more neutral attitude, and there are even groups of good drow who worship Eilistraee or other deities not of the traditional drow pantheon.\n\nThough divided by endless feuds and schisms, the drow are united in one terrible desire: they seethe with a hatred for the surface elves. By their way of reckoning, they proved themselves the superior race in the Fourth Crown War, and the fact that the Seldarine (and Corellon in particular) punished them for their success is a poison that churns in their hearts and minds eternally. They burn with hatred for the Seldarine and their coddled children, and want nothing more than to return to the surface and bring to the elves there suffering a thousand times greater than that which the drow have been forced to endure over the past ten thousand years.\n\nDrow have the life expectancy, age categories, and height and weight characteristics defined for \"elves\":/races/elf-2 in Tables 6—4, 6—5, and 6—6 of the Player’s Handbook.\n\nRegions: Elf (drow), Cormanthor Drow.\n\nRacial Feats: \"Arachnid Rider\":/feats/races-of-faerun--23/arachnid-rider--87/, \"Deepening Darkness\":/feats/races-of-faerun--23/deepening-darkness--549/, \"Highborn Drow\":/feats/races-of-faerun--23/highborn-drow--1390/, \"Improved Levitation\":/feats/races-of-faerun--23/improved-levitation--1514/, \"Lolth’s Blessing\":/feats/races-of-faerun--23/lolths-blessing--1784/.",
+      "racial_traits": "Racial Abilities: Drow have all the \"elven\":/races/elf-2 racial traits listed given in Chapter 2 of the Player’s Handbook except as follows:\n\n* +2 Dexterity, —2 Constitution, +2 Intelligence, +2 Charisma. The drow have ruthlessly selected for agility, intelligence, and force of personality over generations.\n\n* Spell-Like Abilities: 1/day—\"dancing lights\":/spells/dancing-lights-2599, \"darkness\":/spells/darkness-2600, and \"faerie fire\":/spells/faerie-fire-2609. These abilities are as the spells cast by a sorcerer of the drow’s character level.\n\n* Darkvision up to 120 feet. This replaces elven low-light vision.\n\n* Proficient with either rapier or shortsword; proficient with hand crossbow and light crossbow. This replaces the standard elven weapon proficiencies.\n\n* Light Blindness (Ex): Abrupt exposure to bright light (such as sunlight or a \"daylight\":/spells/players-handbook-v35--6/daylight--2601/ spell) blinds a drow for 1 round. In addition, drow suffer a —1 circumstance penalty on all attack rolls, saves, and checks while operating in bright light.\n\n* Spell resistance of 11 + character level.\n\n* +2 racial bonus on Will saves against spells and spell-like abilities.\n\n* Automatic Languages: Elven, Undercommon, home region. Bonus Languages: Abyssal, Common, Draconic, Drow Sign Language, Goblin, Illuskan.\n\n* Favored Class: Wizard (male) or cleric (female).\n\n* Level Adjustment +2: Drow are more powerful and gain levels more slowly than most of the other common races of Faerûn.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Elven",
+        "Undercommon"
+      ],
+      "bonus_languages": [
+        "Abyssal",
+        "Common",
+        "Draconic",
+        "Drow Sign Language",
+        "Goblin"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Wizard",
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 2,
+      "wis": 0,
+      "cha": 2,
+      "status": "create",
+      "href": "/races/drow-96",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Forest Gnome",
+      "source_reference": "Races of Faerun, p. 52.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 52,
+      "description": "If deep gnomes are thought by some the black sheep of the gnome family (a title more fittingly reserved for the spriggans), then forest gnomes are the shy cousins. They are so reclusive that many times bigger people have “discovered” them, only to find that the forest gnomes have been living nearby for centuries. Forest gnomes are so quiet and painfully shy that they go to great lengths to avoid contact with others unless there is a great need to break their silence.\n\nWhereas the rock gnomes are friendly and loquacious and the deep gnomes are sullen and reserved, the forest gnomes are practically invisible, the wallflowers of the gnomes. They have a great love for nature, particularly deep and quiet forests far from civilization or even anyone else’s homes. For this reason, many people—including other kinds of gnomes—have never seen a forest gnome. Most forest gnomes are extremely private, preferring to simply be left alone by other peoples. When among their own kind, they are a bit less reserved. They see themselves as caretakers of the forests in which they live, and about the only way to be sure to trigger a forest gnome attack is to directly harm\n\ntheir beloved forest.\n\nForest gnomes are the smallest of the gnomes, averaging only 2 to 2 1/2 feet tall. Even the tallest forest gnome is less than 3 feet. They usually weigh around 25 to 30 pounds. Unlike other gnomes, they wear their hair and beards long, often almost to their feet when unbound. The males often trim their beards to a fine point or curl them into hornlike spikes extending to either side of their faces. Their skin is the color of bark, and their eyes are usually brown or blue. Their hair is brown or black, becoming gray or white with age.\n\nForest gnomes can live nearly 400 years on average, although some make it quite a bit further. They use the following aging effect characteristics instead of those given in Table 6—5 in the \"Player’s Handbook\":/rulebooks/players-handbook-v35:\n\n\t\t\tRace Age Information\n\n\t\t\tGnome, forest\n\n\t\t\t150\n\n\t\t\t225\n\n\t\t\t300\n\n\t\t\t+4d% years\n\nForest gnomes are unusually diminutive; use the following random height and weight characteristics instead of the default gnome values described on Table 6—6:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tForest gnome, male\n\n\t\t\t2’0″\n\n\t\t\t+1d10\n\n\t\t\t25 lb.\n\n\t\t\t× 1 lb.\n\n\t\t\tForest gnome, female\n\n\t\t\t2’0″\n\n\t\t\t+1d6\n\n\t\t\t20 lb.\n\n\t\t\t× 1 lb.\n\n*Regions*: Aglarond, Forest Gnome, Great Dale.\n\n*Racial Feats*: \"Animal Friends\":/feats/races-of-faerun--23/animal-friends--78/, \"Forest Gnome Phantasist\":/feats/races-of-faerun--23/forest-gnome-phantasist--1177/.",
+      "racial_traits": "Forest gnomes have all the \"gnome\":/races/gnome-12 traits listed in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, except as follows:\n\n* +4 racial bonus on Hide checks. This increases to +8 in forest settings. (This is in addition to the Hide bonus for their Small size.)\n\n* +1 racial bonus on attacks against kobolds, orcs, goblinoids, and reptilian humanoids.\n\n* Automatic Languages: Common, Gnome, Sylvan. Bonus Languages: Draconic, Elven, Goblin, Halfling, Treant, and Orc.\n\n* Spell-Like Abilities: At will \"pass without trace\":/spells/players-handbook-v35--6/pass-without-trace--2850/ and \"speak with animals\":/spells/speak-with-animals-2515. Treat these abilities as spells cast by a druid of the forest gnome’s character level. These abilities are in addition to the standard \"gnome\":/races/gnome-12 ability to cast certain cantrips. The gnome can only use these abilities on himself, not someone else.\n\n* Favored Class: \"Illusionist\":/classes/illusionist-variant-965.\n\n* Level Adjustment: +1. Forest gnomes are significantly more stealthy than other characters and possess useful spell-like abilities.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 1,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Gnome",
+        "Sylvan"
+      ],
+      "bonus_languages": [
+        "Draconic",
+        "Elven",
+        "Goblin",
+        "Halfling",
+        "Orc"
+      ],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": "Illusionist",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/forest-gnome-107",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Ghostwise Halfling",
+      "source_reference": "Races of Faerun, p. 74.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 74,
+      "description": "The ghostwise are easily the most uncommon of the three sub-races of halfling living in Faerûn. They are elusive and do not welcome strangers to their lands. Instead, they prefer to pursue a nomadic way of life within their adopted homeland, the Chon-dalwood, associating mainly with those of their own clan. Those who seek out the ghostwise most often fail to achieve their goal; the fortunate among them live to regret their intrusion into hin territory.\n\n*Regions*: Chondalwood, Ghostwise Halfling.\n\n*Racial Feats*: \"Blooded\":/feats/players-guide-to-faerun--22/blooded--235/, Survival.\n\n*Racial Prestige Class*: \"Warsling sniper\":/classes/warsling-sniper-702.",
+      "racial_traits": "Ghostwise halflings have all the \"halfling\":/races/halfling-15 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except as follows:\n\n* Speak without Sound (Su): A ghostwise halfling, unlike other halflings, can communicate telepathically with any creature within 20 feet, just as if speaking to him or her. The halfling can only speak and listen to one person at a time, and he must share a common language with the other person or creature he speaks to telepathically, or the telepathic link fails.\n\n* Ghostwise halflings do not receinver the standard halfling +1 racial bonus on all saving throws. They simply are not as lucky as their lightfoot cousins.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Halfling"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/ghostwise-halfling-116",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Goblin",
+      "source_reference": "Races of Faerun, p. 134.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 134,
+      "description": "Goblins are the smallest of all goblinoids in Faerûn. They stand only about four feet tall and weigh about 60 pounds. Like all goblinoids, they have flat faces, broad noses, pointed ears, wide mouths, and sharp fangs. Their arms hang down almost to their knees. Goblin hides range in color from yellow through orange to red, and members of the same tribe usually share similar coloring. Goblins wear dark leather clothing, which is usually heavily soiled due to their lack of concern with hygiene.\n\nWhatever the subrace, goblinoids are universally bullies. They pick on smaller creatures whenever they can, and when faced with a superior force they turn tail and run. Because of their smaller size, goblins prefer to strike from ambush, using every fighting trick they know to gain an edge. While tactically canny, the larger hobgoblins and bugbears usually prefer a more direct approach, often driving weaker troops before them into any perceived danger.\n\nGoblinoids are all short-lived. Most meet a violent end long before they reach old age. They are pressed into service as adults at just 10 years of age. They rarely live to be older than 40, although some few lucky or wily individuals have been known to make it to 60 years of age.\n\nGoblinoids have the same life expectancy and age categories as \"half-orcs\":/races/half-orc-7.\n\nRegions: Anaurach, Chult, Cormyr, Moonsea, the North, Vaasa, the Vast, Western Heartlands.",
+      "racial_traits": "Goblins have the following racial traits:\n\n* -2 Strength, +2 Dexterity, -2 Charisma. Small and unsociable, goblins rely on their speed and reflexes in Combat.\n\n* Small: As Small creatures, goblins gain a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 bonus on \"Hide\":/skills/hide/index.html checks. However, they must use smaller weapons than hobgoblins can, and their lifting and carrying limits are three-quarters that of Medium-sized characters.\n\n* Goblin land speed is 30 ft.\n\n* Darkvision 60 ft.\n\n* +4 racial bonus on \"Move Silently\":/skills/move-silently and \"Ride\":/skills/ride checks.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Goblin"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": -2,
+      "dex": 2,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/goblin-118",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Gold Dwarf",
+      "source_reference": "Races of Faerun, p. 11.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 11,
+      "description": "Found largely in the South in the immediate vicinity of them Great Rift, gold dwarves are the dominant southern branch of the Stout Folk. Renowned not only for their smithwork and craftsmanship but also for their military prowess and legendary wealth, gold dwarves have maintained their empire for millennia, unbowed by the passage of time. For generations, the Deep Kingdom of the gold dwarves has stood unconquered, dominating the surface lands and subterranean caverns that surround the Great Rift. As their numbers never declined in the face of endless warfare like their northern cousins, the Thunder Blessing has actually filled the great caverns of the Deep Kingdom beyond their capacity. As a result, for the first time in many years, large numbers of gold dwarves are setting out to establish new strongholds across the South and the rest of Faerûn, including the Smoking Mountains of Unther and the Giant’s Run Mountains of the Shining Plains.\n\nAveraging 4 feet tall and weighing as much as an adult human, gold dwarves are stocky and muscular. The skin of a gold dwarf is light brown or deeply tanned, and her eyes are usually brown or hazel. Both genders wear their hair long, and males (and some females) have long, carefully groomed beards and mustaches. Hair color ranges from black to gray or brown, with all shades fading to light gray as time progresses. Like their northern kin, gold dwarves harbor a great deal of pride, both in their own accomplishments and those of their ancestors. They also share the philosophy that anything worth doing is worth doing well, and that the natural world is but raw material to be worked into objects of great beauty. Unlike the long-beleaguered shield dwarves, gold dwarves have not faced a serious challenge to their way of life for thousands of years. Confident and secure in their isolated realm, gold dwarves do not share the pessimism or fatalism of their shield dwarven brethren. To the contrary, having seen the rise and fall of countless elven, human, and shield dwarven empires, their endurance has fostered a deep-seated belief that their traditions and culture are superior to those of all other races.\n\nGold dwarves have the life expectancy, age categories, height, and weight defined for \"dwarves\":/races/dwarf-4 in Tables 6—4, 6—5, and 6—6 in the Player’s Handbook.\n\nRegions: Dragon Coast, Dwarf (gold), Unther, Western Heartlands. Gold dwarves native to the Great Rift should select the gold dwarf region.\n\nRacial Feats: \"Hammer Fist\":/feats/races-of-faerun--23/hammer-fist--1334/, \"Metallurgy\":/feats/races-of-faerun--23/metallurgy--1930/, \"Skyrider\":/feats/races-of-faerun--23/skyrider--2643/, \"Stoneshaper\":/feats/races-of-faerun--23/stoneshaper--2781/.\n\nRacial Prestige Class: \"Battlerager\":/classes/battlerager-694.",
+      "racial_traits": "Gold dwarves have all the \"dwarven\":/races/dwarf-4 racial traits listed in the Player’s Handbook, except as follows:\n\n* +2 Constitution, —2 Dexterity: Gold dwarves are stout and tough, but not as quick or agile as other races,\n\n* +1 racial bonus on attack rolls against aberrations: Gold dwarves are trained in special combat techniques against the many bizarre creatures that live in the Underdark. (This replaces the attack bonus against ores and goblinoids.)\n\n* Automatic Languages: Dwarven, Common, home region. Bonus Languages: Giant, Gnome, Goblin, Shaaran, Terran, Untheric.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Dwarven",
+        "Common"
+      ],
+      "bonus_languages": [
+        "Giant",
+        "Gnome",
+        "Goblin",
+        "Terran"
+      ],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/gold-dwarf-59",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Gray Dwarf",
+      "source_reference": "Races of Faerun, p. 14.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 14,
+      "description": "Dwelling in great subterranean cities of the Underdark, the gray dwarves are deep-dwelling cousins of shield dwarves, known for their cruelty and bitterness. Like their surface-dwelling kin, gray dwarves are famed for their smithwork and craftsmanship, but unlike their brethren in the Realms Above, the duergar are grim and cheerless, living lives of endless toil. Like their gold and shield dwarf kin, the duergar have forged great empires, founding such realms as the Deepkingdom of Gracklstugh and the Steel Kingdom of Dunspeirrin in the endless darkness of the Realms Below.\n\nAveraging 4 feet tall, gray dwarves weigh nearly as much asan adult human. While other dwarves tend to be round-bodied and stoutly muscled, duergar are wide of shoulder but wiry and lean, their limbs corded with tough muscle. The skin of a gray dwarf is light or dark gray, and his eyes are dull black. Both genders are usually bald, with males having long gray beards and mustaches.\n\nGray dwarves are consumed with bitterness, feeling their race has forever been denied what was rightfully theirs. The duergar expect and live lives of never-ending drudgery. While their work rivals that of shield and gold dwarves, they are relentless perfectionists who take no pleasure in their craftsmanship. Only cruel jokes and petty torments bring a moment’s smile to most gray dwarves, and they delight in tormenting the weak and the helpless.\n\nGray dwarves have the life expectancy and age categories defined for \"dwarves\":/races/dwarf-4 in Tables 6—4 and 6—5 of the Player’s Handbook, but use the following random height and weight characteristics instead of those described on Table 6—6:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tGray dwarf, male\n\n\t\t\t3’9″\n\n\t\t\t+2d4\n\n\t\t\t110 lb.\n\n\t\t\tx (2d4) lb.\n\n\t\t\tGray dwarf, female\n\n\t\t\t3’7″\n\n\t\t\t+2d4\n\n\t\t\t80 lb.\n\n\t\t\tx (2d4) lb.\n\nRegions: Dwarf (gray), The North, Turmish, Vaasa, Vilhon Reach. Most duergar characters have little contact with other cultures and choose the gray dwarf region.\n\nRacial Feats: \"Arachnid Rider\":/feats/races-of-faerun--23/arachnid-rider--87/, \"Hammer Fist\":/feats/races-of-faerun--23/hammer-fist--1334/, \"Iron Mind\":/feats/races-of-faerun--23/iron-mind--1686/, \"Stoneshaper\":/feats/races-of-faerun--23/stoneshaper--2781/.",
+      "racial_traits": "Duergar have all the \"dwarven\":/races/dwarf-4 racial traits given in Chapter 1 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ except as follows:\n\n* +2 Constitution, -4 Charisma. Duergar are extremely withdrawn and guarded.\n\n* Darkvision up to 120 feet.\n\n* Immune to paralysis, phantasms, and magic or alchemical poisons (but not normal poisons). Duergar acquired immunity to some illusions and many toxic substances during their servitude to mind flayers,\n\n* +4 racial bonus on Move Silently checks. Gray dwarves excel in stealthy movement.\n\n* +1 racial bonus on Listen and Spot checks.\n\n* Spell-Like Abilities: 1/day—_enlarge_\"\":/spells/enlarge-person-2805 and _invisibility_\"\":/spells/invisibility-2676 as a wizard twice the duergar’s level (minimum 3rd level). These affect only the duergar and whatever it carries.\n\n* Light Sensitivity: Duergar suffer a -1 circumstance penalty to attack rolls, saves, and checks in bright sunlight or within the radius of a daylight spell.\n\n* Automatic Languages: Dwarven, Undercommon, home region. Bonus Languages: Common, Draconic, Giant, Goblin, Ore, Terran.\n\n* Level Adjustment +2: Duergar arc more powerful and gain levels more slowly than most of the other common race’s of Faerun.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Dwarven",
+        "Undercommon"
+      ],
+      "bonus_languages": [
+        "Common",
+        "Draconic",
+        "Giant",
+        "Goblin",
+        "Terran"
+      ],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": -4,
+      "status": "create",
+      "href": "/races/gray-dwarf-60",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Gray Orc",
+      "source_reference": "Races of Faerun, p. 65.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 65,
+      "description": "The orcs of the eastern lands are concentrated in the Moonsea and Endless Wastes today, with a much smaller number scattered through the various lands that lie between. A gray orc looks less bestial than their more savage northern kin, but is still obviously nonhuman. They are somewhat hairy, with long manes of bristly hair on their heads, shoulders, and backs. Their faces are less porcine than the mountain orcs, with the exception of their tusks. They have yellow, orange, or red eyes, lupine ears, and black or gray hair. Gray orcs are more apt to wear “civilized” clothing than mountain orcs, and prefer varying shades of brown, black, blue, and other dark colors. Skin tones are usually gray with mottled patches of lighter or darker gray on the chest and flanks.\n\nGray orc characters have the starting age, life expectancy, and height and weight characteristics of \"half-orcs\":/races/half-orc-7. See Chapter 6 of the _Player’s Handbook_\"\":/rulebooks/players-handbook-v35.\n\n*Regions*: Damara, Moonsea, Orc, Rashemen, Thesk, Vaasa, or The Vast.\n\n*Racial Feats*: \"Daylight Adaptation\":/feats/players-guide-to-faerun--22/daylight-adaptation--520/, \"Headlong Rush\":/feats/races-of-faerun--23/headlong-rush--1351/.\n\n*Racial Prestige Class*: \"Orc warlord\":/classes/orc-warlord-699.",
+      "racial_traits": "Gray orcs all possess the following racial traits:\n\n* +2 Strength, —2 Intelligence, +2 Wisdom, —2 Charisma: Gray orcs are not as strong as mountain orcs, but they tend to be much more independent and strong-willed.\n\n* Medium-size.\n\n* Gray orc land speed is 40 feet. Their gait is long and loping and they can cover great distances quickly.\n\n* Proficient with the greataxe and longbow; gray orcs train with weapons from childhood.\n\n* Light Sensitivity (Ex): Gray orcs suffer a —1 penalty on attack rolls in bright sunlight or within the radius of a _daylight_\"\":/spells/daylight-2601 spell.\n\n* Scent (Ex): Gray orcs have the scent ability, as detailed in the \"DUNGEON MASTER‘S Guide\":/rulebooks/dungeon-masters-guide-v35.\n\n* Orc Blood: For all special abilities and effects, a gray orc is considered an \"orc\":/races/orc-8. Gray orcs, for example, can use or create orc weapons and magic items with racially specific orc powers as if they were orcs.\n\n* Favored Class: Cleric.\n\n* Level Adjustment +1. Gray orcs are slightly more powerful and gain levels more slowly than most of the other common races of Faerûn. See Table 1 for more information.\n\n* Automatic Languages: Common, Orc. Bonus Languages: Draconic, Giant, Goblin.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Orc"
+      ],
+      "bonus_languages": [
+        "Draconic",
+        "Giant",
+        "Goblin"
+      ],
+      "speed": 40,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 40
+        }
+      ],
+      "favored": "Cleric",
+      "str": 2,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 2,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/gray-orc-112",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Half-Drow",
+      "source_reference": "Races of Faerun, p. 62.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 62,
+      "description": "In most lands, half-drow are rare. Since so many drow are irredeemably evil, they only mate with humans by way of rape or slavery. The only exception are the half-drow of the land of Dambrath in the Shining South, who arise from the centuries-old drow subjugation of the human folk of that land.\n\nHalf-drow have dusky skin, silver or white hair, and a broad range of eye colors. They are often just as dark-hearted as their elven parents, but with a bitter resentment that comes from knowing that they are considered second-class members of drow society. In human society, half-drow are distrusted nearly as much as their full-blooded cousins. Despite this, good half-drow are much less rare than good drow. Whether this has to do with the influence of their human blood, or the desire to rebel against the drow who treat them so poorly, is difficult to tell.\n\nHalf-drow use the same age categories as other half-elves. They use the standard \"half-elven\":/races/half-elf-3 height and weight entries from Table 6—6 in the \"Player’s Handbook\":/rulebooks/players-handbook-v35.\n\nRegions: Dambrath, Elf (drow), _Half-drow_, the North.\n\nRacial Feats: \"Drow Eyes\":/feats/races-of-faerun--23/drow-eyes--764/.",
+      "racial_traits": "Half-drow have all the \"half-elven\":/races/half-elf-3 racial traits listed in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, except as follows:\n\n* Darkvision up to 60 feet.\n\n* Drow Blood. For all special abilities and effects, a half-drow is considered a \"drow\":/races/drow-68.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven",
+        "Undercommon"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/half-drow-111",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Half-Elf",
+      "source_reference": "Races of Faerun, p. 59.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 59,
+      "description": "Common half-elves are descended from humans and moon elves, sun elves, wild elves, or wood elves. While these people can be found all over Faerûn, this section describes the half-elf culture of Aglarond, the land where the largest number of common half-elves live.\n\nCommon half-elves blend human and elven features, influenced by the subrace of their elven parent and the ethnicity of their human parent. Moon half-elves have pale skin tinged bluish around the ears and chin, framing their lower faces. Sun half-elves have bronzed skin, and hair of gold. Wild half-elves have brown skin. Wood half-elves have coppery skin tinged with green highlights.\n\nMost common half-elves are a bit distant, used to being cast in the role of outsiders. In the Yuirwood, this isn’t so: The half-elves make up the majority and have a long and proud history. Many half-elves come to the Yuirwood once they are old enough to leave home. Here, at last, is a place in which they can hope to be accepted.\n\nHalf-elves are more slender than humans, and more heavily built than elves. Since the elves of Faerûn are taller and more sturdily built than the elves of other worlds, Faerûnian half-elves are very close to human size and weight. Use the following random height and weight characteristics instead of the default half-elf values described on Table 6—6 of the \"Player’s Handbook\":/rulebooks/players-handbook-v35:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tHalf-Elf, male\n\n\t\t\t4’10″\n\n\t\t\t+2d10\n\n\t\t\t110 lb.\n\n\t\t\t× (2d4) lb.\n\n\t\t\tHalf-Elf, female\n\n\t\t\t4’5″\n\n\t\t\t+2d10\n\n\t\t\t80 lb.\n\n\t\t\t× (2d4) lb.",
+      "racial_traits": "Half-elves have all the \"half-elven\":/races/half-elf-3 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 18) except as automatic and bonus languages as mentioned above. Any languages are allowed as bonus languages, except secret languages, such as \"Druidic\":/druidic-46.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/half-elf-109",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Half-Orc",
+      "source_reference": "Races of Faerun, p. 67.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 67,
+      "description": "Half-orcs are fairly common throughout Faerûn. They have no true homeland to call their own and as a result most spend their lives wandering the world in search of a purpose. Half-orcs are invariably the product of a human and an orc, but stories are told of half-orcs carrying the blood of dwarves, goblins, hob-goblins, and even halflings, gnomes, and elves. Orcs are a fecund race, and such stories likely have some genesis in truth.\n\nA half-orc is usually about as tall as a human and a little heavier. Their skin tends to be gray with green or even purple undertones, and their faces feature sloping brows, jutting jaws with prominent teeth, and flat, squashed noses. This and their coarse body hair make their lineage plain for all to see.\n\n*Regions*: Amn, Chessenta, Damara, the Moonsea, the North, Vassa, and Waterdeep.\n\n*Racial Feats*: \"Headlong Rush\":/feats/races-of-faerun--23/headlong-rush--1351/.\n\n*Racial Prestige Class*: \"Orc warlord\":/classes/orc-warlord-699.",
+      "racial_traits": "Half-orcs have all the \"half-orc\":/races/half-orc-7 racial features listed in the _Player’s Handbook_\"\":/rulebooks/players-handbook-v35. Except the automatic and bonus languages listed above.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Orc"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/half-orc-113",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Hobgoblin",
+      "source_reference": "Races of Faerun, p. 134.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 134,
+      "description": "Hobgoblins are much larger than their \"goblin\":/races/goblin-118 kin, usually reaching 6 1/2 feet in height and weighing up to 275 pounds. Their hairy hides come in dark shades ranging from reddish-brown to gray. Their eyes are yellowish or dark brown, and their teeth are yellow and strong. They like to wear bright clothing, usually red with black leather. They keep their weapons clean, even if they don’t take so much care with themselves.\n\nWhatever the subrace, goblinoids are universally bullies. They pick on smaller creatures whenever they can, and when faced with a superior force they turn tail and run. Because of their smaller size, goblins prefer to strike from ambush, using every fighting trick they know to gain an edge. While tactically canny, the larger hobgoblins and bugbears usually prefer a more direct approach, often driving weaker troops before them into any perceived danger.\n\nGoblinoids are all short-lived. Most meet a violent end long before they reach old age. They are pressed into service as adults at just 10 years of age. They rarely live to be older than 40, although some few lucky or wily individuals have been known to make it to 60 years of age.\n\nGoblinoids have the same life expectancy and age categories as \"half-orcs\":/races/half-orc-7.\n\nRegions: Anaurach, Chult, Cormyr, Moonsea, the North, Vaasa, the Vast, Western Heartlands.",
+      "racial_traits": "Hobgoblins have the following racial traits:\n\n* +2 Dexterity, +2 Constitution. Fast and hardy, hobgoblins are tenacious and deadly in combat.\n\n* Medium-sized. No special bonuses or penalties due to size.\n\n* Hobgoblin land speed is 30 ft.\n\n* Darkvision 60 ft.\n\n* +4 racial bonus on \"Move Silently\":/skills/move-silently checks.\n\n* Favored class: Fighter.\n\n* Leel Adjustment: +1. Hobgoblins are slightly more powerful and gain levels more slowly than the common races of Faerûn. A player may play a hobgoblin as a character with total levels equal to his class levels +1.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Goblin"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Fighter",
+      "str": 0,
+      "dex": 2,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/hobgoblin-119",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Kir-Lanan",
+      "source_reference": "Races of Faerun, p. 137.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 137,
+      "description": "Falsely labeled gargoyles by some, kir-lanans are actually creatures who arrived on Faerûn during the Time of Troubles (1358 DR). They have made it their mission to destroy the gods of Toril by first executing all who believe in them. In a world in which religion plays a central part in the lives of so many people, this is no small task. It essentially calls for the murder of just about every person on the face of the planet.\n\nKir-lanans are only vaguely similar to true gargoyles. They have a humanoid form and large, batlike wings. They stand about 6 feet tall and weigh around 220 pounds. Their finely scaled hides are all dark in color, normally ranging from midnight blue through deep purple to black. Some rare individuals come in deep crimson, emerald, dun, or gray colors instead. They have mouths full of sharp, pointed teeth, and they have small, blunt horns just above their temples. They schew traditional clothing, instead binding their torsos with cloth wrappings intervowen with strips of metal, ivory, or stone.\n\nKir-lanans have no established life expectancy or age categories, as the oldest members of the race are only about 15 years of age. They are fully grown within one year of birth, and as yet show no signs of detorientation from aging. How long their lifespans are likely to be, none can say.",
+      "racial_traits": "* +4 Strength, +2 Dexterity, -2 Wisdom. Strong and fast, kir-lanans don’t bother much with keeping in touch with the world around them. They usually prefer the direct approach to most problems.\n\n* Darkvision 60 feet.\n\n* +3 natural armor.\n\n* +4 racial bonus on \"Hide\":/skills/hide checks.\n\n* Poficient with all simple weapons and light armor.\n\n* Monstrous humanoid Hit Dice: A kir-lanan has 4d8 racial Hit Dice. A kir-lanan character receives the maximum hit points for her first monstrous humanoid Hit Die and rolls her other monstrous humanoid or class Hit Dice normally. A kir-lanans racial Hit Dice also provides a +4 base attack bonus and saving throws of Fort +1, Ref +4, and Will +4. Kir-lanans with class level add their class attack bonus and saves to their racial attack bonus and saving throws.\n\n* Monstrous Humanoid Skills: A kir-lanan’s monstrous humanoid Hit Dice grant her skill points equal to (2 + Int modifier, minimum 1) x 7. Class skills for these skill points are \"Escape Artist\":/skills/escape-artist, \"Hide\":/skills/hide, \"Listen\":/skills/listen, \"Move Silently\":/skills/move-silently, \"Spot\":/skills/spot, and \"Use Magic Device\":/skills/use-magic-device. A kir-lanan does not get the x4 multiplier for skill points acquired from her first class level.\n\n* Monstrous Humanoid Feats: A kir-lanans monstrous humanoid Hit Dice grant her 2 feats. A typical kir-lanan choose \"Flyby Attack\":/feats/monster-manual-v35--5/flyby-attack--1153/ and \"Weapon Focus (claw)\":/feats/players-handbook-v35--6/weapon-focus--3105/. A kir-lanan with class levels gains feats based on her total Hit Dice, as shown on Table 2 in the Introduction.\n\n* Natural Attacks: A kir-lanan can attack with 2 claws, dealing 1d4 points of damage each. A kir-lanan can attack with a one-handed weapon at her normal attack bonus and make a claw attack as a secondary attack (-5 penalty on the attack roll, and half Strength bonus on damage roll).\n\n* Negative Energy Touch (Su): Three times per day, a kir-lanan can use a touch attack similar to the \"chill touch\":/spells/players-handbook-v35--6/chill-touch--2717/ spell. If she hits with a melee touch attack, she deals 2d6 points of damage and 1 point of temporary Strength damage. A Fortitude save (DC 12 + Cha modifier) negates the Strength damage. The kir-lanan heals the same number of points of damage as she deals with this attack, although she cannot exceed her normal maximum hit points. The kir-lanan can use this power in conjunction with a claw attack, but she must hit with a melee attack to do so. She does not retain hit points for the claw damage she deals.\n\n* \"Ray of Enfeeblement\":/spells/players-handbook-v35--6/ray-of-enfeeblement--2755/ (Sp): Three times per day, a kir-lanan can use _ray of enfeeblement_ as if the spell had been cast by a 4th-level \"sorcerer\":/classes/sorcerer-98.\n\n* Rebuke Undead (Su): A kir-lanan can rebuke or command undead three times per day as an evil cleric with as many levels as the kir-lanan has Hit Dice.\n\n* Harmed by Positive Energy: A kir-lanan suffers damage from _cure wounds_ spells, holy water, and blessed weapons just as if she were undead. Conversely, she is healed by _inflict wounds_ spells and other applications of negative energy. Kir-lanans are not undead, but their bodies are infused with negative energy. They cannot be turned, but they are uncomfortable around such displays and usually seek to avoid a turning cleric anyhow.\n\n* Soulless: Kir-lanans cannot beome \"clerics\":/classes/cleric-91, \"druids\":/classes/druid-92, or \"paladins\":/classes/paladin-95, and they cannot use positive energy of any kind. They cannot ever use divine magic. They may become rangers, but they never gain that class’s spellcasting abilities. A kir-lanan \"bard\":/classes/bard, however, can learn _inflict wounds_ spells instead of cure wounds spells. Since kir-lanans don’t have souls, they can only be brought back from the dead with a \"wish\":/spells/players-handbook-v35--6/wish--2902/ or \"miracle\":/spells/players-handbook-v35--6/miracle--2633/ spell, just like an outsider.\n\n* Automatic languages: Kir-Lanan, Common. Bonus Languages: by region.\n\n* Favored Class: Fighter\n\n* Level Adjustment: +4. Due to her 4 racial Hit Dice and her supernatural and spell-like abilities, a kir-lanan has an effective character level of 8 plus her class level. Thus, a 7th-level kir-lanan fighter would have an ECL of 15. See Table 1 in the Introduction.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 4,
+      "natural_armor": 3,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Fighter",
+      "str": 4,
+      "dex": 2,
+      "con": 0,
+      "int": 0,
+      "wis": -2,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/kir-lanan-104",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Lizardfolk",
+      "source_reference": "Races of Faerun, p. 140.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 140,
+      "description": "Living mostly in the marshy areas of Faerûn, lizardfolk are large, scaly humanoids who are savage marauders and scavengers. They have no traditions for cultivating food, so they arrange their meals by either hunting prey or raiding the larders of others.\n\nLizardfolk grow to between 6 and 7 feet tall, and weigh between 200 and 250 pounds. Their scales range in color from dark green to gray to brown. Their thickly muscled tails run from 3 to 4 feet long. Most nonlizardfolk have a very hard time telling the difference between males and females, but the lizardfolk have no such troubles, of course.\n\nLizardfolk have the same life expectancy and age categories as humans.\n\nRegions\n\nChessenta, Chondalwood, Chult, Lake of Steam, Nelanther Isles, Vilhon Reach, Western Heartlands.\n\nIn Faerûn, lizardfolk are found anywhere there are temperate or warm marshes and swamps. This includes the Deepwash, the Flooded Forest, the Marsh of Chelimber, the Marsh of Tun, and Rethild, the Great Swamp. A large population of lizardfolk is also found in the Lizard Marsh, despite the relatively cold climate of the Sword Coast.",
+      "racial_traits": "Lizardfolk have the following racial traits:\n\n* +2 Strength, +2 Constitution, -2 Intelligence. Strong and hardy warriors, lizardfolk place little value on the accumulation of knowledge.\n\n* Darkvision 60 feet.\n\n* +5 natural armor.\n\n* Proficient with all simple weapons, shields, and barbed darts. Lizardfolk usually stick to weapons they can fashion out of available materials.\n\n* +4 racial bonus on \"Balance\":/skills/balance, \"Jump\":/skills/jump, and \"Swim\":/skills/swim checks.\n\n* Humanoid Hit Dice: A lizardfolk has 2d8 racial Hit Dice. A lizardfolk character receives the maximum hit points for his first humanoid Hit Die and rolls his other Hit Dice normally. He rolls all Hit Dice from class levels and does not automatically get maximum hit points on his first class level. A lizardfolk’s racial Hit Dice also provides a +1 base attack bonus and saving throws of Fort +0, Ref +3, and Will +0. Lizardfolk with class levels add their class attack bonus and save bonuses to their racial attack and save bonuses.\n\n* Humanoid Skills: A lizardfolk’s racial Hit Dice grant him skill points equal to (2 + Int modifier) x 5 skill points. Class skills for these skill points are \"Balance\":/skills/balance, \"Jump\":/skills/jump, and \"Swim\":/skills/swim. A lizardfolk does not get the x4 multiplier for skill points acquired from his first class level.\n\n* Humanoid Feats: A lizardfolk’s humanoid Hit Dice grant him one feat. A typical lizardfolk chooses \"Multiattack\":/feats/monster-manual-v35--5/multiattack--1997/. A lizardfolk character with class levels gains feats based on his total Hit Dice, as shown on Table 2 in the Introduction.\n\n* Racial Feats: \"Rapid Swimming\":/feats/races-of-faerun--23/rapid-swimming--2380/, \"Survivor\":/feats/players-guide-to-faerun--22/survivor--2855/.\n\n* Natural attacks: A lizardfolk can attack with 2 claws and a bite. The claws deal 1d4 points of damage, and the bite is a secondary attack (-5 penalty on the attack roll, and half Strength bonus on damage roll) that deals 1d4 points of damage. A lizardfolk can attack with a weapon at his normal attack bonus, and make either a bite or a claw attack as a secondary attack.\n\n* Hold Breath: A lizardfolk can hold his breath for a number of rounds equal to 4 x Constitution score before is at risk of drowning.\n\n* Favored Class: \"Druid\":/classes/druid-92.\n\n* Level Adjustment: +1 [top statistics mention +2 instead]. Due to his racial Hit Dice, his natural attacks, and his racial skill bonuses, a lizardfolk has an effective character level of 3 plus his class levels. Thus, a 3rd-level lizardfolk druid would have an ECL of 6. See Table 1 in the Introduction.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 1,
+      "natural_armor": 5,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Draconic"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Druid",
+      "str": 2,
+      "dex": 0,
+      "con": 2,
+      "int": -2,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/lizardfolk-103",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Lycanthrope",
+      "source_reference": "Races of Faerun, p. 142.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 142,
+      "description": "Lycanthropes aren’t a race, so much as a group of people whom all suffer from a common curse. Lycanthropes have the ability to change into animal or hybrid forms, and they sometimes do so unvoluntarily. Any kind of giant or humanoid can suffer from lycanthropy. In Faerûn, the following kinds of lycanthropes are common: Werebat, werebear, wereboar, werecats, werecrocodile, wererat, wereshark, weretiger, werewolf, and the elven lythari, a special kind of werewolf.\n\n*“Lycathrope” is a template rather than a race, that can be added to any humanoid or giant. The example above assumes a human base creature from Faerûn regarding size, speed, languages. The level adjustment of +1 is true for afflicted lycanthropy. Natural lycanthropes have a +2 level adjustment*\n\nEach of those lycanthropes can transform from its normal humanoid form to that of a particular animal or a hybrid form that is a cross between the humanoid and the animal form.\n\nRegions\n\nBy base humanoid race or region.",
+      "racial_traits": "Lycanthrope characters possess the following racial traits and template modifications:\n\nTable 9-1: Lycanthrope Traits\n\n\t\t\tName\n\n\t\t\tAnimal Form\n\n\t\t\tHD\n\n\t\t\tBAB\n\n\t\t\tAnimal Base Saves\n\n\t\t\tAnimal or Hybrid Ability Modifiers\n\n\t\t\tAlignment\n\n\t\t\tLythari\n\n\t\t\tWolf\n\n\t\t\t2d8\n\n\t\t\t+1\n\n\t\t\tFort +3, Ref +3, Will +0\n\n\t\t\tStr +2, Dex +4, Con +4\n\n\t\t\tChaotic Good\n\n\t\t\tWerebat\n\n\t\t\tDire bat\n\n\t\t\t4d8\n\n\t\t\t+3\n\n\t\t\tFort +4, Ref +4, Will +4\n\n\t\t\tStr +6, Dex +12, Con +6\n\n\t\t\tNeutral Evil\n\n\t\t\tWerebear\n\n\t\t\tBrown bear\n\n\t\t\t6d8\n\n\t\t\t+4\n\n\t\t\tFort +5, Ref +5, Will +2\n\n\t\t\tStr +16, Dex +2, Con +8\n\n\t\t\tLawful Good\n\n\t\t\tWereboar\n\n\t\t\tBoar\n\n\t\t\t3d8\n\n\t\t\t+2\n\n\t\t\tFort +3, Ref +3, Will +1\n\n\t\t\tStr +4, Con +6\n\n\t\t\tNeutral\n\n\t\t\tWerecrocodile\n\n\t\t\tCrocodile\n\n\t\t\t3d8\n\n\t\t\t+2\n\n\t\t\tFort +3, Ref +3, Will +1\n\n\t\t\tStr +8, Dex +2, Con +6\n\n\t\t\tNeutral Evil\n\n\t\t\tWererat\n\n\t\t\tDire rat\n\n\t\t\t1d8\n\n\t\t\t+0\n\n\t\t\tFort +2, Ref +2, Will +0\n\n\t\t\tDex +6, Con +2\n\n\t\t\tChaotic Evil\n\n\t\t\tWereshark\n\n\t\t\tLarge shark\n\n\t\t\t7d8\n\n\t\t\t+5\n\n\t\t\tFort +5, Ref +5, Will +2\n\n\t\t\tStr +6, Dex +4, Con +2\n\n\t\t\tNeutral Evil\n\n\t\t\tWeretiger\n\n\t\t\tTiger\n\n\t\t\t6d8\n\n\t\t\t+4\n\n\t\t\tFort +5, Ref +5, Will +2\n\n\t\t\tStr +12, Dex +4, Con +6\n\n\t\t\tNeutral\n\n\t\t\tWerewolf\n\n\t\t\tWolf\n\n\t\t\t2d8\n\n\t\t\t+1\n\n\t\t\tFort +3, Ref +3, Will +0\n\n\t\t\tStr +2, Dex +4, Con +4\n\n\t\t\tChaotic Evil\n\nTable 9-2: Lycanthrope Feats and Skills\n\n\t\t\tName\n\n\t\t\tAnimal Feats\n\n\t\t\tSkill Points\n\n\t\t\tAnimal Class Skills\n\n\t\t\tLythari\n\n\t\t\t\"Track\":/feats/players-handbook-v35--6/track--2952/, \"Weapon Focus (bite)\":/feats/players-handbook-v35--6/weapon-focus--3105/\n\n\t\t\t(2 + Int modifier) x 5\n\n\t\t\t\"Listen\":/skills/listen, \"Spot\":/skills/spot\n\n\t\t\tWerebat\n\n\t\t\t\"Alterness\":/feats/players-handbook-v35--6/alertness--56/, \"Stealthy\":/feats/players-handbook-v35--6/stealthy--2765/\n\n\t\t\t(2 + Int modifier) x 7\n\n\t\t\t\"Hide\":/skills/hide, \"Listen\":/skills/listen, \"Move Silently\":/skills/move-silently, \"Spot\":/skills/spot\n\n\t\t\tWerebear\n\n\t\t\t\"Endurance\":/feats/players-handbook-v35--6/endurance--863/, \"Run\":/feats/players-handbook-v35--6/run--2476/, \"Track\":/feats/players-handbook-v35--6/track--2952/\n\n\t\t\t(2 + Int modifier) x 9\n\n\t\t\t\"Listen\":/skills/listen, \"Spot\":/skills/spot\n\n\t\t\tWereboar\n\n\t\t\t\"Alertness\":/feats/players-handbook-v35--6/alertness--56/, \"Toughness\":/feats/players-handbook-v35--6/toughness--2948/\n\n\t\t\t(2 + Int modifier) x 6\n\n\t\t\t\"Listen\":/skills/listen, \"Spot\":/skills/spot\n\n\t\t\tWerecrocodile\n\n\t\t\t\"Alertness\":/feats/players-handbook-v35--6/alertness--56/, \"Skill Focus\":/feats/players-handbook-v35--6/skill-focus--2638/ (\"hide\":/skills/hide)\n\n\t\t\t(2 + Int modifier) x 6\n\n\t\t\t\"Hide\":/skills/hide, \"Listen\":/skills/listen, \"Spot\":/skills/spot\n\n\t\t\tWererat\n\n\t\t\t\"Alertness\":/feats/players-handbook-v35--6/alertness--56/, \"Weapon Finesse (bite)\":/feats/players-handbook-v35--6/weapon-focus--3105/\n\n\t\t\t(2 + Int modifier) x 4\n\n\t\t\t\"Hide\":/skills/hide, \"Listen\":/skills/listen, \"Move Silently\":/skills/move-silently, \"Spot\":/skills/spot\n\n\t\t\tWereshark\n\n\t\t\t\"Alertness\":/feats/players-handbook-v35--6/alertness--56/, \"Great Fortitude\":/feats/players-handbook-v35--6/great-fortitude--1263/, \"Improved Initiative\":/feats/players-handbook-v35--6/improved-initiative--1512/\n\n\t\t\t(2 + Int modifier) x 10\n\n\t\t\t\"Listen\":/skills/listen, \"Spot\":/skills/spot\n\n\t\t\tWeretiger\n\n\t\t\t\"Alertness\":/feats/players-handbook-v35--6/alertness--56/, \"Weapon Focus (bite/claw)\":/feats/players-handbook-v35--6/weapon-focus--3105/\n\n\t\t\t(2 + Int modifier) x 9\n\n\t\t\t\"Hide\":/skills/hide, \"Move Silently\":/skills/move-silently, \"Swim\":/skills/swim\n\n\t\t\tWerewolf\n\n\t\t\t\"Track\":/feats/players-handbook-v35--6/track--2952/, \"Weapon Focus (bite)\":/feats/players-handbook-v35--6/weapon-focus--3105/\n\n\t\t\t(2 + Int modifier) x 5\n\n\t\t\t\"Listen\":/skills/listen, \"Spot\":/skills/spot\n\nHit Dice and Basic Stats\n\n* Abilities: Wisdom +2 in all forms. In addition, the lycanthrope’s physical abilities are increased by the animal form’s ability modifiers when the lycanthrope changes to her hybrid or animal forms. See Table 9-1. These adjustments are equal to the animal’s normal ability score -10 or -11. For example, a were-crocodile (Str 19, Dex 12, Con 17) would add Str +8, Dex +2, and Con +6 to her normal ability scores when she takes crocodile or hybrid form. In addition, the lycanthrope may also gain an additional ability score increase by virtue of her extra hit dice.\n\n* Racial Hit Dice: A lycanthrope adds the Hit Dice of her animal form to her base Hit Dice for race, level, and class. This modifies the lycanthrope’s base attack and base saving throws accordingly. See Table 9-1.\n\n* Hit Dice and Hit Points: Same as the character plus those of the animal. To calculate total hit points, apply Constitution modifiers according to the score the lycanthrope has in each form. For example, a human \"commoner\":/classes/ranger-variant/ with a constitution score of 11 as a human and a 15 as a wolf has 1d4 plus 2d8+4 hit points.\n\n* Racial Skills: A lycanthrope adds skill points for her animal Hit Dice much as if she had multiclassed into the animal type. See Table 9-2. Lycanthrope Feats and Skills. She gains skill points equal to (2 + Intelligence modifier, minimum 1) per Hit Dice of the animal form. Any skills that appear in the animal description are treated as class skills for the lycanthrope’s animal levels. The lycanthrope’s maximum skill ranks are equal to her animal form Hit Dice + her racial Hit Dice (if any) + her class levels + 3. Any racial skill adjustments of the lycanthrope’s base race and her animal form (but not conditional adjustments) are added to her skill checks in any form.\n\n* Racial Feats: Add the animal’s Hit Dice to the base character’s own Hit Dice to determine how many feats the character has. All lycanthropes gain \"Iron Will\":/feats/players-handbook-v35--6/iron-will--1688/ as a bonus feat. The _Improved Control Shape_ feat (cf. “Monster Manual 3.0“rulebooks/core-30—10/monster-manual—107/) is available to lycanthropes. – Add the animal’s feats to the characters. If this results in the lycanthrope having the same feat twice, the lycanthrope gains no benefit unless the feat normally can be taken more than twice, in which case the duplicated feat works as noted in the feat description. This may grant the lycanthrope more feats than a character of her total Hit Dice would otherwise be entitled to. Any extra feats are gained as bonus feats. It’s possible that the lycanthrope cannot meet the prerequisites for all her feats when in humanoid form. When this occurs, the lycanthrope still has the feats, but cannot use them when in humanoid form (see Prerequisites in Chapter 5 of the \"Player’s Handbook\":/rulebooks/players-handbook-v35).\n\n* Size and Type: Size as per the base character or creature (or by the animal form). The character’s type does not change, but the character gains the _shapechanger_ subtype. The lycanthrope takes on the characteristics of some creature of the Animal type (referred to hereafter as the “animal”). This can be any predator, scavenger, or omnivore whose size is within one step of the base creature’s size. Lycanthropes can also adopt a hybrid shape that combines features of the character and the animal. A lycanthrope’s hybrid form is the same size as the animal form or base form, whichever is larger.\n\n* Speed: Same as the character or animal, depending on which form the lycanthrope is using.\n\nAttacks and Special Attacks\n\n* Base Attack: Add the base attack for the animal to the base attack for the character.\n\n* Attacks: Same as the character or animal, depending on which form the lycanthrope is using. A lycanthrope in hybrid form gains 2 claws and a bite for natural attacks. These deal damage based on the hybrid form’s size (Claw/Bite): Small: 1d3, 1d4; – Medium: 1d4, 1d6; – Large: 1d6, 1d8; – Huge: 2d4, 2d6. A hybrid may attack with a weapon and a bite, or may attack with her natural attacks. The bite attack of a hybrid is a secondary attack, but does not penalize the character’s attacks with any weapons she wields or her claws.\n\n* Special Attacks: A lycanthrope retains all of the special attacks of the character or animal, depending on which form she is using. The humanoid and hybrid forms do not gain any special attacks of the animal form. A lycanthrope spellcaster cannot cast spells with verbal, somatic, or material components in animal form, or spells with verbal components in hybrid form.\n\nSpecial Qualities\n\n* Curse of Lycanthropy (Su): Any humanoid or giant hit by a natural lycanthrope’s bite attack in animal or hybrid form must succeed at a Fortitude save (DC 15) or contract lycanthropy. If the victim is not within one size category of the lycanthrope, the victim cannot contract lycanthropy from that lycanthrope. Afflicted lycanthropes cannot pass on the Curse of Lycanthropy.\n\n* Alternate Form (Su): A lycanthrope can shift into animal form as though using the \"polymorph\":/spells/players-handbook-v35--6/polymorph--2854/ spell on itself, though her gear is not affected, she does not regain hit points for changing form, and only the specific animal form listed for the lycanthrope can be assumed. She does not assume the ability scores of the animal, but instead adds the animal’s physical ability score modifiers to her own ability scores. A lycanthrope also can assume a bipedal hybrid form with prehensile hands and animalistic features. Changing to or from animal or hybrid form is a standard action. A slain lycanthrope reverts to her humanoid form, although she remains dead. Separated body parts retain their animal form. Afflicted lycanthropes find this ability difficult to control (see ‘Lycanthropy as an Affliction’), but natural lycanthropes have full control over this power.\n\n* Lycanthropic Empathy (Ex): In any form, lycanthropes can communicate and empathize with normal or dire animals of their animal form. This gives them a +4 racial bonus to checks when influencing the animal’s attitude and allows the communication of simple concepts and (if the animal is friendly) commands, such as “friend”, “foe”, “flee”, and “attack”.\n\n* Damage Reduction (Ex): A lycanthrope in animal or hybrid form gains damage reduction 10/silver (cf. the Damage Reduction special ability in the \"Dungeon Master’s Guide\":/rulebooks/dungeon-masters-guide-v35, p. 291).\n\n* Low-light vision (Ex): The lycanthrope gains low-light vision in any form (cf. the Low-Light Vision special ability in the \"Dungeon Master’s Guide\":/rulebooks/dungeon-masters-guide-v35, p. 296).\n\n* Scent (Ex): The lycanthrope gains scent in any form (cf. the Scent special ability in the \"Dungeon Master’s Guide\":/rulebooks/dungeon-masters-guide-v35, p. 298).\n\nOther Traits\n\n* Natural Armor: A lycanthrope gains +2 natural armor in any form. In hybrid form, the lycanthrope’s natural armor bonus is equal to the natural armor bonus of her animal form or her base form, whichever is better.\n\n* Automatic Languages: As base creature.\n\n* Level Adjustment: Same as the character, +1 (afflicted) or +2 (natural). A natural lycanthrope has an effective character level (ECL) of 2 + animal form HD + racial HD (if any) + class levels, so a 4th-level human werebear fighter would have an ECL of 12.\n\n* Favored Class: As base creature.\n\n* Challenge Rating: By class level or base creature, as modified by the animal form’s Hit Dice: 1-2 HD: +2 CR; – 3-5 HD: +3 CR; – 6-10 HD: +4 CR; – 11-20 HD: 5 CR; – 21 HD: +6 CR.\n\n* Alignment: Any. Noble creatures such as bears, eagles or lions tend to produce doof-aligned lycanthropes. Sinister creatures such as rats, snakes, or wolves tend to produce evil-aligned lycanthropes. This is a reflection of how these animals are perceived, not any innate quality of the animal itself.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": 2,
+      "race_type": null,
+      "racial_hit_dice_count": null,
+      "automatic_languages": [],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "As base creature",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/lycanthrope-102",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Moon Elf",
+      "source_reference": "Races of Faerun, p. 38.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 38,
+      "description": "The most common of the elven subraces on Faerûn are the moon elves. They have fair skin, sometimes tinged with blue, and hair of silver-white, black, or blue; humanlike colors are somewhat rare. Their eyes are blue or green, with gold flecks. As far as the elves of Faerûn go, moon elves are most like the elves presented in the Player’s Handbook.\n\nMoon elves prefer to dress in rustic clothes of simple cuts and fashions that are nevertheless of fine and exquisite make. They adorn their dress with embroidered patterns, beads, and similar trappings, preferring earthen colors for everyday wear, hues that make it easy to conceal themselves in foliage. In places of safety or in times of revelry, moon elves enjoy dressing in bold colors— the more brightly colored, the better. Hair is worn in braids or ponytails, twined with wires or beads. Moon elves sometimes wear body paint or tattoos in mystic patterns, although not to extent the wild elves do.\n\nMoon elves have the life expectancy and age categories defined for elves in Tables 6—4 and 6—5 of the Player’s Handbook, but use the following random height and weight characteristics instead of those described on Table 6—6:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tMoon elf, male\n\n\t\t\t4’10″\n\n\t\t\t+2d10\n\n\t\t\t90 lb.\n\n\t\t\tx (2d4) lb.\n\n\t\t\tMoon elf, female\n\n\t\t\t4’5″\n\n\t\t\t+2d10\n\n\t\t\t70 lb.\n\n\t\t\tx (2d4) lb.\n\nRegions: The Dalelands, Elf (moon), Evermeet, the High Forest, the North, Silverymoon, the Western Heartlands.\n\nRacial Feats: \"Gift of Tongues\":/feats/races-of-faerun--23/gift-of-tongues--1221/.\n\nRacial Prestige Classes: \"Bladesinger\":/classes/bladesinger-695, \"Spellsinger\":/classes/spellsinger-700.",
+      "racial_traits": "Moon elves have all the \"elven\":/races/elf-2 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 15) except automatic and bonus languages as mentioned above.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/moon-elf-97",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Mountain Orc",
+      "source_reference": "Races of Faerun, p. 68.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 68,
+      "description": "The orcs of the North and the Spine of the World comprise the oldest and most numerous of the various orc subraces active on Faerûn. In fact, many people assume that all orcs are like the savage warmongers found in these regions, and do not identify gray orcs or even half-orcs as separate races.\n\nA mountain orc is quite obviously a monstrous creature to most of the civilized folk of Faerûn. Mountain orcs look vaguely like primitive humans but are a fair bit taller at seven or more feet in height; a rare few exceed eight feet in height. They have stocky, powerful necks, and their bestial heads seem to sit directly on their massive shoulders. Their eyes are always a deep shade of red, and their faces are dominated by porcine snouts and large tusks. Mountain orcs often weave braids and tiny bones into their thick matted hair, which is usually black. Their clothing is crude and primitive, often composed of unpleasant colors like blood red, mustard yellow, yellow-green, and deep purple. They are far from the cleanest race on Faerûn and delight in decorating their bodies with scars and warpaint.\n\nMountain orcs are not a long-lived folk. They use the following aging effect characteristics, as described on Table 6—5 in the _Player’s Handbook_\"\":/rulebooks/players-handbook-v35:\n\n\t\t\tRace Age Information\n\n\t\t\tOrc, Mountain\n\n\t\t\t30\n\n\t\t\t40\n\n\t\t\t50\n\n\t\t\t+2d10 years\n\nMountain orcs are bigger and more powerful than most other peoples of Faerûn, and use the following random height and weight characteristics (see Chapter 6 of the _Player’s Handbook_\"\":/rulebooks/players-handbook-v35):\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tOrc , male\n\n\t\t\t5’8″\n\n\t\t\t+2d10\n\n\t\t\t150 lb.\n\n\t\t\t× (2d6) lb.\n\n\t\t\tOrc, female\n\n\t\t\t5’0″\n\n\t\t\t+2d10\n\n\t\t\t115 lb.\n\n\t\t\t× (2d6) lb.\n\n*Regions*: The North, Orc, Silver Marches.\n\n*Racial Feats*: \"Daylight Adaptation\":/feats/players-guide-to-faerun--22/daylight-adaptation--520/, \"Headlong Rush\":/feats/races-of-faerun--23/headlong-rush--1351/.\n\n*Racial Prestige Class*: \"Orc warlord\":/classes/orc-warlord-699.",
+      "racial_traits": "Mountain orcs all possess the following racial traits:\n\n* +4 Strength, —2 Intelligence, —2 Wisdom, —2 Charisma: Mountain orcs are fantastically strong, but they react to situations with violence and poor planning.\n\n* Medium-size.\n\n* Mountain orc land speed is 30 feet.\n\n* Darkvision up to 60 feet.\n\n* Proficient with the greataxe and javelin. Mountain orcs train with weapons from childhood.\n\n* Light Sensitivity (Ex): Mountain orcs suffer a —1 penalty on attack rolls in bright sunlight or within the radius of a _daylight_\"\":/spells/players-handbook-v35--6/daylight--2601/index.html spell.\n\n* Orc Blood: For all special abilities and effects, a mountain orc is considered an \"orc\":/races/orc-8. Mountain orcs, for example, can use or create orc weapons and magic items with racially specific orc powers.\n\n* Automatic Languages: Common and Orc. Bonus Languages: Draconic, Dwarven, Giant, Goblin.\n\n* Favored Class: \"Barbarian\":/classes/barbarian-89.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Orc"
+      ],
+      "bonus_languages": [
+        "Draconic",
+        "Dwarven",
+        "Giant",
+        "Goblin"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Barbarian",
+      "str": 4,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/mountain-orc-114",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Orog",
+      "source_reference": "Races of Faerun, p. 71.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 71,
+      "description": "Although everyone in Faerûn knows about the orc hordes of the North (the mountain orcs) and the nomadic orcs of the East (the gray orcs), only a rel-ative few know of a third sub-race that hails from the deeps below ground. The Underdark is the chosen haunt of these terrible creatures, the orogs. After thousands of years of survival in the harsh and dan-gerous Underdark, the orogs have changed to match their home, becoming more fero-cious and better able to cope with the dangers found there.\n\nPhysically, an orog looks similar to a large mountain orc, except that the ears are somewhat larger, and their eyes are huge and pale. They average six and a half feet tall.\n\nOver the centuries, orogs have mastered the art of forg-ing armor and weapons from the strange ores found in the Underdark. They favor half-plate and full plate armor, which are typically adorned, with armor spikes. Orog weapons are festooned with a multi-tude of hooks, spines, and redundant cutting edges. An orog rarely goes anywhere without being fully armed and armored.\n\nOrogs use the following aging effect characteristics, as described on Table 6—5 in the _Player’s Handbook_\"\":/rulebooks/players-handbook-v35:\n\n\t\t\tRace Age Information\n\n\t\t\tOrog\n\n\t\t\t36\n\n\t\t\t50\n\n\t\t\t65\n\n\t\t\t+2d10 years\n\nOrogs are bigger and more powerful than most other peoples of Faerûn, and use the following random height and weight characteristics (see Chapter 6 of the _Player’s Handbook_\"\":/rulebooks/players-handbook-v35):\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tOrog , male\n\n\t\t\t5’10″\n\n\t\t\t+2d10\n\n\t\t\t160 lb.\n\n\t\t\t× (2d6) lb.\n\n\t\t\tOrog, female\n\n\t\t\t5’2″\n\n\t\t\t+2d10\n\n\t\t\t125 lb.\n\n\t\t\t× (2d6) lb.\n\n*Regions*: Anauroch, The North, Silver Marches, Orc, or Orog.\n\n*Racial Feats*: \"Daylight Adaptation\":/feats/players-guide-to-faerun--22/daylight-adaptation--520/, \"Headlong Rush\":/feats/races-of-faerun--23/headlong-rush--1351/.\n\n*Racial Prestige Class*: \"Orc warlord\":/classes/orc-warlord-699.",
+      "racial_traits": "Orogs all possess the following racial traits:\n\n* +6 Strength, —2 Dexterity, —2 Wisdom, +2 Charisma: Orogs are incredibly strong, and they make natural leaders despite their ferocious appearance.\n\n* Medium-size.\n\n* Orog land speed is 30 feet.\n\n* Darkvision up to 120 feet.\n\n* Proficient with greatsword and throwing axe. All orogs train with some sort of martial weapon from a very young age.\n\n* +2 racial bonus on Craft (armorsmithing) and Craft (weaponsmithing) checks. Orogs train from an early age at their tribal forges.\n\n* +2 natural armor.\n\n* Light Blindness (Ex): Abrupt exposure to bright light (such as sunlight or a _daylight_\"\":/spells/daylight-2601 spell) blinds an orog for 1 round. In addition, orogs suffer a —1 circumstance penalty on all attack rolls, saves, and checks while operating in bright light.\n\n* Resistances: Orogs have fire resistance 5 and cold resistance 5. They are inured to extremes of temperature.\n\n* Orc Blood: For all special abilities and effects, an orog is considered an orc. Orogs, for example, can use or create orc weapons and magic items with racially specific orc powers as if they were ordinary orcs.\n\n* Automatic Languages: Orc, Undercommon. Bonus Languages: Common, Dwarven, Elven, Goblin, Giant.\n\n* Favored Class: \"Fighter\":/classes/fighter-93.\n\n* Level Adjustment: +2. Orogs are more powerful and gain levels more slowly than most of the other common races of Faerûn.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 2,
+      "natural_armor": 2,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Orc",
+        "Undercommon"
+      ],
+      "bonus_languages": [
+        "Common",
+        "Dwarven",
+        "Elven",
+        "Goblin",
+        "Giant"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Fighter",
+      "str": 6,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 2,
+      "status": "create",
+      "href": "/races/orog-115",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Rock Gnome",
+      "source_reference": "Races of Faerun, p. 55.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 55,
+      "description": "Rock gnomes are the gnomes that most people are familiar with, so much so that when someone says “a gnome,” he or she is almost always speaking of a rock gnome. Unlike their reclusive cousins, the deep gnomes and the forest gnomes, the rock gnomes are an inquisitive and loquacious people. They are renowned throughout Faerûn as technicians, alchemists, and inventors, as well as illusionists of the highest order. They do not care much for living in larger cities, where their talents are in high demand, and prefer the rolling hills of the countryside. But anywhere they find themselves, they display an amazing zest for life and all the pleasures it holds.\n\nRock gnomes are far friendlier and more outgoing than the other gnome kindreds. They are well known for their love of jokes and pranks, as well as their fondness for finely made things. As with all gnomes, they adore gems of all kinds, but rock gnomes have a particular passion for the purity and perfection of the diamond.\n\nRock gnomes average between 3 and 3 1/2 feet tall, and weigh between 40 and 45 pounds. Their skin comes in many different shades of brown, but is unaffected by exposure to the sun. The hair of young gnomes can vary greatly in color, but in adulthood they all tend toward gray or white. The males wear their beards neatly trimmed.\n\nFrom a rock gnome’s point of view, life is meant to be enjoyed in all its facets: work, play, and otherwise. Again, it’s the process that’s important, not the goal, even if those goals—like, say, finely cut gems—do end up being valuable on their own. This shows in just about everything a rock gnome does, from making a meal to working a mine to playing a practical joke. The care they put into their actions always shines through.\n\nYoung rock gnomes have carefree childhoods. During their adolescence, rock gnomes are expected to learn the basics of a useful trade and to master the basics of self-defense. They are encouraged to dabble in all sorts of pastimes until they find something that perfectly fits their temperaments. They come of age at 40, an occasion for the largest party of their lives. From there, the average life expectancy is about 350 years, although some have been known to reach 500 years in age.\n\n*Regions*: The Dalelands, Gnome (rock), Great Dale, Lantan, Thesk, Western Heartlands.\n\n*Racial Feats*: \"Animal Friend\":/feats/races-of-faerun--23/animal-friends--78/, \"Rock Gnome Trickster\":/feats/races-of-faerun--23/rock-gnome-trickster--2466/.\n\n*Racial Prestige Class*: \"Breachgnome\":/classes/breachgnome-696.",
+      "racial_traits": "Rock gnomes have all the \"gnome\":/races/gnome-12 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ (pp. 16) except automatic and bonus languages as mentioned above.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Gnome"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/rock-gnome-108",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Shade",
+      "source_reference": "Races of Faerun, p. 147.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 147,
+      "description": "Over two thousand years ago, the ruler of a Netherese flying city transported his entire city onto the Plane of Shadow in order to explore that dim and perilous plane. For thousands of years, the City of Shade was lost to human knowledge, but in 1372 DR it aprubtly returned to Faerûn above the Dire Wood. Today, it soars above the deserts of Anauroch, land that was once a fertile part of the Empire of Netheril. Why the Netherese – now known as the Shadovars – returned, and what they are planning, are two mysteries that trouble the rulers of every nation in Faerûn. Most fear that solving these vital riddles will provide them with answers they will not care to hear. Until then, the Shadovars scheme in secret, their true goal a mystery to all but their ruler, the High Prince Telamont, and his twelve sons, the Princes of Shade.\n\nNot all Shadovars are shades. The Princes of Shade decide who is to be given such a blessing, and they are stingy with their favors, careful to only empower those who are sure to be loyal to them and their causes. Prospective candidates are stringently tested for ability, loyality, and resourcefulness.\n\nShades look just like normal humanoids, although their skin is gray to inky black, as are their eyes. They are thinner than most humans, and they prefer to dress in dark-hued clothes or armor. Human Shadovars are never made into shades until after they have reached the age of majority. There are no such things as young shades, and shades who marry produce normal offspring.\n\nShades have extraordinarily long lifespans. By trading some portion of their souls for the stuff of shadow, they extend their life tenfold. Shades created from humans use the following aging effect characteristics instead of the ones in Table 6-5 in the \"Player’s Handbook\":/rulebooks/players-handbook-v35:\n\n* Shade (human) – 300 – 450 – 600 – +6d% years\n\n*Region*: Anauroch, City of Shade",
+      "racial_traits": "As creatures of the Plane of Shadows, shades are considered to be of the \"outsider\":/monsters?type=Outsider type. Shades must be of a nongood alignment.\n\nAll shades have the following powers when within shadows or darkness. In well-lit surroundings (daylight or the radius of a \"daylight\":/spells/players-handbook-v35--6/daylight--2601/ spell) none of these powers function.\n\n* Abiliy scores: A shade’s Constitution and Charisma scores increase by +2.\n\n* Speed: Increases by 20 ft. (or 15 ft., if the character wears medium or heavy armor).\n\n* Armor Class: The shade gains a +4 deflection bonus to AC.\n\n* Attacks and Damage: The shade gains a +2 competence bonus on attacks and damage.\n\n* Saves: The shade gains a +4 luck bonus on all saving throws.\n\n* Skills: The character gains a +4 racial bonus on \"Listen\":/skills/listen and \"Spot\":/skills/spot checks, and a +8 racial bonus on \"Hide\":/skills/hide and \"Move Silently\":/skills/move-silently checks. He does not suffer skill check penalties due to darkness.\n\n* *Control Light (Sp)*: The shade can decrease the levels of light within a 100-foot radius ba a factor of 10 per level. For characters and creatures depending on light to see, this decreases the effective range of vision for them by the same percentage. For each 25% decrease in light, anyone within the area gains a +1 circumstance bonus on \"Hide\":/skills/hide checks.\n\n* Fast Healing 2.\n\n* *Invisibility (Sp)*: The shade can use this ability once per round as a \"sorcerer\":/classes/psion/ of his level.\n\n* *Shadesight (Sp)*: The shade has 60-foot darkvision. He can see normally through any darkness effects but not through fog, invisibility, obscurement, and so on.\n\n* *Shadow Image (Sp)*: Three times per day, the shade can use this spell-like ability (similar to the \"mirror image\":/spells/players-handbook-v35--6/mirror-image--2684/ spell) as a sorcerer of his level. This creates 1d4 figments of the shade, +1 per three levels.\n\n* *Shadow Stride (Sp)*: As often as once every 2 rounds, a shade of 8th level or higher can vanish from his current location and reappear in any shadowy area within 300 feet. This is a move-equivalent action.\n\n* *Shadow Travel (Sp)*: If the shade is 12th level or higher, the can use \"teleport without error\":/spells/players-handbook-v35--6/teleport-greater--2462 to reach a shadowy locale on the same world or \"plane shift\":/spells/players-handbook-v35--6/plane-shift--2423/ to access the Plane of Shadows. A shade can shadow travel once per day.\n\n* *Spellcasting Tradition*: Shadovar arcanists have at least two racial spells particular to their people: \"handfang\":/spells/races-of-faerun--23/handfang--3063/ and \"shadow canopy\":/spells/shadow-canopy-3062.\n\n* Spell Resistance: 11 + character level.\n\n* Level Adjustment: +4. Shades are more powerful and gain levels more slowly than the common races of Faerûn. Their many bonuses and powers are hindered only by the fact that they do not work in bright light. Shadovars do not create shades from characters who are less than 5th level.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 4,
+      "natural_armor": null,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 50,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 50
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/shade-99",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Shield Dwarf",
+      "source_reference": "Races of Faerun, p. 17.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 17,
+      "description": "Found largely in the northern reaches of western and central Faerûn, shield dwarves are the dominant northern branch of the Stout Folk. Renowned for their smithwork and craftsmanship, shield dwarves have endured a centuries-long decline in the face of never-ending wars with orcs, goblins, giants, and trolls.\n\nShield dwarves are descended from the founders of Shanatar, a legendary dwarven empire that once ruled the caverns beneath modern-day Amn, Tethyr, and Calimshan. After Shanatar fell, the shield dwarves migrated north, founding kingdoms such as Ammarindar, Delzoun, Gharraghaur, Haunghdannar, Oghrann, and Sarbreen. Although those kingdoms have also largely fallen, the Stout Folk of the North endure. The Thunder Blessing has served as a welcome reprieve for the beleaguered shield dwarves, giving hope that the descendants of ancient Shanatar may one day reclaim the glory of their forebears.\n\nTaller by half a foot than their \"gold dwarf\":/races/gold-dwarf-59 cousins, shield dwarves average 4 1/2 feet tall and weigh as much as an adult human. The skin of a shield dwarf is fair or lightly tanned, and her eyes are usually green or silvered blue. Both genders wear their hair long, and males (and a very few females) have long, carefully groomed beards and mustaches. Hair color ranges from light brown to red, with all shades fading to silver or white as time progresses.\n\nShield dwarves keep to their word, whatever the cost, and are incredibly stubborn, unwilling to concede an inch unless there is absolutely no alternative. Such intransigence has enabled dwindling shield dwarf populations to hold on to ancient strongholds with just a fraction of their original defenders. However, it has also led to clan feuds and long-standing misunderstandings with other races that have sapped the strength of the Stout Folk. Shield dwarves love worked beauty, seeing the world as raw material to be forged and shaped into something more than the original.\n\nShield dwarves have the life expectancy and age categories defined for \"dwarves\":/races/dwarf-4 in Tables 6—4 and 6—5 of the Player’s Handbook, but use the following random height and weight characteristics instead of those described on Table below:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tShield dwarf, male\n\n\t\t\t4’2″\n\n\t\t\t+2d4\n\n\t\t\t145 lb.\n\n\t\t\tx (2d6) lb.\n\n\t\t\tShield dwarf, female\n\n\t\t\t4’0″\n\n\t\t\t+2d4\n\n\t\t\t110 lb.\n\n\t\t\tx (2d4) lb.\n\nRegions: Damara, Dwarf (shield), Impiltur, the North, Silverymoon, Vaasa, the Vast, and Western Heartlands.\n\nRacial Feats: \"Azerblood\":/feats/races-of-faerun--23/azerblood--165/, \"Batrider\":/feats/races-of-faerun--23/batrider--181/, \"Hammer Fist\":/feats/races-of-faerun--23/hammer-fist--1334/, \"Oral History\":/feats/races-of-faerun--23/oral-history--2098/, \"Stoneshaper\":/feats/races-of-faerun--23/stoneshaper--2781/.\n\nRacial Prestige Class: \"Battlerager\":/classes/battlerager-694.",
+      "racial_traits": "Shield dwarves have all the \"dwarven\":/races/dwarf-4 racial traits listed in the Player’s Handbook, except as follows:\n\n* Automatic Languages: Dwarven, Common, home region. Bonus Languages: Chondathan, Draconic, Giant, Goblin, Illuskan, Ore.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Dwarven",
+        "Common"
+      ],
+      "bonus_languages": [
+        "Draconic",
+        "Giant",
+        "Goblin"
+      ],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/shield-dwarf-61",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Sun Elf",
+      "source_reference": "Races of Faerun, p. 40.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 40,
+      "description": "The majority of Faerûn’s sun elves live on Evermeet, having abandoned what remained of their ancient realms during the centuries following the falls of Illefarn and Cormanthyr. They are only now returning to the mainland to reestablish their presence there. The sun elves are famed for their command of both arcane and divine magic, which exceeds that of any other living race. Works of elven high magic thousands of years old still survive in the hidden refuges of the sun elves.\n\nSun elves are responsible for the majority of the great elven cities of legend, although other elven subraces aided the construction of many of these cities. Myth Drannor is perhaps their most famous creation, although probably not their most magnificent. Sun elf realms are the stuff legends are made of, an integral part of the history of Faerûn for thousands of years. The sun elves certainly know this, for they distance themselves from nonelf races and often won’t let such “lesser beings” into their lands.\n\nSun elves have bronze skin, hair of golden blond, copper, or black, and eyes of green or gold. They favor contemplation, lore, and study over the quick games and light-hearted songs of other elves, but seem to embody the unearthly beauty, grace, and presence of the elven folk.\n\nSun elves dress in clothing that is at the same time magnificent and understated, favoring cool colors such as blue and green. They decorate their clothes with intricate gold- or mithral-thread embroidery in exacting patterns whose subtle designs are easy to miss at first. Jewelry is simple but painstakingly crafted. Of all the elven subraces, sun elves are the most arrogant and haughty—even more so than the avariels, whose haughtiness is rooted in pity for the landbound races. Sun elves believe that they are the true elven race, the builders and the leaders of the elven realms, and that the other elven subraces fail to live up to the solemnity and dignity of their ancient stock.\n\nSun elves are unusually long-lived, even for elves, and use the following aging effect characteristics instead of the ones in Table 6—5 in the \"Player’s Handbook\":/rulebooks/players-handbook-v35:\n\n\t\t\tRace Age Information\n\n\t\t\tSun elf\n\n\t\t\t210\n\n\t\t\t315\n\n\t\t\t420\n\n\t\t\t+6d% years\n\nLike most other Faerûnian elves, sun elves are comparatively tall and thin, and they use the following random height and weight characteristics instead of those described on Table 6—6 in the \"Player’s Handbook\":/rulebooks/players-handbook-v35:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tSun elf, male\n\n\t\t\t4’10″\n\n\t\t\t+2d10\n\n\t\t\t90 lb.\n\n\t\t\tx (2d4) lb.\n\n\t\t\tSun elf, female\n\n\t\t\t4’5″\n\n\t\t\t+2d10\n\n\t\t\t70 lb.\n\n\t\t\tx (2d4) lb.\n\n*Regions*: Elf (sun), Evermeet, The North, Silverymoon, Western Heartlands.\n\n*Racial Feats*: \"Gift of Tongues\":/feats/races-of-faerun--23/gift-of-tongues--1221/.\n\n*Racial Prestige Classes*: \"Bladesinger\":/classes/bladesinger-695, \"Elven High Mage\":/classes/elven-high-mage-697.",
+      "racial_traits": "Sun elves have all the elven racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ except as follows:\n\n* +2 Intelligence, —2 Constitution. Sun elves value study and contemplation over the feats of agility learned by most other elves.\n\n* Automatic Languages: Elven, Common, home region. Bonus Languages: Auran, Celestial, Chondathan, Gnome, Halfling, Illuskan, Sylvan.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Elven",
+        "Common"
+      ],
+      "bonus_languages": [
+        "Celestial",
+        "Gnome",
+        "Halfling",
+        "Sylvan"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 2,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/sun-elf-100",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Urdunnir Dwarf",
+      "source_reference": "Races of Faerun, p. 20.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 20,
+      "description": "Urdunnirs, sometimes known as orecutter dwarves, are a long forgotten offshoot of \"shield dwarves\":/races/shield-dwarf-61 who have become one with the earth and stone. Thanks to the blessings of Dumathoin, urdunnirs can walk through earth and stone as if it were air and shape metal and stone with their hands. Many orecutter dwarves are clerics of Dumathoin, expert smiths, or expert gemcutters.\n\nThe Children of Dumathoin, as they call themselves, believe that the Silent Keeper transformed their ancestors in order to create a race of dwarves who could appreciate the true beauty of the subterranean landscape without needing to destroy it in the process. They have dwelt ever since in splendid isolation in Oldonnar, the legendary Lost Kingdom of Shanatar, deep beneath the Alimir Mountains.\n\nAveraging 4 1/2 feet tall but weighing much more than an adult human, orecutter dwarves are stocky and muscular. The skin of an urdunnir is light gray, and their eyes are always silver. Both genders wear their hair long, and males (and some females) have long, carefully groomed beards and mustaches. Hair color is uniformly gray, with varying degrees of silver and black highlights.\n\nUrdunnirs see the world as a work of living beauty, walking through stone and earth much as a diver might explore the wonders of the ocean depths. The Children of Dumathoin regard themselves as particularly blessed, for they are not forced to cling to the exterior of Dumathoin’s creation like other races but can wander through the heart of the world itself in an endless search to uncover the Silent Keeper’s hidden secrets (gems).\n\nUrdunnir dwarves have the life expectancy and age categories defined for dwarves in Tables 6—4 and 6—5 of the Player’s Handbook, but use the following random height and weight characteristics instead of those described on Table 6—6 (the extra weight reflects the higher mineral composition in the orecutter dwarves’ bodies):\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tUrdunnir, male\n\n\t\t\t4’2″\n\n\t\t\t+2d4\n\n\t\t\t180 lb.\n\n\t\t\tx (2d8) lb.\n\n\t\t\tUrdunnir, female\n\n\t\t\t4’0″\n\n\t\t\t+2d4\n\n\t\t\t150 lb.\n\n\t\t\tx (2d8) lb.\n\nRegions: Dwarf (shield), Lake of Steam, the North, Tethyr, Urdunnir Dwarf. Small numbers of urdunnir dwarves live among the shield dwarf citadels of the North, but most urdunnirs hail from their own secretive kingdom in the deep Underdark.\n\nRacial Feats: \"Stoneblood\":/feats/races-of-faerun--23/stoneblood--2780/, \"Stoneshaper\":/feats/races-of-faerun--23/stoneshaper--2781/, \"Stonewalker Fist\":/feats/races-of-faerun--23/stonewalker-fist--2782/.",
+      "racial_traits": "Urdunnir dwarves have all the \"dwarven\":/races/dwarf-4 racial traits listed in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, except as follows:\n\n* +4 racial bonus on saving throws against poison: Urdunnirs are even more resistant to toxins than other dwarves.\n\n* Stone Walk (Su): Urdunnirs can pass through stone and earth as if it were air. They can carry up to twice their own body weight with them in this manner. Urdunnirs (and anyone carried with them) cannot breathe while within stone or earth and must hold their breath while traveling in this manner.\n\n* \"Stone Shape\":/spells/players-handbook-v35--6/stone-shape--2881/ (Sp): At will as an 8th-level sorcerer.\n\n* Shape Metal (Sp): At will as an 8th-level sorcerer once per round. This power works just like the \"shape metal\":/spells/races-of-faerun--23/shape-metal--3067/ spell (see the appendix), except that urdunnirs can only affect 5 cubic feet of metal. Using this ability is a full-round action.\n\n* Automatic Languages: Dwarven, Undercommon. Bonus Languages: By region.\n\n* Favored Class: \"Expert\":/classes/expert-33.\n\n* Level Adjustment: +4: Urdunnirs have the ability to walk through stone and earth and two unusual spell-like abilities. They are more powerful and gain levels more slowly than the common races of Faerûn. See Table 1 in the Introduction for more information.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 4,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Dwarven",
+        "Undercommon"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": "Expert",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/urdunnir-dwarf-62",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Wemic",
+      "source_reference": "Races of Faerun, p. 149.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 149,
+      "description": "Wemics are centaurlike creatures with the upper torso of a humanoid atop a lion’s broad shoulders. They are proud and noble people who may be the most skillfull hunters in all Faerûn.\n\nFrom head to rump, wemics are 10 to 12 feet long, and they stand 6 to 7 feet tall from their front paws to the tops of their heads. They weigh around 600 pounds. Dusky golden fur covers them from head to tail. Their tails feature a brush of black hair and the males have a long black mane. Wemics’ faces are a mixture of humanoid and leonine, and their golden eyes have the slitted pupils of a cat, Their ears are set high on their heads. All six of their limbs end in claws, but the ones on their hands and their front paws are retractable.\n\nWemics remain children for only five years, and live about 40 years on average. Most wemics die in dangerous hunts on the savanna long before age can take them.\n\nWemics have the same life expectancy and age categories as \"half-orcs\":/races/half-orc-7.\n\nClose as they are to nature, there are many \"druids\":/classes/specialized-wizard-variants/ among the wemics. They have no other spellcasters in their tribes, although wemics that have spent some time in the “civilized” world have sometimes picked up levels as various kinds of spellcasters. In any case, the wemic’s favored class is, of course, \"barbarian\":/classes/barbarian-89.\n\n*Regions*: Anauroch, Shaar, Vilhon Reach, Western Heartlands.\n\n*Racial Feats*: None, but wemics can acquire the \"Spirited Charge\":/feats/players-handbook-v35--6/spirited-charge--2733/ and \"Trample\":/feats/players-handbook-v35--6/trample--2954/ feat (ignoring the prerequisites) and apply the benefits to their own melee attacks.",
+      "racial_traits": "Wemics have the following racial traits:\n\n* +8 Strength, +2 Dexterity, +2 Constitution, -2 Charisma. Strong, fast, and hardy, wemics do not care much for impressing others outside their pride.\n\n* Large: As Large creatures, wemics suffer a -1 penalty on attack rolls and AC. They also suffer a -4 penalty on \"Hide\":/skills/hide checks. However, they can unse larger weapons than humans can, and their lifting and carrying limits are twice those of Medium-sized characters.\n\n* Darkvision 60 feet.\n\n* Proficient with all simple weapons and shields.\n\n* +8 racial bonus on \"jump\":/skills/jump checks.\n\n* Monstrous Humanoid Hit Dice: A wemic has 5d8 racial Hit Dice. W wemic character receives the maximum hit points for his first monstrous humanoid Hit Die and rolls his other monstrous humanoid Hit Dice normally. He rolls all Hit Dice from class levels and does not automatically get maximum hit points on his first class-level Hit Die. A wemic’s racial Hit Dice also provide a +5 base attack bonus and saving throws of Fort +1, Ref +4, and Will +4. Wemics with class levels add their class attack bonus and save bonuses to their racial attack bonus and saves.\n\n* Monstrous Humanoid Skills: A wemic’s monstrous humanoid Hit Dice grant him skill points equal to (2 + Intelligence modifier, minimum 1) x 8. Class skills for these skill points are \"Hide\":/skills/hide, \"Jump\":/skills/jump, \"Listen\":/skills/listen, \"Move Silently\":/skills/move-silently, \"Spot\":/skills/spot, and \"Survival\":/skills/survival. A wemic does not get the x4 multiplier for skill points acquired from his first class level.\n\n* Monstrous Humanoid Feats: A wemic’s monstrous humanoid Hit Dice grant him 2 feats. A typical wemic chooses \"Alertness\":/feats/players-handbook-v35--6/alertness--56/ and \"Great Fortitude\":/feats/players-handbook-v35--6/great-fortitude--1263/. A wemic with class levels gains feats based on his total Hit Dice, as shown on Table 2 in the Introduction.\n\n* Natural Attacks: Wemics can make 2 claw attacks, dealing 1d6 points of damage each. A wemic can attack with a one-handed weapon at his normal attack bonus, and make a claw attack as a secondary attack (-5 penalty on the attack roll, and half Strength bonus on the damage roll).\n\n* Wemic facing is 10 feet. They have a reach of 5 feet.\n\n* Level Adjustment: +3. Due to his 5 racial Hit Dice, his natural attacks, and his racial skill bonus, a wemic has an effective character level of 8 plus his class levels. Thus, a 5th-level wemic barbarian would have an ECL of 13. See Table 1 in the introduction for more information.",
+      "combat": "",
+      "size": "Large",
+      "space": 10,
+      "reach": 10,
+      "level_adjustment": 3,
+      "natural_armor": null,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Sylvan"
+      ],
+      "bonus_languages": [],
+      "speed": 40,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 40
+        }
+      ],
+      "favored": null,
+      "str": 8,
+      "dex": 2,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": -2,
+      "status": "create",
+      "href": "/races/wemic-98",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Wild Dwarf",
+      "source_reference": "Races of Faerun, p. 23.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 23,
+      "description": "Wild dwarves, who call themselves “dur Authalar” (the People), are the primitive inhabitants of the Jungles of Chult and the Mhair and Black Jungles. They have largely rejected the clanbased craft- and smith-oriented culture of their gold, gray, and shield dwarf cousins, choosing instead to live in hunting bands with ever-shifting memberships. Eschewing all trappings of civilization, wild dwarves live like beasts, engaged in an endless hunt for survival. Only those who dare the shadowy depths of Faerûn’s southern jungles are even aware of the existence of this barbaric dwarven subrace, for these elusive hunters keep to the depths of their woodland homes.\n\nWild dwarves are dark-skinned, short, and stout, with dark brown eyes. Their heavily tattooed bodies are covered with grease to ward off insects and make them hard to hold. Wild dwarves wear little except their long, woven hair, which serves as adequate clothing. They plaster their hair and skin with mud to form a crude armor when going to war. Dur Authalar have more in common with the beasts of the jungle than they do with their dwarven kin, viewing life as an endless hunt and each day a struggle to kill or be killed.\n\nWild dwarves distrust all intruders into their jungle domain and, if confronted, are apt to attack first without question. Much like the beasts they strive to emulate, wild dwarves care little about goings-on in the world at large, the doings of those who are not wild dwarves, or material possessions.\n\nWild dwarves have the life expectancy and age categories defined for \"dwarves\":/races/dwarf-4 in Tables 6—4 and 6—5 of the Player’s Handbook, but use the following random height and weight characteristics instead of those described on Table 6—6:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tWild dwarf, male\n\n\t\t\t2’8″\n\n\t\t\t+2d4\n\n\t\t\t50 lb.\n\n\t\t\tx (1d4) lb.\n\n\t\t\tWild dwarf, female\n\n\t\t\t2’6″\n\n\t\t\t+2d4\n\n\t\t\t40 lb.\n\n\t\t\tx (1d4) lb.\n\nRegions: Chult, Tashalar, Wild Dwarf.\n\nRacial Feats: \"Disentangler\":/feats/races-of-faerun--23/disentangler--632/, \"Jungle Stamina\":/feats/races-of-faerun--23/jungle-stamina--1704/, \"Survivor\":/feats/players-guide-to-faerun--22/survivor--2855/.",
+      "racial_traits": "Wild dwarves have all the \"dwarven\":/races/dwarf-4 racial traits listed in the Player’s Handbook, except as follows:\n\n* Small: As Small creatures, wild dwarves gain a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on Hide checks, but they must use smaller weapons than humans use, and their lifting and carrying limits are threequarters of those of Medium-size characters.\n\n* Wild dwarf land speed is 20 feet.\n\n* Proficient with the handaxe and blowgun (described on Table 6—2 in the DUNGEON MASTER‘s Guide). The blowgun is such an integral part of wild dwarf life that all wild dwarves learn to use the weapon. This replaces the normal weapon familiarity.\n\n* Poison Use. Wild dwarves work with poisons from an early age, and they never risk accidentally poisoning themselves when applying poison to a weapon.\n\n* Fire resistance 5. Wild dwarves are inured to the oppressive heat of Chult.\n\n* +3 racial bonus on saving throws against poison. This replaces the standard dwarven bonus against poison. Wild dwarves are immune to wild dwarf knockout poison.\n\n* +4 racial bonus on saving throws against disease. Wild dwarves have developed a strong resistance to disease of all types.\n\n* Wild dwarves are not nearly as capable or familiar with stone and metal as their more civilized kin. They do not receive the dwarven stonecunning trait or the bonus on Appraise and Craft checks related to stone or metal.\n\n* Automatic Languages: Dwarven, Common, home region. Bonus Languages: Chultan, Draconic, Goblin, Tashalan, Yuan-Ti.\n\n* Favored Class: \"Barbarian\":/classes/barbarian-89.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Dwarven",
+        "Common"
+      ],
+      "bonus_languages": [
+        "Draconic",
+        "Goblin"
+      ],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": "Barbarian",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/wild-dwarf-63",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Wild Elf",
+      "source_reference": "Races of Faerun, p. 43.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 43,
+      "description": "The wild elves of Faerûn are insular and savage, and as a result are rarely seen outside their forest homes. In ages past the wild elves (or green elves, as they were more commonly known) raised great kingdoms in the forests and fielded armies to defend their homes, but with the march of time they have abandoned the trappings of civilization, becoming a furtive, reclusive race. The wild elves were always close to nature, even more so than other elves, but they have forgotten many of the high arts and lore of their people, choosing stealth and survival over building and book learning.\n\nWild elves are stocky and strongly built for elves. Their skin tends to be dark brown, and their hair ranges from black to light brown, lightening to silvery white with age. They are quiet around anyone except their own kind, and quickly become hostile in these uncomfortable situations. Clothing is kept to a minimum among the wild elves, although they make up for this with body decoration of all sorts—tattoos, war paint, feathers, and beaded jewelry that shows a surprising streak of complex\n\nand beautiful artistry.\n\nWild elves share the height of their moon and sun elf kin but are more heavily built. They have the aging characteristics described on Tables 6—4 and 6—5 of the \"Player’s Handbook\":/rulebooks/players-handbook-v35, but use the following random height and weight characteristics instead of those described on Table 6—6:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tWild elf, male\n\n\t\t\t4’10″\n\n\t\t\t+2d10\n\n\t\t\t100 lb.\n\n\t\t\tx (2d4) lb.\n\n\t\t\tWild elf, female\n\n\t\t\t4’5″\n\n\t\t\t+2d10\n\n\t\t\t80 lb.\n\n\t\t\tx (2d4) lb.",
+      "racial_traits": "Wild elves correspond exactly to the \"wild elves\":/races/wild-elf-71 presented in the \"Monster Manual\":/rulebooks/monster-manual-v35. They have all the \"elven\":/races/elf-2 racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/index.html except as follows:\n\n* +2 Dexterity, —2 Intelligence. Wild elves are hardier than other elves, but favor physical action and feats of athleticism instead of learning to solve problems.\n\n* Automatic Languages: Elven, Common, home region. Bonus Languages: Gnoll, Illuskan, Orc, Sylvan, Tashalan.\n\n* Favored class: \"Sorcerer\":/classes/sorcerer-98.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Elven",
+        "Common"
+      ],
+      "bonus_languages": [
+        "Gnoll",
+        "Orc",
+        "Sylvan"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Sorcerer",
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/wild-elf-101",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Wood Elf",
+      "source_reference": "Races of Faerun, p. 45.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 45,
+      "description": "The wood elves are among the most numerous of Faerûn’s elven people, a young and confident folk who hold the old elven forest homelands in strength. Heirs to the second generation of elven nations, the wood elves see their realms as the natural successors to lands such as Eaerlann and Cormanthyr. Where the old empires expanded with strength and pride, the realms of the wood elves hope to grow with compassion and humility. The wood elves do not view their homelands as a land apart from Faerûn; they understand better than their kindred that for better or worse, their fates are bound up with the fates of the humans, dwarves, and halflings around them.\n\nAlso known as copper elves or sylvan elves, these people have coppery skin tinged with green, and brown, green, or hazel eyes. Hair is usually brown or black, occasionally blond or copperyred. Wood elves prefer to dress in simple clothing, similar to the moon elves but not quite so colorful. They favor a simple cut to tunic or dress, set off by common embroidery in natural designs. They are particularly fond of leather armor, and they often wear lovingly tooled and well-crafted suits even when they do not feel endangered. Their clothing, leather armor or not, is usually in dark shades of green and earth tones to better blend with their natural surroundings. They are a humble race and only rarely do they enhance their appearance with jewelry or similar accessories.\n\nWood elves are as tall as most other Faerûnian elves but more heavily built. They have the aging characteristics described on Tables 6—4 and 6—5 of the \"Player’s Handbook\":/rulebooks/players-handbook-v35, and use the following random height and weight characteristics instead of those described on Table 6—6:\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tWood elf, male\n\n\t\t\t4’10″\n\n\t\t\t+2d10\n\n\t\t\t100 lb.\n\n\t\t\tx (2d4) lb.\n\n\t\t\tWood elf, female\n\n\t\t\t4’5″\n\n\t\t\t+2d10\n\n\t\t\t80 lb.\n\n\t\t\tx (2d4) lb.\n\n*Regions*: The Dalelands, Elf (wood), Great Dale, High Forest, the North, Tethyr, Western Heartlands.\n\n*Racial Feats*: None.",
+      "racial_traits": "Wood elves are very similar to the wood elves presented in the \"Monster Manual\":/rulebooks/monster-manual-v35. They have all the elven racial traits given in Chapter 2 of the \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ except as follows:\n\n* +2 Strength, +2 Dexterity, —2 Constitution, —2 Intelligence, —2 Charisma. Wood elves are strong but slight, and tend to be less cerebral and intuitive than other elves.\n\n* Automatic Languages: Elven, Common, home region. Bonus Languages: Chondathan, Draconic, Gnome, Goblin, Gnoll, Sylvan.\n\n* Favored class: \"Ranger\":/classes/ranger-96.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Elven",
+        "Common"
+      ],
+      "bonus_languages": [
+        "Draconic",
+        "Gnome",
+        "Goblin",
+        "Gnoll",
+        "Sylvan"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Ranger",
+      "str": 2,
+      "dex": 2,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/wood-elf-105",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "source_reference": "Races of Faerun, p. 151.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 151,
+      "description": "The yuan-ti are a race of snake people descended from an unholy crossbreeding between humans and an ancient reptilian race. They come in three distinctly different forms (purebloods, half-bloods, and abominations), and they have created two subraces of servitors as well (tainted ones and broodguards). Together, they form a horrific threat to the rest of Faerûn.\n\nPurebloods have some serpentine characteristics, but can generally pass for human. They are the weakest of the true yuan-ti, serving as overseers and taskmasters over the yuan-ti servitors and slaves, as well as spies and assassins. Purebloods have subtle reptilian features, such as snake eyes, forked tongues, pointed teeth, patches of scaly skin, and the like. They are human-sized. Purebloods answer to the halfbloods and the abominations, even more powerful creatures whose serpentine features are too pronounced to allow them to infiltrate humanoid society without powerful magic.\n\nYuan-ti have the same life expectancy and age categories as humans.\n\nRegions\n\nChult, Hlondeth, Tashalar, Western Heartlands",
+      "racial_traits": "Pureblood yuan-ti have the following racial traits:\n\n* +2 Dexterity, +4 Intelligence, +4 Wisdom, +4 Charisma. Purebloods are fast as a striking cobra, sharp as a serpent’s tooth, and have the magnetism of a snake charmer.\n\n* Darkvision up to 60 feet.\n\n* +1 natural armor.\n\n* Spell resistance 16 + class level.\n\n* Proficient with all simple weapons, scimitar, and longbow. Proficient with light armor and shields.\n\n* Favored Class: Ranger.\n\n* Level Adjustment: +5. Due to her 6 racial Hit Dice plus her many powers and bonuses, a pureblood yuan-ti has an effective character level of 11 plus her class level. Thus, a 9th-level pureblood sorcerer would have an ECL of 20. See Table 1 in the Introduction for more information (\"Races of Faerun\":/rulebooks/races-of-faerun, p. 6).\n\n* Monstrous humanoid Hit Dice: A yuan-ti pureblood has 6d8 racial Hit Dice. A pureblood character receives the maximum hit points for her first monstrous humanoid Hit Die and rolls her other monstrous humanoid Hit Dice normally. She rolls all Hit Dice from class levels and does not automatically get maximum hit points on her first class-level Hit Die. A pureblood’s racial Hit Dice also provide a +6 base attack bonus and saving throws of Fort +2, Ref +5, and Will +5. Purebloods with class level add their class attack bonus and save bonuses to their racial attack bonus and saves.\n\n* Monstrous Humanoid Skills: A pureblood’s monstrous humanoid Hit Dice grant her skill points equal to (2 + Int modifier) x 9. Class skills for these skill points are \"Concentration\":/skills/concentration, \"Craft\":/skills/craft, \"Knowledge\":/skills/knowledge, \"Disguise\":/skills/disguise, \"Hide\":/skills/hide, \"Listen\":/skills/listen, and \"Spot\":/skills/spot. A pureblood does not get the x 4 multiplier for skill points acquired from her first class level.\n\n* Monstrous Humanoid Feats: Yuan-ti gain \"Alertness\":/feats/players-handbook-v35--6/alertness--56/ and \"Blind-Fight\":/feats/players-handbook-v35--6/blind-fight--224/ as bonus feats. In addition, a pureblood’s monstrous humanoid Hit Dice grant her 3 feats. A typical pureblood chooses \"Dodge\":/feats/players-handbook-v35--6/dodge--681/, \"Expertise\":/feats/players-handbook-30--106/expertise--3320/ (\"Combat Expertise\":/feats/players-handbook-v35--6/combat-expertise--394/ in DD 3.5), and \"Improved Initiative\":/feats/players-handbook-v35--6/improved-initiative--1512/. A pureblood with class levels gain feats based on her total Hit Dice, as shown on Table 2 in the Introduction (\"Races of Faerun\":/rulebooks/races-of-faerun, p. 6).\n\n* Spell-Like Abilities: 1/day – \"animal trance\":/spells/animal-trance-2525, \"cause fear\":/spells/cause-fear-2716, \"deeper darkness\":/spells/deeper-darkness-2602, \"entangle\":/spells/entangle-2807, \"neutralize poison\":/spells/neutralize-poison-2413, \"suggestion\":/spells/suggestion-2573, and \"baleful polymorph\":/spells/baleful-polymorph-2781. Treat these as if cast by an 8th-level sorcerer (save DC 10 + Charisma modifier + spell level).\n\n* Psionics (Sp): The yuan-ti can produce the following effects at will:\n\n \"Detect Poison\":/spells/detect-poison-2490: As the spell cast by a 6th-level sorcerer.\n\n _Alternate Form_: The yuan-ti can assume the form of a Tiny to Large viper. This is like a \"polymorph\":/spells/players-handbook-v35--6/polymorph--2854/ spell cast by a 8th-level sorcerer, but the yuan-ti does not regain hit points for changing forms, and she can only assume viper forms.\n\n _Chameleon Power_: The yuan-ti can change her coloration to match that of her surroundings. This grants her a +8 circumstance bonus on Hide checks. (Similar to \"Chameleon\":/spells/chameleon-513)\n\n _Produce Acid_: The yuan-ti can exude acid. This deals 1d6 points of damage to anything she touches. The acid is inert once it leaved the yuan-ti’s body.\n\n _Aversion_: The yuan-ti can target one person within 30 feet and create a compulsion effect in him. The subject must suceed at a Will save (DC 17) or gain an aversion to snakes for 10 minutes. A victim must stay at least 20 feet away from any snake or yuan-ti – living or dead – or mive until he is at least 20 feet away. The victim can overcome the aversion with another Will save (DC 17), but even if he succeeds, he still suffers a deep anxiety that causes a -4 reduction to Dexterity while he is within 20 feet of a snake or yuan-ti. This lasts until the effect wears off (up to 10 minutes). Otherwise, this is similar to an \"antipathy\":/spells/players-handbook-v35--6/antipathy--2526/ spell cast by a 16th-level sorcerer.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 5,
+      "natural_armor": 1,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Ranger",
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 4,
+      "wis": 4,
+      "cha": 4,
+      "status": "create",
+      "href": "/races/yuan-ti-pureblood-89",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    },
+    {
+      "name": "Yuan-Ti (Tainted One)",
+      "source_reference": "Races of Faerun, p. 151.",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 151,
+      "description": "The yuan-ti are a race of snake people descended from an unholy crossbreeding between humans and an ancient reptilian race. They come in three distinctly different forms (purebloods, half-bloods, and abominations), and they have created two subraces of servitors as well (tainted ones and broodguards). Together, they form a horrific threat to the rest of Faerûn.\n\nTainted Ones are humanoids who have been corrupted by drinking a special yuan-ti elixir. The result is a person who looks almost exactly like his normal self, but whose mind has been twisted to the yuan-ti way. They serve as yuan-ti agents and spies in humanoid lands. Tainted ones sometimes develop distinctive mannerisms such as licking their lips constantlym drawing out their sibilants when speaking, or keeping large serpents as pets.\n\nYuan-ti have the same life expectancy and age categories as humans.\n\nRegions\n\nChult, Hlondeth, Tashalar, Western Heartlands",
+      "racial_traits": "_Note: In fact, the Tainted One is rather a *template* than a race. Thus, size, speed, automatic languages, and favored class are derived from the base creature (a human is assumed here, since humans are the only creatures which may potentially survive the creation process). It is not specified if the Tainted One is technically an acquired or an inherited template. Both are possible. For more details on templates cf. the \"Monster Manual\":/rulebooks/monster-manual-v35, p. 291., and \"Monster Compendium: Monsters of Faerun\":/rulebooks/monster-compendium-monsters-of-faerun, p. 94._\n\nTainted Ones have the following racial traits in addition to the traits of the base creature:\n\n* +2 Constitution. Surviving the transformation makes the tainted one stronger.\n\n* Poison Bite: A tainted one gains a venomous bite, although he does not gain a natural attack with which to deliver it. In order to use his poison, he must make a successful grapple check against a foe, and then make a successful melee attack. Fort save (DC 10 + the tainted one’s Constitution modifier) negates, initial and secondary damage 1d4 temporary Constitution. The poison can also be injected against an unresisting foe with a kiss.\n\n* Poison Immunity: Immune to all forms of snake venom, including his own.\n\n* Spell resistance 12 + 1 per two levels.\n\n* Psionics (Sp): The tainted one can produce the following effects labeled in italics. Treat these as if cast by a sorcerer of the tainted one’s level: \"Poison\":/spells/players-handbook-v35--6/poison--2754/ 1/day: Fort save (DC 13 + the tainted one’s Constitution modifier); \"Polymorph\":/spells/players-handbook-v35--6/polymorph--2854/ 3/day: Into viper forms only.\n\n* Feats: The tainted one gains \"Alertness\":/feats/players-handbook-v35--6/alertness--56/ as a bonus feat.\n\n* Favored Class: The favored class of a tainted one is determined by his or her base race.\n\n* Level Adjustment: +2. Tainted ones are more powerful and gain levels more slowly than the common races of Faerûn. Their many powers and bonuses comprise this level adjustment. A player may play a tainted one yuan-ti with class levels as a character with total levels equal to his class levels +2. See Table 1 in the Introduction for more information (\"Races of Faerun\":/rulebooks/races-of-faerun, p. 6).",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 2,
+      "natural_armor": null,
+      "race_type": null,
+      "racial_hit_dice_count": null,
+      "automatic_languages": [],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "are derived from the base creature",
+      "str": 0,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/yuan-ti-tainted-one-88",
+      "edition": "Forgotten Realms (3.0)",
+      "quest_match": null
+    }
+  ]
+}

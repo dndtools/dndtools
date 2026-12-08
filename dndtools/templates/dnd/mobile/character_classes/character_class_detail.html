@@ -1,4 +1,6 @@
 {% extends "dnd/mobile/character_classes/character_class_layout.html" %}
+{% load i18n %}
+{% load catalog_html %}
 
 {% block title %}{{ character_class.name }} &ndash; Class{% endblock %}
 
@@ -10,7 +12,7 @@
 {% endif %}
 
 <div class="nice-textile">
-{{ character_class.short_description_html|safe }}
+{{ character_class.short_description_html|safe_catalog_html }}
 </div>
 
 {% if selected_variant %}
@@ -21,7 +23,7 @@
 {% endif %}
 
 {% if other_variants %}
-<h3>Also appears in</h3>
+<h3>{% translate 'Also appears in' %}</h3>
   <ol>
   {% for variant in other_variants %}
     <li><a href="{{ variant.get_absolute_url_mobile }}">{{ variant.rulebook.name }}</a></li>

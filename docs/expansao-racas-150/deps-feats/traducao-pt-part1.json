@@ -1,0 +1,137 @@
+{
+  "part": 1,
+  "rows": [
+    {
+      "pk": 78,
+      "name": "Animal Friends",
+      "name_pt": "Amigos Animais",
+      "description": "Sua capacidade de falar com animais permitiu que você fizesse amizade com um animal como aliado permanente.",
+      "benefit": "Você ganha até 2 DV de amigos animais, exatamente como se tivesse conjurado amizade com animal com nível de conjurador de 1º. Os animais com os quais você faz amizade devem ser nativos da área ao redor de sua moradia. Se esses amigos animais forem perdidos, você pode substituí-los após um mês.",
+      "special": "Você pode adquirir este talento várias vezes. Cada vez que o adquirir, ganha outros 2 DV de amigos animais. Esses DV não se acumulam com as vezes anteriores em que você adquiriu este talento; portanto, você não pode ter um companheiro animal com mais de 2 DV."
+    },
+    {
+      "pk": 87,
+      "name": "Arachnid Rider",
+      "name_pt": "Cavaleiro de Aracnídeos",
+      "description": "Você é treinado na arte de empregar aranhas como montarias. Regiões: elfo drow, anão cinzento.",
+      "benefit": "Você recebe um bônus de +2 em todos os testes de Adestrar Animais e Cavalgar (qualquer aracnídeo). Você pode usar a perícia Adestrar Animais para afetar aranhas monstruosas de tamanho Grande ou menor."
+    },
+    {
+      "pk": 165,
+      "name": "Azerblood",
+      "name_pt": "Sangue de Azer",
+      "description": "outrora governou o Reino Adamantino de Xothaerin sob o oeste de Amn. O sangue dos azer corre densamente em suas veias.",
+      "benefit": "Você recebe um bônus de +4 em Testes de Resistência contra efeitos de fogo. Você também recebe um bônus de +1 em testes de Ofício (armararia, ferraria e armeiro)."
+    },
+    {
+      "pk": 181,
+      "name": "Batrider",
+      "name_pt": "Cavaleiro de Morcego",
+      "description": "Você é altamente habilidoso na arte de voar com morcegos dire, uma forma comum de transporte entre os anões escudo das Far Hills.",
+      "benefit": "Você recebe um bônus de +2 em testes de Adestrar Animais e Cavalgar (morcego dire)."
+    },
+    {
+      "pk": 224,
+      "name": "Blind-Fight",
+      "name_pt": "Combate às Cegas",
+      "description": "Você sabe como lutar em combate corpo a corpo sem conseguir ver seus inimigos.",
+      "benefit": "Em combate corpo a corpo, toda vez que você errar por causa de camuflagem, pode rolar novamente a chance percentual de erro uma vez para ver se realmente acertou (veja Camuflagem, página 152). Um atacante invisível não obtém vantagens relacionadas a acertá-lo em combate corpo a corpo. Ou seja, você não perde seu bônus de Destreza na Classe de Armadura, e o atacante não recebe o bônus usual de +2 por estar invisível (veja Tabela 8-5: Modificadores de Jogadas de Ataque e Tabela 8-6: Modificadores de Classe de Armadura, página 151). Os bônus do atacante invisível ainda se aplicam a ataques à distância, contudo. Você sofre apenas metade da penalidade usual de deslocamento por não conseguir ver. Escuridão e má visibilidade em geral reduzem seu deslocamento a três quartos do normal, em vez da metade (veja Tabela 9-4: Movimento Prejudicado, página 163).",
+      "special": "O talento Combate às Cegas não tem utilidade contra um personagem que seja alvo de uma magia piscar (veja página 206). Um guerreiro pode selecionar Combate às Cegas como um de seus talentos bônus de guerreiro (veja página 38).",
+      "normal": "Os modificadores regulares de jogada de ataque para atacantes invisíveis tentando acertá-lo (veja Tabela 8-5: Modificadores de Jogadas de Ataque, página 151) se aplicam, e você perde seu bônus de Destreza na CA. A redução de deslocamento por escuridão e má visibilidade (veja Tabela 9-4: Movimento Prejudicado, página 163) também se aplica."
+    },
+    {
+      "pk": 235,
+      "name": "Blooded",
+      "name_pt": "Veterano",
+      "description": "Você sabe o que significa lutar pela própria vida e compreende o valor de raciocínio rápido e reações ainda mais rápidas quando as lâminas estão nuas e magias letais são entoadas.",
+      "benefit": "Você recebe um bônus de +2 em testes de iniciativa e um bônus de +2 em testes de Observar. Você não pode ficar abalado e ignora os efeitos da condição abalado. Contudo, ainda pode ficar amedrontado ou em pânico.",
+      "special": "Você só pode selecionar este talento como personagem de 1º nível. Você só pode ter um talento regional."
+    },
+    {
+      "pk": 271,
+      "name": "Breathing Link",
+      "name_pt": "Elo Respiratório",
+      "description": "Você pode permitir que uma pessoa adjacente a você respire na água.",
+      "benefit": "Como uma ação livre em seu turno, você pode selecionar uma criatura a até 1,5 m de você e conceder a essa criatura a capacidade de respirar na água tão facilmente quanto você. Essa habilidade sobrenatural se renova automaticamente para aquela criatura até que você direcione a habilidade a outra criatura ou retire seu poder dela (uma ação livre). A capacidade da criatura de respirar na água termina imediatamente se vocês se separarem por mais de 1,5 m ou se você morrer; nesse ponto, a criatura começa a se afogar se ainda estiver debaixo d'água. Essa habilidade não prejudica a capacidade da criatura de respirar ar, nem altera a capacidade (ou incapacidade) da criatura de nadar.",
+      "special": "Você pode selecionar este talento mais de uma vez. Cada vez que adquirir este talento, pode afetar uma criatura adicional com essa habilidade. Todas essas criaturas precisam permanecer a até 1,5 m de você (não umas das outras). Se uma criatura ultrapassar o alcance desta habilidade, isso não tem efeito sobre as outras criaturas que você está ajudando."
+    },
+    {
+      "pk": 520,
+      "name": "Daylight Adaptation",
+      "name_pt": "Adaptação à Luz do Dia",
+      "description": "Você se acostumou à dolorosa luz solar do mundo da superfície.",
+      "benefit": "Diferentemente de outros membros de sua raça, você não fica ofuscado nem cego por exposição a luz intensa ou luz solar. Contudo, magias ou efeitos que afetam todas as criaturas independentemente da raça, como uma magia raio solar ou explosão solar, ainda o afetam normalmente.",
+      "special": "Você só pode selecionar este talento como personagem de 1º nível. Você só pode ter um talento regional."
+    },
+    {
+      "pk": 549,
+      "name": "Deepening Darkness",
+      "name_pt": "Escuridão Aprofundada",
+      "description": "Sua habilidade inerente de criar escuridão é mais poderosa que o normal.",
+      "benefit": "A escuridão que você cria com sua habilidade racial é tratada como escuridão profunda para fins de anular ou ser anulada por magias como luz do dia. Todos os outros efeitos (duração, área de escuridão e assim por diante) são como os da magia escuridão. Você pode usar sua habilidade de escuridão duas vezes adicionais por dia; assim, se normalmente pudesse usar escuridão como habilidade similar a magia 1/dia, agora pode usá-la 3/dia."
+    },
+    {
+      "pk": 632,
+      "name": "Disentangler",
+      "name_pt": "Desembaraçador",
+      "description": "Graças aos ensinamentos de Thard Harr, você praticou a evasão aos ataques de plantas da selva.",
+      "benefit": "Você recebe um bônus de +2 em todos os testes de Arte da Fuga e um bônus de +2 em testes de agarrar opostos"
+    },
+    {
+      "pk": 764,
+      "name": "Drow Eyes",
+      "name_pt": "Olhos de Drow",
+      "description": "Você treinou seus olhos para ver no escuro tão bem quanto seus ancestrais drow plenos.",
+      "benefit": "Você ganha visão no escuro 36 m.",
+      "normal": "Um meio-drow normalmente tem visão no escuro 18 m."
+    },
+    {
+      "pk": 3320,
+      "name": "Expertise",
+      "name_pt": "Perícia em Combate",
+      "description": "Você é treinado a usar sua habilidade de combate tanto para defesa quanto para ataque",
+      "benefit": "Quando você usa a ação de ataque ou a ação de ataque completo em combate corpo a corpo, pode assumir uma penalidade de até −5 em seu ataque e adicionar o mesmo número (até +5) à sua Classe de Armadura.\n\nEsse número não pode exceder seu bônus base de ataque.\n\nAs mudanças nas jogadas de ataque e na Classe de Armadura duram até sua próxima ação.\n\nO bônus na sua Classe de Armadura é um bônus de esquiva.",
+      "normal": "Um personagem incapaz do talento Perícia em Combate pode lutar defensivamente ao usar a ação de ataque ou de ataque completo para assumir uma penalidade de −4 nos ataques e ganhar um bônus de esquiva de +2 na Classe de Armadura."
+    },
+    {
+      "pk": 1035,
+      "name": "Extra Silence",
+      "name_pt": "Silêncio Extra",
+      "description": "Você pode gerar um campo de silêncio com mais frequência do que outros gnomos sussurro.",
+      "benefit": "Você pode usar sua habilidade racial similar a magia silêncio um número de vezes por dia igual a 3 + seu bônus de Carisma.",
+      "special": "Você pode adquirir este talento mais de uma vez. Cada vez que o adquirir após a primeira, ganha três usos adicionais de sua habilidade de silêncio por dia.",
+      "normal": "Um gnomo sussurro normalmente pode usar sua habilidade similar a magia silêncio uma vez por dia."
+    },
+    {
+      "pk": 1155,
+      "name": "Flyby Attack",
+      "name_pt": "Ataque em Voo Rasante",
+      "description": "A criatura pode atacar em pleno voo.",
+      "benefit": "Ao voar, a criatura pode realizar uma ação de movimento (incluindo um mergulho) e outra ação parcial em qualquer ponto durante o movimento. A criatura não pode realizar uma segunda ação de movimento durante uma rodada em que faz um ataque em voo rasante.",
+      "normal": "Sem este talento, a criatura realiza uma ação parcial antes ou depois de seu movimento."
+    },
+    {
+      "pk": 1153,
+      "name": "Flyby Attack",
+      "name_pt": "Ataque em Voo Rasante",
+      "description": "Uma criatura com este talento pode atacar em pleno voo.",
+      "benefit": "Ao voar, a criatura pode realizar uma ação de movimento (incluindo um mergulho) e outra ação padrão em qualquer ponto durante o movimento. A criatura não pode realizar uma segunda ação de movimento durante uma rodada em que faz um ataque em voo rasante.",
+      "normal": "Sem este talento, a criatura realiza uma ação padrão antes ou depois de seu movimento."
+    },
+    {
+      "pk": 1177,
+      "name": "Forest Gnome Phantasist",
+      "name_pt": "Fantasista Gnomo da Floresta",
+      "description": "Você pode proteger seu lar florestal com uma variedade de fantasmas e padrões para confundir seus inimigos.",
+      "benefit": "Suas magias e habilidades similares a magia de Ilusão (padrão) e Ilusão (fantasma) ganham +1 de poder de magia (+1 nas CDs dos Testes de Resistência e bônus de +1 em testes para superar Resistência à Magia)."
+    },
+    {
+      "pk": 1221,
+      "name": "Gift of Tongues",
+      "name_pt": "Dom das Línguas",
+      "description": "Você tem um talento intuitivo para aprender idiomas. Regiões: elfo da lua, elfo do sol.",
+      "benefit": "Sua Inteligência é 4 pontos mais alta para fins de determinar quantos idiomas bônus você pode começar. Você não está limitado aos idiomas bônus de sua região. Falar Idioma é sempre uma perícia de classe para você. Você ganha um bônus de +1 em todos os testes de Decifrar Escrita e Sentir Motivação.",
+      "special": "Se você escolher este talento após o 1º nível, não ganha imediatamente idiomas bônus adicionais, mas todos os outros efeitos do talento se aplicam."
+    }
+  ]
+}

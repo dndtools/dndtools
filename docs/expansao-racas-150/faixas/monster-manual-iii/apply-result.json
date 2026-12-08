@@ -1,0 +1,32 @@
+{
+  "book": "Monster Manual III",
+  "book_id": 76,
+  "created": 2,
+  "translated": 2,
+  "skipped_existing_en": 0,
+  "relations": 3,
+  "results": [
+    {
+      "name": "Githzerai",
+      "pk": 54,
+      "action": "created",
+      "url": "/races/monster-manual-iii--76/githzerai-2--54/"
+    },
+    {
+      "name": "Githzerai",
+      "pk": 54,
+      "action": "translated"
+    },
+    {
+      "name": "Poison Dusk Lizardfolk",
+      "pk": 55,
+      "action": "created",
+      "url": "/races/monster-manual-iii--76/poison-dusk-lizardfolk--55/"
+    },
+    {
+      "name": "Poison Dusk Lizardfolk",
+      "pk": 55,
+      "action": "translated"
+    }
+  ]
+}

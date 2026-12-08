@@ -1,30 +1,33 @@
 {% extends "dnd/spells/spell_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
+{% load catalog_sort %}
 
 {% block extra_meta %}{% include "dnd/meta_noindex.html" %}{% endblock %}
 
 {% block title %}Spell Descriptors{% endblock %}
 
 {% block breadcrumbs %}
-    &raquo; <a href="{% url 'spell_index' %}">Spells</a>
-    &raquo; <a href="{% url 'spell_descriptor_list'  %}">Spell Descriptors</a>
+    &raquo; <a href="{% url 'spell_index' %}">{% translate 'Spells' %}</a>
+    &raquo; <a href="{% url 'spell_descriptor_list'  %}">{% translate 'Spell Descriptors' %}</a>
 {% endblock %}
 
 
 {% block content %}
 
-<h2>Spell Descriptors</h2>
+<h2>{% translate 'Spell Descriptors' %}</h2>
 
 {% include "dnd/filter_form.html" %}
 
 {{ paginator.print_navigation }}
 
-<table class="common">
+<table class="common catalog-sortable" tabindex="0">
 <tr>
-  <th>Name</th>
+  {% sortable_header paginator 'name' 'Name' %}
 </tr>
 {% for spell_descriptor in spell_descriptor_list %}
     <tr>
-        <td><a href="{{ spell_descriptor.get_absolute_url }}">{{ spell_descriptor.name }}</a></td>
+        <td><a href="{{ spell_descriptor.get_absolute_url }}">{% localized spell_descriptor 'name' %}</a></td>
     </tr>
 {% endfor %}
 </table>

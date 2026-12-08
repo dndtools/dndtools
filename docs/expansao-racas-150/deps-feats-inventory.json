@@ -1,0 +1,1718 @@
+{
+  "summary": {
+    "unique_feat_links": 64,
+    "already_pt": 14,
+    "translate_only": 50,
+    "missing_en": 0
+  },
+  "feats": [
+    {
+      "path": "/feats/players-handbook-v35--6/alertness--56/",
+      "pk_guess": 56,
+      "labels": [
+        "Alertness",
+        "Alterness"
+      ],
+      "races": [
+        "Bugbear [Races of Faerun]",
+        "Wemic [Races of Faerun]",
+        "Yuan-Ti (Broodguard) [Serpent Kingdoms]",
+        "Yuan-Ti (Pureblood) [Monster Manual]",
+        "Yuan-Ti (Pureblood) [Races of Faerun]",
+        "Yuan-Ti (Pureblood) [Serpent Kingdoms]",
+        "Yuan-Ti (Tainted One) [Races of Faerun]",
+        "Yuan-Ti (Tainted One) [Serpent Kingdoms]"
+      ],
+      "books": [
+        "Monster Manual",
+        "Races of Faerun",
+        "Serpent Kingdoms"
+      ],
+      "race_count": 8,
+      "quest": {
+        "id": 56,
+        "name": "Alertness",
+        "slug": "alertness",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/alertness--56/",
+        "has_pt": true,
+        "benefit_len": 49,
+        "description_len": 29
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/headlong-rush-1351",
+      "pk_guess": 1351,
+      "labels": [
+        "Headlong Rush"
+      ],
+      "races": [
+        "Gray Orc [Races of Faerun]",
+        "Half-Orc [Races of Faerun]",
+        "Mountain Orc [Races of Faerun]",
+        "Orog [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 4,
+      "quest": {
+        "id": 1351,
+        "name": "Headlong Rush",
+        "slug": "headlong-rush",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/headlong-rush--1351/",
+        "has_pt": false,
+        "benefit_len": 365,
+        "description_len": 69
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/stoneshaper-2781",
+      "pk_guess": 2781,
+      "labels": [
+        "Stoneshaper"
+      ],
+      "races": [
+        "Gold Dwarf [Races of Faerun]",
+        "Gray Dwarf [Races of Faerun]",
+        "Shield Dwarf [Races of Faerun]",
+        "Urdunnir Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 4,
+      "quest": {
+        "id": 2781,
+        "name": "Stoneshaper",
+        "slug": "stoneshaper",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/stoneshaper--2781/",
+        "has_pt": false,
+        "benefit_len": 92,
+        "description_len": 51
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/animal-friends-78",
+      "pk_guess": 78,
+      "labels": [
+        "Animal Friend",
+        "Animal Friends"
+      ],
+      "races": [
+        "Deep Gnome [Races of Faerun]",
+        "Forest Gnome [Races of Faerun]",
+        "Rock Gnome [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 3,
+      "quest": {
+        "id": 78,
+        "name": "Animal Friends",
+        "slug": "animal-friends",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/animal-friends--78/",
+        "has_pt": false,
+        "benefit_len": 248,
+        "description_len": 93
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/daylight-adaptation-520",
+      "pk_guess": 520,
+      "labels": [
+        "Daylight Adaptation"
+      ],
+      "races": [
+        "Gray Orc [Races of Faerun]",
+        "Mountain Orc [Races of Faerun]",
+        "Orog [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 3,
+      "quest": {
+        "id": 520,
+        "name": "Daylight Adaptation",
+        "slug": "daylight-adaptation",
+        "rulebook": "Player's Guide to Faerûn",
+        "rulebook_id": 22,
+        "url": "/feats/players-guide-to-faerun--22/daylight-adaptation--520/",
+        "has_pt": false,
+        "benefit_len": 243,
+        "description_len": 74
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/hammer-fist-1334",
+      "pk_guess": 1334,
+      "labels": [
+        "Hammer Fist"
+      ],
+      "races": [
+        "Gold Dwarf [Races of Faerun]",
+        "Gray Dwarf [Races of Faerun]",
+        "Shield Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 3,
+      "quest": {
+        "id": 1334,
+        "name": "Hammer Fist",
+        "slug": "hammer-fist",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/hammer-fist--1334/",
+        "has_pt": false,
+        "benefit_len": 269,
+        "description_len": 81
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/blind-fight--224/",
+      "pk_guess": 224,
+      "labels": [
+        "Blind-Fight"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Monster Manual]",
+        "Yuan-Ti (Pureblood) [Races of Faerun]",
+        "Yuan-Ti (Pureblood) [Serpent Kingdoms]"
+      ],
+      "books": [
+        "Monster Manual",
+        "Races of Faerun",
+        "Serpent Kingdoms"
+      ],
+      "race_count": 3,
+      "quest": {
+        "id": 224,
+        "name": "Blind-Fight",
+        "slug": "blind-fight",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/blind-fight--224/",
+        "has_pt": false,
+        "benefit_len": 755,
+        "description_len": 67
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/sandstorm--85/heat-endurance--1364/",
+      "pk_guess": 1364,
+      "labels": [
+        "Heat Endurance"
+      ],
+      "races": [
+        "Badlands Dwarf [Sandstorm]",
+        "Bhukas [Sandstorm]",
+        "Scablands Half-Orc [Sandstorm]"
+      ],
+      "books": [
+        "Sandstorm"
+      ],
+      "race_count": 3,
+      "quest": {
+        "id": 1364,
+        "name": "Heat Endurance",
+        "slug": "heat-endurance",
+        "rulebook": "Sandstorm",
+        "rulebook_id": 85,
+        "url": "/feats/sandstorm--85/heat-endurance--1364/",
+        "has_pt": false,
+        "benefit_len": 262,
+        "description_len": 177
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/survivor-2855",
+      "pk_guess": 2855,
+      "labels": [
+        "Survivor"
+      ],
+      "races": [
+        "Arctic Dwarf [Races of Faerun]",
+        "Lizardfolk [Races of Faerun]",
+        "Wild Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 3,
+      "quest": {
+        "id": 2855,
+        "name": "Survivor",
+        "slug": "survivor",
+        "rulebook": "Player's Guide to Faerûn",
+        "rulebook_id": 22,
+        "url": "/feats/players-guide-to-faerun--22/survivor--2855/",
+        "has_pt": false,
+        "benefit_len": 72,
+        "description_len": 120
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/arachnid-rider-87",
+      "pk_guess": 87,
+      "labels": [
+        "Arachnid Rider"
+      ],
+      "races": [
+        "Drow [Races of Faerun]",
+        "Gray Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 2,
+      "quest": {
+        "id": 87,
+        "name": "Arachnid Rider",
+        "slug": "arachnid-rider",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/arachnid-rider--87/",
+        "has_pt": false,
+        "benefit_len": 165,
+        "description_len": 89
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/gift-of-tongues-1221",
+      "pk_guess": 1221,
+      "labels": [
+        "Gift of Tongues"
+      ],
+      "races": [
+        "Moon Elf [Races of Faerun]",
+        "Sun Elf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 2,
+      "quest": {
+        "id": 1221,
+        "name": "Gift of Tongues",
+        "slug": "gift-of-tongues",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/gift-of-tongues--1221/",
+        "has_pt": false,
+        "benefit_len": 287,
+        "description_len": 80
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/great-fortitude-1263",
+      "pk_guess": 1263,
+      "labels": [
+        "Great Fortitude"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]",
+        "Wemic [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 2,
+      "quest": {
+        "id": 1263,
+        "name": "Great Fortitude",
+        "slug": "great-fortitude",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/great-fortitude--1263/",
+        "has_pt": true,
+        "benefit_len": 50,
+        "description_len": 28
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/improved-initiative-1512",
+      "pk_guess": 1512,
+      "labels": [
+        "Improved Initiative"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]",
+        "Yuan-Ti (Pureblood) [Serpent Kingdoms]"
+      ],
+      "books": [
+        "Races of Faerun",
+        "Serpent Kingdoms"
+      ],
+      "race_count": 2,
+      "quest": {
+        "id": 1512,
+        "name": "Improved Initiative",
+        "slug": "improved-initiative",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/improved-initiative--1512/",
+        "has_pt": true,
+        "benefit_len": 40,
+        "description_len": 50
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/oral-history-2098",
+      "pk_guess": 2098,
+      "labels": [
+        "Oral History"
+      ],
+      "races": [
+        "Arctic Dwarf [Races of Faerun]",
+        "Shield Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 2,
+      "quest": {
+        "id": 2098,
+        "name": "Oral History",
+        "slug": "oral-history",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/oral-history--2098/",
+        "has_pt": false,
+        "benefit_len": 65,
+        "description_len": 159
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/endurance--863/",
+      "pk_guess": 863,
+      "labels": [
+        "Endurance"
+      ],
+      "races": [
+        "Frostblood Half-Orc [Dragon Magic]",
+        "Frostblood Orc [Dragon Magic]"
+      ],
+      "books": [
+        "Dragon Magic"
+      ],
+      "race_count": 2,
+      "quest": {
+        "id": 863,
+        "name": "Endurance",
+        "slug": "endurance",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/endurance--863/",
+        "has_pt": true,
+        "benefit_len": 753,
+        "description_len": 44
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/weapon-focus--3105/",
+      "pk_guess": 3105,
+      "labels": [
+        "Weapon Finesse (bite)",
+        "Weapon Focus",
+        "Weapon Focus (bite)",
+        "Weapon Focus (bite/claw)"
+      ],
+      "races": [
+        "Bugbear [Races of Faerun]",
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 2,
+      "quest": {
+        "id": 3105,
+        "name": "Weapon Focus",
+        "slug": "weapon-focus",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/weapon-focus--3105/",
+        "has_pt": true,
+        "benefit_len": 75,
+        "description_len": 327
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/rapid-swimming-2380",
+      "pk_guess": 2380,
+      "labels": [
+        "Rapid Swimming"
+      ],
+      "races": [
+        "Aquatic Elf [Races of Faerun]",
+        "Lizardfolk [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 2,
+      "quest": {
+        "id": 2380,
+        "name": "Rapid Swimming",
+        "slug": "rapid-swimming",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/rapid-swimming--2380/",
+        "has_pt": false,
+        "benefit_len": 37,
+        "description_len": 27
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/alertness-56",
+      "pk_guess": 56,
+      "labels": [
+        "Alertness",
+        "Alterness"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 56,
+        "name": "Alertness",
+        "slug": "alertness",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/alertness--56/",
+        "has_pt": true,
+        "benefit_len": 49,
+        "description_len": 29
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/azerblood-165",
+      "pk_guess": 165,
+      "labels": [
+        "Azerblood"
+      ],
+      "races": [
+        "Shield Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 165,
+        "name": "Azerblood",
+        "slug": "azerblood",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/azerblood--165/",
+        "has_pt": false,
+        "benefit_len": 157,
+        "description_len": 112
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/batrider-181",
+      "pk_guess": 181,
+      "labels": [
+        "Batrider"
+      ],
+      "races": [
+        "Shield Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 181,
+        "name": "Batrider",
+        "slug": "batrider",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/batrider--181/",
+        "has_pt": false,
+        "benefit_len": 67,
+        "description_len": 129
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/blooded-235",
+      "pk_guess": 235,
+      "labels": [
+        "Blooded"
+      ],
+      "races": [
+        "Ghostwise Halfling [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 235,
+        "name": "Blooded",
+        "slug": "blooded",
+        "rulebook": "Player's Guide to Faerûn",
+        "rulebook_id": 22,
+        "url": "/feats/players-guide-to-faerun--22/blooded--235/",
+        "has_pt": false,
+        "benefit_len": 198,
+        "description_len": 165
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/breathing-link-271",
+      "pk_guess": 271,
+      "labels": [
+        "Breathing Link"
+      ],
+      "races": [
+        "Aquatic Elf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 271,
+        "name": "Breathing Link",
+        "slug": "breathing-link",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/breathing-link--271/",
+        "has_pt": false,
+        "benefit_len": 632,
+        "description_len": 56
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/deepening-darkness-549",
+      "pk_guess": 549,
+      "labels": [
+        "Deepening Darkness"
+      ],
+      "races": [
+        "Drow [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 549,
+        "name": "Deepening Darkness",
+        "slug": "deepening-darkness",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/deepening-darkness--549/",
+        "has_pt": false,
+        "benefit_len": 399,
+        "description_len": 70
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/disentangler-632",
+      "pk_guess": 632,
+      "labels": [
+        "Disentangler"
+      ],
+      "races": [
+        "Wild Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 632,
+        "name": "Disentangler",
+        "slug": "disentangler",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/disentangler--632/",
+        "has_pt": false,
+        "benefit_len": 91,
+        "description_len": 95
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/dodge-681",
+      "pk_guess": 681,
+      "labels": [
+        "Dodge"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 681,
+        "name": "Dodge",
+        "slug": "dodge",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/dodge--681/",
+        "has_pt": true,
+        "benefit_len": 440,
+        "description_len": 31
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/drow-eyes-764",
+      "pk_guess": 764,
+      "labels": [
+        "Drow Eyes"
+      ],
+      "races": [
+        "Half-Drow [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 764,
+        "name": "Drow Eyes",
+        "slug": "drow-eyes",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/drow-eyes--764/",
+        "has_pt": false,
+        "benefit_len": 27,
+        "description_len": 82
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/endurance-863",
+      "pk_guess": 863,
+      "labels": [
+        "Endurance"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 863,
+        "name": "Endurance",
+        "slug": "endurance",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/endurance--863/",
+        "has_pt": true,
+        "benefit_len": 753,
+        "description_len": 44
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/forest-gnome-phantasist-1177",
+      "pk_guess": 1177,
+      "labels": [
+        "Forest Gnome Phantasist"
+      ],
+      "races": [
+        "Forest Gnome [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1177,
+        "name": "Forest Gnome Phantasist",
+        "slug": "forest-gnome-phantasist",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/forest-gnome-phantasist--1177/",
+        "has_pt": false,
+        "benefit_len": 169,
+        "description_len": 96
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/highborn-drow-1390",
+      "pk_guess": 1390,
+      "labels": [
+        "Highborn Drow"
+      ],
+      "races": [
+        "Drow [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1390,
+        "name": "Highborn Drow",
+        "slug": "highborn-drow",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/highborn-drow--1390/",
+        "has_pt": false,
+        "benefit_len": 139,
+        "description_len": 92
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/improved-flight-1493",
+      "pk_guess": 1493,
+      "labels": [
+        "Improved Flight"
+      ],
+      "races": [
+        "Avariel [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1493,
+        "name": "Improved Flight",
+        "slug": "improved-flight",
+        "rulebook": "Races of the Wild",
+        "rulebook_id": 84,
+        "url": "/feats/races-of-the-wild--84/improved-flight--1493/",
+        "has_pt": false,
+        "benefit_len": 169,
+        "description_len": 81
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/improved-levitation-1514",
+      "pk_guess": 1514,
+      "labels": [
+        "Improved Levitation"
+      ],
+      "races": [
+        "Drow [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1514,
+        "name": "Improved Levitation",
+        "slug": "improved-levitation",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/improved-levitation--1514/",
+        "has_pt": false,
+        "benefit_len": 886,
+        "description_len": 123
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/iron-mind-1686",
+      "pk_guess": 1686,
+      "labels": [
+        "Iron Mind"
+      ],
+      "races": [
+        "Gray Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1686,
+        "name": "Iron Mind",
+        "slug": "iron-mind",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/iron-mind--1686/",
+        "has_pt": false,
+        "benefit_len": 145,
+        "description_len": 150
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/jungle-stamina-1704",
+      "pk_guess": 1704,
+      "labels": [
+        "Jungle Stamina"
+      ],
+      "races": [
+        "Wild Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1704,
+        "name": "Jungle Stamina",
+        "slug": "jungle-stamina",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/jungle-stamina--1704/",
+        "has_pt": false,
+        "benefit_len": 95,
+        "description_len": 141
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/landwalker-1732",
+      "pk_guess": 1732,
+      "labels": [
+        "Landwalker"
+      ],
+      "races": [
+        "Aquatic Elf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1732,
+        "name": "Landwalker",
+        "slug": "landwalker",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/landwalker--1732/",
+        "has_pt": false,
+        "benefit_len": 196,
+        "description_len": 80
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/lolths-blessing-1784",
+      "pk_guess": 1784,
+      "labels": [
+        "Lolth’s Blessing"
+      ],
+      "races": [
+        "Drow [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1784,
+        "name": "Lolth's Blessing",
+        "slug": "lolths-blessing",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/lolths-blessing--1784/",
+        "has_pt": false,
+        "benefit_len": 168,
+        "description_len": 67
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/metallurgy-1930",
+      "pk_guess": 1930,
+      "labels": [
+        "Metallurgy"
+      ],
+      "races": [
+        "Gold Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1930,
+        "name": "Metallurgy",
+        "slug": "metallurgy",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/metallurgy--1930/",
+        "has_pt": false,
+        "benefit_len": 93,
+        "description_len": 131
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/monster-compendium-monsters-of-faerun--21/flyby-attack--1155/",
+      "pk_guess": 1155,
+      "labels": [
+        "Flyby Attack"
+      ],
+      "races": [
+        "Avariel [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1155,
+        "name": "Flyby Attack",
+        "slug": "flyby-attack",
+        "rulebook": "Monster Compendium: Monsters of Faerûn",
+        "rulebook_id": 21,
+        "url": "/feats/monster-compendium-monsters-of-faerun--21/flyby-attack--1155/",
+        "has_pt": false,
+        "benefit_len": 215,
+        "description_len": 36
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/monster-manual-ii--45/hover--1412/",
+      "pk_guess": 1412,
+      "labels": [
+        "Hover"
+      ],
+      "races": [
+        "Avariel [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1412,
+        "name": "Hover",
+        "slug": "hover",
+        "rulebook": "Monster Manual II",
+        "rulebook_id": 45,
+        "url": "/feats/monster-manual-ii--45/hover--1412/",
+        "has_pt": false,
+        "benefit_len": 864,
+        "description_len": 89
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/monster-manual-v35--5/flyby-attack--1153/",
+      "pk_guess": 1153,
+      "labels": [
+        "Flyby Attack"
+      ],
+      "races": [
+        "Kir-Lanan [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1153,
+        "name": "Flyby Attack",
+        "slug": "flyby-attack",
+        "rulebook": "Monster Manual v.3.5",
+        "rulebook_id": 5,
+        "url": "/feats/monster-manual-v35--5/flyby-attack--1153/",
+        "has_pt": false,
+        "benefit_len": 216,
+        "description_len": 49
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/multiattack-1997",
+      "pk_guess": 1997,
+      "labels": [
+        "Multiattack"
+      ],
+      "races": [
+        "Lizardfolk [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1997,
+        "name": "Multiattack",
+        "slug": "multiattack",
+        "rulebook": "Monster Manual v.3.5",
+        "rulebook_id": 5,
+        "url": "/feats/monster-manual-v35--5/multiattack--1997/",
+        "has_pt": true,
+        "benefit_len": 77,
+        "description_len": 76
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/players-handbook-30--106/expertise--3320/",
+      "pk_guess": 3320,
+      "labels": [
+        "Expertise"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 3320,
+        "name": "Expertise",
+        "slug": "expertise",
+        "rulebook": "Player's Handbook 3.0",
+        "rulebook_id": 106,
+        "url": "/feats/players-handbook-30--106/expertise--3320/",
+        "has_pt": false,
+        "benefit_len": 348,
+        "description_len": 73
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/combat-expertise--394/",
+      "pk_guess": 394,
+      "labels": [
+        "Combat Expertise"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 394,
+        "name": "Combat Expertise",
+        "slug": "combat-expertise",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/combat-expertise--394/",
+        "has_pt": true,
+        "benefit_len": 325,
+        "description_len": 74
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/dodge--681/",
+      "pk_guess": 681,
+      "labels": [
+        "Dodge"
+      ],
+      "races": [
+        "Yuan-Ti (Pureblood) [Serpent Kingdoms]"
+      ],
+      "books": [
+        "Serpent Kingdoms"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 681,
+        "name": "Dodge",
+        "slug": "dodge",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/dodge--681/",
+        "has_pt": true,
+        "benefit_len": 440,
+        "description_len": 31
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/improved-initiative--1512/",
+      "pk_guess": 1512,
+      "labels": [
+        "Improved Initiative"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1512,
+        "name": "Improved Initiative",
+        "slug": "improved-initiative",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/improved-initiative--1512/",
+        "has_pt": true,
+        "benefit_len": 40,
+        "description_len": 50
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/iron-will--1688/",
+      "pk_guess": 1688,
+      "labels": [
+        "Iron Will"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1688,
+        "name": "Iron Will",
+        "slug": "iron-will",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/iron-will--1688/",
+        "has_pt": false,
+        "benefit_len": 44,
+        "description_len": 37
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/skill-focus--2638/",
+      "pk_guess": 2638,
+      "labels": [
+        "Skill Focus"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2638,
+        "name": "Skill Focus",
+        "slug": "skill-focus",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/skill-focus--2638/",
+        "has_pt": false,
+        "benefit_len": 54,
+        "description_len": 80
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/spirited-charge--2733/",
+      "pk_guess": 2733,
+      "labels": [
+        "Spirited Charge"
+      ],
+      "races": [
+        "Wemic [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2733,
+        "name": "Spirited Charge",
+        "slug": "spirited-charge",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/spirited-charge--2733/",
+        "has_pt": false,
+        "benefit_len": 117,
+        "description_len": 55
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/stealthy--2765/",
+      "pk_guess": 2765,
+      "labels": [
+        "Stealthy"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2765,
+        "name": "Stealthy",
+        "slug": "stealthy",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/stealthy--2765/",
+        "has_pt": false,
+        "benefit_len": 63,
+        "description_len": 45
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/toughness--2948/",
+      "pk_guess": 2948,
+      "labels": [
+        "Toughness"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2948,
+        "name": "Toughness",
+        "slug": "toughness",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/toughness--2948/",
+        "has_pt": false,
+        "benefit_len": 23,
+        "description_len": 28
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/track--2952/",
+      "pk_guess": 2952,
+      "labels": [
+        "Track"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2952,
+        "name": "Track",
+        "slug": "track",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/track--2952/",
+        "has_pt": false,
+        "benefit_len": 2814,
+        "description_len": 83
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/players-handbook-v35--6/trample--2954/",
+      "pk_guess": 2954,
+      "labels": [
+        "Trample"
+      ],
+      "races": [
+        "Wemic [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2954,
+        "name": "Trample",
+        "slug": "trample",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/trample--2954/",
+        "has_pt": false,
+        "benefit_len": 259,
+        "description_len": 60
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/power-attack-2208",
+      "pk_guess": 2208,
+      "labels": [
+        "Power Attack"
+      ],
+      "races": [
+        "Dekanter Goblin [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2208,
+        "name": "Power Attack",
+        "slug": "power-attack",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/power-attack--2208/",
+        "has_pt": true,
+        "benefit_len": 292,
+        "description_len": 50
+      },
+      "status": "already"
+    },
+    {
+      "path": "/feats/races-of-stone--82/extra-silence--1035/",
+      "pk_guess": 1035,
+      "labels": [
+        "Extra Silence"
+      ],
+      "races": [
+        "Whisper Gnome [Races of Stone]"
+      ],
+      "books": [
+        "Races of Stone"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 1035,
+        "name": "Extra Silence",
+        "slug": "extra-silence",
+        "rulebook": "Races of Stone",
+        "rulebook_id": 82,
+        "url": "/feats/races-of-stone--82/extra-silence--1035/",
+        "has_pt": false,
+        "benefit_len": 110,
+        "description_len": 78
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/races-of-stone--82/silencing-strike--2624/",
+      "pk_guess": 2624,
+      "labels": [
+        "Silencing Strike"
+      ],
+      "races": [
+        "Whisper Gnome [Races of Stone]"
+      ],
+      "books": [
+        "Races of Stone"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2624,
+        "name": "Silencing Strike",
+        "slug": "silencing-strike",
+        "rulebook": "Races of Stone",
+        "rulebook_id": 82,
+        "url": "/feats/races-of-stone--82/silencing-strike--2624/",
+        "has_pt": false,
+        "benefit_len": 604,
+        "description_len": 70
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/rock-gnome-trickster-2466",
+      "pk_guess": 2466,
+      "labels": [
+        "Rock Gnome Trickster"
+      ],
+      "races": [
+        "Rock Gnome [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2466,
+        "name": "Rock Gnome Trickster",
+        "slug": "rock-gnome-trickster",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/rock-gnome-trickster--2466/",
+        "has_pt": false,
+        "benefit_len": 144,
+        "description_len": 71
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/run-2476",
+      "pk_guess": 2476,
+      "labels": [
+        "Run"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2476,
+        "name": "Run",
+        "slug": "run",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/run--2476/",
+        "has_pt": false,
+        "benefit_len": 385,
+        "description_len": 22
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/skyrider-2643",
+      "pk_guess": 2643,
+      "labels": [
+        "Skyrider"
+      ],
+      "races": [
+        "Gold Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2643,
+        "name": "Skyrider",
+        "slug": "skyrider",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/skyrider--2643/",
+        "has_pt": false,
+        "benefit_len": 69,
+        "description_len": 83
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/stoneblood-2780",
+      "pk_guess": 2780,
+      "labels": [
+        "Stoneblood"
+      ],
+      "races": [
+        "Urdunnir Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2780,
+        "name": "Stoneblood",
+        "slug": "stoneblood",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/stoneblood--2780/",
+        "has_pt": false,
+        "benefit_len": 84,
+        "description_len": 102
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/stonewalker-fist-2782",
+      "pk_guess": 2782,
+      "labels": [
+        "Stonewalker Fist"
+      ],
+      "races": [
+        "Urdunnir Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2782,
+        "name": "Stonewalker Fist",
+        "slug": "stonewalker-fist",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/stonewalker-fist--2782/",
+        "has_pt": false,
+        "benefit_len": 323,
+        "description_len": 117
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/summon-earth-elemental-2832",
+      "pk_guess": 2832,
+      "labels": [
+        "Summon Earth Elemental"
+      ],
+      "races": [
+        "Deep Gnome [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2832,
+        "name": "Summon Earth Elemental",
+        "slug": "summon-earth-elemental",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/summon-earth-elemental--2832/",
+        "has_pt": false,
+        "benefit_len": 831,
+        "description_len": 116
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/swarmfighting-2862",
+      "pk_guess": 2862,
+      "labels": [
+        "Swarmfighting"
+      ],
+      "races": [
+        "Arctic Dwarf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2862,
+        "name": "Swarmfighting",
+        "slug": "swarmfighting",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/swarmfighting--2862/",
+        "has_pt": false,
+        "benefit_len": 676,
+        "description_len": 140
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/track-2952",
+      "pk_guess": 2952,
+      "labels": [
+        "Track"
+      ],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 2952,
+        "name": "Track",
+        "slug": "track",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/track--2952/",
+        "has_pt": false,
+        "benefit_len": 2814,
+        "description_len": 83
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/water-adaptation-3093",
+      "pk_guess": 3093,
+      "labels": [
+        "Water Adaptation"
+      ],
+      "races": [
+        "Aquatic Half-Elf [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 3093,
+        "name": "Water Adaptation",
+        "slug": "water-adaptation",
+        "rulebook": "Races of Faerun",
+        "rulebook_id": 23,
+        "url": "/feats/races-of-faerun--23/water-adaptation--3093/",
+        "has_pt": false,
+        "benefit_len": 360,
+        "description_len": 109
+      },
+      "status": "translate-only"
+    },
+    {
+      "path": "/feats/weapon-focus-3105",
+      "pk_guess": 3105,
+      "labels": [
+        "Weapon Focus (claw)"
+      ],
+      "races": [
+        "Kir-Lanan [Races of Faerun]"
+      ],
+      "books": [
+        "Races of Faerun"
+      ],
+      "race_count": 1,
+      "quest": {
+        "id": 3105,
+        "name": "Weapon Focus",
+        "slug": "weapon-focus",
+        "rulebook": "Player's Handbook v.3.5",
+        "rulebook_id": 6,
+        "url": "/feats/players-handbook-v35--6/weapon-focus--3105/",
+        "has_pt": true,
+        "benefit_len": 75,
+        "description_len": 327
+      },
+      "status": "already"
+    }
+  ]
+}

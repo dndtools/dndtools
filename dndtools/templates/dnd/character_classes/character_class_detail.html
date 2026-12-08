@@ -1,35 +1,68 @@
 {% extends "dnd/character_classes/character_class_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
+{% load catalog_html %}
 
-{% block title %}{{ character_class.name }} &ndash; Class{% endblock %}
+{% block title %}{% localized character_class 'name' %} &ndash; {% translate 'Class' %}{% endblock %}
+{% block meta_description %}{% localized character_class 'name' %} · {% translate 'Class' %} · D&amp;D Tools{% endblock %}
 
 {% block breadcrumbs %}
-    &raquo; <a href="{% url 'character_class_list'  %}">Classes</a>
-    &raquo; <a href="{{ character_class.get_absolute_url }}">{{ character_class.name }}</a>
+    &raquo; <a href="{% url 'character_class_list'  %}">{% translate 'Classes' %}</a>
+    &raquo; <a href="{{ character_class.get_absolute_url }}">{% localized character_class 'name' %}</a>
 {% endblock %}
 
 {% block extra_link %}
   {{ block.super }}
-  {% if use_canonical_link %}
-  <link rel="canonical" href="{% url 'character_class_detail' character_class_slug=character_class.slug %}" />
+  {% if use_canonical_link and not translation_fallback %}
+  <link rel="canonical" href="{{ seo_origin }}{% url 'character_class_detail' character_class_slug=character_class.slug %}" />
   {% endif %}
 {% endblock %}
 
 {% block admin_edit %}
-    <a href="{% url 'admin:dnd_characterclass_change' character_class.id %}">EDIT</a>
+    <a href="{% url 'admin:dnd_characterclass_change' character_class.id %}">{% translate 'EDIT' %}</a>
 {% if selected_variant %}
-    <a href="{% url 'admin:dnd_characterclassvariant_change' selected_variant.id %}">EDIT VARIANT</a>
+    <a href="{% url 'admin:dnd_characterclassvariant_change' selected_variant.id %}">{% translate 'EDIT VARIANT' %}</a>
 {% endif %}
 {% endblock %}
 
 {% block content %}
 
-<h2>{{ character_class.name }}</h2>
+<h2>{% localized character_class 'name' %}</h2>
 {% if selected_variant %}
-<p>(<a href="{% url 'character_classes_in_rulebook' selected_variant.rulebook.slug selected_variant.rulebook.id %}">{{ selected_variant.rulebook.name }}</a> variant, p. {{ selected_variant.page }})</p>
+<p>(<a href="{% url 'character_classes_in_rulebook' selected_variant.rulebook.slug selected_variant.rulebook.id %}">{% localized selected_variant.rulebook 'name' %}</a> {% translate 'variant' %}, p. {{ selected_variant.page }})</p>
+{% endif %}
+
+{% if has_auras %}<p><a href="{% url 'supplemental_index' 'auras' %}?character_class={{ character_class.pk }}">{% translate 'Auras' %}</a></p>{% endif %}
+{% if power_navigation %}
+<nav aria-labelledby="class-powers">
+  <h3 id="class-powers">{% if power_levels %}{% translate 'Psionic powers' %}{% else %}{% translate 'Psionics' %}{% endif %}</h3>
+  {% if power_navigation.note %}<p>{{ power_navigation.note }}</p>{% endif %}
+  {% if power_levels %}
+  <ul class="class-power-levels">
+    {% for level, url in power_levels %}
+      <li><a href="{{ url }}">{% translate 'Level' %} {{ level }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+  {% if power_navigation.inherited %}<a href="{% url 'character_class_list' %}">{% translate 'Classes' %}</a>{% endif %}
+  {% if power_navigation.specialties %}
+    <h4>{% translate 'Psion specialties' %}</h4>
+    <ul class="class-power-levels">{% for key, label in power_navigation.specialties %}
+      <li><a href="{% url 'supplemental_index' 'psionics' %}?class_levels={{ character_class.pk }}&amp;specialty={{ key|urlencode }}">{{ label }}</a></li>
+    {% endfor %}</ul>
+  {% endif %}
+  {% if power_navigation.mantles %}
+    <details><summary>{% translate 'Mantles' %}</summary>
+    <ul>{% for key, label, rule, has_powers in power_navigation.mantles %}
+      <li>{% if rule %}<a href="{{ rule.get_absolute_url }}">{% localized_value rule 'name' %}</a>{% else %}{{ label }}{% endif %}{% if has_powers %} · <a href="{% url 'supplemental_index' 'psionics' %}?access={{ power_navigation.params.access }}&amp;mantle={{ key|urlencode }}" aria-label="{% blocktranslate with mantle=label %}Powers ({{ mantle }}){% endblocktranslate %}">{% translate 'Psionic powers' %}</a>{% endif %}</li>
+    {% endfor %}</ul></details>
+  {% endif %}
+  {% if selected_variant %}<p><a href="{% url 'feats_in_rulebook' selected_variant.rulebook.slug selected_variant.rulebook.pk %}">{% translate 'Feats in this book' %}</a></p>{% endif %}
+</nav>
 {% endif %}
 
 <div class="nice-textile">
-{{ character_class.short_description_html|safe }}
+{{ character_class.short_description_html|safe_catalog_html }}
 </div>
 
 {% if selected_variant %}
@@ -40,27 +73,29 @@
 {% endif %}
 
 {% if other_variants %}
-<h3>Also appears in</h3>
+<h3>{% translate 'Also appears in' %}</h3>
   <ol>
   {% for variant in other_variants %}
-    <li><a href="{{ variant.get_absolute_url }}">{{ variant.rulebook.name }}</a></li>
+    <li><a href="{{ variant.get_absolute_url }}">{% localized variant.rulebook 'name' %}</a></li>
   {% endfor %}
   </ol>
 {% endif %}
 
-<h3>Spells for {{ character_class.name }}</h3>
+{% if not power_navigation %}
+<h3>{% translate 'Spells for' %} {% localized character_class 'name' %}</h3>
 
 <ul>
-  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=0 %}">Level 0</a></li>
-  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=1 %}">Level 1</a></li>
-  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=2 %}">Level 2</a></li>
-  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=3 %}">Level 3</a></li>
-  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=4 %}">Level 4</a></li>
-  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=5 %}">Level 5</a></li>
-  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=6 %}">Level 6</a></li>
-  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=7 %}">Level 7</a></li>
-  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=8 %}">Level 8</a></li>
-  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=9 %}">Level 9</a></li>
+  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=0 %}">{% translate 'Level' %} 0</a></li>
+  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=1 %}">{% translate 'Level' %} 1</a></li>
+  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=2 %}">{% translate 'Level' %} 2</a></li>
+  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=3 %}">{% translate 'Level' %} 3</a></li>
+  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=4 %}">{% translate 'Level' %} 4</a></li>
+  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=5 %}">{% translate 'Level' %} 5</a></li>
+  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=6 %}">{% translate 'Level' %} 6</a></li>
+  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=7 %}">{% translate 'Level' %} 7</a></li>
+  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=8 %}">{% translate 'Level' %} 8</a></li>
+  <li><a href="{% url 'character_class_spells' character_class_slug=character_class.slug level=9 %}">{% translate 'Level' %} 9</a></li>
 </ul>
+{% endif %}
 
 {% endblock %}

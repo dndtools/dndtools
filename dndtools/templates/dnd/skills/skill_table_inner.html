@@ -1,17 +1,20 @@
+{% load catalog_i18n %}
+{% load catalog_sort %}
+{% load i18n %}
 {# inner table is used if no pagination is required #}
 {% load custom_filters %}
 
-<table {% if nostyle %}{% else %}class="common"{% endif %}>
+<table tabindex="0" {% if nostyle %}{% else %}class="common catalog-sortable"{% endif %}>
 <tr>
-  <th>Skill name</th>
-  <th>Key ability</th>
-  <th>Trained only</th>
-  <th>Armor check penalty</th>
+  {% sortable_header paginator 'name' 'Skill name' %}
+  {% sortable_header paginator 'ability' 'Key ability' %}
+  {% sortable_header paginator 'trained' 'Trained only' %}
+  {% sortable_header paginator 'armor' 'Armor check penalty' %}
 </tr>
     {% for skill in skill_list %}
         <tr>
-            <td><a href="{{ skill.get_absolute_url }}">{{ skill.name }}</a></td>
-            <td>{{ skill.base_skill }}</td>
+            <td><a href="{{ skill.get_absolute_url }}">{% localized skill 'name' %}</a></td>
+            <td>{% localized_value skill 'base_skill' %}</td>
             <td>{{ skill.trained_only|boolean_as_img }}</td>
             <td>{{ skill.armor_check_penalty|boolean_as_img }}</td>
         </tr>

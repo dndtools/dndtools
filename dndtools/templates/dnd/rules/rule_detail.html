@@ -1,30 +1,34 @@
 {% extends "dnd/rules/rule_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
+{% load catalog_html %}
 
 {% block extra_link %}
-    {% if use_canonical_link %}
-        <link rel="canonical" href="{% url 'rule_detail' rule_slug=rule.slug %}" />
+    {% if use_canonical_link and not translation_fallback %}
+        <link rel="canonical" href="{{ seo_origin }}{% url 'rule_detail' rule_slug=rule.slug %}" />
     {% endif %}
     {{ feat_paginator.print_rel_prev_next }}
     {{ block.super }}
 {% endblock %}
-{% block title %}{{ rule.name }} &ndash; Rules{% endblock %}
+{% block title %}{% localized rule 'name' %} &ndash; Rules{% endblock %}
 
 {% block breadcrumbs %}
-    &raquo; <a href="{% url 'rule_list' %}">Rules</a>
-    &raquo; <a href="{{ rule.get_absolute_url }}">{{ rule.name }}</a>
+    &raquo; <a href="{% url 'rule_list' %}">{% translate 'Rules' %}</a>
+    &raquo; <a href="{{ rule.get_absolute_url }}">{% localized rule 'name' %}</a>
 {% endblock %}
 
 
 {% block admin_edit %}
-    <a href="{% url 'admin:dnd_rule_change' rule.id %}">EDIT</a>
+    <a href="{% url 'admin:dnd_rule_change' rule.id %}">{% translate 'EDIT' %}</a>
 {% endblock %}
 
 {% block content %}
 
-    <h2>{{ rule.name }}</h2>
-    (<a href="{{ rulebook.get_absolute_url }}">{{ rulebook.name }}</a>{% if rule.page_from %},  p. {{ rule.page_from }}{% if rule.page_to %}&mdash;{{ rule.page_to }}{% endif %}{% endif %})
+    <h2>{% localized rule 'name' %}</h2>
+    (<a href="{{ rulebook.get_absolute_url }}">{% localized rulebook 'name' %}</a>{% if rule.page_from %},  p. {{ rule.page_from }}{% if rule.page_to %}&mdash;{{ rule.page_to }}{% endif %}{% endif %})
+    {% if mantle_powers_url %}<p><a href="{{ mantle_powers_url }}">{% translate 'Powers of this mantle' %}</a></p>{% endif %}
 	<div class="nice-textile">
-    {{ rule.body_html|safe }}
+    {{ rule.body_html|safe_catalog_html }}
 	</div>
 
 {% endblock %}

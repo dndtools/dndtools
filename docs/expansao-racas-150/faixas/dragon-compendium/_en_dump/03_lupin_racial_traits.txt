@@ -1,0 +1,29 @@
+* *Monstrous Humanoid:* As monstrous humanoids, lupins are immune to spells that only affect humanoids, such as _charm person_ and _hold person._
+
+* *Medium:* As Medium creatures, lupins have no special bonuses or penalties due to size.
+
+* Lupin base land speed is 30 feet.
+
+* *Darkvision:* Lupins can see in the dark up to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and lupins can function just fine with no light at all.
+
+* *Acute Sense of Smell:* In many ways, a lupin’s acute sense of smell works like the scent ability but without the automatic nature of scent. A lupin’s nose allows it to locate and identify certain races and creatures by their smell, and to aid it in tracking.
+
+A lupin automatically gets to attempt a DC 10 Wisdom check to detect a lycanthrope within 30 feet, regardless of what form the creature takes. If the lycanthrope is upwind, the range at which a lupin can detect it doubles. If it is downwind, the range is halved.
+
+A lupin has a better ability to detect and distinguish the scents of creatures than a human. This gives the lupin a +5 racial bonus on Spot checks made to oppose a known individual’s Disguise check if the individual comes within 5 feet.
+
+A lupin within 5 feet of an invisible or hidden creature is entitled to a DC 10 Wisdom check as a free action to pinpoint that creature.
+
+A lupin gains a +2 racial bonus on all Survival checks made to follow tracks. Lupins can’t track by smell alone, but the olfactory clues they find aid their tracking techniques.
+
+* Lupins take a -2 penalty on all saving throws against attacks based on odor (such as a stinking cloud spell or a ghast’s stench).
+
+* *Expert Rider:* Lupins always consider Ride a class skill, and they gain a +2 bonus on all Ride checks. Lupins rely on strong mounts while making their yearly nomadic movements, and even settled lupins purchase a horse as soon as they can.
+
+* +1 bonus on attack rolls and damage rolls against werewolves. As soon as they are weaned, lupins begin learning techniques to fight their ancient foes.
+
+* +2 bonus on Listen checks: Lupins have a keen sense of hearing.
+
+* *Automatic Languages:* Common and Lupin. Bonus languages: Elven, Gnoll, Gnome, Goblin, Halfling, and Sylvan. Lupins tend to learn the languages of both their enemies and their friends.
+
+* *Favored Class:* Ranger. A multiclass lupin’s ranger class does not count when determining whether he takes an experience point penalty for multiclassing. The lupins’ keen senses make them natural trackers. Lupin rangers may choose humanoid (shapechanger) as a favored enemy.

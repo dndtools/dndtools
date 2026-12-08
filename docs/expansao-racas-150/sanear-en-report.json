@@ -1,0 +1,194 @@
+[
+  {
+    "file": "book-of-exalted-deeds",
+    "rows": 1,
+    "footers_stripped": 1,
+    "la_fixed": 0,
+    "src_fixed": 1,
+    "span_cleaned": 1
+  },
+  {
+    "file": "book-of-vile-darkness",
+    "rows": 2,
+    "footers_stripped": 2,
+    "la_fixed": 0,
+    "src_fixed": 2,
+    "span_cleaned": 0
+  },
+  {
+    "file": "dragon-compendium",
+    "rows": 5,
+    "footers_stripped": 5,
+    "la_fixed": 3,
+    "src_fixed": 5,
+    "span_cleaned": 1
+  },
+  {
+    "file": "dragon-magic",
+    "rows": 12,
+    "footers_stripped": 12,
+    "la_fixed": 0,
+    "src_fixed": 12,
+    "span_cleaned": 0
+  },
+  {
+    "file": "drow-of-the-underdark",
+    "rows": 1,
+    "footers_stripped": 1,
+    "la_fixed": 0,
+    "src_fixed": 1,
+    "span_cleaned": 0
+  },
+  {
+    "file": "eberron-campaign-setting",
+    "rows": 1,
+    "footers_stripped": 1,
+    "la_fixed": 0,
+    "src_fixed": 1,
+    "span_cleaned": 0
+  },
+  {
+    "file": "forgotten-realms-campaign-setting",
+    "rows": 23,
+    "footers_stripped": 22,
+    "la_fixed": 0,
+    "src_fixed": 22,
+    "span_cleaned": 1
+  },
+  {
+    "file": "magic-of-incarnum",
+    "rows": 1,
+    "footers_stripped": 1,
+    "la_fixed": 0,
+    "src_fixed": 1,
+    "span_cleaned": 0
+  },
+  {
+    "file": "monster-manual",
+    "rows": 3,
+    "footers_stripped": 3,
+    "la_fixed": 0,
+    "src_fixed": 3,
+    "span_cleaned": 0
+  },
+  {
+    "file": "monster-manual-iii",
+    "rows": 2,
+    "footers_stripped": 2,
+    "la_fixed": 1,
+    "src_fixed": 2,
+    "span_cleaned": 0
+  },
+  {
+    "file": "monster-manual-v-3-5",
+    "rows": 6,
+    "footers_stripped": 6,
+    "la_fixed": 0,
+    "src_fixed": 6,
+    "span_cleaned": 0
+  },
+  {
+    "file": "oriental-adventures",
+    "rows": 7,
+    "footers_stripped": 7,
+    "la_fixed": 0,
+    "src_fixed": 6,
+    "span_cleaned": 0
+  },
+  {
+    "file": "player-s-handbook-v-3-5",
+    "rows": 7,
+    "footers_stripped": 7,
+    "la_fixed": 0,
+    "src_fixed": 7,
+    "span_cleaned": 1
+  },
+  {
+    "file": "races-of-destiny",
+    "rows": 10,
+    "footers_stripped": 10,
+    "la_fixed": 1,
+    "src_fixed": 10,
+    "span_cleaned": 0
+  },
+  {
+    "file": "races-of-eberron",
+    "rows": 1,
+    "footers_stripped": 1,
+    "la_fixed": 0,
+    "src_fixed": 1,
+    "span_cleaned": 0
+  },
+  {
+    "file": "races-of-faerun",
+    "rows": 35,
+    "footers_stripped": 35,
+    "la_fixed": 14,
+    "src_fixed": 35,
+    "span_cleaned": 3
+  },
+  {
+    "file": "races-of-stone",
+    "rows": 6,
+    "footers_stripped": 6,
+    "la_fixed": 0,
+    "src_fixed": 6,
+    "span_cleaned": 0
+  },
+  {
+    "file": "races-of-the-dragon",
+    "rows": 3,
+    "footers_stripped": 3,
+    "la_fixed": 0,
+    "src_fixed": 3,
+    "span_cleaned": 0
+  },
+  {
+    "file": "races-of-the-wild",
+    "rows": 5,
+    "footers_stripped": 5,
+    "la_fixed": 0,
+    "src_fixed": 5,
+    "span_cleaned": 1
+  },
+  {
+    "file": "sandstorm",
+    "rows": 5,
+    "footers_stripped": 5,
+    "la_fixed": 0,
+    "src_fixed": 5,
+    "span_cleaned": 0
+  },
+  {
+    "file": "savage-species",
+    "rows": 2,
+    "footers_stripped": 2,
+    "la_fixed": 0,
+    "src_fixed": 2,
+    "span_cleaned": 0
+  },
+  {
+    "file": "serpent-kingdoms",
+    "rows": 3,
+    "footers_stripped": 3,
+    "la_fixed": 0,
+    "src_fixed": 3,
+    "span_cleaned": 0
+  },
+  {
+    "file": "stormwrack",
+    "rows": 8,
+    "footers_stripped": 8,
+    "la_fixed": 0,
+    "src_fixed": 8,
+    "span_cleaned": 1
+  },
+  {
+    "file": "underdark",
+    "rows": 1,
+    "footers_stripped": 1,
+    "la_fixed": 0,
+    "src_fixed": 1,
+    "span_cleaned": 0
+  }
+]

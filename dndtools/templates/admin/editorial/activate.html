@@ -1,0 +1,9 @@
+{% extends 'admin/base_site.html' %}
+{% load i18n %}
+{% block content %}
+<p>{% translate "Cloudflare Access identity" %}: {{ email }}.</p>
+{% if expired %}<p>{% translate "This invitation has expired. Ask the project owner to resend it." %}</p>{% else %}
+<p>{% translate "Enter the one-time code sent by D&D Tools to this email. The Cloudflare login code is separate. Future visits use your Cloudflare identity and MFA." %}</p>
+<form method="post">{% csrf_token %}{{ form.as_p }}<button type="submit" class="button default">{% translate "Activate account" %}</button></form>
+{% endif %}
+{% endblock %}

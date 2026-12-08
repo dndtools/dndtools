@@ -8,9 +8,16 @@
 
 # Virtual environment
 env
+.venv
 
 # SQLite database
 *.sqlite
+*.sqlite*.bak
+*.db
+*.sql
+*.sql.gz
+*.dump
+/dndtools/static/media/
 
 # Binaries #
 ############
@@ -21,3 +28,12 @@ env
 /dndtools/_schema-migration-2-migrate.bat
 /dndtools/static/media/race/*.jpg
 /dndtools/dndproject/local.py
+.env
+/dndtools/collected_static/
+
+# Private phpBB runtime files (the public extension ZIPs live in forum-lab/vendor).
+/forum-lab/config.php
+/forum-lab/store/
+/forum-lab/files/
+/forum-lab/cache/
+/forum-lab/images/avatars/upload/

@@ -1,0 +1,21 @@
+services:
+    dndtools.discussions.controller:
+        class: dndtools\discussions\controller\record_controller
+        arguments: ['@auth', '@dbal.conn', '@controller.helper', '@template', '@user', '%tables.dndtools.record_topics%']
+    dndtools.discussions.listener:
+        class: dndtools\discussions\event\posting_listener
+        arguments: ['@auth', '@dbal.conn', '@request', '@template', '@user', '%tables.dndtools.record_topics%', '%core.root_path%']
+        tags:
+            - { name: event.listener }
+    dndtools.discussions.collections:
+        class: dndtools\discussions\controller\collection_controller
+        arguments: ['@dbal.conn', '@controller.helper', '@request', '@template', '@user', '@cache.driver', '%tables.dndtools.collections%', '%tables.dndtools.collection_items%']
+    dndtools.discussions.collection_cleanup:
+        class: dndtools\discussions\event\collection_cleanup_listener
+        arguments: ['@dbal.conn', '%tables.dndtools.collections%', '%tables.dndtools.collection_items%']
+        tags:
+            - { name: event.listener }
+parameters:
+    tables.dndtools.record_topics: '%core.table_prefix%dnd_record_topics'
+    tables.dndtools.collections: '%core.table_prefix%dnd_collections'
+    tables.dndtools.collection_items: '%core.table_prefix%dnd_collection_items'

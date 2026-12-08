@@ -1,0 +1,1984 @@
+{
+  "kind": "Feat",
+  "mode": "translate-only",
+  "count": 49,
+  "note": "Feats linked from the 150 races; EN already on Quest; local PT pending review",
+  "rows": [
+    {
+      "pk": 78,
+      "name": "Animal Friends",
+      "slug": "animal-friends",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 161,
+      "url": "/feats/races-of-faerun--23/animal-friends--78/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Animal Friends",
+        "description": "Your ability to speak with animals has allowed you to befriend an animal as a permanent ally.",
+        "benefit": "You gain up to 2 HD of animal friends, just as if you had cast animal friendship with a caster level of 1st. The animals befriended must be native to the area around your home. If these animal friends are lost, you may replace them after one month.",
+        "special": "You may take this feat multiple times. Each time you take it, you gain another 2 HD of animal friends. These HD do not stack with any previous times you took this feat; therefore you cannot have an animal companion with more than 2 HD."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 96,
+          "text": "Gnome",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Deep Gnome [Races of Faerun]",
+        "Forest Gnome [Races of Faerun]",
+        "Rock Gnome [Races of Faerun]"
+      ],
+      "labels": [
+        "Animal Friend",
+        "Animal Friends"
+      ],
+      "source_paths": [
+        "/feats/animal-friends-78"
+      ]
+    },
+    {
+      "pk": 87,
+      "name": "Arachnid Rider",
+      "slug": "arachnid-rider",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 161,
+      "url": "/feats/races-of-faerun--23/arachnid-rider--87/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Arachnid Rider",
+        "description": "You are trained in the art of employing spiders as steeds. Regions: Drow elf, gray dwarf.",
+        "benefit": "You receive a +2 bonus on all Handle Animal and Ride (any arachnid) checks. You may use the Handle Animal skill to affect monstrous spiders of Large size or smaller."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Drow [Races of Faerun]",
+        "Gray Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Arachnid Rider"
+      ],
+      "source_paths": [
+        "/feats/arachnid-rider-87"
+      ]
+    },
+    {
+      "pk": 165,
+      "name": "Azerblood",
+      "slug": "azerblood",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 161,
+      "url": "/feats/races-of-faerun--23/azerblood--165/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Azerblood",
+        "description": "once ruled the Adamant Kingdom of Xothaerin beneath western Amn. The blood of the azer runs thick in your veins.",
+        "benefit": "You receive a +4 bonus on saving throws against fire effects. You also receive a +1 bonus on Craft (armorsmithing, blacksmithing, and weaponsmithing) checks."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 252,
+          "text": "shield dwarf",
+          "has_pt": false
+        },
+        {
+          "pk": 251,
+          "text": "Shield dwarf. Regions: Amn",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Shield Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Azerblood"
+      ],
+      "source_paths": [
+        "/feats/azerblood-165"
+      ]
+    },
+    {
+      "pk": 181,
+      "name": "Batrider",
+      "slug": "batrider",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 161,
+      "url": "/feats/races-of-faerun--23/batrider--181/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Batrider",
+        "description": "You are highly skilled in the art of flying dire bats, a common form of transportation among the shield dwarves of the Far Hills.",
+        "benefit": "You receive a +2 bonus on Handle Animal and Ride (dire bat) checks."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 274,
+          "text": "Ride (dire bat) skill. REGION: Shield dwarf",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Shield Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Batrider"
+      ],
+      "source_paths": [
+        "/feats/batrider-181"
+      ]
+    },
+    {
+      "pk": 224,
+      "name": "Blind-Fight",
+      "slug": "blind-fight",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 89,
+      "url": "/feats/players-handbook-v35--6/blind-fight--224/",
+      "categories": [
+        "Fighter Bonus Feat",
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special",
+        "normal"
+      ],
+      "en": {
+        "name": "Blind-Fight",
+        "description": "You know how to fight in melee without being able to see your foes.",
+        "benefit": "In melee, every time you miss because of concealment, you can reroll your miss chance percentile roll one time to see if you actually hit (see Concealment, page 152). An invisible attacker gets no advantages related to hitting you in melee. That is, you don't lose your Dexterity bonus to Armor Class, and the attacker doesn't get the usual +2 bonus for being invisible (see Table 8-5: Attack Roll Modifiers and Table 8-6: Armor Class Modifiers, page 151). The invisible attacker's bonuses do still apply for ranged attacks, however. You take only half the usual penalty to speed for being unable to see. Darkness and poor visibility in general reduces your speed to three-quarters normal, instead of one-half (see Table 9-4: Hampered Movement, page 163).",
+        "special": "The Blind-Fight feat is of no use against a character who is the subject of a blink spell (see page 206). A fighter may select Blind-Fight as one of his fighter bonus feats (see page 38).",
+        "normal": "Regular attack roll modifiers for invisible attackers trying to hit you (see Table 8-5: Attack Roll Modifiers, page 151) apply, and you lose your Dexterity bonus to AC. The speed reduction for darkness and poor visibility (see Table 9-4: Hampered Movement, page 163) also applies."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Yuan-Ti (Pureblood) [Monster Manual]",
+        "Yuan-Ti (Pureblood) [Races of Faerun]",
+        "Yuan-Ti (Pureblood) [Serpent Kingdoms]"
+      ],
+      "labels": [
+        "Blind-Fight"
+      ],
+      "source_paths": [
+        "/feats/players-handbook-v35--6/blind-fight--224/"
+      ]
+    },
+    {
+      "pk": 235,
+      "name": "Blooded",
+      "slug": "blooded",
+      "rulebook": "Player's Guide to Faerûn",
+      "rulebook_id": 22,
+      "page": 35,
+      "url": "/feats/players-guide-to-faerun--22/blooded--235/",
+      "categories": [
+        "Regional"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Blooded",
+        "description": "You know what it means to fi ght for your life, and you understand the value of quick wits and quicker reactions when blades are bared and deadly spells are chanted.",
+        "benefit": "You get a +2 bonus on initiative checks and a +2 bonus on Spot checks. You cannot become shaken, and you ignore the effects of the shaken condition. However, you can still be frightened or panicked.",
+        "special": "You may select this feat only as a 1st-level character. You may have only one regional feat."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 358,
+          "text": "Centaur (the Plateau of Thay)",
+          "has_pt": false
+        },
+        {
+          "pk": 359,
+          "text": "dwarf (Underdark [Earthroot])",
+          "has_pt": false
+        },
+        {
+          "pk": 360,
+          "text": "elf (Cormanthor Drow, the Inner S ea, Menzoberranyr, or the Outer Sea)",
+          "has_pt": false
+        },
+        {
+          "pk": 361,
+          "text": "gnoll (the Plateau of Thay)",
+          "has_pt": false
+        },
+        {
+          "pk": 362,
+          "text": "grimlock (Underdark [Reeshov])",
+          "has_pt": false
+        },
+        {
+          "pk": 363,
+          "text": "halfl ing (the Chondalwood)",
+          "has_pt": false
+        },
+        {
+          "pk": 364,
+          "text": "human (the Dalelands, the N elanther I sles, S ilverymoon, o r Tethyr)",
+          "has_pt": false
+        },
+        {
+          "pk": 365,
+          "text": "o r o rc (Underdark [Northdark] or Vaasa)",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Ghostwise Halfling [Races of Faerun]"
+      ],
+      "labels": [
+        "Blooded"
+      ],
+      "source_paths": [
+        "/feats/blooded-235"
+      ]
+    },
+    {
+      "pk": 271,
+      "name": "Breathing Link",
+      "slug": "breathing-link",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 161,
+      "url": "/feats/races-of-faerun--23/breathing-link--271/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Breathing Link",
+        "description": "You can allow a person adjacent to you to breathe water.",
+        "benefit": "As a free action on your turn, you may select one creature within 5 feet of you and give that creature the ability to breathe water as easily as you do. This supernatural ability renews automatically for that creature until you direct the ability to another creature or withdraw your power from it (a free action). The creature's ability to breathe water ends immediately if you are separated by more than 5 feet or if you die, at which point the creature begins to drown if it is still underwater. This ability does not hamper the creature's ability to breathe air, nor does it change the creature's ability (or inability) to swim.",
+        "special": "You may select this feat more than once. Each time you take this feat, you may affect an additional creature with this ability. All such creatures need to remain within 5 feet of you (not each other). If one creature exceeds the range of this ability, it has no effect on the other creatures you are helping."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 420,
+          "text": "aquatic elf or water genasi",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Aquatic Elf [Races of Faerun]"
+      ],
+      "labels": [
+        "Breathing Link"
+      ],
+      "source_paths": [
+        "/feats/breathing-link-271"
+      ]
+    },
+    {
+      "pk": 520,
+      "name": "Daylight Adaptation",
+      "slug": "daylight-adaptation",
+      "rulebook": "Player's Guide to Faerûn",
+      "rulebook_id": 22,
+      "page": 37,
+      "url": "/feats/players-guide-to-faerun--22/daylight-adaptation--520/",
+      "categories": [
+        "Regional"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Daylight Adaptation",
+        "description": "You have accustomed yourself to the painful sunlight of the surface world.",
+        "benefit": "Unlike other members of your race, you are not dazzled or blinded by exposure to bright light or sunlight. However, spells or effects that affect all creatures regardless of race, such as a sunbeam or sunburst spell, still affect you normally.",
+        "special": "You may select this feat only as a 1st-level character. You may have only one regional feat."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 5265,
+          "text": "Dwarf (Underdark [Northdark]), elf (Cormanthor Drow), kuo-toa (Underdark [Sloopdilmonpolop]), or orc (Chessenta, the Hordelands, the North, or Thesk)",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Gray Orc [Races of Faerun]",
+        "Mountain Orc [Races of Faerun]",
+        "Orog [Races of Faerun]"
+      ],
+      "labels": [
+        "Daylight Adaptation"
+      ],
+      "source_paths": [
+        "/feats/daylight-adaptation-520"
+      ]
+    },
+    {
+      "pk": 549,
+      "name": "Deepening Darkness",
+      "slug": "deepening-darkness",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 162,
+      "url": "/feats/races-of-faerun--23/deepening-darkness--549/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Deepening Darkness",
+        "description": "Your inherent ability to create darkness is more powerful than normal.",
+        "benefit": "The darkness you create with your racial ability is treated as deeper darkness for the purpose of countering or being countered by spells such as daylight. All other effects (duration, area of darkness, and so on) are as the darkness spell. You can use your darkness ability two additional times per day, so if you normally could use darkness as a spell-like ability 1/day, you can now use it 3/day."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 870,
+          "text": "Able to create darkness as a racial ability",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Drow [Races of Faerun]"
+      ],
+      "labels": [
+        "Deepening Darkness"
+      ],
+      "source_paths": [
+        "/feats/deepening-darkness-549"
+      ]
+    },
+    {
+      "pk": 632,
+      "name": "Disentangler",
+      "slug": "disentangler",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 162,
+      "url": "/feats/races-of-faerun--23/disentangler--632/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Disentangler",
+        "description": "Thanks to the teachings of Thard Harr, you have practiced evading the attacks of jungle plants.",
+        "benefit": "You receive a +2 bonus on all Escape Artist checks and a +2 bonus on opposed grapple checks"
+      },
+      "text_prerequisites": [
+        {
+          "pk": 1002,
+          "text": "wild dwarf",
+          "has_pt": false
+        },
+        {
+          "pk": 1001,
+          "text": "Wild dwarf. Regions: Chult",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Wild Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Disentangler"
+      ],
+      "source_paths": [
+        "/feats/disentangler-632"
+      ]
+    },
+    {
+      "pk": 764,
+      "name": "Drow Eyes",
+      "slug": "drow-eyes",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 162,
+      "url": "/feats/races-of-faerun--23/drow-eyes--764/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "normal"
+      ],
+      "en": {
+        "name": "Drow Eyes",
+        "description": "You have trained your eyes to see in the dark as well as your full drow ancestors.",
+        "benefit": "You gain darkvision 120 ft.",
+        "normal": "A half-drow normally has darkvision 60 ft."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 1225,
+          "text": "Half-drow elf",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Half-Drow [Races of Faerun]"
+      ],
+      "labels": [
+        "Drow Eyes"
+      ],
+      "source_paths": [
+        "/feats/drow-eyes-764"
+      ]
+    },
+    {
+      "pk": 3320,
+      "name": "Expertise",
+      "slug": "expertise",
+      "rulebook": "Player's Handbook 3.0",
+      "rulebook_id": 106,
+      "page": null,
+      "url": "/feats/players-handbook-30--106/expertise--3320/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "normal"
+      ],
+      "en": {
+        "name": "Expertise",
+        "description": "You are trained at using your combat skill for defense as well as offense",
+        "benefit": "When you use the attack action or full attack action in melee, you can take a penalty of as much as -5 on your attack and add the same number (up to +5) to your Armor Class.\n\nThis number may not exceed your base attack bonus.\n\nThe changes to attack rolls and Armor Class last until your next action.\n\nThe bonus to your Armor Class is a dodge bonus.",
+        "normal": "A character not capable of the Expertise feat can fight defensively while using the attack or full attack action to take a -4 penalty on attacks and gain a +2 dodge bonus to Armor Class."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Yuan-Ti (Pureblood) [Races of Faerun]"
+      ],
+      "labels": [
+        "Expertise"
+      ],
+      "source_paths": [
+        "/feats/players-handbook-30--106/expertise--3320/"
+      ]
+    },
+    {
+      "pk": 1035,
+      "name": "Extra Silence",
+      "slug": "extra-silence",
+      "rulebook": "Races of Stone",
+      "rulebook_id": 82,
+      "page": 139,
+      "url": "/feats/races-of-stone--82/extra-silence--1035/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special",
+        "normal"
+      ],
+      "en": {
+        "name": "Extra Silence",
+        "description": "You can generate a fi eld of silence more often than other whisper gnomes can.",
+        "benefit": "You can use your racial silence spell-like ability a number of times per day equal to 3 + your Charisma bonus.",
+        "special": "You can take this feat more than once. Each time you take it after the fi rst, you gain three additional uses of your silence ability per day.",
+        "normal": "A whisper gnome can normally use his silence spell-like ability once per day."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 1653,
+          "text": "Whisper gnome",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Whisper Gnome [Races of Stone]"
+      ],
+      "labels": [
+        "Extra Silence"
+      ],
+      "source_paths": [
+        "/feats/races-of-stone--82/extra-silence--1035/"
+      ]
+    },
+    {
+      "pk": 1155,
+      "name": "Flyby Attack",
+      "slug": "flyby-attack",
+      "rulebook": "Monster Compendium: Monsters of Faerûn",
+      "rulebook_id": 21,
+      "page": 9,
+      "url": "/feats/monster-compendium-monsters-of-faerun--21/flyby-attack--1155/",
+      "categories": [
+        "Monster"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "normal"
+      ],
+      "en": {
+        "name": "Flyby Attack",
+        "description": "The creature can attack on the wing.",
+        "benefit": "When flying, the creature can take a move action (including a dive) and another partial action at any point during the move. The creature cannot take a second move action during a round when it makes a flyby attack.",
+        "normal": "Without this feat, the creature takes a partial action either before or after its move."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 1866,
+          "text": "Fly speed",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Avariel [Races of Faerun]"
+      ],
+      "labels": [
+        "Flyby Attack"
+      ],
+      "source_paths": [
+        "/feats/monster-compendium-monsters-of-faerun--21/flyby-attack--1155/"
+      ]
+    },
+    {
+      "pk": 1153,
+      "name": "Flyby Attack",
+      "slug": "flyby-attack",
+      "rulebook": "Monster Manual v.3.5",
+      "rulebook_id": 5,
+      "page": 303,
+      "url": "/feats/monster-manual-v35--5/flyby-attack--1153/",
+      "categories": [
+        "Monster"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "normal"
+      ],
+      "en": {
+        "name": "Flyby Attack",
+        "description": "A creature with this feat can attack on the wing.",
+        "benefit": "When flying, the creature can take a move action (including a dive) and another standard action at any point during the move. The creature cannot take a second move action during a round when it makes a flyby attack.",
+        "normal": "Without this feat, the creature takes a standard action either before or after its move."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 1864,
+          "text": "Fly speed",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Kir-Lanan [Races of Faerun]"
+      ],
+      "labels": [
+        "Flyby Attack"
+      ],
+      "source_paths": [
+        "/feats/monster-manual-v35--5/flyby-attack--1153/"
+      ]
+    },
+    {
+      "pk": 1177,
+      "name": "Forest Gnome Phantasist",
+      "slug": "forest-gnome-phantasist",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 163,
+      "url": "/feats/races-of-faerun--23/forest-gnome-phantasist--1177/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Forest Gnome Phantasist",
+        "description": "You can protect your forest home with a variety of phantasms and patterns to befuddle your foes.",
+        "benefit": "Your Illusion (pattern) and Illusion (phantasm) spells and spell-like abilities gain +1 spell power (+1 on save DCs and +1 bonus on checks to overcome spell resistance)."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 1899,
+          "text": "Forest gnome",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Forest Gnome [Races of Faerun]"
+      ],
+      "labels": [
+        "Forest Gnome Phantasist"
+      ],
+      "source_paths": [
+        "/feats/forest-gnome-phantasist-1177"
+      ]
+    },
+    {
+      "pk": 1221,
+      "name": "Gift of Tongues",
+      "slug": "gift-of-tongues",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 163,
+      "url": "/feats/races-of-faerun--23/gift-of-tongues--1221/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Gift of Tongues",
+        "description": "You have an intuitive talent for learning languages. Regions: Moon elf, sun elf.",
+        "benefit": "Your Intelligence is 4 points higher for the purpose of determining how many bonus languages you may start with. You are not limited to the bonus languages of your region. Speak Language is always a class skill for you. You gain a +1 bonus on all Decipher Script and Sense Motive checks.",
+        "special": "If you choose this feat after 1st level, you do not immediately gain additional bonus languages, but all other effects of the feat apply."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Moon Elf [Races of Faerun]",
+        "Sun Elf [Races of Faerun]"
+      ],
+      "labels": [
+        "Gift of Tongues"
+      ],
+      "source_paths": [
+        "/feats/gift-of-tongues-1221"
+      ]
+    },
+    {
+      "pk": 1334,
+      "name": "Hammer Fist",
+      "slug": "hammer-fist",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 164,
+      "url": "/feats/races-of-faerun--23/hammer-fist--1334/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Hammer Fist",
+        "description": "You are trained in an unarmed fighting style that emphasizes a two-handed strike.",
+        "benefit": "You add one and a half times your Strength bonus on your damage when you hit with an unarmed strike. This extra damage does not apply if you make a flurry of blows attack or if you are holding anything in either hand. You must use both hands to make the unarmed attack."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 2168,
+          "text": "dwarf",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Gold Dwarf [Races of Faerun]",
+        "Gray Dwarf [Races of Faerun]",
+        "Shield Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Hammer Fist"
+      ],
+      "source_paths": [
+        "/feats/hammer-fist-1334"
+      ]
+    },
+    {
+      "pk": 1351,
+      "name": "Headlong Rush",
+      "slug": "headlong-rush",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 164,
+      "url": "/feats/races-of-faerun--23/headlong-rush--1351/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Headlong Rush",
+        "description": "You charge your foes with immense force, heedless of your own safety.",
+        "benefit": "Instead of a normal charge attack, you can perform a headlong rush. A headlong rush is a charge that provokes attacks of opportunity from every foe who can reach its path, including the opponent you attack. A headlong rush otherwise functions like a charge attack (+2 attack, -2 AC, straight-line movement only), except that a successful attack deals double damage."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 2195,
+          "text": "base attack bonus +4 or higher",
+          "has_pt": false
+        },
+        {
+          "pk": 2194,
+          "text": "Orc or half-orc",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Gray Orc [Races of Faerun]",
+        "Half-Orc [Races of Faerun]",
+        "Mountain Orc [Races of Faerun]",
+        "Orog [Races of Faerun]"
+      ],
+      "labels": [
+        "Headlong Rush"
+      ],
+      "source_paths": [
+        "/feats/headlong-rush-1351"
+      ]
+    },
+    {
+      "pk": 1364,
+      "name": "Heat Endurance",
+      "slug": "heat-endurance",
+      "rulebook": "Sandstorm",
+      "rulebook_id": 85,
+      "page": 50,
+      "url": "/feats/sandstorm--85/heat-endurance--1364/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Heat Endurance",
+        "description": "Either as a result of growing up in the waste, or by training your body and mind to ignore the effects of searing heat, you can exist with ease in high-temperature environments.",
+        "benefit": "You gain a +2 bonus on saving throws against fi re effects. You can exist comfortably in temperatures up to 120° F without having to make Fortitude saves (see Heat Dangers, page 12). Your protection against heat is level 1 (see Protection against Heat, page 14)."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Badlands Dwarf [Sandstorm]",
+        "Bhukas [Sandstorm]",
+        "Scablands Half-Orc [Sandstorm]"
+      ],
+      "labels": [
+        "Heat Endurance"
+      ],
+      "source_paths": [
+        "/feats/sandstorm--85/heat-endurance--1364/"
+      ]
+    },
+    {
+      "pk": 1390,
+      "name": "Highborn Drow",
+      "slug": "highborn-drow",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 164,
+      "url": "/feats/races-of-faerun--23/highborn-drow--1390/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Highborn Drow",
+        "description": "You have learned how to tap into the advanced magical abilities of your drow noble heritage.",
+        "benefit": "You may use detect good, detect magic, and levitate once per day as spell-like abilities with a caster level equal to your character level."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 2245,
+          "text": "base Will save +2",
+          "has_pt": false
+        },
+        {
+          "pk": 2244,
+          "text": "Drow",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Drow [Races of Faerun]"
+      ],
+      "labels": [
+        "Highborn Drow"
+      ],
+      "source_paths": [
+        "/feats/highborn-drow-1390"
+      ]
+    },
+    {
+      "pk": 1412,
+      "name": "Hover",
+      "slug": "hover",
+      "rulebook": "Monster Manual II",
+      "rulebook_id": 45,
+      "page": 18,
+      "url": "/feats/monster-manual-ii--45/hover--1412/",
+      "categories": [
+        "Creature",
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "normal"
+      ],
+      "en": {
+        "name": "Hover",
+        "description": "The creature can halt its forward motion while flying, regardless of its maneuverability.",
+        "benefit": "While hovering, the creature can attack with all its natural weapons, except for wing attacks. Some creatures may be able to make additional attacks while hovering, as noted in the creatures descriptive text. If the creature has a breath weapon, it can use the breath weapon instead of making physical attacks.\n\nIf a creature hovers close to the ground in an area with lots of loose debris, the draft from its wings creates a hemispherical cloud with a radius specified in the creatures descriptive text. The winds so generated can snuff torches, small campfires, exposed lanterns, and other small, open flames of nonmagical origin. The cloud obscures vision, and creatures caught within it are blinded while inside and for 1 round after emerging. Each creature caught in the cloud must succeed at a Concentration check (DC 10 + 1/2 creature's HD) to cast a spell.",
+        "normal": "A creature without this feat cannot halt its forward motion without falling. A creature with average, poor, or clumsy maneuverability can slow it's flying movement to only half of it's fly speed. (See Tactical Aerial Movement in Chapter 3 of the Dungeon Master's Guide.)"
+      },
+      "text_prerequisites": [
+        {
+          "pk": 2283,
+          "text": "Fly speed",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Avariel [Races of Faerun]"
+      ],
+      "labels": [
+        "Hover"
+      ],
+      "source_paths": [
+        "/feats/monster-manual-ii--45/hover--1412/"
+      ]
+    },
+    {
+      "pk": 1493,
+      "name": "Improved Flight",
+      "slug": "improved-flight",
+      "rulebook": "Races of the Wild",
+      "rulebook_id": 84,
+      "page": 151,
+      "url": "/feats/races-of-the-wild--84/improved-flight--1493/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Improved Flight",
+        "description": "You have gained greater maneuverability when flying than you would normally have.",
+        "benefit": "Your maneuverability while flying improves by one category (see page 312 of the Monster Manual). For example, if your normal maneuverability is poor, it becomes average."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 2442,
+          "text": "Natural fly speed",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Avariel [Races of Faerun]"
+      ],
+      "labels": [
+        "Improved Flight"
+      ],
+      "source_paths": [
+        "/feats/improved-flight-1493"
+      ]
+    },
+    {
+      "pk": 1514,
+      "name": "Improved Levitation",
+      "slug": "improved-levitation",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 165,
+      "url": "/feats/races-of-faerun--23/improved-levitation--1514/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Improved Levitation",
+        "description": "You have learned to use part of your levitate spell-like ability at a time, allowing multiple uses with a shorter duration.",
+        "benefit": "You may use your levitate spell-like ability in 10- minute increments instead of all at once. The number of times per day you may now use the ability at this shorter duration is equal to your caster level. For example, if you are an air genasi, you normally have the ability to levitate once per day as a spell-like ability as if cast by a 5th-level sorcerer, allowing you to levitate once per day for up to 50 minutes. With this feat, you can now levitate five times per day, each time for up to 10 minutes. If you could levitate more than once per day, multiply your caster level by the number of times per day to get the total number of shorter uses of levitate that you have. For example, a creature that could use levitate two times per day as a spell-like ability as if cast by a 5th-level sorcerer would be able to levitate 10 (2×5) times per day, each time for up to 10 minutes."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 2477,
+          "text": "Naturally able to levitate as a spell-like ability",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Drow [Races of Faerun]"
+      ],
+      "labels": [
+        "Improved Levitation"
+      ],
+      "source_paths": [
+        "/feats/improved-levitation-1514"
+      ]
+    },
+    {
+      "pk": 1686,
+      "name": "Iron Mind",
+      "slug": "iron-mind",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 165,
+      "url": "/feats/races-of-faerun--23/iron-mind--1686/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Iron Mind",
+        "description": "You are descended from duergar who escaped enslavement by the illithids. The blood of these psionic-resistant former thralls runs thick in your veins.",
+        "benefit": "You receive a +4 bonus on saving throws against psionic effects, such as those employed by a mind flayer or yuanti, and a +1 bonus on Will saves."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 2834,
+          "text": "gray dwarf. REGION: Gray dwarf",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Gray Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Iron Mind"
+      ],
+      "source_paths": [
+        "/feats/iron-mind-1686"
+      ]
+    },
+    {
+      "pk": 1688,
+      "name": "Iron Will",
+      "slug": "iron-will",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 97,
+      "url": "/feats/players-handbook-v35--6/iron-will--1688/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Iron Will",
+        "description": "You have a stronger will than normal.",
+        "benefit": "You get a +2 bonus on all Will saving throws"
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "labels": [
+        "Iron Will"
+      ],
+      "source_paths": [
+        "/feats/players-handbook-v35--6/iron-will--1688/"
+      ]
+    },
+    {
+      "pk": 1704,
+      "name": "Jungle Stamina",
+      "slug": "jungle-stamina",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 166,
+      "url": "/feats/races-of-faerun--23/jungle-stamina--1704/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Jungle Stamina",
+        "description": "You are acclimated to the disease-ridden jungles of southwestern Faerűn. Regions: Chult, Tashalar (Mhair and Black Jungles only), wild dwarf.",
+        "benefit": "You receive a +2 bonus on all Survival checks and a +2 bonus on Fortitude saves versus disease."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Wild Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Jungle Stamina"
+      ],
+      "source_paths": [
+        "/feats/jungle-stamina-1704"
+      ]
+    },
+    {
+      "pk": 1732,
+      "name": "Landwalker",
+      "slug": "landwalker",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 166,
+      "url": "/feats/races-of-faerun--23/landwalker--1732/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "normal"
+      ],
+      "en": {
+        "name": "Landwalker",
+        "description": "You can survive out of water for a longer period of time than most of your kind.",
+        "benefit": "You can survive out of water for 3 hours per point of Constitution. After this point you must make a Fortitude saving throw each hour (DC 15, +1 for each previous check) or you begin to suffocate.",
+        "normal": "Aquatic elves can survive out of water for one hour per point of Constitution; after this point they begin to suffocate (see Chapter 3 of the DUNGEON MASTER'S Guide)."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 2916,
+          "text": "Aquatic elf",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Aquatic Elf [Races of Faerun]"
+      ],
+      "labels": [
+        "Landwalker"
+      ],
+      "source_paths": [
+        "/feats/landwalker-1732"
+      ]
+    },
+    {
+      "pk": 1784,
+      "name": "Lolth's Blessing",
+      "slug": "lolths-blessing",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 166,
+      "url": "/feats/races-of-faerun--23/lolths-blessing--1784/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Lolth's Blessing",
+        "description": "The Spider Queen has blessed you with additional magical abilities.",
+        "benefit": "You may use clairaudience/clairvoyance, detect lie, dispel magic, and suggestion once per day as spell-like abilities with a caster level equal to your character level."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 3010,
+          "text": "able to cast 3rd-level divine spells",
+          "has_pt": false
+        },
+        {
+          "pk": 3007,
+          "text": "Drow",
+          "has_pt": false
+        },
+        {
+          "pk": 3009,
+          "text": "patron deity Lolth",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Drow [Races of Faerun]"
+      ],
+      "labels": [
+        "Lolth’s Blessing"
+      ],
+      "source_paths": [
+        "/feats/lolths-blessing-1784"
+      ]
+    },
+    {
+      "pk": 1930,
+      "name": "Metallurgy",
+      "slug": "metallurgy",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 166,
+      "url": "/feats/races-of-faerun--23/metallurgy--1930/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Metallurgy",
+        "description": "You are skilled in the art of metallurgy, creating metal alloys both for their appearance and their properties. REGION: Gold dwarf.",
+        "benefit": "You receive a +3 bonus on all Craft (armorsmithing, blacksmithing, or weaponsmithing) checks."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Gold Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Metallurgy"
+      ],
+      "source_paths": [
+        "/feats/metallurgy-1930"
+      ]
+    },
+    {
+      "pk": 2098,
+      "name": "Oral History",
+      "slug": "oral-history",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 167,
+      "url": "/feats/races-of-faerun--23/oral-history--2098/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Oral History",
+        "description": "You are well versed in the art of storytelling and the oral history of your culture. Regions: The Moonshaes, The North, arctic dwarf, gold dwarf, shield dwarf.",
+        "benefit": "You get a +2 bonus on all Knowledge (history) and Perform checks."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Arctic Dwarf [Races of Faerun]",
+        "Shield Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Oral History"
+      ],
+      "source_paths": [
+        "/feats/oral-history-2098"
+      ]
+    },
+    {
+      "pk": 2380,
+      "name": "Rapid Swimming",
+      "slug": "rapid-swimming",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 167,
+      "url": "/feats/races-of-faerun--23/rapid-swimming--2380/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "normal"
+      ],
+      "en": {
+        "name": "Rapid Swimming",
+        "description": "You are one with the water.",
+        "benefit": "Your swim speed increases by 20 feet.",
+        "normal": "A water genasi normally has a swim speed of 30 feet. An aquatic elf normally has a swim speed of 40 feet."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 3952,
+          "text": "natural swim speed",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Aquatic Elf [Races of Faerun]",
+        "Lizardfolk [Races of Faerun]"
+      ],
+      "labels": [
+        "Rapid Swimming"
+      ],
+      "source_paths": [
+        "/feats/rapid-swimming-2380"
+      ]
+    },
+    {
+      "pk": 2466,
+      "name": "Rock Gnome Trickster",
+      "slug": "rock-gnome-trickster",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 167,
+      "url": "/feats/races-of-faerun--23/rock-gnome-trickster--2466/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Rock Gnome Trickster",
+        "description": "Your glamers are particularly likely to fool the senses of your target.",
+        "benefit": "Your Illusion (glamer) spells and spell-like abilities gain +1 spell power (+1 on save DCs and +1 bonus on checks to overcome spell resistance)."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 4107,
+          "text": "Rock gnome",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Rock Gnome [Races of Faerun]"
+      ],
+      "labels": [
+        "Rock Gnome Trickster"
+      ],
+      "source_paths": [
+        "/feats/rock-gnome-trickster-2466"
+      ]
+    },
+    {
+      "pk": 2476,
+      "name": "Run",
+      "slug": "run",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 99,
+      "url": "/feats/players-handbook-v35--6/run--2476/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "normal"
+      ],
+      "en": {
+        "name": "Run",
+        "description": "You are fleet of foot.",
+        "benefit": "When running, you move five times your normal speed (if wearing medium, light, or no armor and carrying no more than a medium load) or four times your speed (if wearing heavy armor or carrying a heavy load). If you make a jump after a running start (see the Jump skill description, page 77), you gain a +4 bonus on your Jump check. While running, you retain your Dexterity bonus to AC.",
+        "normal": "You move four times your speed while running (if wearing medium, light or no armor and carrying no more than a light load) or three times your speed (if wearing heavy armor or carrying a medium or heavy load), and you lose your Dexterity bonus to AC."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "labels": [
+        "Run"
+      ],
+      "source_paths": [
+        "/feats/run-2476"
+      ]
+    },
+    {
+      "pk": 2624,
+      "name": "Silencing Strike",
+      "slug": "silencing-strike",
+      "rulebook": "Races of Stone",
+      "rulebook_id": 82,
+      "page": 144,
+      "url": "/feats/races-of-stone--82/silencing-strike--2624/",
+      "categories": [
+        "Racial"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Silencing Strike",
+        "description": "You can infuse your sneak attacks with the magical essence of silence.",
+        "benefit": "You can use one of the daily uses of your silence spell-like ability to turn a sneak attack into a silencing strike. You must declare the use of this feat before you make your attack roll. If you hit your target with a melee attack and successfully deal sneak attack damage, a fi eld of supernatural silence also surrounds the target. The effect of this fi eld of silence is identical to that of the spell of the same name, except that there is no saving throw to resist this effect. The silence lasts for a number of rounds equal to your character level. You can dismiss the fi eld as a standard action."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 4384,
+          "text": "sneak attack ability",
+          "has_pt": false
+        },
+        {
+          "pk": 4383,
+          "text": "Whisper gnome",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Whisper Gnome [Races of Stone]"
+      ],
+      "labels": [
+        "Silencing Strike"
+      ],
+      "source_paths": [
+        "/feats/races-of-stone--82/silencing-strike--2624/"
+      ]
+    },
+    {
+      "pk": 2638,
+      "name": "Skill Focus",
+      "slug": "skill-focus",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 100,
+      "url": "/feats/players-handbook-v35--6/skill-focus--2638/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Skill Focus",
+        "description": "Choose a skill, such as Move Silently. You have a special knack with that skill.",
+        "benefit": "You get a +3 bonus on all checks involving that skill.",
+        "special": "You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new skill."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "labels": [
+        "Skill Focus"
+      ],
+      "source_paths": [
+        "/feats/players-handbook-v35--6/skill-focus--2638/"
+      ]
+    },
+    {
+      "pk": 2643,
+      "name": "Skyrider",
+      "slug": "skyrider",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 168,
+      "url": "/feats/races-of-faerun--23/skyrider--2643/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Skyrider",
+        "description": "You have trained and served with the hippogriff cavalry that guards the Great Rift.",
+        "benefit": "You receive a +2 bonus on Handle Animal and Ride (hippogriff) checks."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 4404,
+          "text": "Mounted Combat. REGION: Gold dwarf",
+          "has_pt": false
+        },
+        {
+          "pk": 4403,
+          "text": "Ride (hippogriff) skill",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Gold Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Skyrider"
+      ],
+      "source_paths": [
+        "/feats/skyrider-2643"
+      ]
+    },
+    {
+      "pk": 2733,
+      "name": "Spirited Charge",
+      "slug": "spirited-charge",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 100,
+      "url": "/feats/players-handbook-v35--6/spirited-charge--2733/",
+      "categories": [
+        "Fighter Bonus Feat",
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Spirited Charge",
+        "description": "You are trained at making a devastating mounted charge.",
+        "benefit": "When mounted and using the charge action, you deal double damage with a melee weapon (or triple damage with a lance).",
+        "special": "A fighter may select Spirited Charge as one of his fighter bonus feats (see page 38)."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Wemic [Races of Faerun]"
+      ],
+      "labels": [
+        "Spirited Charge"
+      ],
+      "source_paths": [
+        "/feats/players-handbook-v35--6/spirited-charge--2733/"
+      ]
+    },
+    {
+      "pk": 2765,
+      "name": "Stealthy",
+      "slug": "stealthy",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 101,
+      "url": "/feats/players-handbook-v35--6/stealthy--2765/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Stealthy",
+        "description": "You are particularly good at avoiding notice.",
+        "benefit": "You get a +2 bonus on all Hide checks and Move Silently checks."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "labels": [
+        "Stealthy"
+      ],
+      "source_paths": [
+        "/feats/players-handbook-v35--6/stealthy--2765/"
+      ]
+    },
+    {
+      "pk": 2780,
+      "name": "Stoneblood",
+      "slug": "stoneblood",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 169,
+      "url": "/feats/races-of-faerun--23/stoneblood--2780/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "normal"
+      ],
+      "en": {
+        "name": "Stoneblood",
+        "description": "Your blood is thick like cooling lava, making it difficult for you to die after falling from injuries.",
+        "benefit": "When dying, you have a 50% chance per round to stabilize and stop bleeding to death.",
+        "normal": "A character normally has a 10% chance to stabilize when dying."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 4612,
+          "text": "urdunnir. REGION: Urdunnir",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Urdunnir Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Stoneblood"
+      ],
+      "source_paths": [
+        "/feats/stoneblood-2780"
+      ]
+    },
+    {
+      "pk": 2781,
+      "name": "Stoneshaper",
+      "slug": "stoneshaper",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 169,
+      "url": "/feats/races-of-faerun--23/stoneshaper--2781/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Stoneshaper",
+        "description": "You have a deep and abiding tie to earth and stone.",
+        "benefit": "You receive a +2 bonus on Craft (stonemasonry) checks and a +2 bonus on Stonecunning checks."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 4613,
+          "text": "Craft (stonemasonry) skill",
+          "has_pt": false
+        },
+        {
+          "pk": 4615,
+          "text": "gray dwarf",
+          "has_pt": false
+        },
+        {
+          "pk": 4616,
+          "text": "shield dwarf",
+          "has_pt": false
+        },
+        {
+          "pk": 4614,
+          "text": "stonecunning. REGION: Gold dwarf",
+          "has_pt": false
+        },
+        {
+          "pk": 4617,
+          "text": "urdunnir",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Gold Dwarf [Races of Faerun]",
+        "Gray Dwarf [Races of Faerun]",
+        "Shield Dwarf [Races of Faerun]",
+        "Urdunnir Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Stoneshaper"
+      ],
+      "source_paths": [
+        "/feats/stoneshaper-2781"
+      ]
+    },
+    {
+      "pk": 2782,
+      "name": "Stonewalker Fist",
+      "slug": "stonewalker-fist",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 169,
+      "url": "/feats/races-of-faerun--23/stonewalker-fist--2782/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Stonewalker Fist",
+        "description": "You are trained in an unarmed fighting style that draws on your ability to pass through minerals as if they were air.",
+        "benefit": "By altering the elemental structure of your fists in order to strike through a creature's armor, you may ignore up to a +4 armor bonus due to metal or stone armor or shields. (This in no way affects or damages the armor.) You cannot use this ability on creatures with the earth subtype. Using this ability is a free action.",
+        "special": "A character may gain this feat twice at most, but the effects stack."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 4619,
+          "text": "urdunnir. REGION: Urdunnir",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Urdunnir Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Stonewalker Fist"
+      ],
+      "source_paths": [
+        "/feats/stonewalker-fist-2782"
+      ]
+    },
+    {
+      "pk": 2832,
+      "name": "Summon Earth Elemental",
+      "slug": "summon-earth-elemental",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 169,
+      "url": "/feats/races-of-faerun--23/summon-earth-elemental--2832/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Summon Earth Elemental",
+        "description": "Like many experienced deep gnomes, you have developed the ability to summon earth elementals to help you with tasks.",
+        "benefit": "Once per day, you may summon an earth elemental. If acting alone, you may only summon a Small earth elemental. For each additional deep gnome employing this feat in conjunction with you, you may summon an earth elemental one size larger (see the table on Monster Manual page 83). For example, a group of four deep gnomes with this feat can summon a Huge earth elemental, and a group of six deep gnomes can summon an elder earth elemental. Working together in this fashion uses this ability for all involved gnomes for the day. This is a spell-like ability and is treated as if the characters involved are casting a summon monster spell of the appropriate level, with the exception that they can only summon earth elementals. Unlike the spell, you cannot use this ability to summon multiple elementals at a time. Svirfneblin Figment"
+      },
+      "text_prerequisites": [
+        {
+          "pk": 4690,
+          "text": "character level 6th",
+          "has_pt": false
+        },
+        {
+          "pk": 4689,
+          "text": "Deep gnome",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Deep Gnome [Races of Faerun]"
+      ],
+      "labels": [
+        "Summon Earth Elemental"
+      ],
+      "source_paths": [
+        "/feats/summon-earth-elemental-2832"
+      ]
+    },
+    {
+      "pk": 2855,
+      "name": "Survivor",
+      "slug": "survivor",
+      "rulebook": "Player's Guide to Faerûn",
+      "rulebook_id": 22,
+      "page": 45,
+      "url": "/feats/players-guide-to-faerun--22/survivor--2855/",
+      "categories": [
+        "Regional"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Survivor",
+        "description": "Your people thrive in places that others fi nd almost uninhabitable, and you know many of the secrets of the wilderness.",
+        "benefit": "You get a +2 bonus on Fortitude saves and a +2 bonus on Survival checks.",
+        "special": "You may select this feat only as a 1st-level character. You may have only one regional feat."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 4722,
+          "text": "Dwarf (Chult or the Great Glacier)",
+          "has_pt": false
+        },
+        {
+          "pk": 4723,
+          "text": "elf (the Chondalwood, the Inner Sea or the Outer Sea)",
+          "has_pt": false
+        },
+        {
+          "pk": 4724,
+          "text": "human (Anauroch, Chult, the Great Glacier, Narfell, or the Shaar)",
+          "has_pt": false
+        },
+        {
+          "pk": 4725,
+          "text": "kuo-toa (Underdark [Sloopdilmonpolop])",
+          "has_pt": false
+        },
+        {
+          "pk": 4727,
+          "text": "or taerUNA (the Icerim Mountains)",
+          "has_pt": false
+        },
+        {
+          "pk": 4726,
+          "text": "slyth (Underdark [Fluvenilstra])",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Arctic Dwarf [Races of Faerun]",
+        "Lizardfolk [Races of Faerun]",
+        "Wild Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Survivor"
+      ],
+      "source_paths": [
+        "/feats/survivor-2855"
+      ]
+    },
+    {
+      "pk": 2862,
+      "name": "Swarmfighting",
+      "slug": "swarmfighting",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 169,
+      "url": "/feats/races-of-faerun--23/swarmfighting--2862/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Swarmfighting",
+        "description": "You and allies with this feat can coordinate melee attacks against a single target and are adept at fighting side by side in close quarters.",
+        "benefit": "You can occupy the same 5-foot square in combat with any other allied Small or smaller creature that also possesses the Swarmfighting feat. Up to four creatures of Small size may occupy a 5-foot square (creatures one size category smaller count as half a creature). When you attack a Medium-size or larger creature with a melee attack, and at least one other ally with the Swarmfighting feat threatens the target, you gain a +1 morale bonus on the attack roll. This bonus increases by +1 for each additional ally beyond the first with the Swarmfighting feat who threatens the same target. The total morale bonus imparted to your attack roll cannot exceed your Dexterity bonus."
+      },
+      "text_prerequisites": [
+        {
+          "pk": 4739,
+          "text": "base attack bonus +1",
+          "has_pt": false
+        },
+        {
+          "pk": 4737,
+          "text": "Size Small",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Arctic Dwarf [Races of Faerun]"
+      ],
+      "labels": [
+        "Swarmfighting"
+      ],
+      "source_paths": [
+        "/feats/swarmfighting-2862"
+      ]
+    },
+    {
+      "pk": 2948,
+      "name": "Toughness",
+      "slug": "toughness",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 101,
+      "url": "/feats/players-handbook-v35--6/toughness--2948/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Toughness",
+        "description": "You are tougher than normal.",
+        "benefit": "You gain +3 hit points.",
+        "special": "A character may gain this feat multiple times. Its effects stack."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "labels": [
+        "Toughness"
+      ],
+      "source_paths": [
+        "/feats/players-handbook-v35--6/toughness--2948/"
+      ]
+    },
+    {
+      "pk": 2952,
+      "name": "Track",
+      "slug": "track",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 101,
+      "url": "/feats/players-handbook-v35--6/track--2952/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special",
+        "normal"
+      ],
+      "en": {
+        "name": "Track",
+        "description": "You can follow the trails of creatures and characters across most types of terrain.",
+        "benefit": "To find tracks or to follow them for 1 mile requires a successful Survival check. You must make another Survival check every time the tracks become difficult to follow, such as when other tracks cross them or when the tracks backtrack and diverge. You move at half your normal speed (or at your normal speed with a -5 penalty on the check, or at up to twice your normal speed with a -20 penalty on the check). The DC depends on the surface and the prevailing conditions, as given on the table below:. \n\n\n|_. Surface |_. Survival DC |_. \n| Very soft ground | 5 |\n| Soft ground | 10 |\n| Firm ground | 15 |\n| Hard ground | 20 |\n\n_Very Soft Ground:_ Any surface (fresh snow, thick dust, wet mud) that holds deep, clear impressions of footprints. \n_Soft Ground:_ Any surface soft enough to yield to pressure, but firmer than wet mud or fresh snow, in which a creature leaves frequent but shallow footprints. \n_Firm Ground:_ Most normal outdoor surfaces (such as lawns, fields, woods, and the like) or exceptionally soft or dirty indoor surfaces (thick rugs and very dirty or dusty floors). The creature might leave some traces (broken branches or tufts of hair), but it leaves only occasional or partial footprints. \n_Hard Ground:_ Any surface that doesn't hold footprints at all, such as bare rock or an indoor floor. Most streambeds fall into this category, since any footprints left behind are obscured or washed away. The creature leaves only traces (scuff marks or displaced pebbles). \nSeveral modifiers may apply to the Survival check, as given on the table below. Condition Survival DC Modifier Every three creatures in the group being tracked -1. \n\n|_. Condition Survival |_. DC Modifier  |_.\n| Every three creatures in the group being tracked | –1  |\n|\\2. Size of creature or creatures being tracked ^1^: |\n|{padding-left:20px}.  Fine | +8  |\n|{padding-left:20px}. Diminutive | +4  |\n|{padding-left:20px}. Tiny | +2  |\n|{padding-left:20px}. Small | +1  |\n|{padding-left:20px}. Medium | +0  |\n|{padding-left:20px}. Large | –1  |\n|{padding-left:20px}. Huge | –2  |\n|{padding-left:20px}. Gargantuan | –4  |\n|{padding-left:20px}. Colossal | –8  |\n| Every 24 hours since the trail was made | +1  |\n| Every hour of rain since the trail was made | +1  |\n| Fresh snow cover since the trail was made | +10  |\n|\\2. Poor visibility ^2^:   |\n|{padding-left:20px}. Overcast or moonless night | +6  |\n|{padding-left:20px}. Moonlight | +3  |\n|{padding-left:20px}. Fog or precipitation | +3  |\n|{padding-left:20px}. Tracked party hides trail (and moves at half speed) | +5  |\n\n^1^ For a group of mixed sizes, apply only the modifier for the largest size category. \n^2^ Apply only the largest modifier from this category. If you fail a Survival check, you can retry after 1 hour (outdoors) or 10 minutes (indoors) of searching.",
+        "special": "A ranger automatically has Track as a bonus feat. He need not select it. This feat does not allow you to find or follow the tracks made by a subject of a pass without trace spell.",
+        "normal": "Without this feat, you can use the Survival skill to find tracks, but you can follow them only if the DC for the task is 10 or lower. Alternatively, you can use the Search skill to find a footprint or similar sign of a creature's passage using the DCs given above, but you can't use Search to follow tracks, even if someone else has already found them."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Lycanthrope [Races of Faerun]"
+      ],
+      "labels": [
+        "Track"
+      ],
+      "source_paths": [
+        "/feats/players-handbook-v35--6/track--2952/",
+        "/feats/track-2952"
+      ]
+    },
+    {
+      "pk": 2954,
+      "name": "Trample",
+      "slug": "trample",
+      "rulebook": "Player's Handbook v.3.5",
+      "rulebook_id": 6,
+      "page": 101,
+      "url": "/feats/players-handbook-v35--6/trample--2954/",
+      "categories": [
+        "Fighter Bonus Feat",
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit",
+        "special"
+      ],
+      "en": {
+        "name": "Trample",
+        "description": "You are trained in using your mount to knock down opponents.",
+        "benefit": "When you attempt to overrun an opponent while mounted, your target may not choose to avoid you. Your mount may make one hoof attack against any target you knock down, gaining the standard +4 bonus on attack rolls against prone targets (see Overrun, page 157).",
+        "special": "A fighter may select Trample as one of his fighter bonus feats (see page 38)."
+      },
+      "text_prerequisites": [],
+      "races": [
+        "Wemic [Races of Faerun]"
+      ],
+      "labels": [
+        "Trample"
+      ],
+      "source_paths": [
+        "/feats/players-handbook-v35--6/trample--2954/"
+      ]
+    },
+    {
+      "pk": 3093,
+      "name": "Water Adaptation",
+      "slug": "water-adaptation",
+      "rulebook": "Races of Faerun",
+      "rulebook_id": 23,
+      "page": 170,
+      "url": "/feats/races-of-faerun--23/water-adaptation--3093/",
+      "categories": [
+        "General"
+      ],
+      "translatable_fields": [
+        "name",
+        "description",
+        "benefit"
+      ],
+      "en": {
+        "name": "Water Adaptation",
+        "description": "You favor your aquatic elven parent and have developed the ability to breathe and move about in water easily.",
+        "benefit": "You can breathe water as well as air. You gain a swim speed of 20 feet, which means you can move through water at that speed without making Swim checks. You gain a +8 racial bonus on any Swim check. You can always take 10 on Swim checks even if rushed or threatened when swimming. You may use the run action while swimming, provided you swim in a straight line"
+      },
+      "text_prerequisites": [
+        {
+          "pk": 5093,
+          "text": "Half-aquatic elf",
+          "has_pt": false
+        }
+      ],
+      "races": [
+        "Aquatic Half-Elf [Races of Faerun]"
+      ],
+      "labels": [
+        "Water Adaptation"
+      ],
+      "source_paths": [
+        "/feats/water-adaptation-3093"
+      ]
+    }
+  ]
+}

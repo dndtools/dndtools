@@ -1,8 +1,12 @@
 # -*- coding: utf-8 -*-
 
 from PIL import Image
+from datetime import date
 from django.contrib.auth.models import User
-from django.db import models
+from django.db import models, transaction
+from django.urls import reverse
+from django.utils.translation import gettext_lazy as _
+from django.utils.translation import pgettext, pgettext_lazy
 
 from dnd.utilities import update_html_cache_attributes
 
@@ -24,7 +28,7 @@ class DndEdition(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -49,6 +53,14 @@ class DndEdition(models.Model):
 
 
 class Rulebook(models.Model):
+    PUBLICATION_TYPES = (
+        ('core', _('Core rulebook')),
+        ('setting', _('Campaign setting')),
+        ('setting_guide', _('Setting guide')),
+        ('sourcebook', _('Rules sourcebook')),
+        ('adventure', _('Adventure')),
+        ('periodical', _('Magazine or web article')),
+    )
     dnd_edition = models.ForeignKey(
         DndEdition,
     )
@@ -62,6 +74,16 @@ class Rulebook(models.Model):
     description = models.TextField(
         blank=True,
     )
+    publication_type = models.CharField(
+        max_length=16, choices=PUBLICATION_TYPES, blank=True,
+    )
+    isbn = models.CharField(max_length=17, blank=True)
+    authors = models.CharField(max_length=255, blank=True)
+    cover_artist = models.CharField(max_length=120, blank=True)
+    publisher = models.CharField(max_length=120, blank=True)
+    pages = models.PositiveSmallIntegerField(null=True, blank=True)
+    format = models.CharField(max_length=40, blank=True)
+    bibliography_url = models.URLField(max_length=255, blank=True)
     year = models.CharField(
         max_length=4,
         null=True,
@@ -90,8 +112,16 @@ class Rulebook(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
+
+    @property
+    def publication_year(self):
+        if self.year and self.year.isdigit() and len(self.year) == 4:
+            year = int(self.year)
+            if 1974 <= year <= date.today().year:
+                return self.year
+        return self.published.year if self.published else None
 
     @models.permalink
     def get_absolute_url(self):
@@ -145,7 +175,7 @@ class CharacterClass(models.Model):
         update_html_cache_attributes(self, 'short_description')
         super(CharacterClass, self).save(*args, **kwargs)
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -241,7 +271,7 @@ class CharacterClassVariant(models.Model):
         update_html_cache_attributes(self, 'requirements', 'advancement', 'class_features')
         super(CharacterClassVariant, self).save(*args, **kwargs)
 
-    def __unicode__(self):
+    def __str__(self):
         return "%s variant (%s)" % (self.character_class.name, self.rulebook.name)
 
     @models.permalink
@@ -293,6 +323,9 @@ class CharacterClassVariantRequiresRace(models.Model):
         help_text='Removes comma before Race! Use to create "or", "and" etc.',
     )
 
+    def __str__(self):
+        return '%s → %s' % (self.character_class_variant, self.race)
+
 
 class CharacterClassVariantRequiresFeat(models.Model):
     character_class_variant = models.ForeignKey(
@@ -319,6 +352,9 @@ class CharacterClassVariantRequiresFeat(models.Model):
     remove_comma = models.BooleanField(
         help_text='Removes comma before Feat! Use to create "or", "and" etc.',
     )
+
+    def __str__(self):
+        return '%s → %s' % (self.character_class_variant, self.feat)
 
 
 class CharacterClassVariantRequiresSkill(models.Model):
@@ -350,6 +386,9 @@ class CharacterClassVariantRequiresSkill(models.Model):
     remove_comma = models.BooleanField(
         help_text='Removes comma before Skill! Use to create "or", "and" etc.',
     )
+
+    def __str__(self):
+        return '%s → %s (%s ranks)' % (self.character_class_variant, self.skill, self.ranks)
 
 
 class Deity(models.Model):
@@ -387,7 +426,7 @@ class Deity(models.Model):
         ordering = ['name', ]
         verbose_name_plural = 'deities'
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     def save(self, *args, **kwargs):
@@ -426,7 +465,7 @@ class Domain(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -499,6 +538,9 @@ class DomainVariant(models.Model):
         help_text='Something like "Su" for supernaturals etc. Leave blank if nothing is in the book.'
     )
 
+    def __str__(self):
+        return "%s variant (%s)" % (self.domain.name, self.rulebook.name)
+
     def save(self, *args, **kwargs):
         update_html_cache_attributes(self, 'granted_power')
         super(DomainVariant, self).save(*args, **kwargs)
@@ -540,7 +582,7 @@ class SpellDescriptor(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -575,7 +617,7 @@ class SpellSchool(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -610,7 +652,7 @@ class SpellSubSchool(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -767,7 +809,7 @@ class Spell(models.Model):
         update_html_cache_attributes(self, 'description')
         super(Spell, self).save(*args, **kwargs)
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -812,6 +854,9 @@ class SpellClassLevel(models.Model):
         ordering = ['spell', 'level', ]
         unique_together = (("character_class", "spell",))
 
+    def __str__(self):
+        return '%s — %s %s' % (self.spell, self.character_class, self.level)
+
 
 class SpellDomainLevel(models.Model):
     domain = models.ForeignKey(
@@ -830,6 +875,9 @@ class SpellDomainLevel(models.Model):
         ordering = ['spell', 'level', ]
         unique_together = (("domain", "spell",))
 
+    def __str__(self):
+        return '%s — %s %s' % (self.spell, self.domain, self.level)
+
 
 class FeatCategory(models.Model):
     name = models.CharField(
@@ -845,7 +893,7 @@ class FeatCategory(models.Model):
         ordering = ['name', ]
         verbose_name_plural = 'feat categories'
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -892,7 +940,7 @@ class Skill(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -935,9 +983,10 @@ class SkillVariant(models.Model):
         blank=True,
     )
 
-    check = models.TextField(
+    check_text = models.TextField(
         blank=True,
         help_text='Textile enabled!',
+        db_column='check',
     )
     check_html = models.TextField(
         editable=False,
@@ -1002,11 +1051,11 @@ class SkillVariant(models.Model):
         unique_together = (("skill", "rulebook",))
 
     def save(self, *args, **kwargs):
-        update_html_cache_attributes(self, 'description', 'check', 'action',
+        update_html_cache_attributes(self, 'description', ('check_text', 'check_html'), 'action',
                                      'try_again', 'special', 'synergy', 'restriction', 'untrained')
         super(SkillVariant, self).save(*args, **kwargs)
 
-    def __unicode__(self):
+    def __str__(self):
         return "%s variant (%s)" % (self.skill.name, self.rulebook.name)
 
     @models.permalink
@@ -1044,7 +1093,7 @@ class SpecialFeatPrerequisite(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
 
@@ -1114,7 +1163,7 @@ class Feat(models.Model):
         update_html_cache_attributes(self, 'description', 'benefit', 'special', 'normal')
         super(Feat, self).save(*args, **kwargs)
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -1153,8 +1202,8 @@ class TextFeatPrerequisite(models.Model):
     class Meta:
         ordering = ['text']
 
-    def __unicode__(self):
-        return self.text
+    def __str__(self):
+        return '%s → %s' % (self.feat, self.text)
 
 
 class FeatSpecialFeatPrerequisite(models.Model):
@@ -1173,18 +1222,22 @@ class FeatSpecialFeatPrerequisite(models.Model):
         blank=True,
     )
 
-    def format_value(self):
+    def format_value(self, pattern=None):
+        if pattern is None:
+            pattern = self.special_feat_prerequisite.print_format
         try:
             if self.value_2 is None or self.value_2 == '':
-                return self.special_feat_prerequisite.print_format % self.value_1
+                return pattern % self.value_1
 
-            return self.special_feat_prerequisite.print_format % (
-                self.value_1, self.value_2)
+            return pattern % (self.value_1, self.value_2)
         except TypeError:
-            return self.special_feat_prerequisite.print_format
+            return pattern
 
-    def __unicode__(self):
-        return self.format_value()
+    def localized_value(self):
+        return self.format_value(pgettext('typed feat prerequisite', self.special_feat_prerequisite.print_format))
+
+    def __str__(self):
+        return '%s → %s' % (self.feat, self.format_value())
 
 
 class FeatRequiresFeat(models.Model):
@@ -1201,6 +1254,9 @@ class FeatRequiresFeat(models.Model):
         blank=True,
     )
 
+    def __str__(self):
+        return '%s → %s' % (self.source_feat, self.required_feat)
+
 
 class FeatRequiresSkill(models.Model):
     feat = models.ForeignKey(
@@ -1215,6 +1271,9 @@ class FeatRequiresSkill(models.Model):
         max_length=32
     )
     min_rank = models.PositiveSmallIntegerField()
+
+    def __str__(self):
+        return '%s → %s (%s ranks)' % (self.feat, self.skill, self.min_rank)
 
 
 class Language(models.Model):
@@ -1243,7 +1302,7 @@ class Language(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -1278,7 +1337,7 @@ class RaceSize(models.Model):
     class Meta:
         ordering = ['order', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
 
@@ -1313,7 +1372,7 @@ class RaceSpeedType(models.Model):
     class Meta:
         ordering = ['name', 'extra']
 
-    def __unicode__(self):
+    def __str__(self):
         if self.extra:
             return "%s (%s)" % (self.name, self.extra)
         return self.name
@@ -1332,7 +1391,7 @@ class MonsterType(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -1344,14 +1403,8 @@ class MonsterType(models.Model):
             }
         )
 
-    @models.permalink
     def get_absolute_url_mobile(self):
-        return (
-            'monster_type_detail_mobile', (),
-            {
-                'slug': self.slug,
-            }
-        )
+        return self.get_absolute_url()
 
 
 class MonsterSubtype(models.Model):
@@ -1367,7 +1420,7 @@ class MonsterSubtype(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -1379,14 +1432,8 @@ class MonsterSubtype(models.Model):
             }
         )
 
-    @models.permalink
     def get_absolute_url_mobile(self):
-        return (
-            'monster_subtype_detail_mobile', (),
-            {
-                'slug': self.slug,
-            }
-        )
+        return self.get_absolute_url()
 
 
 class Monster(models.Model):
@@ -1557,15 +1604,41 @@ class Monster(models.Model):
         blank=True,
     )
 
+    # noinspection PyMethodParameters,PyUnusedLocal
+    def image_filename(instance, filename):
+        return 'monster/%d.jpg' % instance.id
+
+    image = models.ImageField(
+        upload_to=image_filename,
+        blank=True,
+        null=True,
+        help_text='auto-resized to 500px * 500px max, jpeg only plz.',
+    )
+
     def save(self, *args, **kwargs):
         update_html_cache_attributes(self, 'description', 'combat')
-        super(Monster, self).save(*args, **kwargs)
+        resize_image = bool(self.image and not self.image._committed)
+        pending_image = self.image if self.image and not self.pk and not self.image._committed else None
+        with transaction.atomic():
+            if pending_image:
+                self.image = None
+            super(Monster, self).save(*args, **kwargs)
+            if pending_image:
+                self.image = pending_image
+                super(Monster, self).save(update_fields=['image'])
+
+            # resize
+            if resize_image:
+                filename = self.image.path
+                with Image.open(filename) as image:
+                    image.thumbnail((500, 500), Image.Resampling.LANCZOS)
+                    image.save(filename)
 
     class Meta:
         unique_together = (("name", "rulebook",))
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -1606,6 +1679,9 @@ class MonsterHasFeat(models.Model):
         max_length=32
     )
 
+    def __str__(self):
+        return '%s → %s' % (self.monster, self.feat)
+
 
 class MonsterHasSkill(models.Model):
     monster = models.ForeignKey(
@@ -1623,6 +1699,9 @@ class MonsterHasSkill(models.Model):
         max_length=32
     )
 
+    def __str__(self):
+        return '%s → %s (%s ranks)' % (self.monster, self.skill, self.ranks)
+
 
 class MonsterSpeed(models.Model):
     race = models.ForeignKey(
@@ -1634,6 +1713,9 @@ class MonsterSpeed(models.Model):
         related_name='+',
     )
     speed = models.PositiveSmallIntegerField()
+
+    def __str__(self):
+        return '%s — %s %s' % (self.race, self.type, self.speed)
 
 
 class RaceType(models.Model):
@@ -1696,7 +1778,7 @@ class RaceType(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -1853,21 +1935,28 @@ class Race(models.Model):
 
     def save(self, *args, **kwargs):
         update_html_cache_attributes(self, 'description', 'combat', 'racial_traits')
-        super(Race, self).save(*args, **kwargs)
+        resize_image = bool(self.image and not self.image._committed)
+        pending_image = self.image if self.image and not self.pk and not self.image._committed else None
+        with transaction.atomic():
+            if pending_image:
+                self.image = None
+            super(Race, self).save(*args, **kwargs)
+            if pending_image:
+                self.image = pending_image
+                super(Race, self).save(update_fields=['image'])
 
-        # resize
-        if self.image:
-            filename = self.image.path
-            image = Image.open(filename)
-            assert isinstance(image, Image.Image)
-            image.thumbnail((500, 500), Image.ANTIALIAS)
-            image.save(filename)
+            # resize
+            if resize_image:
+                filename = self.image.path
+                with Image.open(filename) as image:
+                    image.thumbnail((500, 500), Image.Resampling.LANCZOS)
+                    image.save(filename)
 
     class Meta:
         unique_together = (("name", "rulebook",))
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     @models.permalink
@@ -1926,6 +2015,9 @@ class RaceSpeed(models.Model):
     )
     speed = models.PositiveSmallIntegerField()
 
+    def __str__(self):
+        return '%s — %s %s' % (self.race, self.type, self.speed)
+
 
 class RaceFavoredCharacterClass(models.Model):
     race = models.ForeignKey(
@@ -1939,6 +2031,9 @@ class RaceFavoredCharacterClass(models.Model):
         blank=True,
         max_length=32,
     )
+
+    def __str__(self):
+        return '%s → %s' % (self.race, self.character_class)
 
 
 class ItemSlot(models.Model):
@@ -1954,7 +2049,7 @@ class ItemSlot(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
 
@@ -1971,7 +2066,7 @@ class ItemProperty(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
 
@@ -1988,7 +2083,7 @@ class ItemAuraType(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
 
@@ -2005,7 +2100,7 @@ class ItemActivationType(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
 
@@ -2156,7 +2251,7 @@ class Item(models.Model):
     class Meta:
         ordering = ['name', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return self.name
 
     def save(self, *args, **kwargs):
@@ -2219,7 +2314,7 @@ class NewsEntry(models.Model):
         verbose_name_plural = "news entries"
         ordering = ['-published', ]
 
-    def __unicode__(self):
+    def __str__(self):
         return "%s (%s)" % (self.title, self.published)
 
     def save(self, *args, **kwargs):
@@ -2243,7 +2338,7 @@ class StaticPage(models.Model):
         editable=False,
     )
 
-    def __unicode__(self):
+    def __str__(self):
         return "%s" % self.name
 
     def save(self, *args, **kwargs):
@@ -2282,7 +2377,7 @@ class Rule(models.Model):
         null=True,
     )
 
-    def __unicode__(self):
+    def __str__(self):
         return "%s (%s)" % (self.name, self.rulebook.name)
 
     def save(self, *args, **kwargs):
@@ -2312,3 +2407,370 @@ class Rule(models.Model):
                 'rulebook_id': self.rulebook.id,
             }
         )
+
+
+class RuleCondition(models.Model):
+    """Recovered conditions catalog, previously stored without a Django model."""
+
+    name = models.CharField(max_length=64)
+    description = models.TextField()
+
+    class Meta:
+        db_table = 'dnd_rules_conditions'
+        ordering = ('name',)
+
+    def __str__(self):
+        return self.name
+
+    def get_absolute_url(self):
+        return reverse('rule_condition_detail', kwargs={'condition_id': self.pk})
+
+
+class CreatureTemplate(models.Model):
+    """A published D&D creature template, not a Django presentation template."""
+
+    rulebook = models.ForeignKey(Rulebook, on_delete=models.PROTECT)
+    page = models.PositiveSmallIntegerField(null=True, blank=True)
+    name = models.CharField(max_length=128)
+    slug = models.SlugField(max_length=128)
+    kind = models.CharField(max_length=16, choices=(('inherited', 'Inherited'), ('acquired', 'Acquired')))
+    applicable_creatures = models.TextField()
+    challenge_rating_adjustment = models.CharField(max_length=64, blank=True)
+    level_adjustment = models.CharField(max_length=64, blank=True)
+    mechanical_changes = models.TextField()
+    description = models.TextField(blank=True)
+    mechanical_changes_html = models.TextField(editable=False, blank=True)
+    description_html = models.TextField(editable=False, blank=True)
+
+    class Meta:
+        ordering = ('name',)
+        constraints = [models.UniqueConstraint(fields=('name', 'rulebook'), name='unique_creature_template_book')]
+
+    def __str__(self):
+        return self.name
+
+    def save(self, *args, **kwargs):
+        update_html_cache_attributes(self, 'mechanical_changes', 'description')
+        super().save(*args, **kwargs)
+
+    def get_absolute_url(self):
+        return reverse('creature_template_detail', kwargs={'template_id': self.pk, 'slug': self.slug})
+
+
+class SupplementalEntry(models.Model):
+    """Source-backed D&D 3.5 mechanics not represented by the recovered schema."""
+
+    KINDS = (
+        ('mysteries', _('Shadow casting mysteries')),
+        ('invocations', _('Invocations')),
+        ('psionics', _('Psionic powers')),
+        ('auras', _('Auras')),
+        ('maneuvers', _('Martial maneuvers')),
+        ('monstrous-traits', _('Monstrous traits')),
+    )
+    kind = models.CharField(max_length=24, choices=KINDS)
+    rulebook = models.ForeignKey(Rulebook, on_delete=models.PROTECT)
+    page = models.PositiveSmallIntegerField(null=True, blank=True)
+    name = models.CharField(max_length=128)
+    slug = models.SlugField(max_length=128)
+    category = models.CharField(max_length=128, blank=True,
+                                help_text='School, discipline, path or other printed category.')
+    level = models.CharField(max_length=64, blank=True)
+    prerequisites = models.TextField(blank=True)
+    mechanics = models.TextField()
+    description = models.TextField(blank=True)
+    mechanics_html = models.TextField(blank=True, editable=False)
+    description_html = models.TextField(blank=True, editable=False)
+
+    class Meta:
+        ordering = ('name',)
+        constraints = [models.UniqueConstraint(fields=('kind', 'rulebook', 'name'),
+                                               name='unique_supplemental_entry_source')]
+
+    def __str__(self):
+        return self.name
+
+    def save(self, *args, **kwargs):
+        update_html_cache_attributes(self, 'mechanics', 'description', normalize_source=self.kind != 'psionics')
+        super().save(*args, **kwargs)
+
+    def get_absolute_url(self):
+        return reverse('supplemental_detail', kwargs={'kind': self.kind,
+                                                      'slug': self.slug, 'entry_id': self.pk})
+
+
+class MysteryDetail(models.Model):
+    entry = models.OneToOneField(SupplementalEntry, on_delete=models.CASCADE, related_name='mystery_detail')
+    PATHS = (('apprentice', _('Apprentice')), ('initiate', _('Initiate')), ('master', _('Master')))
+    path = models.CharField(max_length=32, blank=True)
+    grade = models.CharField(max_length=16, choices=PATHS, blank=True)
+    mystery_level = models.PositiveSmallIntegerField(null=True, blank=True)
+    casting_time = models.CharField(max_length=100, blank=True)
+    range = models.CharField(max_length=100, blank=True)
+    duration = models.CharField(max_length=100, blank=True)
+    saving_throw = models.CharField(max_length=100, blank=True)
+    spell_resistance = models.CharField(max_length=100, blank=True)
+
+
+class InvocationDetail(models.Model):
+    entry = models.OneToOneField(SupplementalEntry, on_delete=models.CASCADE, related_name='invocation_detail')
+    GRADES = (('least', _('Least')), ('lesser', _('Lesser')),
+              ('greater', _('Greater')), ('dark', _('Dark')))
+    TYPES = (('blast', _('Eldritch blast')), ('essence', _('Eldritch essence')),
+             ('shape', _('Blast shape')), ('other', _('Other invocation')))
+    grade = models.CharField(max_length=16, choices=GRADES, blank=True)
+    invocation_type = models.CharField(max_length=16, choices=TYPES, blank=True)
+    equivalent_level = models.PositiveSmallIntegerField(null=True, blank=True)
+    character_class = models.ForeignKey(CharacterClass, on_delete=models.PROTECT, null=True, blank=True)
+    activation = models.CharField(max_length=100, blank=True)
+    range = models.CharField(max_length=100, blank=True)
+    duration = models.CharField(max_length=100, blank=True)
+
+
+class PsionicPowerDetail(models.Model):
+    entry = models.OneToOneField(SupplementalEntry, on_delete=models.CASCADE, related_name='psionic_detail')
+    DISCIPLINES = (
+        ('Clairsentience', _('Clairsentience')),
+        ('Metacreativity', _('Metacreativity')),
+        ('Psychokinesis', _('Psychokinesis')),
+        ('Psychometabolism', _('Psychometabolism')),
+        ('Psychoportation', _('Psychoportation')),
+        ('Telepathy', _('Telepathy')),
+    )
+    discipline = models.CharField(max_length=32, choices=DISCIPLINES, blank=True)
+    power_points = models.PositiveSmallIntegerField(null=True, blank=True)
+    manifestation_time = models.CharField(max_length=100, blank=True)
+    range = models.CharField(max_length=100, blank=True)
+    duration = models.CharField(max_length=100, blank=True)
+    saving_throw = models.CharField(max_length=100, blank=True)
+    power_resistance = models.CharField(max_length=100, blank=True)
+    augment = models.TextField(blank=True)
+
+
+class PsionicClassLevel(models.Model):
+    SPECIALTIES = (
+        ('Egoist', _('Egoist')),
+        ('Kineticist', _('Kineticist')),
+        ('Nomad', _('Nomad')),
+        ('Seer', _('Seer')),
+        ('Shaper', _('Shaper')),
+        ('Telepath', _('Telepath')),
+    )
+    power = models.ForeignKey(PsionicPowerDetail, on_delete=models.CASCADE, related_name='class_levels')
+    character_class = models.ForeignKey(CharacterClass, on_delete=models.PROTECT)
+    level = models.PositiveSmallIntegerField()
+    specialty = models.CharField(max_length=16, choices=SPECIALTIES, blank=True, default='')
+    power_points = models.PositiveSmallIntegerField(null=True, blank=True)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=('power', 'character_class', 'specialty'),
+                                               name='unique_psionic_class_access')]
+
+
+class PsionicMantleLevel(models.Model):
+    MANTLES = (
+        ('Chaos', _('Chaos')),
+        ('Communication', _('Communication')),
+        ('Conflict', _('Conflict')),
+        ('Consumption', _('Consumption')),
+        ('Corruption and Madness', _('Corruption and Madness')),
+        ('Creation', _('Creation')),
+        ('Death', _('Death')),
+        ('Deception', _('Deception')),
+        ('Destruction', _('Destruction')),
+        ('Elements', _('Elements')),
+        ('Energy', _('Energy')),
+        ('Evil', _('Evil')),
+        ('Fate', _('Fate')),
+        ('Force', _('Force')),
+        ('Freedom', _('Freedom')),
+        ('Good', pgettext_lazy('psionic mantle', 'Good')),
+        ('Guardian', _('Guardian')),
+        ('Justice', _('Justice')),
+        ('Knowledge', _('Knowledge')),
+        ('Law', _('Law')),
+        ('Life', _('Life')),
+        ('Light and Darkness', _('Light and Darkness')),
+        ('Magic', _('Magic')),
+        ('Mental Power', _('Mental Power')),
+        ('Natural World', _('Natural World')),
+        ('Pain and Suffering', _('Pain and Suffering')),
+        ('Physical Power', _('Physical Power')),
+        ('Repose', _('Repose')),
+        ('The Planes', _('The Planes')),
+        ('Time', _('Time')),
+    )
+    power = models.ForeignKey(PsionicPowerDetail, on_delete=models.CASCADE, related_name='mantle_levels')
+    mantle = models.CharField(max_length=32, choices=MANTLES)
+    level = models.PositiveSmallIntegerField()
+    power_points = models.PositiveSmallIntegerField(null=True, blank=True)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=('power', 'mantle'),
+                                               name='unique_psionic_mantle_access')]
+
+
+class AuraDetail(models.Model):
+    entry = models.OneToOneField(SupplementalEntry, on_delete=models.CASCADE, related_name='aura_detail')
+    character_class = models.ForeignKey(CharacterClass, on_delete=models.PROTECT, null=True, blank=True)
+    monster = models.ForeignKey(Monster, on_delete=models.PROTECT, null=True, blank=True)
+    radius = models.CharField(max_length=100, blank=True)
+    activation = models.CharField(max_length=100, blank=True)
+    targets = models.CharField(max_length=200, blank=True)
+    duration = models.CharField(max_length=100, blank=True)
+
+
+class ManeuverDetail(models.Model):
+    entry = models.OneToOneField(SupplementalEntry, on_delete=models.CASCADE, related_name='maneuver_detail')
+    DISCIPLINES = tuple((name, name) for name in (
+        'Desert Wind', 'Devoted Spirit', 'Diamond Mind', 'Iron Heart',
+        'Setting Sun', 'Shadow Hand', 'Stone Dragon', 'Tiger Claw', 'White Raven'))
+    TYPES = (('strike', _('Strike')), ('boost', _('Boost')),
+             ('counter', _('Counter')), ('stance', _('Stance')))
+    discipline = models.CharField(max_length=32, choices=DISCIPLINES, blank=True)
+    maneuver_level = models.PositiveSmallIntegerField(null=True, blank=True)
+    maneuver_type = models.CharField(max_length=16, choices=TYPES, blank=True)
+    initiation_action = models.CharField(max_length=100, blank=True)
+    range = models.CharField(max_length=100, blank=True)
+    target = models.CharField(max_length=200, blank=True)
+    duration = models.CharField(max_length=100, blank=True)
+
+
+class MonstrousTraitDetail(models.Model):
+    entry = models.OneToOneField(SupplementalEntry, on_delete=models.CASCADE, related_name='trait_detail')
+    TYPES = (('Ex', _('Extraordinary')), ('Su', _('Supernatural')), ('Sp', _('Spell-like')))
+    ROLES = (('attack', _('Special attack')), ('quality', _('Special quality')))
+    ability_type = models.CharField(max_length=2, choices=TYPES, blank=True)
+    role = models.CharField(max_length=8, choices=ROLES, blank=True)
+    monsters = models.ManyToManyField(Monster, blank=True, related_name='supplemental_traits')
+    activation = models.CharField(max_length=100, blank=True)
+    uses = models.CharField(max_length=100, blank=True)
+    save_dc = models.CharField(max_length=100, blank=True)
+
+
+class EditorialGrant(models.Model):
+    user = models.ForeignKey(User, on_delete=models.CASCADE, related_name='editorial_grants')
+    resource = models.CharField(max_length=64)
+    can_create = models.BooleanField(default=False)
+    can_correct = models.BooleanField(default=False)
+    can_translate = models.BooleanField(default=False)
+    can_delete = models.BooleanField(default=False)
+    can_import = models.BooleanField(default=False, verbose_name=_('Can publish imports directly'))
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=('user', 'resource'), name='unique_editorial_grant')]
+
+    def __str__(self):
+        return '%s: %s' % (self.user.username, self.resource)
+
+
+class EditorialProposal(models.Model):
+    ACTIONS = (('create', 'Create'), ('correct', 'Correct'), ('translate', 'Translate'),
+               ('delete', 'Remove'), ('item_reqs', 'Structure prerequisites'))
+    STATES = (('pending', 'Pending'), ('approved', 'Approved'), ('rejected', 'Rejected'))
+
+    resource = models.CharField(max_length=64)
+    action = models.CharField(max_length=16, choices=ACTIONS)
+    target_pk = models.PositiveIntegerField(null=True, blank=True)
+    locale = models.CharField(max_length=8, blank=True)
+    payload = models.JSONField()
+    source_reference = models.TextField()
+    source_digest = models.CharField(max_length=64, blank=True)
+    status = models.CharField(max_length=16, choices=STATES, default='pending')
+    author = models.ForeignKey(User, on_delete=models.PROTECT, related_name='editorial_proposals')
+    reviewer = models.ForeignKey(User, on_delete=models.PROTECT, null=True, blank=True,
+                                 related_name='reviewed_editorial_proposals')
+    review_note = models.TextField(blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+    reviewed_at = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ('-created_at',)
+
+    @property
+    def action_label(self):
+        return {
+            'create': _('Create'), 'correct': _('Correct'),
+            'translate': _('Translate'), 'delete': _('Remove'),
+            'item_reqs': _('Structure prerequisites'),
+        }.get(self.action, self.action)
+
+    @property
+    def status_label(self):
+        return {
+            'pending': _('Pending'), 'approved': _('Approved'),
+            'rejected': _('Rejected'),
+        }.get(self.status, self.status)
+
+    def __str__(self):
+        return '%s %s #%s' % (self.get_action_display(), self.resource, self.pk)
+
+
+class ItemCreationRequirements(models.Model):
+    """The reviewed presentation, tied to the original item data it describes."""
+
+    item = models.OneToOneField(Item, on_delete=models.CASCADE, related_name='creation_requirements')
+    requirements = models.JSONField()
+    source = models.JSONField()
+    source_digest = models.CharField(max_length=64)
+    proposal = models.ForeignKey(EditorialProposal, on_delete=models.PROTECT)
+
+
+class PublishedTranslation(models.Model):
+    resource = models.CharField(max_length=64)
+    target_pk = models.PositiveIntegerField()
+    locale = models.CharField(max_length=8, default='pt-br')
+    payload = models.JSONField()
+    source_digest = models.CharField(max_length=64)
+    author = models.ForeignKey(User, on_delete=models.PROTECT, related_name='authored_translations')
+    reviewer = models.ForeignKey(User, on_delete=models.PROTECT, related_name='approved_translations')
+    approved_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        constraints = [models.UniqueConstraint(fields=('resource', 'target_pk', 'locale'),
+                                               name='unique_published_translation')]
+
+
+class CatalogImportBatch(models.Model):
+    class State(models.TextChoices):
+        QUEUED = 'queued', _('Waiting for validation')
+        VALIDATING = 'validating', _('Validating')
+        READY = 'ready', _('Ready to review')
+        APPROVED = 'approved', _('Waiting to publish')
+        PUBLISHING = 'publishing', _('Publishing')
+        PUBLISHED = 'published', _('Published')
+        FAILED = 'failed', _('Failed')
+        EXPIRED = 'expired', _('Expired')
+        CANCELLED = 'cancelled', _('Cancelled')
+
+    author = models.ForeignKey(User, on_delete=models.CASCADE)
+    resource = models.CharField(max_length=64)
+    kind = models.CharField(max_length=32, blank=True)
+    state = models.CharField(max_length=16, choices=State.choices, default=State.QUEUED, db_index=True)
+    language = models.CharField(max_length=5, default='en-us')
+    json_file = models.BooleanField(default=False)
+    payload = models.TextField()
+    preview = models.JSONField(default=list)
+    digest = models.CharField(max_length=64, blank=True)
+    count = models.PositiveIntegerField(default=0)
+    processed = models.PositiveIntegerField(default=0)
+    error = models.TextField(blank=True)
+    notify_pending = models.BooleanField(default=False)
+    notify_failed = models.BooleanField(default=False)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+
+
+class CollaboratorInvite(models.Model):
+    user = models.OneToOneField(User, on_delete=models.CASCADE, related_name='editorial_invite')
+    token_hash = models.CharField(max_length=64, blank=True)
+    expires_at = models.DateTimeField()
+    activated_at = models.DateTimeField(null=True, blank=True)
+    access_state = models.CharField(max_length=16, default='pending')
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    @property
+    def access_state_label(self):
+        return {
+            'pending': _('Pending'), 'active': _('Active'), 'revoked': _('Revoked'),
+        }.get(self.access_state, self.access_state)

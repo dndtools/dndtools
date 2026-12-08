@@ -1,0 +1,197 @@
+{
+  "batches": [
+    {
+      "book": "Races of Faerun",
+      "slug": "races-of-faerun",
+      "total": 35,
+      "create": 35,
+      "translate_only": 0,
+      "already": 0
+    },
+    {
+      "book": "Forgotten Realms Campaign Setting",
+      "slug": "forgotten-realms-campaign-setting",
+      "total": 23,
+      "create": 22,
+      "translate_only": 1,
+      "already": 0
+    },
+    {
+      "book": "Dragon Magic",
+      "slug": "dragon-magic",
+      "total": 12,
+      "create": 12,
+      "translate_only": 0,
+      "already": 0
+    },
+    {
+      "book": "Races of Destiny",
+      "slug": "races-of-destiny",
+      "total": 10,
+      "create": 3,
+      "translate_only": 7,
+      "already": 0
+    },
+    {
+      "book": "Stormwrack",
+      "slug": "stormwrack",
+      "total": 8,
+      "create": 8,
+      "translate_only": 0,
+      "already": 0
+    },
+    {
+      "book": "Oriental Adventures",
+      "slug": "oriental-adventures",
+      "total": 7,
+      "create": 0,
+      "translate_only": 7,
+      "already": 0
+    },
+    {
+      "book": "Player's Handbook v.3.5",
+      "slug": "player-s-handbook-v-3-5",
+      "total": 7,
+      "create": 0,
+      "translate_only": 6,
+      "already": 1
+    },
+    {
+      "book": "Monster Manual v.3.5",
+      "slug": "monster-manual-v-3-5",
+      "total": 6,
+      "create": 3,
+      "translate_only": 2,
+      "already": 1
+    },
+    {
+      "book": "Races of Stone",
+      "slug": "races-of-stone",
+      "total": 6,
+      "create": 3,
+      "translate_only": 3,
+      "already": 0
+    },
+    {
+      "book": "Dragon Compendium",
+      "slug": "dragon-compendium",
+      "total": 5,
+      "create": 0,
+      "translate_only": 5,
+      "already": 0
+    },
+    {
+      "book": "Races of the Wild",
+      "slug": "races-of-the-wild",
+      "total": 5,
+      "create": 4,
+      "translate_only": 1,
+      "already": 0
+    },
+    {
+      "book": "Sandstorm",
+      "slug": "sandstorm",
+      "total": 5,
+      "create": 5,
+      "translate_only": 0,
+      "already": 0
+    },
+    {
+      "book": "Monster Manual",
+      "slug": "monster-manual",
+      "total": 3,
+      "create": 3,
+      "translate_only": 0,
+      "already": 0
+    },
+    {
+      "book": "Races of the Dragon",
+      "slug": "races-of-the-dragon",
+      "total": 3,
+      "create": 3,
+      "translate_only": 0,
+      "already": 0
+    },
+    {
+      "book": "Serpent Kingdoms",
+      "slug": "serpent-kingdoms",
+      "total": 3,
+      "create": 3,
+      "translate_only": 0,
+      "already": 0
+    },
+    {
+      "book": "Book of Vile Darkness",
+      "slug": "book-of-vile-darkness",
+      "total": 2,
+      "create": 0,
+      "translate_only": 2,
+      "already": 0
+    },
+    {
+      "book": "Monster Manual III",
+      "slug": "monster-manual-iii",
+      "total": 2,
+      "create": 2,
+      "translate_only": 0,
+      "already": 0
+    },
+    {
+      "book": "Savage Species",
+      "slug": "savage-species",
+      "total": 2,
+      "create": 1,
+      "translate_only": 1,
+      "already": 0
+    },
+    {
+      "book": "Book of Exalted Deeds",
+      "slug": "book-of-exalted-deeds",
+      "total": 1,
+      "create": 0,
+      "translate_only": 1,
+      "already": 0
+    },
+    {
+      "book": "Drow of the Underdark",
+      "slug": "drow-of-the-underdark",
+      "total": 1,
+      "create": 1,
+      "translate_only": 0,
+      "already": 0
+    },
+    {
+      "book": "Eberron Campaign Setting",
+      "slug": "eberron-campaign-setting",
+      "total": 1,
+      "create": 1,
+      "translate_only": 0,
+      "already": 0
+    },
+    {
+      "book": "Magic of Incarnum",
+      "slug": "magic-of-incarnum",
+      "total": 1,
+      "create": 0,
+      "translate_only": 1,
+      "already": 0
+    },
+    {
+      "book": "Races of Eberron",
+      "slug": "races-of-eberron",
+      "total": 1,
+      "create": 0,
+      "translate_only": 1,
+      "already": 0
+    },
+    {
+      "book": "Underdark",
+      "slug": "underdark",
+      "total": 1,
+      "create": 0,
+      "translate_only": 1,
+      "already": 0
+    }
+  ],
+  "skipped": []
+}

@@ -1,11 +1,15 @@
 # -*- coding: utf-8 -*-
 
 import django_filters2
+from django.db.models import Exists, F, OuterRef, Q
+from django.db.models.functions import Collate
+from django.utils.translation import gettext_lazy as _
+from django.utils.translation import get_language
 from dnd.models import (
     Spell, DndEdition, SpellSchool, SpellSubSchool, SpellDescriptor, FeatCategory,
-    CharacterClass, Rulebook, Domain, Feat, Skill, Item, Language, Race, RaceType, ItemSlot,
-    ItemProperty, Deity, Rule)
-from dnd.filters_fields import FeatMultiPrerequisiteFieldFilter
+    CharacterClass, CharacterClassVariant, Rulebook, Domain, Feat, Skill, Item, Language, Race, Monster, RaceType, ItemSlot,
+    ItemProperty, PublishedTranslation, Deity, Rule, CreatureTemplate)
+from dnd.filters_fields import CatalogCharFilter, FeatMultiPrerequisiteFieldFilter
 
 
 def rulebook_choices(unknown_entry=True):
@@ -15,7 +19,7 @@ def rulebook_choices(unknown_entry=True):
           for rulebook in edition.rulebook_set.all()])
         for edition in DndEdition.objects.all()]
     if unknown_entry:
-        rulebook_choices.insert(0, ('', 'Unknown'))
+        rulebook_choices.insert(0, ('', 'All'))
 
     return rulebook_choices
 
@@ -24,7 +28,7 @@ def edition_choices(unknown_entry=True):
     edition_choices = [(edition.slug, edition.name) for edition in
                        DndEdition.objects.all()]
     if unknown_entry:
-        edition_choices.insert(0, ('', 'Unknown'))
+        edition_choices.insert(0, ('', 'All'))
 
     return edition_choices
 
@@ -60,7 +64,7 @@ def character_class_choices():
     character_class_choices = [
         (clazz.slug, clazz.name) for clazz in CharacterClass.objects.all()
     ]
-    character_class_choices.insert(0, ('', 'Unknown'))
+    character_class_choices.insert(0, ('', 'All'))
 
     return character_class_choices
 
@@ -70,7 +74,7 @@ def character_class_casting_choices():
         (clazz.slug, clazz.name) for clazz in
         CharacterClass.objects.filter(spellclasslevel__id__isnull=False).distinct()
     ]
-    character_class_choices.insert(0, ('', 'Unknown'))
+    character_class_choices.insert(0, ('', 'All'))
 
     return character_class_choices
 
@@ -79,55 +83,95 @@ def domain_choices():
     domain_choices = [
         (domain.slug, domain.name) for domain in Domain.objects.all()
     ]
-    domain_choices.insert(0, ('', 'Unknown'))
+    domain_choices.insert(0, ('', 'All'))
 
     return domain_choices
 
 
+def school_choices():
+    return [('', 'All')] + [(school.slug, school.name) for school in SpellSchool.objects.all()]
+
+
+def sub_school_choices():
+    return [('', 'All')] + [(school.slug, school.name) for school in SpellSubSchool.objects.all()]
+
+
+def descriptor_choices():
+    return [('', 'All')] + [(descriptor.slug, descriptor.name) for descriptor in SpellDescriptor.objects.all()]
+
+
+def _localized_item_choices(objects):
+    objects = list(objects)
+    if get_language() != 'pt-br':
+        return [(obj.slug, obj.name) for obj in objects]
+    from dnd.editorial import source_digest
+
+    translations = {row.target_pk: row for row in PublishedTranslation.objects.filter(
+        resource=objects[0]._meta.object_name, locale='pt-br',
+        target_pk__in=[obj.pk for obj in objects])} if objects else {}
+    return [(obj.slug, translations[obj.pk].payload['name']
+             if obj.pk in translations and
+             translations[obj.pk].source_digest == source_digest(obj, translation=True)
+             else obj.name) for obj in objects]
+
+
+def item_slot_choices():
+    return [('', _('All'))] + _localized_item_choices(ItemSlot.objects.all())
+
+
+def property_choices():
+    return _localized_item_choices(ItemProperty.objects.all())
+
+
+class ItemNameFilter(CatalogCharFilter):
+    def filter(self, qs, value):
+        if not value or get_language() != 'pt-br':
+            return super().filter(qs, value)
+        from dnd.search import COLLATION, _translated_results
+
+        translated_ids = [pk for (resource, pk) in _translated_results(value, names_only=True)
+                          if resource == 'Item']
+        alias = f'_catalog_ci_{self.creation_counter}'
+        return qs.alias(**{alias: Collate(F(self.name), COLLATION)}).filter(
+            Q(**{f'{alias}__contains': value}) | Q(pk__in=translated_ids))
+
+
+def feat_category_choices():
+    return [(category.slug, category.name) for category in FeatCategory.objects.all()]
+
+
 class SpellFilter(django_filters2.FilterSet):
-    school_choices = [(school.slug, school.name)
-                      for school in SpellSchool.objects.all()]
-    school_choices.insert(0, ('', 'Unknown'))
-
-    sub_school_choices = [(sub_school.slug, sub_school.name)
-                          for sub_school in SpellSubSchool.objects.all()]
-    sub_school_choices.insert(0, ('', 'Unknown'))
-
-    descriptor_choices = [(descriptor.slug, descriptor.name)
-                          for descriptor in SpellDescriptor.objects.all()]
-    descriptor_choices.insert(0, ('', 'Unknown'))
-
-    name = django_filters2.CharFilter(
-        lookup_type='icontains', label='Spell name'
+    name = CatalogCharFilter(
+        lookup_type='icontains', label=_('Spell name')
     )
     # noinspection PyShadowingBuiltins
-    range = django_filters2.CharFilter(
+    range = CatalogCharFilter(
         lookup_type='icontains',
     )
-    casting_time = django_filters2.CharFilter(
+    casting_time = CatalogCharFilter(
         lookup_type='icontains',
     )
-    spell_resistance = django_filters2.CharFilter(
+    spell_resistance = CatalogCharFilter(
         lookup_type='icontains',
     )
-    area = django_filters2.CharFilter(
+    area = CatalogCharFilter(
         lookup_type='icontains'
     )
-    duration = django_filters2.CharFilter(
+    duration = CatalogCharFilter(
         lookup_type='icontains'
     )
-    saving_throw = django_filters2.CharFilter(
+    saving_throw = CatalogCharFilter(
         lookup_type='icontains'
     )
 
     school__slug = django_filters2.ChoiceFilter(
-        choices=school_choices, label='School'
+        choices=school_choices, label=_('School')
     )
     sub_school__slug = django_filters2.ChoiceFilter(
-        choices=sub_school_choices, label='Sub-school'
+        choices=sub_school_choices, label=_('Sub-school')
     )
     descriptors__slug = django_filters2.ChoiceFilter(
-        choices=descriptor_choices, label='Descriptor'
+        choices=descriptor_choices, label=_('Descriptor')
     )
     verbal_component = django_filters2.BooleanFilter()
     somatic_component = django_filters2.BooleanFilter()
@@ -137,35 +181,35 @@ class SpellFilter(django_filters2.FilterSet):
     xp_component = django_filters2.BooleanFilter()
 
     rulebook__dnd_edition__slug = django_filters2.MultipleChoiceFilter(
-        choices=edition_choices(unknown_entry=False),
-        label='Edition',
+        choices=lambda: edition_choices(unknown_entry=False),
+        label=_('Edition'),
     )
     rulebook__slug = django_filters2.ChoiceFilter(
-        label='Rulebook', choices=rulebook_choices()
+        label=_('Rulebook'), choices=rulebook_choices
     )
-    description = django_filters2.CharFilter(
+    description = CatalogCharFilter(
         lookup_type='icontains',
     )
     class_levels__slug = django_filters2.ChoiceFilter(
-        choices=character_class_casting_choices(),
+        choices=character_class_casting_choices,
         help_text='Shows only classes with own spell lists',
-        label='Class',
+        label=_('Class'),
         grouped=True,
     )
     spellclasslevel__level = django_filters2.MultipleChoiceFilter(
         choices=spell_level_choices(),
-        label='Level for class',
+        label=_('Level for class'),
         help_text='Use ctrl to select more levels!',
         grouped=True,
     )
     domain_levels__slug = django_filters2.ChoiceFilter(
-        choices=domain_choices(),
-        label='Domain',
+        choices=domain_choices,
+        label=_('Domain'),
         grouped=True,
     )
     spelldomainlevel__level = django_filters2.MultipleChoiceFilter(
         choices=spell_level_choices(),
-        label='Level for domain',
+        label=_('Level for domain'),
         help_text='Use ctrl to select more levels!',
         grouped=True,
     )
@@ -192,43 +236,32 @@ class SpellFilterAdmin(SpellFilter):
 
 
 class ItemFilter(django_filters2.FilterSet):
-    type_choices = [itemType for itemType in Item.ITEM_TYPE]
-    type_choices.insert(0, ('', 'Unknown'))
+    type_choices = [('', _('All'))] + [(code, _(label)) for code, label in Item.ITEM_TYPE]
 
-    item_slot_choices = [
-        (itemSlot.slug, itemSlot.name) for itemSlot in
-        ItemSlot.objects.all()
-    ]
-    item_slot_choices.insert(0, ('', 'Unknown'))
-
-    property_choices = [
-        (property.slug, property.name) for property in ItemProperty.objects.all()
-    ]
-
-    name = django_filters2.CharFilter(
-        lookup_type='icontains', label='Item name'
+    name = ItemNameFilter(
+        lookup_type='icontains', label=_('Item name')
     )
     rulebook__dnd_edition__slug = django_filters2.MultipleChoiceFilter(
-        choices=edition_choices(unknown_entry=False),
-        label='Edition',
+        choices=lambda: edition_choices(unknown_entry=False),
+        label=_('Edition'),
     )
     rulebook__slug = django_filters2.ChoiceFilter(
-        label='Rulebook', choices=rulebook_choices()
+        label=_('Rulebook'), choices=rulebook_choices
     )
     type = django_filters2.ChoiceFilter(
-        label='Item Type', choices=type_choices
+        label=_('Item Type'), choices=type_choices
     )
     body_slot__slug = django_filters2.ChoiceFilter(
-        label='Body Slot', choices=item_slot_choices
+        label=_('Body Slot'), choices=item_slot_choices
     )
     price_bonus = django_filters2.NumberFilter(
-        label='Price bonus'
+        label=_('Price bonus')
     )
     price_gp = django_filters2.RangeFilter(
-        label='Price in GP (range)',
+        label=_('Price in GP (range)'),
     )
     property__slug = django_filters2.MultipleChoiceFilter(
-        label='Property', choices=property_choices
+        label=_('Property'), choices=property_choices
     )
 
     class Meta:
@@ -240,8 +273,8 @@ class ItemFilter(django_filters2.FilterSet):
 
 
 class LanguageFilter(django_filters2.FilterSet):
-    name = django_filters2.CharFilter(
-        lookup_type='icontains', label='Language name'
+    name = CatalogCharFilter(
+        lookup_type='icontains', label=_('Language name')
     )
 
     class Meta:
@@ -250,97 +283,149 @@ class LanguageFilter(django_filters2.FilterSet):
 
 
 class CharacterClassFilter(django_filters2.FilterSet):
-    character_class__name = django_filters2.CharFilter(
-        lookup_type='icontains', label='Class name'
+    character_class__name = CatalogCharFilter(
+        lookup_type='icontains', label=_('Class name')
     )
     character_class__prestige = django_filters2.BooleanFilter()
     rulebook__slug = django_filters2.ChoiceFilter(
-        label='Rulebook', choices=rulebook_choices()
+        label=_('Rulebook'), choices=rulebook_choices
     )
     rulebook__dnd_edition__slug = django_filters2.MultipleChoiceFilter(
-        choices=edition_choices(unknown_entry=False),
-        label='Edition',
+        choices=lambda: edition_choices(unknown_entry=False),
+        label=_('Edition'),
     )
     required_bab = django_filters2.RangeFilter(
-        label='Required Base Attack (range)',
+        label=_('Required Base Attack (range)'),
     )
     skill_points = django_filters2.RangeFilter(
-        label='Skill points/level (range)',
+        label=_('Skill points/level (range)'),
     )
-    class_features = django_filters2.CharFilter(
-        label='Class feature',
+    class_features = CatalogCharFilter(
+        label=_('Class feature'),
         lookup_type='icontains',
     )
     hit_die = django_filters2.RangeFilter(
-        label='Hit die (range)',
+        label=_('Hit die (range)'),
     )
     required_races__race = django_filters2.ChoiceFilter(
-        label='Race', choices=race_choices()
+        label=_('Race'), choices=race_choices
     )
     required_skills__skill = django_filters2.MultipleChoiceFilter(
-        label='Skills', choices=skill_choices()
+        label=_('Skills'), choices=skill_choices
     )
     required_feats__feat = django_filters2.MultipleChoiceFilter(
-        label='Feats', choices=feat_choices()
+        label=_('Feats'), choices=feat_choices
     )
-    requirements = django_filters2.CharFilter(
-        label='Requirement', lookup_type='icontains',
+    requirements = CatalogCharFilter(
+        label=_('Requirement'), lookup_type='icontains',
     )
 
     class Meta:
-        model = CharacterClass
+        model = CharacterClassVariant
         fields = ['character_class__name', 'rulebook__slug', 'rulebook__dnd_edition__slug',
                   'character_class__prestige',
                   'required_bab', 'skill_points',
                   'class_features', 'hit_die', 'required_races__race', 'required_skills__skill', 'required_feats__feat', 'requirements',]
 
 
+def rulebook_year_choices():
+    years = set(Rulebook.objects.exclude(year__isnull=True).values_list('year', flat=True))
+    years.update(str(value.year) for value in Rulebook.objects.exclude(
+        published__isnull=True).values_list('published', flat=True))
+    return [('', _('All'))] + [(year, year) for year in sorted(
+        (year for year in years if year.isdigit() and len(year) == 4), reverse=True)]
+
+
+RULEBOOK_CONTENT = {
+    'spells': Spell,
+    'feats': Feat,
+    'classes': CharacterClassVariant,
+    'items': Item,
+    'races': Race,
+    'monsters': Monster,
+    'templates': CreatureTemplate,
+}
+
+
+def rulebook_year_filter(qs, year):
+    if year:
+        return qs.filter(Q(year=year) | (
+            (Q(year__isnull=True) | Q(year='')) & Q(published__year=year)))
+    return qs
+
+
+def rulebook_content_filter(qs, content):
+    if content:
+        model = RULEBOOK_CONTENT[content]
+        return qs.alias(_has_catalog_entries=Exists(
+            model.objects.filter(rulebook_id=OuterRef('pk')))).filter(
+                _has_catalog_entries=True)
+    return qs
+
+
 class RulebookFilter(django_filters2.FilterSet):
-    name = django_filters2.CharFilter(
-        lookup_type='icontains'
+    name = CatalogCharFilter(
+        lookup_type='icontains', label=_('Title contains')
+    )
+    description = CatalogCharFilter(
+        lookup_type='icontains', label=_('Description contains')
     )
     dnd_edition__slug = django_filters2.ChoiceFilter(
-        label='Edition', choices=edition_choices()
+        label=_('Edition'), choices=edition_choices
+    )
+    publication_type = django_filters2.ChoiceFilter(
+        label=_('Type of book'), choices=Rulebook.PUBLICATION_TYPES,
+    )
+    publication_year = django_filters2.ChoiceFilter(
+        label=_('Publication year'), choices=rulebook_year_choices,
+        action=rulebook_year_filter,
+    )
+    content = django_filters2.ChoiceFilter(
+        label=_('Includes'), choices=[
+            ('', _('All content')),
+            ('spells', _('Spells')), ('feats', _('Feats')),
+            ('classes', _('Classes')), ('items', _('Items')),
+            ('races', _('Races')), ('monsters', _('Monsters')),
+            ('templates', _('Creature templates')),
+        ], action=rulebook_content_filter,
     )
 
     class Meta:
         model = Rulebook
-        fields = ['name', 'dnd_edition__slug', ]
+        fields = ['name', 'description', 'dnd_edition__slug', 'publication_type',
+                  'publication_year', 'content']
 
 
 class FeatFilter(django_filters2.FilterSet):
-    feat_category_choices = [(feat_category.slug, feat_category.name)
-                             for feat_category in FeatCategory.objects.all()]
-
-    name = django_filters2.CharFilter(
-        lookup_type='icontains', label='Feat name'
+    name = CatalogCharFilter(
+        lookup_type='icontains', label=_('Feat name')
     )
     feat_categories__slug = django_filters2.MultipleChoiceFilter(
         choices=feat_category_choices,
-        label='Feat category'
+        label=_('Feat category')
     )
     rulebook__slug = django_filters2.MultipleChoiceFilter(
-        choices=rulebook_choices(unknown_entry=False),
-        label='Rulebook',
+        choices=lambda: rulebook_choices(unknown_entry=False),
+        label=_('Rulebook'),
     )
     rulebook__dnd_edition__slug = django_filters2.MultipleChoiceFilter(
-        choices=edition_choices(unknown_entry=False),
-        label='Edition',
+        choices=lambda: edition_choices(unknown_entry=False),
+        label=_('Edition'),
     )
-    description = django_filters2.CharFilter(
+    description = CatalogCharFilter(
         lookup_type='icontains',
     )
-    benefit = django_filters2.CharFilter(
+    benefit = CatalogCharFilter(
         lookup_type='icontains',
     )
-    special = django_filters2.CharFilter(
+    special = CatalogCharFilter(
         lookup_type='icontains',
     )
-    normal = django_filters2.CharFilter(
+    normal = CatalogCharFilter(
         lookup_type='icontains',
     )
     prerequisite = FeatMultiPrerequisiteFieldFilter(
-        label='Prerequisites',
+        label=_('Prerequisites'),
     )
 
     class Meta:
@@ -351,8 +436,8 @@ class FeatFilter(django_filters2.FilterSet):
 
 
 class SpellDomainFilter(django_filters2.FilterSet):
-    name = django_filters2.CharFilter(
-        lookup_type='icontains', label='Domain name'
+    name = CatalogCharFilter(
+        lookup_type='icontains', label=_('Domain name')
     )
 
     class Meta:
@@ -361,8 +446,8 @@ class SpellDomainFilter(django_filters2.FilterSet):
 
 
 class SpellDescriptorFilter(django_filters2.FilterSet):
-    name = django_filters2.CharFilter(
-        lookup_type='icontains', label='Descriptor name'
+    name = CatalogCharFilter(
+        lookup_type='icontains', label=_('Descriptor name')
     )
 
     class Meta:
@@ -371,14 +456,14 @@ class SpellDescriptorFilter(django_filters2.FilterSet):
 
 
 class SkillFilter(django_filters2.FilterSet):
-    name = django_filters2.CharFilter(
+    name = CatalogCharFilter(
         lookup_type='icontains'
     )
     trained_only = django_filters2.BooleanFilter()
     armor_check_penalty = django_filters2.BooleanFilter()
     base_skill = django_filters2.ChoiceFilter(
         choices=(
-            ('', 'Unknown'),
+            ('', 'All'),
             ('STR', 'STR'),
             ('CON', 'CON'),
             ('DEX', 'DEX'),
@@ -395,7 +480,7 @@ class SkillFilter(django_filters2.FilterSet):
 
 
 class RuleFilter(django_filters2.FilterSet):
-    name = django_filters2.CharFilter(
+    name = CatalogCharFilter(
         lookup_type='icontains'
     )
 
@@ -405,7 +490,7 @@ class RuleFilter(django_filters2.FilterSet):
 
 
 class DeityFilter(django_filters2.FilterSet):
-    name = django_filters2.CharFilter(
+    name = CatalogCharFilter(
         lookup_type='icontains'
     )
 
@@ -415,66 +500,66 @@ class DeityFilter(django_filters2.FilterSet):
 
 
 class MonsterFilter(django_filters2.FilterSet):
-    name = django_filters2.CharFilter(
-        lookup_type='icontains', label='Monster name'
+    name = CatalogCharFilter(
+        lookup_type='icontains', label=_('Monster name')
     )
     rulebook__slug = django_filters2.ChoiceFilter(
-        label='Rulebook', choices=rulebook_choices()
+        label=_('Rulebook'), choices=rulebook_choices
     )
     rulebook__dnd_edition__slug = django_filters2.MultipleChoiceFilter(
-        choices=edition_choices(unknown_entry=False),
-        label='Edition',
+        choices=lambda: edition_choices(unknown_entry=False),
+        label=_('Edition'),
     )
 
     class Meta:
-        model = Spell
+        model = Monster
         fields = [
             'name', 'rulebook__slug', 'rulebook__dnd_edition__slug', ]
 
 
 class RaceFilter(django_filters2.FilterSet):
-    name = django_filters2.CharFilter(
-        lookup_type='icontains', label='Race name'
+    name = CatalogCharFilter(
+        lookup_type='icontains', label=_('Race name')
     )
     rulebook__slug = django_filters2.ChoiceFilter(
-        label='Rulebook', choices=rulebook_choices()
+        label=_('Rulebook'), choices=rulebook_choices
     )
     rulebook__dnd_edition__slug = django_filters2.MultipleChoiceFilter(
-        choices=edition_choices(unknown_entry=False),
-        label='Edition',
+        choices=lambda: edition_choices(unknown_entry=False),
+        label=_('Edition'),
     )
 
     class Meta:
-        model = Spell
+        model = Race
         fields = [
             'name', 'rulebook__slug', 'rulebook__dnd_edition__slug', ]
 
 
 class RaceTypeFilter(django_filters2.FilterSet):
     save_type_choices = [raceTypePair for raceTypePair in RaceType.BASE_SAVE_TYPE_CHOICES]
-    save_type_choices.insert(0, ('', 'Unknown'))
+    save_type_choices.insert(0, ('', 'All'))
 
     base_attack_type_choices = [raceTypePair for raceTypePair in RaceType.BASE_ATTACK_TYPE_CHOICES]
-    base_attack_type_choices.insert(0, ('', 'Unknown'))
+    base_attack_type_choices.insert(0, ('', 'All'))
 
-    name = django_filters2.CharFilter(
-        lookup_type='icontains', label='Race type name'
+    name = CatalogCharFilter(
+        lookup_type='icontains', label=_('Race type name')
     )
     hit_die_size = django_filters2.RangeFilter(
-        label='Hit Die Size',
+        label=_('Hit Die Size'),
         help_text='(range from-to)',
     )
     base_attack_type = django_filters2.ChoiceFilter(
-        label='Base Attack Type', choices=base_attack_type_choices
+        label=_('Base Attack Type'), choices=base_attack_type_choices
     )
     base_fort_save_type = django_filters2.ChoiceFilter(
-        label='Fort Save Type', choices=save_type_choices
+        label=_('Fort Save Type'), choices=save_type_choices
     )
     base_reflex_save_type = django_filters2.ChoiceFilter(
-        label='Reflex Save Type', choices=save_type_choices
+        label=_('Reflex Save Type'), choices=save_type_choices
     )
     base_will_save_type = django_filters2.ChoiceFilter(
-        label='Will Save Type', choices=save_type_choices
+        label=_('Will Save Type'), choices=save_type_choices
     )
 
     class Meta:

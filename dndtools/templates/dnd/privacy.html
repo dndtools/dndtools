@@ -1,0 +1,60 @@
+{% extends "dnd/layout.html" %}
+{% block title %}Privacidade e cookies / Privacy and cookies{% endblock %}
+{% block content %}
+<article class="privacy-policy" lang="{% if privacy_language == 'pt' %}pt-BR{% else %}en{% endif %}">
+  <h1>{% if privacy_language == 'pt' %}Privacidade e cookies{% else %}Privacy and cookies{% endif %}</h1>
+  <p>{% if privacy_language == 'pt' %}Atualizado em 30 de novembro de 2026{% else %}Updated November 30, 2026{% endif %}</p>
+  <nav aria-label="Policy languages"><a href="?lang=pt" {% if privacy_language == 'pt' %}aria-current="page"{% endif %}>Português (Brasil)</a><a href="?lang=en" {% if privacy_language == 'en' %}aria-current="page"{% endif %}>English</a></nav>
+
+  {% if privacy_language == 'pt' %}
+  <section id="pt" lang="pt-BR" aria-labelledby="privacy-pt-heading">
+    <h2 id="privacy-pt-heading">Privacidade no D&amp;D Tools</h2>
+    <p>O D&amp;D Tools é mantido por Ronassic. Para dúvidas sobre privacidade ou para exercer seus direitos, escreva para <a href="mailto:ronassic@gmail.com">ronassic@gmail.com</a>.</p>
+
+    <h3>Dados e finalidades</h3>
+    <p>A navegação pública e a pesquisa do catálogo não exigem conta. O termo pesquisado faz parte da URL solicitada; a aplicação não salva um histórico pessoal de pesquisas no banco de dados. A infraestrutura de hospedagem e a Cloudflare processam dados técnicos da conexão, como endereço IP, horário, URL e informações do navegador, para entregar e proteger o site. Esses serviços podem tratar dados fora do Brasil.</p>
+    <p>O acesso administrativo usa autenticação, sessão, Cloudflare Access e limitação de tentativas para proteger a edição do catálogo. Após cinco senhas incorretas em 15 minutos, o nome de usuário fica temporariamente bloqueado; o endereço IP do visitante também é limitado quando chega pelo proxy local confiável. O banco registra o nome informado, horário, contagem, caminho solicitado, informações do navegador, endereço IP quando validado pelo proxy e dados do formulário com campos sensíveis mascarados para aplicar esses limites. Não mantemos um histórico adicional de logins bem-sucedidos. As tentativas expiram para a proteção após 15 minutos, e registros antigos são removidos quando há uma nova tentativa; podem permanecer em backups até o prazo de retenção deles. Os convites para colaboradores registram e-mail, permissões, propostas e decisões editoriais; um aviso de nova proposta pode ser enviado ao responsável por e-mail. Se você nos escrever por e-mail ou abrir uma Issue no GitHub, as informações que enviar serão usadas para responder ao pedido; esses serviços têm suas próprias políticas de privacidade.</p>
+    <p>O fórum usa uma conta e cookies de sessão próprios para cadastro, participação e acesso ao My D&amp;D. O My D&amp;D guarda o nome das coleções privadas e os tipos e identificadores das fichas que você escolhe salvar; os nomes e links das fichas são consultados no catálogo quando a coleção é aberta. Outros membros não podem acessar suas coleções. Você pode remover fichas e coleções na própria página. A exclusão da conta do fórum também remove suas coleções e referências; cópias de segurança podem retê-las até expirar o prazo de retenção dos backups.</p>
+
+    <h3>Cookies e armazenamento no navegador</h3>
+    <p>O site não usa cookies de publicidade, medição de audiência ou perfilamento. A escolha de idioma usa um cookie funcional, criado quando você troca de idioma. O antigo cookie <code>top_news</code>, que marcava notícias lidas, foi desativado e é removido quando o navegador volta ao site.</p>
+    <table><thead><tr><th>Nome</th><th>Finalidade</th><th>Duração</th></tr></thead><tbody>
+      <tr><td data-label="Nome"><code>sessionid</code></td><td data-label="Finalidade">Sessão de administradores autenticados; não é criado para leitura pública comum.</td><td data-label="Duração">Até 14 dias.</td></tr>
+      <tr><td data-label="Nome"><code>csrftoken</code></td><td data-label="Finalidade">Proteção de formulários contra requisições indevidas.</td><td data-label="Duração">Até 1 ano.</td></tr>
+      <tr><td data-label="Nome"><code>django_language</code></td><td data-label="Finalidade">Lembra o idioma escolhido por você; sem escolha, a página inicial considera a preferência do navegador.</td><td data-label="Duração">Até 1 ano.</td></tr>
+      <tr><td data-label="Nome"><code>dnd_privacy_notice_v1</code><small>armazenamento local</small></td><td data-label="Finalidade">Lembra que você dispensou o aviso, somente após clicar em “Entendi”.</td><td data-label="Duração">Válido por 180 dias; removido na próxima visita após expirar ou ao limpar os dados do navegador.</td></tr>
+      <tr><td data-label="Nome"><code>dnd_theme_v2</code><small>armazenamento local</small></td><td data-label="Finalidade">Lembra o visual que você escolheu: Standard, Modern, Simple, Petroleo ou Dark. A escolha não é enviada ao servidor.</td><td data-label="Duração">Até você escolher outro visual ou limpar os dados do navegador.</td></tr>
+    </tbody></table>
+    <p>A Cloudflare pode criar cookies de segurança quando seus mecanismos de proteção forem acionados. Consulte a <a href="https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/">documentação de cookies da Cloudflare</a> e sua <a href="https://www.cloudflare.com/privacypolicy/">política de privacidade</a>.</p>
+
+    <h3>Seus direitos</h3>
+    <p>Você pode solicitar informações, acesso, correção ou eliminação de dados quando aplicável pelo e-mail acima. Também pode apagar cookies e armazenamento local nas configurações do navegador. Saiba mais sobre os <a href="https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados/direito-dos-titulares">direitos dos titulares na ANPD</a>.</p>
+  </section>
+
+  {% else %}
+  <section id="en" lang="en" aria-labelledby="privacy-en-heading">
+    <h2 id="privacy-en-heading">Privacy at D&amp;D Tools</h2>
+    <p>D&amp;D Tools is maintained by Ronassic. For privacy questions or data requests, email <a href="mailto:ronassic@gmail.com">ronassic@gmail.com</a>.</p>
+
+    <h3>Data and purposes</h3>
+    <p>Browsing and searching the public catalog do not require an account. Your search term is part of the requested URL; the application does not save a personal search history in its database. Our hosting infrastructure and Cloudflare process technical connection data such as IP address, time, URL and browser information to deliver and protect the site. These services may process data outside Brazil.</p>
+    <p>Administrative access uses authentication, sessions, Cloudflare Access and login attempt limits to protect catalog editing. After five incorrect passwords within 15 minutes, the username is temporarily locked; the visitor IP is also limited when it arrives through the trusted local proxy. The database records the supplied username, time, count, requested path, browser information, IP address when validated through the proxy, and form data with sensitive fields masked to apply these limits. We do not keep a separate successful-login history. Attempts expire for protection after 15 minutes, and old records are removed on a later login attempt; they may remain in backups until those backups expire. Collaborator invitations store email addresses, permissions, proposals and editorial decisions; a new proposal may trigger an email to the maintainer. If you email us or open a GitHub Issue, the information you provide is used to answer your request; those services have their own privacy policies.</p>
+    <p>The forum uses its own account and session cookies for registration, participation and My D&amp;D access. My D&amp;D stores your private collection names and the types and IDs of catalog entries you choose to save; entry names and links are retrieved from the catalog when you open a collection. Other members cannot access your collections. You can remove entries and collections on the page. Deleting your forum account also removes your collections and references; backups may retain them until the backup retention period ends.</p>
+
+    <h3>Cookies and browser storage</h3>
+    <p>We do not use advertising, audience measurement or profiling cookies. Your language choice uses a functional cookie, set when you switch languages. The old <code>top_news</code> cookie, which marked read news, has been retired and is removed when your browser returns to the site.</p>
+    <table><thead><tr><th>Name</th><th>Purpose</th><th>Lifetime</th></tr></thead><tbody>
+      <tr><td data-label="Name"><code>sessionid</code></td><td data-label="Purpose">Authenticated administrator session; not created for ordinary public browsing.</td><td data-label="Lifetime">Up to 14 days.</td></tr>
+      <tr><td data-label="Name"><code>csrftoken</code></td><td data-label="Purpose">Protects forms against unwanted requests.</td><td data-label="Lifetime">Up to 1 year.</td></tr>
+      <tr><td data-label="Name"><code>django_language</code></td><td data-label="Purpose">Remembers your chosen language; without a choice, the homepage considers your browser preference.</td><td data-label="Lifetime">Up to 1 year.</td></tr>
+      <tr><td data-label="Name"><code>dnd_privacy_notice_v1</code><small>local storage</small></td><td data-label="Purpose">Remembers that you dismissed the notice, only after you click “Got it”.</td><td data-label="Lifetime">Valid for 180 days; removed on your next visit after expiry or when you clear browser data.</td></tr>
+      <tr><td data-label="Name"><code>dnd_theme_v2</code><small>local storage</small></td><td data-label="Purpose">Remembers your chosen appearance: Standard, Modern, Simple, Petroleo or Dark. The choice is not sent to the server.</td><td data-label="Lifetime">Until you choose another appearance or clear browser data.</td></tr>
+    </tbody></table>
+    <p>Cloudflare may set security cookies when its protection features are triggered. See <a href="https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/">Cloudflare's cookie documentation</a> and <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</p>
+
+    <h3>Your rights</h3>
+    <p>You can request information, access, correction or deletion where applicable by emailing us. You can also clear cookies and local storage in your browser. Learn more about <a href="https://www.gov.br/anpd/pt-br/assuntos/titular-de-dados/direito-dos-titulares">data subject rights from Brazil's data protection authority</a>.</p>
+  </section>
+  {% endif %}
+</article>
+{% endblock %}

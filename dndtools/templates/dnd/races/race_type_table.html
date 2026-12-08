@@ -1,19 +1,22 @@
+{% load catalog_i18n %}
+{% load catalog_sort %}
+{% load i18n %}
 {% load custom_filters %}
 
 {{ paginator.print_navigation }}
 
-<table class="common">
+<table class="common catalog-sortable" tabindex="0">
     <tr>
-        <th>Race type name</th>
-        <th>Hit Die</th>
-        <th>Attack Bonus</th>
-        <th>Good Fort Save</th>
-        <th>Good Reflex Save</th>
-        <th>Good Will Save</th>
+        {% sortable_header paginator 'name' 'Race type name' %}
+        {% sortable_header paginator 'hit_die' 'Hit Die' %}
+        {% sortable_header paginator 'attack' 'Attack Bonus' %}
+        {% sortable_header paginator 'fort' 'Good Fort Save' %}
+        {% sortable_header paginator 'reflex' 'Good Reflex Save' %}
+        {% sortable_header paginator 'will' 'Good Will Save' %}
     </tr>
     {% for race_type in race_type_list %}
         <tr>
-            <td><a href="{{ race_type.get_absolute_url }}">{{ race_type.name }}</a></td>
+            <td><a href="{{ race_type.get_absolute_url }}">{% localized race_type 'name' %}</a></td>
             <td>d{{ race_type.hit_die_size }}</td>
             <td>{% if race_type.base_attack_type == BaseAttackType.FIGHTER %}
                 Fighter (as HD)

@@ -1,0 +1,78 @@
+{% extends 'admin/base_site.html' %}
+{% load i18n admin_labels %}
+{% block breadcrumbs %}
+    <div class="breadcrumbs">
+        <a href="{% url 'editorial_dashboard' %}">{% translate "Editorial workspace" %}</a> ›
+        <a href="{% url 'editorial_catalog' resource %}{% if kind %}?kind={{ kind|urlencode }}{% endif %}">{{ resource_label }}</a> ›
+        {% translate "Import records directly" %}
+    </div>
+{% endblock %}
+{% block content %}
+<div class="editorial-workspace">
+    {% if recent_batch %}
+        <p><a href="{% url 'editorial_import_batch' recent_batch.pk %}">{% translate "View your latest queued batch" %}</a></p>
+    {% endif %}
+    <div class="editorial-groups">
+        <section class="editorial-section" aria-labelledby="import-examples">
+            <h2 id="import-examples">{% translate "Download an example" %}</h2>
+            <p>{% translate "Replace the example values with verified data. Related records accept an exact name or numeric ID. For multiple relations, separate values with | in CSV or use a JSON array." %}</p>
+            {% with prefix=kind|urlencode %}
+                <ul>
+                    <li><a href="?{% if kind %}kind={{ prefix }}&amp;{% endif %}template=csv">{% translate "Download CSV example (comma)" %}</a></li>
+                    <li><a href="?{% if kind %}kind={{ prefix }}&amp;{% endif %}template=csv-semicolon">{% translate "Download CSV example (semicolon)" %}</a></li>
+                    <li><a href="?{% if kind %}kind={{ prefix }}&amp;{% endif %}template=json">{% translate "Download JSON example" %}</a></li>
+                </ul>
+            {% endwith %}
+        </section>
+        <section class="editorial-section" aria-labelledby="upload-file">
+            <h2 id="upload-file">{% translate "Upload a file" %}</h2>
+            <p>{% blocktranslate %}Upload up to {{ max_rows }} new D&D 3.5 records in one UTF-8 file of up to {{ max_mib }} MiB. Enter the official book and page in source_reference. Review the preview before publishing.{% endblocktranslate %}</p>
+            <p>{% translate "Each JSON record must declare the resource shown in the downloaded example. Files for another catalog type are rejected." %}</p>
+            <p>{% translate "Large files run in the background. You can close the page and return to check their status." %}</p>
+            <form class="editorial-upload" method="post" enctype="multipart/form-data">
+                {% csrf_token %}
+                <label for="import-file">{% translate "CSV or JSON file" %}</label>
+                <input id="import-file" type="file" name="file" accept=".csv,.json,text/csv,application/json" required>
+                <button type="submit" class="button">{% translate "Preview import" %}</button>
+            </form>
+        </section>
+    </div>
+    {% if preview %}
+        <section class="editorial-section" aria-labelledby="import-preview">
+            <h2 id="import-preview">{% blocktranslate count count=preview|length %}Review {{ count }} record before publishing{% plural %}Review {{ count }} records before publishing{% endblocktranslate %}</h2>
+            <p>{% translate "This is a preview. No record has been published yet. Check the source, fields and publication rights before publishing." %}</p>
+            <ol class="editorial-import-preview">
+                {% for number, row, form in preview %}
+                    <li class="editorial-import-record">
+                        <div class="editorial-import-summary">
+                            <span class="editorial-import-row">{% translate "Row" %} {{ number }}</span>
+                            <h3>{{ form.cleaned_data.name }}</h3>
+                            <p><span class="editorial-import-label">{% translate "Rulebook" %}</span>{{ form.cleaned_data.rulebook }}</p>
+                            <p><span class="editorial-import-label">{% translate "Source" %}</span>{{ row.source_reference }}</p>
+                        </div>
+                        <details>
+                            <summary>{% translate "All submitted fields" %}</summary>
+                            <dl class="editorial-preview-fields">
+                                {% for field, value in row.items %}
+                                    {% if value != '' and value is not None %}
+                                        <div class="editorial-preview-field{% if field == 'description' or field == 'body' or field == 'mechanics' %} editorial-preview-field-wide{% endif %}">
+                                            <dt>{{ field|editorial_preview_label:form }}</dt>
+                                            <dd>{{ value|editorial_preview_value:field }}</dd>
+                                        </div>
+                                    {% endif %}
+                                {% endfor %}
+                            </dl>
+                        </details>
+                    </li>
+                {% endfor %}
+            </ol>
+            <form class="editorial-actions editorial-pagination" method="post">
+                {% csrf_token %}
+                <input type="hidden" name="confirm" value="1">
+                <input type="hidden" name="token" value="{{ token }}">
+                <button type="submit" class="button default">{% blocktranslate count count=preview|length %}Publish {{ count }} record now{% plural %}Publish {{ count }} records now{% endblocktranslate %}</button>
+            </form>
+        </section>
+    {% endif %}
+</div>
+{% endblock %}

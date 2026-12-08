@@ -1,12 +1,15 @@
 # Create your views here.
 from datetime import datetime
 from django.http import HttpResponseForbidden
+from django.views.decorators.http import require_POST
 from django.shortcuts import get_object_or_404, render_to_response
 from django.template.context import RequestContext
 from dnd.menu import MenuItem
 from dnd.menu import menu_item, submenu_item
 from dnd.dnd_paginator import DndPaginator
-from dnd.filters import SpellFilter, SpellDomainFilter, SpellDescriptorFilter, SpellFilterAdmin
+from dnd.catalog_ordering import search_book_names
+from dnd.filters import SpellDomainFilter, SpellDescriptorFilter
+from dnd.spells.filtering import SpellCatalogForm, filter_spells
 from dnd.models import (Rulebook, SpellSchool, SpellDescriptor,
                         SpellSubSchool, Spell, Domain, Rule, DomainVariant)
 from dnd.views import is_3e_edition, permanent_redirect_view, permanent_redirect_object, is_admin
@@ -15,25 +18,32 @@ from dnd.views import is_3e_edition, permanent_redirect_view, permanent_redirect
 @menu_item(MenuItem.MAGIC)
 @submenu_item(MenuItem.Magic.SPELLS)
 def spell_index(request):
-    if is_admin(request):
-        f = SpellFilterAdmin(request.GET, queryset=Spell.objects.select_related(
-            'rulebook', 'rulebook__dnd_edition', 'school', 'verified_author').distinct())
-    else:
-        f = SpellFilter(request.GET, queryset=Spell.objects.select_related(
-            'rulebook', 'rulebook__dnd_edition', 'school').distinct())
-
-    paginator = DndPaginator(f.qs, request)
-
-    form_submitted = 1 if '_filter' in request.GET else 0
-
-    return render_to_response('dnd/spells/spell_index.html',
+    form = SpellCatalogForm(request.GET, is_staff=is_admin(request))
+    valid = form.is_valid()
+    queryset = Spell.objects.select_related('rulebook', 'rulebook__dnd_edition', 'school')
+    if valid:
+        queryset = filter_spells(queryset, form.cleaned_data)
+    paginator = DndPaginator(queryset, request)
+    response = render_to_response('dnd/spells/spell_index.html',
                               {
                                   'request': request,
                                   'spell_list': paginator.items(),
                                   'paginator': paginator,
-                                  'filter': f,
-                                  'form_submitted': form_submitted,
+                                  'spell_filter_form': form,
+                                  'filter_error': not valid,
                               }, context_instance=RequestContext(request), )
+    if not valid:
+        response.status_code = 400
+    return response
+
+
+@menu_item(MenuItem.MAGIC)
+@submenu_item(MenuItem.Magic.SPELLS)
+def spell_list_by_rulebook(request):
+    paginator = DndPaginator(Rulebook.objects.select_related('dnd_edition').order_by('name'), request)
+    return render_to_response('dnd/spells/spell_list_by_rulebook.html', {
+        'request': request, 'rulebook_list': paginator.items(), 'paginator': paginator,
+    }, context_instance=RequestContext(request))
 
 
 @menu_item(MenuItem.MAGIC)
@@ -78,8 +88,8 @@ def spells_in_rulebook(request, rulebook_slug, rulebook_id):
                                            'rulebook_slug': rulebook.slug,
                                            'rulebook_id': rulebook_id, })
 
-    spell_list = rulebook.spell_set.select_related(
-        'rulebook', 'rulebook__dnd_edition', 'school').all()
+    spell_list = search_book_names(rulebook.spell_set.select_related(
+        'rulebook', 'rulebook__dnd_edition', 'school').all(), request)
 
     paginator = DndPaginator(spell_list, request)
 
@@ -97,8 +107,7 @@ def spells_in_rulebook(request, rulebook_slug, rulebook_id):
 @submenu_item(MenuItem.Magic.SPELLS)
 def spell_detail(request, rulebook_slug, rulebook_id, spell_slug, spell_id):
     spell = get_object_or_404(Spell.objects.select_related(
-        'rulebook', 'rulebook__dnd_edition', 'school', 'sub_school',
-        'class_levels'
+        'rulebook', 'rulebook__dnd_edition', 'school', 'sub_school'
     ), pk=spell_id)
 
     if (spell.slug != spell_slug or
@@ -107,10 +116,10 @@ def spell_detail(request, rulebook_slug, rulebook_id, spell_slug, spell_id):
         return permanent_redirect_object(request, spell)
 
     spell_class_level_set = spell.spellclasslevel_set.select_related(
-        'rulebook', 'character_class',
+        'character_class',
     ).all()
     spell_domain_level_set = spell.spelldomainlevel_set.select_related(
-        'rulebook', 'domain',
+        'domain',
     ).all()
 
     # related spells
@@ -122,6 +131,7 @@ def spell_detail(request, rulebook_slug, rulebook_id, spell_slug, spell_id):
         corrupt_rule = Rule.objects.filter(slug='corrupt-magic').all()[0]
     else:
         corrupt_rule = None
+
 
     return render_to_response('dnd/spells/spell_detail.html',
                               {
@@ -139,6 +149,7 @@ def spell_detail(request, rulebook_slug, rulebook_id, spell_slug, spell_id):
                               context_instance=RequestContext(request), )
 
 
+@require_POST
 def spell_verify(request, spell_id):
     if not is_admin(request):
         return HttpResponseForbidden("Forbidden.")
@@ -241,8 +252,7 @@ def spell_domain_list(request):
 @submenu_item(MenuItem.Magic.DOMAINS)
 def spell_domain_detail(request, spell_domain_slug, rulebook_slug=None, rulebook_id=None):
     # fetch the class
-    spell_domain = get_object_or_404(Domain.objects.select_related(
-        'domain_variant', 'domain_variant__rulebook'), slug=spell_domain_slug)
+    spell_domain = get_object_or_404(Domain.objects.all(), slug=spell_domain_slug)
 
     # fetch primary variant, this is independent of rulebook selected
     try:
@@ -283,7 +293,7 @@ def spell_domain_detail(request, spell_domain_slug, rulebook_slug=None, rulebook
         variant
         for variant
         in spell_domain.domainvariant_set.select_related(
-            'rulebook', 'rulebook__dnd_edition', 'spell_domain').all()
+            'domain', 'rulebook', 'rulebook__dnd_edition').all()
         if variant != selected_variant
     ]
 

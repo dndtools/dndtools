@@ -1,0 +1,80 @@
+{
+  "book": "Races of Destiny",
+  "book_id": 81,
+  "created": 3,
+  "translated": 8,
+  "skipped_existing_en": 7,
+  "relations": 6,
+  "results": [
+    {
+      "name": "Aasimar",
+      "pk": 17,
+      "action": "translate-failed",
+      "errors": "{\"combat\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+    },
+    {
+      "name": "Doppleganger",
+      "pk": 9,
+      "action": "translated"
+    },
+    {
+      "name": "Half-ogre",
+      "pk": 11,
+      "action": "translated"
+    },
+    {
+      "name": "Illumian",
+      "pk": 10,
+      "action": "translated"
+    },
+    {
+      "name": "Mongrelfolk",
+      "pk": 89,
+      "action": "created",
+      "url": "/races/races-of-destiny--81/mongrelfolk--89/"
+    },
+    {
+      "name": "Mongrelfolk",
+      "pk": 89,
+      "action": "translated"
+    },
+    {
+      "name": "Sea Kin",
+      "pk": 90,
+      "action": "created",
+      "url": "/races/races-of-destiny--81/sea-kin--90/"
+    },
+    {
+      "name": "Sea Kin",
+      "pk": 90,
+      "action": "translated"
+    },
+    {
+      "name": "Sharakim",
+      "pk": 91,
+      "action": "created",
+      "url": "/races/races-of-destiny--81/sharakim--91/"
+    },
+    {
+      "name": "Sharakim",
+      "pk": 91,
+      "action": "translated"
+    },
+    {
+      "name": "Skulk",
+      "pk": 42,
+      "action": "translated"
+    },
+    {
+      "name": "Tiefling",
+      "pk": 20,
+      "action": "translate-failed",
+      "errors": "{\"combat\": [{\"message\": \"This field is required.\", \"code\": \"required\"}]}"
+    },
+    {
+      "name": "Underfolk",
+      "pk": 41,
+      "action": "translated"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "part": 2,
+  "rows": [
+    {
+      "pk": 1334,
+      "name": "Hammer Fist",
+      "name_pt": "Punho de Martelo",
+      "description": "Você é treinado em um estilo de luta desarmada que enfatiza um golpe com as duas mãos.",
+      "benefit": "Você adiciona uma vez e meia o seu bônus de Força ao dano quando acerta com um ataque desarmado. Esse dano extra não se aplica se você fizer um ataque de rajada de golpes ou se estiver segurando qualquer coisa em qualquer uma das mãos. Você deve usar ambas as mãos para realizar o ataque desarmado."
+    },
+    {
+      "pk": 1351,
+      "name": "Headlong Rush",
+      "name_pt": "Investida Impetuosa",
+      "description": "Você investe contra seus inimigos com força imensa, sem se importar com a própria segurança.",
+      "benefit": "Em vez de um ataque de investida normal, você pode realizar uma investida impetuosa. Uma investida impetuosa é uma investida que provoca ataques de oportunidade de todo inimigo que possa alcançar seu trajeto, incluindo o oponente que você ataca. Uma investida impetuosa funciona de resto como um ataque de investida (+2 no ataque, −2 na CA, movimento apenas em linha reta), exceto que um ataque bem-sucedido causa dano dobrado."
+    },
+    {
+      "pk": 1364,
+      "name": "Heat Endurance",
+      "name_pt": "Resistência ao Calor",
+      "description": "Seja por ter crescido nos ermos, seja por treinar corpo e mente para ignorar os efeitos do calor abrasador, você consegue existir com facilidade em ambientes de alta temperatura.",
+      "benefit": "Você recebe um bônus de +2 em Testes de Resistência contra efeitos de fogo. Você pode existir confortavelmente em temperaturas de até 49° C sem precisar fazer Testes de Resistência de Fortitude (veja Perigos do Calor, página 12). Sua proteção contra o calor é de nível 1 (veja Proteção contra o Calor, página 14)."
+    },
+    {
+      "pk": 1390,
+      "name": "Highborn Drow",
+      "name_pt": "Drow de Alta Linhagem",
+      "description": "Você aprendeu a aproveitar as habilidades mágicas avançadas de sua herança nobre drow.",
+      "benefit": "Você pode usar detectar o bem, detectar magia e levitação uma vez por dia como habilidades semelhantes a magia com nível de conjurador igual ao seu nível de personagem."
+    },
+    {
+      "pk": 1412,
+      "name": "Hover",
+      "name_pt": "Pairar",
+      "description": "A criatura pode interromper seu movimento para a frente enquanto voa, independentemente de sua manobrabilidade.",
+      "benefit": "Enquanto paira, a criatura pode atacar com todas as suas armas naturais, exceto ataques de asa. Algumas criaturas podem ser capazes de fazer ataques adicionais enquanto pairam, conforme indicado no texto descritivo da criatura. Se a criatura tiver uma arma de sopro, pode usá-la em vez de fazer ataques físicos.\n\nSe uma criatura pairar perto do chão em uma área com muito entulho solto, a corrente de ar de suas asas cria uma nuvem hemisférica com um raio especificado no texto descritivo da criatura. Os ventos assim gerados podem apagar tochas, fogueiras pequenas, lanternas expostas e outras chamas abertas pequenas de origem não mágica. A nuvem obscurece a visão, e criaturas apanhadas nela ficam cegas enquanto estiverem dentro e por 1 rodada após saírem. Cada criatura apanhada na nuvem deve obter sucesso em um teste de Concentração (CD 10 + 1/2 dos DV da criatura) para conjurar uma magia.",
+      "normal": "Uma criatura sem este talento não pode interromper seu movimento para a frente sem cair. Uma criatura com manobrabilidade média, ruim ou desajeitada pode reduzir seu movimento de voo a apenas metade de seu deslocamento de voo. (Veja Movimento Aéreo Tático no Capítulo 3 do Livro do Mestre.)"
+    },
+    {
+      "pk": 1493,
+      "name": "Improved Flight",
+      "name_pt": "Voo Aprimorado",
+      "description": "Você ganhou maior manobrabilidade ao voar do que teria normalmente.",
+      "benefit": "Sua manobrabilidade enquanto voa melhora em uma categoria (veja a página 312 do Livro dos Monstros). Por exemplo, se sua manobrabilidade normal for ruim, ela se torna média."
+    },
+    {
+      "pk": 1514,
+      "name": "Improved Levitation",
+      "name_pt": "Levitação Aprimorada",
+      "description": "Você aprendeu a usar parte de sua habilidade semelhante a magia de levitação de cada vez, permitindo múltiplos usos com duração mais curta.",
+      "benefit": "Você pode usar sua habilidade semelhante a magia de levitação em incrementos de 10 minutos em vez de tudo de uma vez. O número de vezes por dia em que agora pode usar a habilidade nessa duração mais curta é igual ao seu nível de conjurador. Por exemplo, se você for um genasi do ar, normalmente tem a habilidade de levitar uma vez por dia como habilidade semelhante a magia como se conjurada por um feiticeiro de 5º nível, permitindo que você levite uma vez por dia por até 50 minutos. Com este talento, você agora pode levitar cinco vezes por dia, cada vez por até 10 minutos. Se pudesse levitar mais de uma vez por dia, multiplique seu nível de conjurador pelo número de vezes por dia para obter o total de usos mais curtos de levitação que você tem. Por exemplo, uma criatura que pudesse usar levitação duas vezes por dia como habilidade semelhante a magia como se conjurada por um feiticeiro de 5º nível seria capaz de levitar 10 (2×5) vezes por dia, cada vez por até 10 minutos."
+    },
+    {
+      "pk": 1686,
+      "name": "Iron Mind",
+      "name_pt": "Mente de Ferro",
+      "description": "Você descende de duergar que escaparam da escravidão pelos illithids. O sangue desses antigos escravos resistentes a efeitos psiônicos corre espesso em suas veias.",
+      "benefit": "Você recebe um bônus de +4 em Testes de Resistência contra efeitos psiônicos, como os empregados por um illithid ou yuan-ti, e um bônus de +1 em Testes de Resistência de Vontade."
+    },
+    {
+      "pk": 1688,
+      "name": "Iron Will",
+      "name_pt": "Vontade de Ferro",
+      "description": "Você tem uma vontade mais forte que o normal.",
+      "benefit": "Você recebe um bônus de +2 em todos os Testes de Resistência de Vontade."
+    },
+    {
+      "pk": 1704,
+      "name": "Jungle Stamina",
+      "name_pt": "Vigor da Selva",
+      "description": "Você está aclimatado às selvas infestadas de doenças do sudoeste de Faerûn. Regiões: Chult, Tashalar (apenas Selvas de Mhair e Negras), anão selvagem.",
+      "benefit": "Você recebe um bônus de +2 em todos os testes de Sobrevivência e um bônus de +2 em Testes de Resistência de Fortitude contra doença."
+    },
+    {
+      "pk": 1732,
+      "name": "Landwalker",
+      "name_pt": "Andarilho Terrestre",
+      "description": "Você consegue sobreviver fora da água por um período mais longo que a maioria de sua espécie.",
+      "benefit": "Você pode sobreviver fora da água por 3 horas por ponto de Constituição. Depois desse ponto, deve fazer um Teste de Resistência de Fortitude a cada hora (CD 15, +1 para cada teste anterior) ou começa a sufocar.",
+      "normal": "Elfos aquáticos podem sobreviver fora da água por uma hora por ponto de Constituição; depois desse ponto, começam a sufocar (veja o Capítulo 3 do Livro do Mestre)."
+    },
+    {
+      "pk": 1784,
+      "name": "Lolth's Blessing",
+      "name_pt": "Bênção de Lolth",
+      "description": "A Rainha Aranha o abençoou com habilidades mágicas adicionais.",
+      "benefit": "Você pode usar clarividência/clairaudiência, detectar mentiras, dissipar magia e sugestão uma vez por dia como habilidades semelhantes a magia com nível de conjurador igual ao seu nível de personagem."
+    },
+    {
+      "pk": 1930,
+      "name": "Metallurgy",
+      "name_pt": "Metalurgia",
+      "description": "Você é habilidoso na arte da metalurgia, criando ligas metálicas tanto pela aparência quanto pelas propriedades. REGIÃO: Anão dourado.",
+      "benefit": "Você recebe um bônus de +3 em todos os testes de Ofício (armararia, ferraria ou armeiro)."
+    },
+    {
+      "pk": 2098,
+      "name": "Oral History",
+      "name_pt": "História Oral",
+      "description": "Você é versado na arte de contar histórias e na história oral de sua cultura. Regiões: As Moonshaes, O Norte, anão ártico, anão dourado, anão escudo.",
+      "benefit": "Você recebe um bônus de +2 em todos os testes de Conhecimento (história) e Atuação."
+    },
+    {
+      "pk": 2380,
+      "name": "Rapid Swimming",
+      "name_pt": "Natação Rápida",
+      "description": "Você é um com a água.",
+      "benefit": "Seu deslocamento de natação aumenta em 6 m.",
+      "normal": "Um genasi da água normalmente tem deslocamento de natação de 9 m. Um elfo aquático normalmente tem deslocamento de natação de 12 m."
+    },
+    {
+      "pk": 2466,
+      "name": "Rock Gnome Trickster",
+      "name_pt": "Trapaceiro Gnomo das Rochas",
+      "description": "Seus glamers têm chance particularmente alta de enganar os sentidos do alvo.",
+      "benefit": "Suas magias e habilidades semelhantes a magia de Ilusão (glamer) ganham +1 de poder de magia (+1 nas CDs dos Testes de Resistência e bônus de +1 em testes para superar RM)."
+    },
+    {
+      "pk": 2476,
+      "name": "Run",
+      "name_pt": "Correr",
+      "description": "Você é veloz de pé.",
+      "benefit": "Ao correr, você se move cinco vezes seu deslocamento normal (se estiver usando armadura média, leve ou nenhuma e carregando no máximo uma carga média) ou quatro vezes seu deslocamento (se estiver usando armadura pesada ou carregando uma carga pesada). Se você der um salto após uma corrida de impulso (veja a descrição da perícia Saltar, página 77), recebe um bônus de +4 em seu teste de Saltar. Enquanto corre, você mantém seu bônus de Destreza na CA.",
+      "normal": "Você se move quatro vezes seu deslocamento ao correr (se estiver usando armadura média, leve ou nenhuma e carregando no máximo uma carga leve) ou três vezes seu deslocamento (se estiver usando armadura pesada ou carregando uma carga média ou pesada), e perde seu bônus de Destreza na CA."
+    }
+  ]
+}

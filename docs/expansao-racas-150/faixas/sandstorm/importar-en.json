@@ -1,0 +1,213 @@
+{
+  "rulebook": "Sandstorm",
+  "rulebook_id": 85,
+  "counts": {
+    "total": 5,
+    "create": 5,
+    "translate_only": 0,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Asherati",
+      "source_reference": "Sandstorm, p. 37.",
+      "rulebook": "Sandstorm",
+      "rulebook_id": 85,
+      "page": 37,
+      "description": "An asherati appears as a humanoid with smooth skin the color of rust. An asherati can make its skin glow as if with an inner fire, giving off a piercing illumination that suffuses through sand. An asherati has no body hair and eyes the color of ivory. The lithe asherati is a graceful swimmer of the dunes, and thus eschews excessive clothing or equipment, wearing only minimal, skin-hugging garments for modesty’s sake. Some asheratis wear tight leather armor, streamlined so as not to hinder their progress through the sands. A typical asherati stands between 5 and 6 feet tall and weighs about 170 pounds.",
+      "racial_traits": "* Natural Dryness (Ex): Asheratis drink water, but they are very dry creatures. To survive, they need to drink only one-quarter the amount of water per day that humanoids of their size normally require.\n\n* Sandswim (Su): As a merfolk is to the sea, an asherati is to sand, ash, dust, and even softsand (but not slipsand, packed dirt, or rock). An asherati can sandswim through such materials at his land speed while wearing light armor or carrying a light load. His speed drops to 5 feet if an asherati wears heavier armor or carries a medium load. An asherati cannot make any headway through the sand while carrying a heavy load. An asherati breathes normally while under the sands. This supernatural ability doesn’t allow an asherati to breath in mediums other than sand, dust, or ash, nor does it allow an asherati to hold its breath longer than normal in water or dangerous gases.\n\n* Body Lamp (Su): An asherati can make his skin glow at will, providing bright light out to 60 feet and shadowy illumination out to 120 feet. In a medium of loose soil, such as sand, dust, or ash, a peculiar quality of the light allows an asherati to make out solid objects up to 60 feet away. Under the sand, this light is sufficient for navigation and general identification of objects, but not for reading, recognizing individuals, or other similar feats of fi ner perception. This ability does not allow an asherati to see invisible creatures or creatures with concealment more easily than normal. Other creatures in the sand with an asherati do not gain this special sight, but they can see the sand take on a warm, orange glow. Once per day, as a free action, an asherati can bring his skin up to full brilliance so rapidly that it can dazzle all creatures within 30 feet for 1 minute. Creatures can avoid this effect with a successful Fortitude save (DC 10 + 1/2 the asherati’s character level + his Cha modifier).\n\n* Heat Endurance: Asheratis gain Heat Endurance (see page 50) as a bonus feat.\n\n* Weapon Familiarity: Asheratis treat the eagle’s claw (see page 96) as a martial weapon rather than an exotic weapon.\n\n* +2 racial bonus on Move Silently and Hide checks (an asherati cannot Hide while his skin glows). If in a sandy area, an asherati receives an additional +2 racial bonus on Hide checks.\n\n* Water Vulnerability: Asheratis hate being too wet, and their dry bodies absorb water rapidly when they are submerged. If completely wet, an asherati takes a —1 penalty on all attack rolls, ability checks, and skill checks. If an asherati is immersed in water, he cannot hold his breath and must immediately begin making Constitution checks to avoid drowning (see page 304 of the Dungeon Master’s Guide).\n\n* Automatic Languages: Asherati, Common. Bonus Languages: Bhuka, Goblin, Giant.\n\n* Favored Class: \"Rogue\":/classes/wilderness-rogue/ . A multiclass asherati’s rogue class does not count when determining whether he takes an experience point penalty for multiclassing.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [
+        "Goblin",
+        "Giant"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Rogue",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/asherati-130",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Badlands Dwarf",
+      "source_reference": "Sandstorm, p. 42.",
+      "rulebook": "Sandstorm",
+      "rulebook_id": 85,
+      "page": 42,
+      "description": "Some dwarves have made their homes in the badlands of the wastes, where they dig for an entirely different type of treasure—water. Because badlands are usually formed by water erosion, deposits of water sometimes form deep below the surface in quantities that can sustain a settlement for years. In some rare cases, badlands dwarves tap into subterranean rivers, making their communities attractive stops for merchant caravans and nomad tribes alike.\n\nBadlands dwarves are identical to the \"dwarves\":/races/dwarf-4 detailed in the Player’s Handbook, except as noted below.",
+      "racial_traits": "* Waterwise: Badlands dwarves gain a +2 racial bonus on Survival checks to find water, and a +2 racial bonus on Search checks to locate architectural and natural features that involve water. This ability works on pipes and sluices, traps that use water or other liquids, and natural or supernatural hazards involving water. A badlands dwarf who merely comes within 10 feet of an unusual water-related construction or hazard can make a Search check as if he were actively searching, and a badlands dwarf can use Search to find water-based traps as a rogue can. This racial trait replaces the standard dwarf’s stonecunning ability.\n* A badlands dwarf can go without water for two days (48 hours), plus a number of hours equal to his Constitution score, before beginning to experience the ill effects of thirst (see Dehydration, page 15).\n* Badlands dwarves do not gain the standard dwarf’s +2 racial bonus on Appraise and Craft checks that are related to stone or metal.\n* Heat Endurance: Badlands dwarves gain \"Heat Endurance\":/feats/sandstorm--85/heat-endurance--1364/ (see page 50) as a bonus feat.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Dwarven"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/badlands-dwarf-132",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Bhukas",
+      "source_reference": "Sandstorm, p. 39.",
+      "rulebook": "Sandstorm",
+      "rulebook_id": 85,
+      "page": 39,
+      "description": "Bhukas are slightly built, with sand-colored skin and brick-red, tightly curled hair. They have little facial or body hair. Their large ears, networked with veins, fold fl at against the head to retain heat in the cold desert night and keep out blowing sand. A frill of skin about the neck contains numerous spines that can lift the frill and raise it for cooling. The face of a bhuka is flat, with slitlike nostrils protected by flaps of skin. A bhuka’s eyes have long lashes to keep out sand and dust, and the skin surrounding them is darker than the rest of the face, giving a bhuka the appearance of wearing a mask. Bhukas have wide, splayed feet that help them move easily over sand, and they do not wear shoes. Body paint is used to signify social position and ranges from a simple stripe on a low-ranking youth’s neck frill to an elaborate pattern of spots, stripes, and whorls covering the arms and upper body of a matriarch. Clothing is flowing and light, woven from desert grasses using ancient techniques that make the garb excellent protection from heat. A typical bhuka stands between 4 and 5 feet tall and rarely weighs more than 90 pounds.",
+      "racial_traits": "* Sure Feet (Ex): Bhukas have broad feat and splayed toes that help them travel easily over sand and similar loose surfaces. They treat shallow sand as normal terrain and deep sand as shallow sand. See Sand Travel, page 18, for descriptions of shallow and deep sand.\n\n* Glare Resistance (Ex): Dark skin and long lashes around the eyes protect bhukas from sun glare (see page 18), so these creatures are never dazzled by bright sun.\n\n* Water Sense (Ex): Bhukas have the innate ability to detect a source of drinkable water within a distance of 100 feet. Doing this requires a Survival check; the DC depends on the depth below ground of the water source, according to the following table. (Pg. 41)\n\n* +2 racial bonus on Constitution checks or Fortitude saves to resist harmful effects from heat and dehydration. Bhukas are toughened to the rigors of waste life.\n\n* +2 racial bonus on Knowledge (nature) checks. Knowledge (nature) is always a class skill for bhukas.\n\n* Heat Endurance: Bhukas gain \"Heat Endurance\":/feats/sandstorm--85/heat-endurance--1364/ (see page 50) as a bonus feat.\n\n* Favored Class: \"Druid\":/classes/specialized-wizard-variants/ . A multiclass bhuka’s druid class does not count when determining whether she takes an experience point penalty for multiclassing.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Druid",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/bhukas-131",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Painted Elf",
+      "source_reference": "Sandstorm, p. 42.",
+      "rulebook": "Sandstorm",
+      "rulebook_id": 85,
+      "page": 42,
+      "description": "More closely related to \"wild elves\":/races/wild-elf-71 than \"high elves\":/races/elf-2, painted elves commonly dwell in petrified forests—which in ages past, they claim, were their ancestral homes. The painted elves take their name from the nature of the wastes in which they dwell, but also from their habit of camouflaging themselves with pigments derived from the mineral deposits found in such places. Though they rarely see visitors—since painted deserts and petrified forests offer little in the way of treasure—painted elves are extremely distrustful of outsiders, and can turn on guests at the slightest provocation.\n\nPainted elves are in most regards identical to \"wild elves\":/races/wild-elf-71, as outlined in the _Monster Manual_\"\":/rulebooks/monster-manual-v35 (which in turn are based on the \"high elf\":/races/elf-2 detailed in the \"Player’s Handbook\":/rulebooks/players-handbook-v35). The exceptions to the standard \"Player’s Handbook\":/rulebooks/core-35--1/players-handbook-v35--6/ \"elf\":/races/elf-2 are summarized below:",
+      "racial_traits": "* +2 Dexterity, —2 Intelligence: Painted elves are every bit as graceful and agile as high elves, but they are a bit more limited in their understanding of the world around them, having experience with little more than their own petrified domains.\n\n* Favored Class: \"Druid\":/classes/specialized-wizard-variants/ . A multiclass painted elf’s druid class does not count when determining whether he takes an experience point penalty for multiclassing.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Druid",
+      "str": 0,
+      "dex": 2,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/painted-elf-133",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Scablands Half-Orc",
+      "source_reference": "Sandstorm, p. 43.",
+      "rulebook": "Sandstorm",
+      "rulebook_id": 85,
+      "page": 43,
+      "description": "Because of their reputation among the more civilized folk of the waste, half-orcs are often barred from trading, which forces them to make do with whatever tools and weapons they can construct for themselves. This draws many half-orcs to the scablands, where the razor rocks make for excellent axe blades and armor spikes. These half-orcs have come to be known as scab-orcs.\n\nScab-orcs are identical to the \"half-orcs\":/races/half-orc-7 detailed in the Player’s Handbook, except as noted below.",
+      "racial_traits": "* Scab-orcs have low-light vision rather than darkvision.\n\n* A scab-orc can go without water for two days (48 hours), plus a number of hours equal to his Constitution score, before beginning to experience the ill effects of thirst (see Dehydration, page 15).\n\n* Heat Endurance: Scab-orcs gain \"Heat Endurance\":/feats/sandstorm--85/heat-endurance--1364/ (see page 50) as a bonus feat.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Orc"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/scablands-half-orc-134",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    }
+  ]
+}

@@ -1,11 +1,16 @@
 {% extends "dnd/layout.html" %}
+{% load catalog_html i18n %}
 
 {% block title %}Android{% endblock %}
 
 {% block content %}
 
     <div class="nice-textile">
-        {{ page_body.body_html|safe }}
+        {% if page_body %}
+            {{ page_body.body_html|safe_catalog_html }}
+        {% else %}
+            <p>{% translate 'The original Android page is not available in this catalog snapshot.' %} <a href="https://github.com/lagame/dndtools-1/issues">{% translate 'Check project issues for updates.' %}</a></p>
+        {% endif %}
     </div>
 
 {% endblock %}

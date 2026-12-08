@@ -1,0 +1,11 @@
+{% extends "dnd/monsters/monster_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
+{% block title %}{% localized kind 'name' %} monsters{% endblock %}
+{% block breadcrumbs %} &raquo; <a href="{% url 'monster_index' %}">{% translate 'Monsters' %}</a> &raquo; {% localized kind 'name' %}{% endblock %}
+{% block content %}
+<header class="page-heading"><span class="eyebrow">Bestiary · {{ kind_label }}</span><h1>{% localized kind 'name' %}</h1></header>
+{% if monsters %}<ul class="result-list">
+  {% for monster in monsters %}<li><a href="{{ monster.get_absolute_url }}">{% localized monster 'name' %}</a><small>{% localized monster.rulebook 'name' %}</small></li>{% endfor %}
+</ul>{% else %}<p class="empty-state">No monsters in this {{ kind_label }} yet.</p>{% endif %}
+{% endblock %}

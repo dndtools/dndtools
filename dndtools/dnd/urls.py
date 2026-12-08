@@ -2,10 +2,11 @@
 
 from django.conf.urls import patterns, include, url
 from django.views.generic import TemplateView, RedirectView
+from django.views.decorators.cache import never_cache
 from django.conf.urls.static import static
 from django.contrib.sitemaps.views import sitemap
-from dnd.feeds import AdminLogFeed
 from dnd.sitemap import sitemaps
+from dnd.search import search, search_suggest
 from dndproject import settings
 
 urlpatterns = patterns(
@@ -17,6 +18,10 @@ urlpatterns = patterns(
         'index',
         name='index',
     ),
+    url(r'^search/$', search, name='search'),
+    url(r'^search/suggest/$', search_suggest, name='search_suggest'),
+    url(r'^privacy/$', TemplateView.as_view(template_name='dnd/privacy.html'), name='privacy'),
+    url(r'^help/$', TemplateView.as_view(template_name='dnd/help.html'), name='help'),
 
 
     # Rulebooks
@@ -40,6 +45,10 @@ urlpatterns = patterns(
     # Monsters
     (r'^monsters/', include('dnd.monsters.urls')),
 
+    # Creature templates
+    (r'^templates/', include('dnd.creature_templates.urls')),
+    (r'^reference/', include('dnd.supplemental.urls')),
+
     # Items
     (r'^items/', include('dnd.items.urls')),
 
@@ -57,7 +66,8 @@ urlpatterns = patterns(
 
     # OTHERS
 
-    (r'^robots\.txt$', TemplateView.as_view(template_name='robots.txt', content_type='text/plain')),
+    (r'^robots\.txt$', never_cache(TemplateView.as_view(
+        template_name='robots.txt', content_type='text/plain'))),
 
     # inaccurate
     url(
@@ -71,21 +81,18 @@ urlpatterns = patterns(
         'inaccurate_content_sent',
         name='inaccurate_content_sent',
     ),
-    (r'^rss.xml$', AdminLogFeed()),
     (r'^sitemap\.xml$', sitemap, {'sitemaps': sitemaps}),
 
-    # job
-    url(
-        r'^very_secret_url/$',
-        'very_secret_url',
-        name='very_secret_url',
-    ),
+    # Old mobile links now use the responsive pages.
+    url(r'^m/(?P<path>.*)$', 'legacy_mobile_redirect', name='legacy_mobile_redirect'),
 
-    # MOBILE
+    # Keep names for older model URL helpers; incoming requests redirect above.
     (r'^m/', include('dnd.mobile.urls')),
 )
 
 urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+urlpatterns += static('/static/media/', document_root=settings.MEDIA_ROOT)
+urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
 
 urlpatterns += patterns(
     '',
@@ -93,5 +100,5 @@ urlpatterns += patterns(
     ('^contact/$', RedirectView.as_view(url='/contacts/')),
     ('^staff/$', RedirectView.as_view(url='/contacts/staff/')),
     ('^editions/$', RedirectView.as_view(url='/rulebooks/editions/')),
-    ('^feat-(?P<feat_id>\d+)-(.*)\.html$', RedirectView.as_view(url='/feats/a--1/a--%(feat_id)s/')),
+    (r'^feat-(?P<feat_id>\d+)-(.*)\.html$', RedirectView.as_view(url='/feats/a--1/a--%(feat_id)s/')),
 )

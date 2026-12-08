@@ -1,12 +1,15 @@
+{% load catalog_i18n %}
+{% load catalog_sort %}
+{% load i18n %}
 {{ paginator.print_navigation }}
 
-<table class="common">
+<table class="common catalog-sortable" tabindex="0">
     <tr>
-        <th>Rule name</th>
+        {% sortable_header paginator 'name' 'Rule name' %}
     </tr>
     {% for rule in rule_list %}
         <tr>
-            <td><a href="{{ rule.get_absolute_url }}">{{ rule.name }}</a></td>
+            <td><a href="{{ rule.get_absolute_url }}">{% localized rule 'name' %}</a></td>
         </tr>
     {% endfor %}
 </table>

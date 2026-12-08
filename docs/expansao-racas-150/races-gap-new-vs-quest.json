@@ -1,0 +1,2573 @@
+{
+  "new_total": 150,
+  "new_by_edition": {
+    "Supplementals (3.5)": 59,
+    "Forgotten Realms (3.0)": 58,
+    "Core (3.5)": 13,
+    "Supplementals (3.0)": 4,
+    "Oriental Adventures (3.0)": 7,
+    "Eberron (3.5)": 2,
+    "Forgotten Realms (3.5)": 4,
+    "Core (3.0)": 3
+  },
+  "new_sum_35": 78,
+  "new_sum_30": 72,
+  "new_by_source": [
+    {
+      "edition": "Forgotten Realms (3.0)",
+      "source": "Rac",
+      "count": 35
+    },
+    {
+      "edition": "Forgotten Realms (3.0)",
+      "source": "FRCS",
+      "count": 23
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "DM",
+      "count": 12
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "RD",
+      "count": 10
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "Sto",
+      "count": 8
+    },
+    {
+      "edition": "Core (3.5)",
+      "source": "PH",
+      "count": 7
+    },
+    {
+      "edition": "Oriental Adventures (3.0)",
+      "source": "OA",
+      "count": 7
+    },
+    {
+      "edition": "Core (3.5)",
+      "source": "MM",
+      "count": 6
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "RS",
+      "count": 6
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "DC",
+      "count": 5
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "RW",
+      "count": 5
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "Sa",
+      "count": 5
+    },
+    {
+      "edition": "Core (3.0)",
+      "source": "MM",
+      "count": 3
+    },
+    {
+      "edition": "Forgotten Realms (3.5)",
+      "source": "SK",
+      "count": 3
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "RDr",
+      "count": 3
+    },
+    {
+      "edition": "Supplementals (3.0)",
+      "source": "BV",
+      "count": 2
+    },
+    {
+      "edition": "Supplementals (3.0)",
+      "source": "SS",
+      "count": 2
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "MM3",
+      "count": 2
+    },
+    {
+      "edition": "Eberron (3.5)",
+      "source": "ECS",
+      "count": 1
+    },
+    {
+      "edition": "Eberron (3.5)",
+      "source": "RE",
+      "count": 1
+    },
+    {
+      "edition": "Forgotten Realms (3.5)",
+      "source": "Und",
+      "count": 1
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "BE",
+      "count": 1
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "DrU",
+      "count": 1
+    },
+    {
+      "edition": "Supplementals (3.5)",
+      "source": "MoI",
+      "count": 1
+    }
+  ],
+  "quest_total": 51,
+  "quest_by_edition": {
+    "Supplementals (3.5)": 27,
+    "Core (3.5)": 10,
+    "Forgotten Realms (3.0)": 1,
+    "Supplementals (3.0)": 4,
+    "Oriental Adventures (3.0)": 7,
+    "Eberron (3.5)": 1,
+    "Forgotten Realms (3.5)": 1
+  },
+  "gap_name_not_in_quest": 100,
+  "gap_35_name_not_in_quest": 49,
+  "gap_30_name_not_in_quest": 51,
+  "missing_35": [
+    {
+      "name": "Deepwyrm Drow",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/deepwyrm-drow-48"
+    },
+    {
+      "name": "Deepwyrm Half-Drow",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/deepwyrm-half-drow-49"
+    },
+    {
+      "name": "Fireblood Dwarf",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/fireblood-dwarf-50"
+    },
+    {
+      "name": "Forestlord Elf",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/forestlord-elf-51"
+    },
+    {
+      "name": "Forestlord Half-Elf",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/forestlord-half-elf-52"
+    },
+    {
+      "name": "Frostblood Half-Orc",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/frostblood-half-orc-58"
+    },
+    {
+      "name": "Frostblood Orc",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/frostblood-orc-57"
+    },
+    {
+      "name": "Glimmerskin Halfling",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/glimmerskin-halfling-54"
+    },
+    {
+      "name": "Silverbrow Human",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/silverbrow-human-47"
+    },
+    {
+      "name": "Stonehunter Gnome",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/stonehunter-gnome-53"
+    },
+    {
+      "name": "Sunscorch Hobgoblin",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/sunscorch-hobgoblin-56"
+    },
+    {
+      "name": "Viletooth Lizardfolk",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/viletooth-lizardfolk-55"
+    },
+    {
+      "name": "Half-Drow",
+      "source": "DrU",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/half-drow-139"
+    },
+    {
+      "name": "Warforged",
+      "source": "ECS",
+      "edition": "Eberron (3.5)",
+      "href": "/races/warforged-45"
+    },
+    {
+      "name": "Bugbear",
+      "source": "MM",
+      "edition": "Core (3.5)",
+      "href": "/races/bugbear-140"
+    },
+    {
+      "name": "Goblin",
+      "source": "MM",
+      "edition": "Core (3.5)",
+      "href": "/races/goblin-141"
+    },
+    {
+      "name": "Hobgoblin",
+      "source": "MM",
+      "edition": "Core (3.5)",
+      "href": "/races/hobgoblin-149"
+    },
+    {
+      "name": "Poison Dusk Lizardfolk",
+      "source": "MM3",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/poison-dusk-lizardfolk-148"
+    },
+    {
+      "name": "Doppelganger",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/doppelganger-9"
+    },
+    {
+      "name": "Mongrelfolk",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/mongrelfolk-142"
+    },
+    {
+      "name": "Sea Kin",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/sea-kin-143"
+    },
+    {
+      "name": "Sharakim",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/sharakim-144"
+    },
+    {
+      "name": "Dragonborn of Bahamut",
+      "source": "RDr",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/dragonborn-of-bahamut-137"
+    },
+    {
+      "name": "Kobold",
+      "source": "RDr",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/kobold-122"
+    },
+    {
+      "name": "Spellscale",
+      "source": "RDr",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/spellscale-123"
+    },
+    {
+      "name": "Chaos Gnome",
+      "source": "RS",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/chaos-gnome-135"
+    },
+    {
+      "name": "Dream Dwarf",
+      "source": "RS",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/dream-dwarf-136"
+    },
+    {
+      "name": "Feral Gargun",
+      "source": "RS",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/feral-gargan-14"
+    },
+    {
+      "name": "Stonechild",
+      "source": "RS",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/stonechild-138"
+    },
+    {
+      "name": "Catfolk",
+      "source": "RW",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/catfolk-121"
+    },
+    {
+      "name": "Centaur",
+      "source": "RW",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/centaur-145"
+    },
+    {
+      "name": "Gnoll",
+      "source": "RW",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/gnoll-146"
+    },
+    {
+      "name": "Killoren",
+      "source": "RW",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/killoren-147"
+    },
+    {
+      "name": "Yuan-Ti (Broodguard)",
+      "source": "SK",
+      "edition": "Forgotten Realms (3.5)",
+      "href": "/races/yuan-ti-broodguard-92"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "source": "SK",
+      "edition": "Forgotten Realms (3.5)",
+      "href": "/races/yuan-ti-pureblood-90"
+    },
+    {
+      "name": "Yuan-Ti (Tainted One)",
+      "source": "SK",
+      "edition": "Forgotten Realms (3.5)",
+      "href": "/races/yuan-ti-tainted-one-91"
+    },
+    {
+      "name": "Asherati",
+      "source": "Sa",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/asherati-130"
+    },
+    {
+      "name": "Badlands Dwarf",
+      "source": "Sa",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/badlands-dwarf-132"
+    },
+    {
+      "name": "Bhukas",
+      "source": "Sa",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/bhukas-131"
+    },
+    {
+      "name": "Painted Elf",
+      "source": "Sa",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/painted-elf-133"
+    },
+    {
+      "name": "Scablands Half-Orc",
+      "source": "Sa",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/scablands-half-orc-134"
+    },
+    {
+      "name": "Aquatic Elf",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/aquatic-elf-125"
+    },
+    {
+      "name": "Aquatic Half-Elf",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/aquatic-half-elf-128"
+    },
+    {
+      "name": "Aventi",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/aventi-43"
+    },
+    {
+      "name": "Darfellan",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/darfellan-44"
+    },
+    {
+      "name": "Hadozee",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/hadozee-124"
+    },
+    {
+      "name": "Seacliff Dwarf",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/seacliff-dwarf-126"
+    },
+    {
+      "name": "Shoal Halfling",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/shoal-halfling-129"
+    },
+    {
+      "name": "Wavecrest Gnome",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/wavecrest-gnome-127"
+    }
+  ],
+  "missing_30_sample": [
+    {
+      "name": "Air Genasi",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/air-genasi-83"
+    },
+    {
+      "name": "Deep Gnome",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/deep-gnome-75"
+    },
+    {
+      "name": "Earth Genasi",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/earth-genasi-84"
+    },
+    {
+      "name": "Fire Genasi",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/fire-genasi-85"
+    },
+    {
+      "name": "Ghostwise Halfling",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/ghostwise-halfling-79"
+    },
+    {
+      "name": "Gold Dwarf",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/gold-dwarf-65"
+    },
+    {
+      "name": "Gray Dwarf",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/gray-dwarf-66"
+    },
+    {
+      "name": "Lightfoot Halfling",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/lightfoot-halfling-80"
+    },
+    {
+      "name": "Moon Elf",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/moon-elf-69"
+    },
+    {
+      "name": "Rock Gnome",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/rock-gnome-76"
+    },
+    {
+      "name": "Shield Dwarf",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/shield-dwarf-67"
+    },
+    {
+      "name": "Strongheart Halfling",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/strongheart-halfling-81"
+    },
+    {
+      "name": "Sun Elf",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/sun-elf-70"
+    },
+    {
+      "name": "Water Genasi",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/water-genasi-86"
+    },
+    {
+      "name": "Wild Elf",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wild-elf-72"
+    },
+    {
+      "name": "Wood Elf",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wood-elf-74"
+    },
+    {
+      "name": "Wild Elf",
+      "source": "MM",
+      "edition": "Core (3.0)",
+      "href": "/races/wild-elf-71"
+    },
+    {
+      "name": "Wood Elf",
+      "source": "MM",
+      "edition": "Core (3.0)",
+      "href": "/races/wood-elf-73"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "source": "MM",
+      "edition": "Core (3.0)",
+      "href": "/races/yuan-ti-pureblood-93"
+    },
+    {
+      "name": "Aquatic Elf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/aquatic-elf-94"
+    },
+    {
+      "name": "Aquatic Half-Elf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/aquatic-half-elf-110"
+    },
+    {
+      "name": "Arctic Dwarf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/arctic-dwarf-46"
+    },
+    {
+      "name": "Avariel",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/avariel-95"
+    },
+    {
+      "name": "Bugbear",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/bugbear-120"
+    },
+    {
+      "name": "Deep Gnome",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/deep-gnome-106"
+    },
+    {
+      "name": "Dekanter Goblin",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/dekanter-goblin-117"
+    },
+    {
+      "name": "Forest Gnome",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/forest-gnome-107"
+    },
+    {
+      "name": "Ghostwise Halfling",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/ghostwise-halfling-116"
+    },
+    {
+      "name": "Goblin",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/goblin-118"
+    },
+    {
+      "name": "Gold Dwarf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/gold-dwarf-59"
+    },
+    {
+      "name": "Gray Dwarf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/gray-dwarf-60"
+    },
+    {
+      "name": "Gray Orc",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/gray-orc-112"
+    },
+    {
+      "name": "Half-Drow",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/half-drow-111"
+    },
+    {
+      "name": "Hobgoblin",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/hobgoblin-119"
+    },
+    {
+      "name": "Kir-Lanan",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/kir-lanan-104"
+    },
+    {
+      "name": "Lizardfolk",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/lizardfolk-103"
+    },
+    {
+      "name": "Lycanthrope",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/lycanthrope-102"
+    },
+    {
+      "name": "Moon Elf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/moon-elf-97"
+    },
+    {
+      "name": "Mountain Orc",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/mountain-orc-114"
+    },
+    {
+      "name": "Orog",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/orog-115"
+    },
+    {
+      "name": "Rock Gnome",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/rock-gnome-108"
+    },
+    {
+      "name": "Shade",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/shade-99"
+    },
+    {
+      "name": "Shield Dwarf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/shield-dwarf-61"
+    },
+    {
+      "name": "Sun Elf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/sun-elf-100"
+    },
+    {
+      "name": "Urdunnir Dwarf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/urdunnir-dwarf-62"
+    },
+    {
+      "name": "Wemic",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wemic-98"
+    },
+    {
+      "name": "Wild Dwarf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wild-dwarf-63"
+    },
+    {
+      "name": "Wild Elf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wild-elf-101"
+    },
+    {
+      "name": "Wood Elf",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wood-elf-105"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/yuan-ti-pureblood-89"
+    },
+    {
+      "name": "Yuan-Ti (Tainted One)",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/yuan-ti-tainted-one-88"
+    }
+  ],
+  "quest_only_vs_new": [
+    {
+      "name": "Doppleganger",
+      "book": "Races of Destiny",
+      "edition": "Supplementals (3.5)"
+    },
+    {
+      "name": "Dromite",
+      "book": "Expanded Psionics Handbook",
+      "edition": "Supplementals (3.5)"
+    },
+    {
+      "name": "Duergar",
+      "book": "Expanded Psionics Handbook",
+      "edition": "Supplementals (3.5)"
+    },
+    {
+      "name": "Elan",
+      "book": "Expanded Psionics Handbook",
+      "edition": "Supplementals (3.5)"
+    },
+    {
+      "name": "Feral gargan",
+      "book": "Races of Stone",
+      "edition": "Supplementals (3.5)"
+    },
+    {
+      "name": "Githyanki",
+      "book": "Expanded Psionics Handbook",
+      "edition": "Supplementals (3.5)"
+    },
+    {
+      "name": "Half-Giant",
+      "book": "Expanded Psionics Handbook",
+      "edition": "Supplementals (3.5)"
+    },
+    {
+      "name": "Half-ogres",
+      "book": "Savage Species",
+      "edition": "Supplementals (3.0)"
+    },
+    {
+      "name": "Maenad",
+      "book": "Expanded Psionics Handbook",
+      "edition": "Supplementals (3.5)"
+    },
+    {
+      "name": "Thri-Kreen",
+      "book": "Expanded Psionics Handbook",
+      "edition": "Supplementals (3.5)"
+    },
+    {
+      "name": "Xeph",
+      "book": "Expanded Psionics Handbook",
+      "edition": "Supplementals (3.5)"
+    }
+  ],
+  "new_all": [
+    {
+      "name": "Aasimar",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/aasimar-17"
+    },
+    {
+      "name": "Aasimar",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/aasimar-92"
+    },
+    {
+      "name": "Air Genasi",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/air-genasi-83"
+    },
+    {
+      "name": "Aquatic Elf",
+      "size": "Medium",
+      "speed": "40",
+      "la": "1",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/aquatic-elf-94"
+    },
+    {
+      "name": "Aquatic Elf",
+      "size": "Medium",
+      "speed": "40",
+      "la": "0",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/aquatic-elf-125"
+    },
+    {
+      "name": "Aquatic Half-Elf",
+      "size": "Medium",
+      "speed": "15",
+      "la": "0",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/aquatic-half-elf-128"
+    },
+    {
+      "name": "Aquatic Half-Elf",
+      "size": "Medium",
+      "speed": "15",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/aquatic-half-elf-110"
+    },
+    {
+      "name": "Arctic Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "2",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/arctic-dwarf-46"
+    },
+    {
+      "name": "Asherati",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Sa",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/asherati-130"
+    },
+    {
+      "name": "Avariel",
+      "size": "Medium",
+      "speed": "50",
+      "la": "3",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/avariel-95"
+    },
+    {
+      "name": "Aventi",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/aventi-43"
+    },
+    {
+      "name": "Badlands Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "0",
+      "source": "Sa",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/badlands-dwarf-132"
+    },
+    {
+      "name": "Bariaur",
+      "size": "Medium",
+      "speed": "40",
+      "la": "2",
+      "source": "BE",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/bariaur-23"
+    },
+    {
+      "name": "Bhukas",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Sa",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/bhukas-131"
+    },
+    {
+      "name": "Bugbear",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/bugbear-120"
+    },
+    {
+      "name": "Bugbear",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "MM",
+      "edition": "Core (3.5)",
+      "href": "/races/bugbear-140"
+    },
+    {
+      "name": "Catfolk",
+      "size": "Medium",
+      "speed": "40",
+      "la": "1",
+      "source": "RW",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/catfolk-121"
+    },
+    {
+      "name": "Centaur",
+      "size": "Large",
+      "speed": "50",
+      "la": "2",
+      "source": "RW",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/centaur-145"
+    },
+    {
+      "name": "Chaos Gnome",
+      "size": "Small",
+      "speed": "20",
+      "la": "1",
+      "source": "RS",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/chaos-gnome-135"
+    },
+    {
+      "name": "Darfellan",
+      "size": "Medium",
+      "speed": "40",
+      "la": "0",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/darfellan-44"
+    },
+    {
+      "name": "Deep Gnome",
+      "size": "Small",
+      "speed": "20",
+      "la": "3",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/deep-gnome-75"
+    },
+    {
+      "name": "Deep Gnome",
+      "size": "Small",
+      "speed": "20",
+      "la": "3",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/deep-gnome-106"
+    },
+    {
+      "name": "Deepwyrm Drow",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/deepwyrm-drow-48"
+    },
+    {
+      "name": "Deepwyrm Half-Drow",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/deepwyrm-half-drow-49"
+    },
+    {
+      "name": "Dekanter Goblin",
+      "size": "Medium",
+      "speed": "20",
+      "la": "4",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/dekanter-goblin-117"
+    },
+    {
+      "name": "Diabolus",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "DC",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/diabolus-29"
+    },
+    {
+      "name": "Diopsid",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "DC",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/diopsid-30"
+    },
+    {
+      "name": "Doppelganger",
+      "size": "Medium",
+      "speed": "30",
+      "la": "4",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/doppelganger-9"
+    },
+    {
+      "name": "Dragonborn of Bahamut",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "RDr",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/dragonborn-of-bahamut-137"
+    },
+    {
+      "name": "Dream Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "0",
+      "source": "RS",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/dream-dwarf-136"
+    },
+    {
+      "name": "Drow",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "MM",
+      "edition": "Core (3.5)",
+      "href": "/races/drow-6"
+    },
+    {
+      "name": "Drow",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/drow-68"
+    },
+    {
+      "name": "Drow",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/drow-96"
+    },
+    {
+      "name": "Dvati",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "DC",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/dvati-31"
+    },
+    {
+      "name": "Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "0",
+      "source": "PH",
+      "edition": "Core (3.5)",
+      "href": "/races/dwarf-4"
+    },
+    {
+      "name": "Earth Genasi",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/earth-genasi-84"
+    },
+    {
+      "name": "Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "PH",
+      "edition": "Core (3.5)",
+      "href": "/races/elf-2"
+    },
+    {
+      "name": "Feral Gargun",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "RS",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/feral-gargan-14"
+    },
+    {
+      "name": "Fire Genasi",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/fire-genasi-85"
+    },
+    {
+      "name": "Fireblood Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "0",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/fireblood-dwarf-50"
+    },
+    {
+      "name": "Forest Gnome",
+      "size": "Small",
+      "speed": "20",
+      "la": "1",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/forest-gnome-107"
+    },
+    {
+      "name": "Forestlord Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/forestlord-elf-51"
+    },
+    {
+      "name": "Forestlord Half-Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/forestlord-half-elf-52"
+    },
+    {
+      "name": "Frostblood Half-Orc",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/frostblood-half-orc-58"
+    },
+    {
+      "name": "Frostblood Orc",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/frostblood-orc-57"
+    },
+    {
+      "name": "Ghostwise Halfling",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/ghostwise-halfling-79"
+    },
+    {
+      "name": "Ghostwise Halfling",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/ghostwise-halfling-116"
+    },
+    {
+      "name": "Githzerai",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "MM3",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/githzerai"
+    },
+    {
+      "name": "Glimmerskin Halfling",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/glimmerskin-halfling-54"
+    },
+    {
+      "name": "Gnoll",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "RW",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/gnoll-146"
+    },
+    {
+      "name": "Gnome",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "PH",
+      "edition": "Core (3.5)",
+      "href": "/races/gnome-12"
+    },
+    {
+      "name": "Goblin",
+      "size": "Small",
+      "speed": "30",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/goblin-118"
+    },
+    {
+      "name": "Goblin",
+      "size": "Small",
+      "speed": "30",
+      "la": "0",
+      "source": "MM",
+      "edition": "Core (3.5)",
+      "href": "/races/goblin-141"
+    },
+    {
+      "name": "Gold Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/gold-dwarf-59"
+    },
+    {
+      "name": "Gold Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/gold-dwarf-65"
+    },
+    {
+      "name": "Goliath",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "RS",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/goliath-13"
+    },
+    {
+      "name": "Gray Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "2",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/gray-dwarf-60"
+    },
+    {
+      "name": "Gray Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "2",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/gray-dwarf-66"
+    },
+    {
+      "name": "Gray Orc",
+      "size": "Medium",
+      "speed": "40",
+      "la": "1",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/gray-orc-112"
+    },
+    {
+      "name": "Hadozee",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/hadozee-124"
+    },
+    {
+      "name": "Half-Drow",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/half-drow-111"
+    },
+    {
+      "name": "Half-Drow",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "DrU",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/half-drow-139"
+    },
+    {
+      "name": "Half-Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "PH",
+      "edition": "Core (3.5)",
+      "href": "/races/half-elf-3"
+    },
+    {
+      "name": "Half-Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/half-elf-77"
+    },
+    {
+      "name": "Half-Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/half-elf-109"
+    },
+    {
+      "name": "Half-Orc",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "PH",
+      "edition": "Core (3.5)",
+      "href": "/races/half-orc-7"
+    },
+    {
+      "name": "Half-Orc",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/half-orc-78"
+    },
+    {
+      "name": "Half-Orc",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/half-orc-113"
+    },
+    {
+      "name": "Half-moon elf",
+      "size": "Medium",
+      "speed": "—",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/half-moon-elf-19"
+    },
+    {
+      "name": "Half-ogre",
+      "size": "Large",
+      "speed": "30",
+      "la": "2",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/half-ogre-11"
+    },
+    {
+      "name": "Half-ogre",
+      "size": "Large",
+      "speed": "30",
+      "la": "1",
+      "source": "SS",
+      "edition": "Supplementals (3.0)",
+      "href": "/races/half-ogres-40"
+    },
+    {
+      "name": "Halfling",
+      "size": "Small",
+      "speed": "—",
+      "la": "0",
+      "source": "PH",
+      "edition": "Core (3.5)",
+      "href": "/races/halfling-15"
+    },
+    {
+      "name": "Hengeyokai",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "OA",
+      "edition": "Oriental Adventures (3.0)",
+      "href": "/races/hengeyokai-38"
+    },
+    {
+      "name": "Hobgoblin",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/hobgoblin-119"
+    },
+    {
+      "name": "Hobgoblin",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "MM",
+      "edition": "Core (3.5)",
+      "href": "/races/hobgoblin-149"
+    },
+    {
+      "name": "Human",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "PH",
+      "edition": "Core (3.5)",
+      "href": "/races/human-5"
+    },
+    {
+      "name": "Human",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/human-64"
+    },
+    {
+      "name": "Illumian",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/illumian-10"
+    },
+    {
+      "name": "Jerren",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "BV",
+      "edition": "Supplementals (3.0)",
+      "href": "/races/jerren-36"
+    },
+    {
+      "name": "Kalashtar",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "RE",
+      "edition": "Eberron (3.5)",
+      "href": "/races/kalashtar-39"
+    },
+    {
+      "name": "Killoren",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "RW",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/killoren-147"
+    },
+    {
+      "name": "Kir-Lanan",
+      "size": "Medium",
+      "speed": "90",
+      "la": "4",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/kir-lanan-104"
+    },
+    {
+      "name": "Kobold",
+      "size": "Small",
+      "speed": "30",
+      "la": "0",
+      "source": "RDr",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/kobold-122"
+    },
+    {
+      "name": "Korobukuru",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "OA",
+      "edition": "Oriental Adventures (3.0)",
+      "href": "/races/korobukuru-34"
+    },
+    {
+      "name": "Kuo-Toa",
+      "size": "Medium",
+      "speed": "20",
+      "la": "3",
+      "source": "Und",
+      "edition": "Forgotten Realms (3.5)",
+      "href": "/races/kuo-toa-21"
+    },
+    {
+      "name": "Lightfoot Halfling",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/lightfoot-halfling-80"
+    },
+    {
+      "name": "Lizardfolk",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/lizardfolk-103"
+    },
+    {
+      "name": "Lupin",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "DC",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/lupin-32"
+    },
+    {
+      "name": "Lycanthrope",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/lycanthrope-102"
+    },
+    {
+      "name": "Minotaur",
+      "size": "Large",
+      "speed": "40",
+      "la": "2",
+      "source": "MM",
+      "edition": "Core (3.5)",
+      "href": "/races/minotaur-1"
+    },
+    {
+      "name": "Mongrelfolk",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/mongrelfolk-142"
+    },
+    {
+      "name": "Moon Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/moon-elf-69"
+    },
+    {
+      "name": "Moon Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/moon-elf-97"
+    },
+    {
+      "name": "Mountain Orc",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/mountain-orc-114"
+    },
+    {
+      "name": "Nezumi",
+      "size": "Medium",
+      "speed": "40",
+      "la": "0",
+      "source": "OA",
+      "edition": "Oriental Adventures (3.0)",
+      "href": "/races/nezumi-25"
+    },
+    {
+      "name": "Orc",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "MM",
+      "edition": "Core (3.5)",
+      "href": "/races/orc-8"
+    },
+    {
+      "name": "Orog",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/orog-115"
+    },
+    {
+      "name": "Painted Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Sa",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/painted-elf-133"
+    },
+    {
+      "name": "Pixie (Sprite)",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "SS",
+      "edition": "Supplementals (3.0)",
+      "href": "/races/pixie-sprite-22"
+    },
+    {
+      "name": "Poison Dusk Lizardfolk",
+      "size": "Small",
+      "speed": "30",
+      "la": "1",
+      "source": "MM3",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/poison-dusk-lizardfolk-148"
+    },
+    {
+      "name": "Raptoran",
+      "size": "Medium",
+      "speed": "40",
+      "la": "0",
+      "source": "RW",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/raptoran-16"
+    },
+    {
+      "name": "Rock Gnome",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/rock-gnome-76"
+    },
+    {
+      "name": "Rock Gnome",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/rock-gnome-108"
+    },
+    {
+      "name": "Scablands Half-Orc",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Sa",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/scablands-half-orc-134"
+    },
+    {
+      "name": "Sea Kin",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/sea-kin-143"
+    },
+    {
+      "name": "Seacliff Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "0",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/seacliff-dwarf-126"
+    },
+    {
+      "name": "Shade",
+      "size": "Medium",
+      "speed": "50",
+      "la": "4",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/shade-99"
+    },
+    {
+      "name": "Sharakim",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/sharakim-144"
+    },
+    {
+      "name": "Shield Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/shield-dwarf-67"
+    },
+    {
+      "name": "Shield Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/shield-dwarf-61"
+    },
+    {
+      "name": "Shoal Halfling",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/shoal-halfling-129"
+    },
+    {
+      "name": "Silverbrow Human",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/silverbrow-human-47"
+    },
+    {
+      "name": "Skarn",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "MoI",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/skarn-18"
+    },
+    {
+      "name": "Skulk",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/skulk-42"
+    },
+    {
+      "name": "Spellscale",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "RDr",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/spellscale-123"
+    },
+    {
+      "name": "Spirit Folk, Bamboo",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "OA",
+      "edition": "Oriental Adventures (3.0)",
+      "href": "/races/spirit-folk-bamboo-26"
+    },
+    {
+      "name": "Spirit Folk, River",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "OA",
+      "edition": "Oriental Adventures (3.0)",
+      "href": "/races/spirit-folk-river-27"
+    },
+    {
+      "name": "Spirit Folk, Sea",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "OA",
+      "edition": "Oriental Adventures (3.0)",
+      "href": "/races/spirit-folk-sea-28"
+    },
+    {
+      "name": "Stonechild",
+      "size": "Medium",
+      "speed": "30",
+      "la": "4",
+      "source": "RS",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/stonechild-138"
+    },
+    {
+      "name": "Stonehunter Gnome",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/stonehunter-gnome-53"
+    },
+    {
+      "name": "Strongheart Halfling",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/strongheart-halfling-81"
+    },
+    {
+      "name": "Sun Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/sun-elf-70"
+    },
+    {
+      "name": "Sun Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/sun-elf-100"
+    },
+    {
+      "name": "Sunscorch Hobgoblin",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/sunscorch-hobgoblin-56"
+    },
+    {
+      "name": "Tibbit",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "DC",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/tibbit-33"
+    },
+    {
+      "name": "Tiefling",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/tiefling-20"
+    },
+    {
+      "name": "Tiefling",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/tiefling-87"
+    },
+    {
+      "name": "Underfolk",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "RD",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/underfolk-41"
+    },
+    {
+      "name": "Urdunnir Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "4",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/urdunnir-dwarf-62"
+    },
+    {
+      "name": "Vanara",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "OA",
+      "edition": "Oriental Adventures (3.0)",
+      "href": "/races/vanara-24"
+    },
+    {
+      "name": "Vashar",
+      "size": "Medium",
+      "speed": "—",
+      "la": "0",
+      "source": "BV",
+      "edition": "Supplementals (3.0)",
+      "href": "/races/vashar-37"
+    },
+    {
+      "name": "Viletooth Lizardfolk",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "DM",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/viletooth-lizardfolk-55"
+    },
+    {
+      "name": "Warforged",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "ECS",
+      "edition": "Eberron (3.5)",
+      "href": "/races/warforged-45"
+    },
+    {
+      "name": "Water Genasi",
+      "size": "Medium",
+      "speed": "30",
+      "la": "1",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/water-genasi-86"
+    },
+    {
+      "name": "Wavecrest Gnome",
+      "size": "Small",
+      "speed": "20",
+      "la": "0",
+      "source": "Sto",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/wavecrest-gnome-127"
+    },
+    {
+      "name": "Wemic",
+      "size": "Large",
+      "speed": "40",
+      "la": "3",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wemic-98"
+    },
+    {
+      "name": "Whisper Gnome",
+      "size": "Small",
+      "speed": "30",
+      "la": "0",
+      "source": "RS",
+      "edition": "Supplementals (3.5)",
+      "href": "/races/whisper-gnome-35"
+    },
+    {
+      "name": "Wild Dwarf",
+      "size": "Medium",
+      "speed": "20",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wild-dwarf-63"
+    },
+    {
+      "name": "Wild Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "MM",
+      "edition": "Core (3.0)",
+      "href": "/races/wild-elf-71"
+    },
+    {
+      "name": "Wild Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wild-elf-72"
+    },
+    {
+      "name": "Wild Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wild-elf-101"
+    },
+    {
+      "name": "Wood Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "MM",
+      "edition": "Core (3.0)",
+      "href": "/races/wood-elf-73"
+    },
+    {
+      "name": "Wood Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "FRCS",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wood-elf-74"
+    },
+    {
+      "name": "Wood Elf",
+      "size": "Medium",
+      "speed": "30",
+      "la": "0",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/wood-elf-105"
+    },
+    {
+      "name": "Yuan-Ti (Broodguard)",
+      "size": "Medium",
+      "speed": "30",
+      "la": "3",
+      "source": "SK",
+      "edition": "Forgotten Realms (3.5)",
+      "href": "/races/yuan-ti-broodguard-92"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "size": "Medium",
+      "speed": "30",
+      "la": "5",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/yuan-ti-pureblood-89"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "SK",
+      "edition": "Forgotten Realms (3.5)",
+      "href": "/races/yuan-ti-pureblood-90"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "size": "Medium",
+      "speed": "30",
+      "la": "2",
+      "source": "MM",
+      "edition": "Core (3.0)",
+      "href": "/races/yuan-ti-pureblood-93"
+    },
+    {
+      "name": "Yuan-Ti (Tainted One)",
+      "size": "Medium",
+      "speed": "—",
+      "la": "2",
+      "source": "Rac",
+      "edition": "Forgotten Realms (3.0)",
+      "href": "/races/yuan-ti-tainted-one-88"
+    },
+    {
+      "name": "Yuan-Ti (Tainted One)",
+      "size": "Medium",
+      "speed": "30",
+      "la": "3",
+      "source": "SK",
+      "edition": "Forgotten Realms (3.5)",
+      "href": "/races/yuan-ti-tainted-one-91"
+    }
+  ],
+  "quest_all": [
+    {
+      "id": 17,
+      "name": "Aasimar",
+      "slug": "aasimar",
+      "rulebook__name": "Races of Destiny",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-destiny"
+    },
+    {
+      "id": 23,
+      "name": "Bariaur",
+      "slug": "bariaur",
+      "rulebook__name": "Book of Exalted Deeds",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "book-of-exalted-deeds"
+    },
+    {
+      "id": 29,
+      "name": "Diabolus",
+      "slug": "diabolus",
+      "rulebook__name": "Dragon Compendium",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "dragon-compendium"
+    },
+    {
+      "id": 30,
+      "name": "Diopsid",
+      "slug": "diopsid",
+      "rulebook__name": "Dragon Compendium",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "dragon-compendium"
+    },
+    {
+      "id": 9,
+      "name": "Doppleganger",
+      "slug": "doppleganger",
+      "rulebook__name": "Races of Destiny",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-destiny"
+    },
+    {
+      "id": 48,
+      "name": "Dromite",
+      "slug": "dromite",
+      "rulebook__name": "Expanded Psionics Handbook",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "expanded-psionics-handbook"
+    },
+    {
+      "id": 6,
+      "name": "Drow",
+      "slug": "drow",
+      "rulebook__name": "Monster Manual v.3.5",
+      "rulebook__dnd_edition__name": "Core (3.5)",
+      "rulebook__slug": "monster-manual-v35"
+    },
+    {
+      "id": 43,
+      "name": "Duergar",
+      "slug": "duergar",
+      "rulebook__name": "Expanded Psionics Handbook",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "expanded-psionics-handbook"
+    },
+    {
+      "id": 31,
+      "name": "Dvati",
+      "slug": "dvati",
+      "rulebook__name": "Dragon Compendium",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "dragon-compendium"
+    },
+    {
+      "id": 4,
+      "name": "Dwarf",
+      "slug": "dwarf",
+      "rulebook__name": "Player's Handbook v.3.5",
+      "rulebook__dnd_edition__name": "Core (3.5)",
+      "rulebook__slug": "players-handbook-v35"
+    },
+    {
+      "id": 49,
+      "name": "Elan",
+      "slug": "elan",
+      "rulebook__name": "Expanded Psionics Handbook",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "expanded-psionics-handbook"
+    },
+    {
+      "id": 2,
+      "name": "Elf",
+      "slug": "elf",
+      "rulebook__name": "Player's Handbook v.3.5",
+      "rulebook__dnd_edition__name": "Core (3.5)",
+      "rulebook__slug": "players-handbook-v35"
+    },
+    {
+      "id": 14,
+      "name": "Feral gargan",
+      "slug": "feral-gargan",
+      "rulebook__name": "Races of Stone",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-stone"
+    },
+    {
+      "id": 44,
+      "name": "Githyanki",
+      "slug": "githyanki",
+      "rulebook__name": "Expanded Psionics Handbook",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "expanded-psionics-handbook"
+    },
+    {
+      "id": 45,
+      "name": "Githzerai",
+      "slug": "githzerai",
+      "rulebook__name": "Expanded Psionics Handbook",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "expanded-psionics-handbook"
+    },
+    {
+      "id": 12,
+      "name": "Gnome",
+      "slug": "gnome",
+      "rulebook__name": "Player's Handbook v.3.5",
+      "rulebook__dnd_edition__name": "Core (3.5)",
+      "rulebook__slug": "players-handbook-v35"
+    },
+    {
+      "id": 13,
+      "name": "Goliath",
+      "slug": "goliath",
+      "rulebook__name": "Races of Stone",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-stone"
+    },
+    {
+      "id": 3,
+      "name": "Half-elf",
+      "slug": "half-elf",
+      "rulebook__name": "Player's Handbook v.3.5",
+      "rulebook__dnd_edition__name": "Core (3.5)",
+      "rulebook__slug": "players-handbook-v35"
+    },
+    {
+      "id": 46,
+      "name": "Half-Giant",
+      "slug": "half-giant",
+      "rulebook__name": "Expanded Psionics Handbook",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "expanded-psionics-handbook"
+    },
+    {
+      "id": 19,
+      "name": "Half-moon elf",
+      "slug": "half-moon-elf",
+      "rulebook__name": "Forgotten Realms Campaign Setting",
+      "rulebook__dnd_edition__name": "Forgotten Realms (3.0)",
+      "rulebook__slug": "forgotten-realms-campaign-setting"
+    },
+    {
+      "id": 11,
+      "name": "Half-ogre",
+      "slug": "half-ogre",
+      "rulebook__name": "Races of Destiny",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-destiny"
+    },
+    {
+      "id": 40,
+      "name": "Half-ogres",
+      "slug": "half-ogres",
+      "rulebook__name": "Savage Species",
+      "rulebook__dnd_edition__name": "Supplementals (3.0)",
+      "rulebook__slug": "savage-species"
+    },
+    {
+      "id": 7,
+      "name": "Half-Orc",
+      "slug": "half-orc",
+      "rulebook__name": "Player's Handbook v.3.5",
+      "rulebook__dnd_edition__name": "Core (3.5)",
+      "rulebook__slug": "players-handbook-v35"
+    },
+    {
+      "id": 15,
+      "name": "Halfling",
+      "slug": "halfling",
+      "rulebook__name": "Player's Handbook v.3.5",
+      "rulebook__dnd_edition__name": "Core (3.5)",
+      "rulebook__slug": "players-handbook-v35"
+    },
+    {
+      "id": 38,
+      "name": "Hengeyokai",
+      "slug": "hengeyokai",
+      "rulebook__name": "Oriental Adventures",
+      "rulebook__dnd_edition__name": "Oriental Adventures (3.0)",
+      "rulebook__slug": "oriental-adventures"
+    },
+    {
+      "id": 5,
+      "name": "Human",
+      "slug": "human",
+      "rulebook__name": "Player's Handbook v.3.5",
+      "rulebook__dnd_edition__name": "Core (3.5)",
+      "rulebook__slug": "players-handbook-v35"
+    },
+    {
+      "id": 10,
+      "name": "Illumian",
+      "slug": "illumian",
+      "rulebook__name": "Races of Destiny",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-destiny"
+    },
+    {
+      "id": 36,
+      "name": "Jerren",
+      "slug": "jerren",
+      "rulebook__name": "Book of Vile Darkness",
+      "rulebook__dnd_edition__name": "Supplementals (3.0)",
+      "rulebook__slug": "book-of-vile-darkness"
+    },
+    {
+      "id": 39,
+      "name": "Kalashtar",
+      "slug": "kalashtar",
+      "rulebook__name": "Races of Eberron",
+      "rulebook__dnd_edition__name": "Eberron (3.5)",
+      "rulebook__slug": "races-of-eberron"
+    },
+    {
+      "id": 34,
+      "name": "Korobukuru",
+      "slug": "korobukuru",
+      "rulebook__name": "Oriental Adventures",
+      "rulebook__dnd_edition__name": "Oriental Adventures (3.0)",
+      "rulebook__slug": "oriental-adventures"
+    },
+    {
+      "id": 21,
+      "name": "Kuo-Toa",
+      "slug": "kuo-toa",
+      "rulebook__name": "Underdark",
+      "rulebook__dnd_edition__name": "Forgotten Realms (3.5)",
+      "rulebook__slug": "underdark"
+    },
+    {
+      "id": 32,
+      "name": "Lupin",
+      "slug": "lupin",
+      "rulebook__name": "Dragon Compendium",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "dragon-compendium"
+    },
+    {
+      "id": 50,
+      "name": "Maenad",
+      "slug": "maenad",
+      "rulebook__name": "Expanded Psionics Handbook",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "expanded-psionics-handbook"
+    },
+    {
+      "id": 1,
+      "name": "Minotaur",
+      "slug": "minotaur",
+      "rulebook__name": "Monster Manual v.3.5",
+      "rulebook__dnd_edition__name": "Core (3.5)",
+      "rulebook__slug": "monster-manual-v35"
+    },
+    {
+      "id": 25,
+      "name": "Nezumi",
+      "slug": "nezumi",
+      "rulebook__name": "Oriental Adventures",
+      "rulebook__dnd_edition__name": "Oriental Adventures (3.0)",
+      "rulebook__slug": "oriental-adventures"
+    },
+    {
+      "id": 8,
+      "name": "Orc",
+      "slug": "orc",
+      "rulebook__name": "Monster Manual v.3.5",
+      "rulebook__dnd_edition__name": "Core (3.5)",
+      "rulebook__slug": "monster-manual-v35"
+    },
+    {
+      "id": 22,
+      "name": "Pixie (Sprite)",
+      "slug": "pixie-sprite",
+      "rulebook__name": "Savage Species",
+      "rulebook__dnd_edition__name": "Supplementals (3.0)",
+      "rulebook__slug": "savage-species"
+    },
+    {
+      "id": 16,
+      "name": "Raptoran",
+      "slug": "raptoran",
+      "rulebook__name": "Races of the Wild",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-the-wild"
+    },
+    {
+      "id": 18,
+      "name": "Skarn",
+      "slug": "skarn",
+      "rulebook__name": "Magic of Incarnum",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "magic-of-incarnum"
+    },
+    {
+      "id": 42,
+      "name": "Skulk",
+      "slug": "skulk",
+      "rulebook__name": "Races of Destiny",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-destiny"
+    },
+    {
+      "id": 26,
+      "name": "Spirit Folk, Bamboo",
+      "slug": "spirit-folk-bamboo",
+      "rulebook__name": "Oriental Adventures",
+      "rulebook__dnd_edition__name": "Oriental Adventures (3.0)",
+      "rulebook__slug": "oriental-adventures"
+    },
+    {
+      "id": 27,
+      "name": "Spirit Folk, River",
+      "slug": "spirit-folk-river",
+      "rulebook__name": "Oriental Adventures",
+      "rulebook__dnd_edition__name": "Oriental Adventures (3.0)",
+      "rulebook__slug": "oriental-adventures"
+    },
+    {
+      "id": 28,
+      "name": "Spirit Folk, Sea",
+      "slug": "spirit-folk-sea",
+      "rulebook__name": "Oriental Adventures",
+      "rulebook__dnd_edition__name": "Oriental Adventures (3.0)",
+      "rulebook__slug": "oriental-adventures"
+    },
+    {
+      "id": 47,
+      "name": "Thri-Kreen",
+      "slug": "thri-kreen",
+      "rulebook__name": "Expanded Psionics Handbook",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "expanded-psionics-handbook"
+    },
+    {
+      "id": 33,
+      "name": "Tibbit",
+      "slug": "tibbit",
+      "rulebook__name": "Dragon Compendium",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "dragon-compendium"
+    },
+    {
+      "id": 20,
+      "name": "Tiefling",
+      "slug": "tiefling",
+      "rulebook__name": "Races of Destiny",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-destiny"
+    },
+    {
+      "id": 41,
+      "name": "Underfolk",
+      "slug": "underfolk",
+      "rulebook__name": "Races of Destiny",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-destiny"
+    },
+    {
+      "id": 24,
+      "name": "Vanara",
+      "slug": "vanara",
+      "rulebook__name": "Oriental Adventures",
+      "rulebook__dnd_edition__name": "Oriental Adventures (3.0)",
+      "rulebook__slug": "oriental-adventures"
+    },
+    {
+      "id": 37,
+      "name": "Vashar",
+      "slug": "vashar",
+      "rulebook__name": "Book of Vile Darkness",
+      "rulebook__dnd_edition__name": "Supplementals (3.0)",
+      "rulebook__slug": "book-of-vile-darkness"
+    },
+    {
+      "id": 35,
+      "name": "Whisper Gnome",
+      "slug": "whisper-gnome",
+      "rulebook__name": "Races of Stone",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "races-of-stone"
+    },
+    {
+      "id": 51,
+      "name": "Xeph",
+      "slug": "xeph",
+      "rulebook__name": "Expanded Psionics Handbook",
+      "rulebook__dnd_edition__name": "Supplementals (3.5)",
+      "rulebook__slug": "expanded-psionics-handbook"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{% extends "dnd/layout.html" %}
+{% load i18n %}
+{% block extra_meta %}{% include "dnd/meta_noindex.html" %}{% endblock %}
+{% block title %}{% translate 'Search' %}{% endblock %}
+{% block breadcrumbs %} &raquo; {% translate 'Search' %}{% endblock %}
+{% block content %}
+<header class="page-heading"><p class="eyebrow">{% translate 'Library' %}</p><h1>{% translate 'Search the catalog' %}</h1>
+<p>{% translate 'Find spells, feats, classes, books and more.' %}</p></header>
+<form method="get" action="{% url 'search' %}" class="search-page-form">
+  <label for="catalog-query">{% translate 'Search terms' %}</label>
+  <div class="search-row"><input id="catalog-query" name="q" type="search" value="{{ query }}" maxlength="100" required>
+  <label for="catalog-category">{% translate 'Category' %}</label><select id="catalog-category" name="category">
+    <option value="">{% translate 'All categories' %}</option>
+    {% for key, label, model, name, fields, related in categories %}<option value="{{ key }}" {% if selected == key %}selected{% endif %}>{{ label }}</option>{% endfor %}
+  </select><button type="submit">{% translate 'Search' %}</button></div>
+</form>
+{% if search_error %}<p class="query-error" role="alert">{{ search_error }}</p>{% endif %}
+{% if query and not search_error %}
+  {% if sections %}
+    {% for section in sections %}
+      <section class="result-section"><div class="section-heading"><h2>{{ section.label }}</h2><span>{% blocktranslate count count=section.count %}{{ count }} result{% plural %}{{ count }} results{% endblocktranslate %}</span></div>
+      {% if section.results %}<ul class="result-list">
+        {% for result in section.results %}<li><a href="{{ result.url }}">{{ result.title }}</a><small>{% if result.original_title %}{% translate 'Original EN' %}: {{ result.original_title }} · {% endif %}{{ result.category }}{% if result.book %} · {{ result.book }}{% endif %}{% if result.edition %} · {{ result.edition }}{% endif %}</small></li>{% endfor %}
+      </ul>{% else %}<p>{% translate 'No results in this category.' %}</p>{% endif %}
+      {% if not selected and section.count > 8 %}<a class="text-link" href="{% url 'search' %}?q={{ query|urlencode }}&amp;category={{ section.key }}">{% blocktranslate with count=section.count label=section.label|lower %}See all {{ count }} {{ label }} →{% endblocktranslate %}</a>{% endif %}
+      {% if section.page and section.page.paginator.num_pages > 1 %}<nav class="search-pagination" aria-label="{% translate 'Search pages' %}">
+        {% if section.page.has_previous %}<a href="?q={{ query|urlencode }}&amp;category={{ section.key }}&amp;page={{ section.page.previous_page_number }}">{% translate 'Previous' %}</a>{% endif %}
+        <span>{% blocktranslate with number=section.page.number total=section.page.paginator.num_pages %}Page {{ number }} of {{ total }}{% endblocktranslate %}</span>
+        {% if section.page.has_next %}<a href="?q={{ query|urlencode }}&amp;category={{ section.key }}&amp;page={{ section.page.next_page_number }}">{% translate 'Next' %}</a>{% endif %}
+      </nav>{% endif %}
+      </section>
+    {% endfor %}
+  {% else %}<p class="empty-state">{% blocktranslate %}No matches for “{{ query }}”. Try another name or category.{% endblocktranslate %}</p>{% endif %}
+{% else %}<p class="empty-state">{% translate 'Enter a name or description to explore the library.' %}</p>{% endif %}
+{% endblock %}

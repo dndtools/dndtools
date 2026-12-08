@@ -1,25 +1,16 @@
-<p id="filter"><a href="javascript:void(0)">Filter: [+]</a></p>
-<form action="{{ request.path }}" method="get">
-  <div class="form_settings" id="form"{% if not form_submitted %} style="display:none;"{% endif %}>
-{{ filter.form.as_p }}
-  <p style="padding-top: 15px">
-    <span>&nbsp;</span><input class="submit" type="submit" name="_filter" value="Filter"/>
-  </p>
-</div>
-</form>
-
-<script>
-    $("#filter").click(function () {
-      $("#form").slideToggle("slow");
-    });
-</script>
-{% if not no_chosen %}
-<script>
-    $('#form').find('select').chosen({
-        allow_single_deselect: true,
-        width: "310px",
-        placeholder_text_multiple: "Select multiple items",
-        placeholder_text_single: "Select single item"
-    });
-</script>
-{% endif %}
+{% load catalog_ui i18n %}
+{% filter_chips as active_filters %}
+<details class="filter-panel" {% if form_submitted or active_filters %}open{% endif %}>
+  <summary>{% translate 'Filters' %}{% if active_filters %} <span class="filter-count">{% blocktranslate count count=active_filters|length %}{{ count }} active{% plural %}{{ count }} active{% endblocktranslate %}</span>{% endif %}</summary>
+  <form action="{{ request.path }}" method="get">
+    {% if filter.form.errors %}<p class="query-error" role="alert">{% translate 'These filters could not be applied. Correct the highlighted fields; the list below is unfiltered.' %}</p>{% endif %}
+    <div class="form_settings">
+      {{ filter.form.as_p }}
+    </div>
+    <div class="filter-actions"><button type="submit" name="_filter" value="1">{% translate 'Apply filters' %}</button><a href="{{ request.path }}">{% translate 'Clear all' %}</a></div>
+  </form>
+</details>
+{% if active_filters %}<div class="active-filters" aria-label="{% translate 'Active filters' %}">
+  {% for chip in active_filters %}<a href="{{ chip.url }}" aria-label="{% blocktranslate with label=chip.label %}Remove {{ label }}{% endblocktranslate %}">{{ chip.label }} <span aria-hidden="true">×</span></a>{% endfor %}
+</div>{% endif %}
+{% if paginator %}<p class="result-count" role="status">{% blocktranslate count count=paginator.count %}{{ count }} result found.{% plural %}{{ count }} results found.{% endblocktranslate %}</p>{% endif %}

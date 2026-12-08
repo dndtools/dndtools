@@ -1,0 +1,15 @@
+{
+  "book": "Magic of Incarnum",
+  "book_id": 74,
+  "created": 0,
+  "translated": 1,
+  "skipped_existing_en": 1,
+  "relations": 0,
+  "results": [
+    {
+      "name": "Skarn",
+      "pk": 18,
+      "action": "translated"
+    }
+  ]
+}

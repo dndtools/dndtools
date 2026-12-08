@@ -1,16 +1,23 @@
 {% extends "dnd/mobile/monsters/monster_layout.html" %}
+{% load i18n %}
+{% load catalog_html %}
 
 {% load custom_filters %}
+{% load custom_tags %}
 
 {% block title %}{{ monster.name }} &ndash; Monster{% endblock %}
 
 {% block content %}
+{% available_catalog_image monster.image as portrait_url %}
 
     <h2>{{ monster.name }}</h2>
     (
     <a href="{{ rulebook.get_absolute_url_mobile }}">{{ rulebook.name }}</a>{% if monster.page != None %},  p. {{ monster.page }}{% endif %})
     <br/>
     <br/>
+    {% if monster.image %}
+      {% include 'dnd/includes/catalog_portrait.html' with portrait_url=portrait_url portrait_class='monster-portrait' alt_text=monster.name only %}
+    {% endif %}
 
     <div class="close-paragraphs">
         <p>
@@ -22,12 +29,12 @@
             </strong>
         </p>
 
-        <p><strong>Hit dice:</strong> {{ monster.hit_dice }}</p>
+        <p><strong>{% translate 'Hit dice:' %}</strong> {{ monster.hit_dice }}</p>
 
-        <p><strong>Initiative:</strong> {{ monster.initiative|plus_minus }}</p>
+        <p><strong>{% translate 'Initiative:' %}</strong> {{ monster.initiative|plus_minus }}</p>
 
         <p>
-            <strong>Speed:</strong>
+            <strong>{% translate 'Speed:' %}</strong>
             {% for speed in monster_speeds %}
                 {% if not forloop.first %}, {% endif %}
                 {% if speed.type.name != "Land" %}
@@ -41,29 +48,29 @@
         </p>
 
         <p>
-            <strong>Armor class:</strong> {{ monster.armor_class }},
+            <strong>{% translate 'Armor class:' %}</strong> {{ monster.armor_class }},
             touch {{ monster.touch_armor_class|empty_as_dash }},
             flat-footed {{ monster.flat_footed_armor_class|empty_as_dash }}
         </p>
 
-        <p><strong>Base Attack/Grapple:</strong> {{ monster.base_attack|plus_minus }}/{{ monster.grapple|plus_minus }} </p>
+        <p><strong>{% translate 'Base Attack/Grapple:' %}</strong> {{ monster.base_attack|plus_minus }}/{{ monster.grapple|plus_minus }} </p>
 
-        <p><strong>Attack:</strong> {{ monster.attack }} </p>
+        <p><strong>{% translate 'Attack:' %}</strong> {{ monster.attack }} </p>
 
-        <p><strong>Full Attack:</strong> {{ monster.full_attack }} </p>
+        <p><strong>{% translate 'Full Attack:' %}</strong> {{ monster.full_attack }} </p>
 
-        <p><strong>Space/Reach:</strong> {{ monster.space }} ft./{{ monster.reach }} ft.</p>
+        <p><strong>{% translate 'Space/Reach:' %}</strong> {{ monster.space }} ft./{{ monster.reach }} ft.</p>
 
         {% if monster.special_attacks %}
-            <p><strong>Special Attacks:</strong> {{ monster.special_attacks }}</p>
+            <p><strong>{% translate 'Special Attacks:' %}</strong> {{ monster.special_attacks }}</p>
         {% endif %}
 
         {% if monster.special_qualities %}
-            <p><strong>Special Qualities:</strong> {{ monster.special_qualities }}</p>
+            <p><strong>{% translate 'Special Qualities:' %}</strong> {{ monster.special_qualities }}</p>
         {% endif %}
 
         <p>
-            <strong>Saves:</strong>
+            <strong>{% translate 'Saves:' %}</strong>
             Fort {{ monster.fort_save|plus_minus }}
             {% if monster.fort_save_extra %}({{ monster.fort_save_extra }}){% endif %}
             Ref {{ monster.reflex_save|plus_minus }}
@@ -73,7 +80,7 @@
         </p>
 
         <p>
-            <strong>Abilities:</strong>
+            <strong>{% translate 'Abilities:' %}</strong>
             Str {{ monster.str }},
             Dex {{ monster.dex }},
             Con {{ monster.con|empty_as_dash }},
@@ -84,7 +91,7 @@
 
         {% if monster_skills %}
             <p>
-                <strong>Skills:</strong>
+                <strong>{% translate 'Skills:' %}</strong>
                 {% for monster_skill in monster_skills %}
                     <a href="{{ monster_skill.skill.get_absolute_url_mobile }}">{{ monster_skill.skill.name }}</a>
                     {% if monster_skill.extra %}({{ monster_skill.extra }}){% endif %}
@@ -95,36 +102,36 @@
 
         {% if monster_feats %}
             <p>
-                <strong>Feats:</strong>
+                <strong>{% translate 'Feats:' %}</strong>
                 {% for monster_feat in monster_feats %}{% if not forloop.first %}, {% endif %}
                     <a href="{{ monster_feat.feat.get_absolute_url_mobile }}">{{ monster_feat.feat.name }}</a>{% if monster_feat.extra %} ({{ monster_feat.extra }}){% endif %}{% endfor %}
             </p>
         {% endif %}
 
         {% if monster.environment %}
-            <p><strong>Environment:</strong> {{ monster.environment }}</p>
+            <p><strong>{% translate 'Environment:' %}</strong> {{ monster.environment }}</p>
         {% endif %}
 
         {% if monster.organization %}
-            <p><strong>Organization:</strong> {{ monster.organization }}</p>
+            <p><strong>{% translate 'Organization:' %}</strong> {{ monster.organization }}</p>
         {% endif %}
 
-        <p><strong>Challenge Rating:</strong> {{ monster.challenge_rating }}</p>
+        <p><strong>{% translate 'Challenge Rating:' %}</strong> {{ monster.challenge_rating }}</p>
 
         {% if monster.treasure %}
-            <p><strong>Treasure:</strong> {{ monster.treasure }}</p>
+            <p><strong>{% translate 'Treasure:' %}</strong> {{ monster.treasure }}</p>
         {% endif %}
 
         {% if monster.alignment %}
-            <p><strong>Alignment:</strong> {{ monster.alignment }}</p>
+            <p><strong>{% translate 'Alignment:' %}</strong> {{ monster.alignment }}</p>
         {% endif %}
 
         {% if monster.advancement %}
-            <p><strong>Advancement:</strong> {{ monster.advancement }}</p>
+            <p><strong>{% translate 'Advancement:' %}</strong> {{ monster.advancement }}</p>
         {% endif %}
 
         {% if monster.level_adjustment %}
-            <p><strong>Level adjustment:</strong> {{ monster.level_adjustment|plus_minus }}</p>
+            <p><strong>{% translate 'Level adjustment:' %}</strong> {{ monster.level_adjustment|plus_minus }}</p>
         {% endif %}
     </div>
 
@@ -132,11 +139,11 @@
 
     <div class="nice-textile">
 
-        {{ monster.description_html|safe }}
+        {{ monster.description_html|safe_catalog_html }}
 
-        <h3>Combat</h3>
+        <h3>{% translate 'Combat' %}</h3>
 
-        {{ monster.combat_html|safe }}
+        {{ monster.combat_html|safe_catalog_html }}
     </div>
 
 {% endblock %}

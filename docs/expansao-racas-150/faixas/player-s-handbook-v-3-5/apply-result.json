@@ -1,0 +1,45 @@
+{
+  "book": "Player's Handbook v.3.5",
+  "book_id": 6,
+  "created": 0,
+  "translated": 6,
+  "skipped_existing_en": 7,
+  "relations": 0,
+  "results": [
+    {
+      "name": "Dwarf",
+      "pk": 4,
+      "action": "translated"
+    },
+    {
+      "name": "Elf",
+      "pk": 2,
+      "action": "translated"
+    },
+    {
+      "name": "Gnome",
+      "pk": 12,
+      "action": "translated"
+    },
+    {
+      "name": "Half-elf",
+      "pk": 3,
+      "action": "translated"
+    },
+    {
+      "name": "Half-Orc",
+      "pk": 7,
+      "action": "translated"
+    },
+    {
+      "name": "Halfling",
+      "pk": 15,
+      "action": "translated"
+    },
+    {
+      "name": "Human",
+      "pk": 5,
+      "action": "pt-already"
+    }
+  ]
+}

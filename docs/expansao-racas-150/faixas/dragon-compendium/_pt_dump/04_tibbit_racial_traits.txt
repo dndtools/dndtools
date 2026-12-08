@@ -1,0 +1,35 @@
+* Humanóide Monstruoso (metamorfo): Como humanóides monstruosos, tibbits são imunes a magias que afetam apenas humanóides. (Tibbits, é claro, ficariam horrorizados ao saber que são classificados como “monstruosos.”) Também têm o subtipo metamorfo.
+
+* +2 Destreza, -2 Força: Tibbits são pequenos e relativamente fracos, mas têm os reflexos rápidos e a agilidade fluida de um gato.
+
+* Pequeno: Como criatura Pequena, um tibbit ganha um bônus de tamanho de +1 na Classe de Armadura, um bônus de tamanho de +1 nas jogadas de ataque e um bônus de tamanho de +4 em testes de Esconder-se, mas usa armas menores que as usadas por humanos, e seus limites de levantamento e carga são três quartos dos de uma criatura Média.
+
+* O deslocamento terrestre base do tibbit é 6 m.
+
+* Visão no escuro: Tibbits podem ver no escuro a até 18 m. Visão no escuro é apenas em preto e branco, mas fora isso é como a visão normal, e tibbits funcionam bem sem luz alguma.
+
+* Transformação Felina: À vontade, como uma ação padrão, um tibbit pode transformar-se em um gato doméstico. Esse efeito é semelhante à magia polimorfizar mas com várias mudanças-chave.
+
+Em forma de gato, o tibbit torna-se tamanho Minúsculo. Seu bônus de tamanho na Classe de Armadura e nas jogadas de ataque aumenta para +2, e seu bônus de tamanho em testes de Esconder-se torna-se +8. Ganha um bônus de +10 em seu deslocamento terrestre. Um tibbit sofre uma penalidade de -8 em Força (mínimo 3) mas ganha um bônus de +2 em Destreza.
+
+Um tibbit ganha ataques naturais de garra e mordida em sua forma felina. As garras de um tibbit causam 1d2 pontos de dano e sua mordida causa 1d3 pontos de dano. Com um ataque completo, ela pode atacar duas vezes com as garras em seu bônus de ataque pleno e uma vez com a mordida com uma penalidade de -5. Um tibbit não ganha ataques adicionais devido a um bônus base de ataque alto quando em forma de gato.
+
+Um tibbit pode transformar-se de um gato de volta à forma humanóide como uma ação de rodada completa. Deve esperar 1 hora para voltar a um gato depois de reverter à forma humanóide.
+
+O equipamento de um tibbit geralmente transforma-se para tornar-se parte de seu corpo de gato. Ela perde os benefícios de quaisquer armas, escudos, armaduras ou mantos que vista ou carregue. Itens que exigem um aparato físico para funcionar, como um anel ou um par de botas, mudam para adotar uma forma adequada a um gato, como uma coleira ou tornozeleira, e continuam a fornecer seus benefícios. A forma de gato de um tibbit é incapaz de falar ou usar as patas para manipular objetos finos. Ela não pode lançar magias com componente verbal ou somático, usar pergaminhos ou de outro modo ativar itens mágicos.
+
+Enquanto em forma de gato, um tibbit ganha a habilidade faro.
+
+Um tibbit morto em forma de gato reverte à forma humanóide após 1 rodada.
+
+Qualquer magia que revele a verdadeira natureza de uma criatura sob os efeitos de polimorfizar mostra a verdade por trás do disfarce de gato de um tibbit. Magias que revelam auras mágicas mas não penetram uma magia polimorfizar não revelam nada de especial sobre um tibbit em forma de gato.
+
+Além das mudanças notadas aqui, as habilidades e estatísticas de jogo de um tibbit fora isso permanecem as mesmas. Note que qualquer um que aviste um tibbit em forma de gato tem dificuldade em reconhecer o felino como um tibbit.
+
+* Bônus racial de +2 em todos os testes de Observar. Tibbits têm olhos aguçados.
+
+* Bônus racial de +2 em todos os testes de Saltar e Arte de Fuga. Como seus primos felinos, tibbits são rápidos, ágeis e esguios.
+
+* Idiomas Automáticos: Comum e Felino. O idioma Felino é falado por todos os tibbits e gatos com Inteligência 3 ou maior, permitindo a um tibbit usar a perícia Diplomacia contra tais felinos. Esse idioma é parte da herança racial dos felinos. Outras raças não podem dominá-lo, nem podem usar magias como línguas para comunicar-se com gatos. Idiomas Bônus: Qualquer. Tibbits viajam longe e sua curiosidade os empurra a aprender vários idiomas.
+
+* Classe favorecida: Ladino. A classe de ladino de um tibbit multiclasse não conta ao determinar se ela sofre uma penalidade de pontos de experiência por multiclasse. Tibbits excel em manter um perfil baixo e encontrar segredos, duas tarefas para as quais o ladino é idealmente adequado.

@@ -1,0 +1,53 @@
+{
+  "rulebook": "Drow of the Underdark",
+  "rulebook_id": 93,
+  "counts": {
+    "total": 1,
+    "create": 1,
+    "translate_only": 0,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Half-Drow",
+      "source_reference": "Drow of the Underdark, p. 220.",
+      "rulebook": "Drow of the Underdark",
+      "rulebook_id": 93,
+      "page": 220,
+      "description": "*3.5e Update:* In the core Dungeons  Dragons game, the offspring of \"drow\":/races/drow-6 and \"humans\":/races/human-5 are standard \"half-elves\":/races/half-elf-3. The union of a \"drow\":/races/drow-6 and any other creature does not produce children. However, in the \"Forgotten Realms campaign setting\":/rulebooks/forgotten-realms-campaign-setting, there exists a race of half-drow as the offspring of humans and drow elves. This rare race is found primarily in the isolated land of Dambrath on the southernmost shores of Faerûn. It is not recommended that half-drow be used except in a \"Forgotten Realms campaign\":/rulebooks/forgotten-realms-campaign-setting.\n\nThe half-drow race is detailed in the Forgotten Realms accessory \"Races of Faerûn\":/rulebooks/forgotten-realms-30--6/races-of-faerun--23/ and is updated here. Half-drow have the standard racial traits of \"half-elves\":/races/half-elf-3 given in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, except that their favored class is the class in which they have the most levels. In addition, rather than elf blood, they have drow blood. Since \"drow\":/races/drow-6 is a subrace of \"elf\":/races/elf-2, the net effect is that they have elf blood as well. The specification of drow blood means that for all special abilities and effects particular to a \"drow\":/races/drow-6, a half-drow is considered a \"drow\":/races/drow-6. One piece of errata from \"Races of Faerûn\":/rulebooks/forgotten-realms-30--6/races-of-faerun--23/ is that half-drow do not have darkvision. Rather, they have only the low-light vision typical of \"half-elves\":/races/half-elf-3.\n\nThough largely spurned by their arrogant full-blooded kin of the Underdark, the half-drow of Dambrath do own a distinct advantage over the \"drow\":/races/drow-6 in that they do not suffer the light blindness common to their pureblood cousins. To this end, they make excellent adventurers well suited to both the Underdark and the surface world.\n\nIn most lands, half-drow are rare. Since so many drow are irredeemably evil, they only mate with humans by way of rape or slavery. The only exception are the half-drow of the land of Dambrath in the Shining South, who arise from the centuries-old drow subjugation of the human folk of that land.\n\nHalf-drow have dusky skin, silver or white hair, and a broad range of eye colors. They are often just as dark-hearted as their elven parents, but with a bitter resentment that comes from knowing that they are considered second-class members of drow society. In human society, half-drow are distrusted nearly as much as their full-blooded cousins. Despite this, good half-drow are much less rare than good drow. Whether this has to do with the influence of their human blood, or the desire to rebel against the drow who treat them so poorly, is difficult to tell.\n\nHalf-drow use the same age categories as other half-elves. They use the standard \"half-elven\":/races/half-elf-3 height and weight entries from Table 6—6 in the \"Player’s Handbook\":/rulebooks/players-handbook-v35.\n\nRegions: Dambrath, Elf (drow), _Half-drow_, the North.",
+      "racial_traits": "Half-drow have all the \"half-elven\":/races/half-elf-3 racial traits listed in the \"Player’s Handbook\":/rulebooks/players-handbook-v35, except as follows:\n\n* Drow Blood. For all special abilities and effects, a half-drow is considered a \"drow\":/races/drow-68.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Elven",
+        "Undercommon"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": null,
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/half-drow-139",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    }
+  ]
+}

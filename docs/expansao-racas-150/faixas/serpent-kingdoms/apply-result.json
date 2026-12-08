@@ -1,0 +1,43 @@
+{
+  "book": "Serpent Kingdoms",
+  "book_id": 24,
+  "created": 3,
+  "translated": 3,
+  "skipped_existing_en": 0,
+  "relations": 3,
+  "results": [
+    {
+      "name": "Yuan-Ti (Broodguard)",
+      "pk": 63,
+      "action": "created",
+      "url": "/races/serpent-kingdoms--24/yuan-ti-broodguard--63/"
+    },
+    {
+      "name": "Yuan-Ti (Broodguard)",
+      "pk": 63,
+      "action": "translated"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "pk": 64,
+      "action": "created",
+      "url": "/races/serpent-kingdoms--24/yuan-ti-pureblood-2--64/"
+    },
+    {
+      "name": "Yuan-Ti (Pureblood)",
+      "pk": 64,
+      "action": "translated"
+    },
+    {
+      "name": "Yuan-Ti (Tainted One)",
+      "pk": 65,
+      "action": "created",
+      "url": "/races/serpent-kingdoms--24/yuan-ti-tainted-one--65/"
+    },
+    {
+      "name": "Yuan-Ti (Tainted One)",
+      "pk": 65,
+      "action": "translated"
+    }
+  ]
+}

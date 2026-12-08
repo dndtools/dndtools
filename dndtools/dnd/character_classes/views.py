@@ -1,12 +1,15 @@
 # -*- coding: utf-8 -*-
 
+from django.http import HttpResponsePermanentRedirect
 from django.shortcuts import get_object_or_404, render_to_response
 from django.template.context import RequestContext
+from dnd.character_classes.power_lists import level_url, power_navigation
 from dnd.menu import MenuItem
 from dnd.menu import menu_item, submenu_item
 from dnd.dnd_paginator import DndPaginator
+from dnd.catalog_ordering import search_book_names
 from dnd.filters import CharacterClassFilter
-from dnd.models import Rulebook, Spell, CharacterClass, CharacterClassVariant
+from dnd.models import AuraDetail, Rulebook, Spell, CharacterClass, CharacterClassVariant
 from dnd.views import is_3e_edition, permanent_redirect_view, permanent_redirect_object
 
 
@@ -39,7 +42,7 @@ def character_class_detail(request, character_class_slug, rulebook_slug=None,
                            rulebook_id=None):
     # fetch the class
     character_class = get_object_or_404(
-        CharacterClass.objects.select_related('character_class_variant', 'character_class_variant__rulebook'),
+        CharacterClass.objects.all(),
         slug=character_class_slug)
 
     assert isinstance(character_class, CharacterClass)
@@ -98,9 +101,16 @@ def character_class_detail(request, character_class_slug, rulebook_slug=None,
         required_feats = ()
         display_3e_warning = False
 
+    navigation = {} if display_3e_warning else power_navigation(character_class)
+    levels = [(level, level_url(navigation, level))
+              for level in range(1, navigation.get('maximum', 0) + 1)]
     return render_to_response('dnd/character_classes/character_class_detail.html',
                               {
                                   'character_class': character_class,
+                                  'power_levels': levels,
+                                  'power_navigation': navigation,
+                                  'has_auras': not display_3e_warning and AuraDetail.objects.filter(
+                                      character_class=character_class, entry__kind='auras').exists(),
                                   'request': request,
                                   'i_like_it_url': request.build_absolute_uri(),
                                   'inaccurate_url': request.build_absolute_uri(),
@@ -119,6 +129,12 @@ def character_class_detail(request, character_class_slug, rulebook_slug=None,
 def character_class_spells(request, character_class_slug, level):
     character_class = get_object_or_404(CharacterClass,
                                         slug=character_class_slug)
+
+    navigation = power_navigation(character_class)
+    if 1 <= int(level) <= navigation.get('maximum', 0):
+        return HttpResponsePermanentRedirect(level_url(navigation, level, request.GET))
+    if navigation:
+        return HttpResponsePermanentRedirect(character_class.get_absolute_url() + '#class-powers')
 
     spell_list = Spell.objects.filter(
         spellclasslevel__character_class=character_class.id,
@@ -149,16 +165,15 @@ def character_classes_in_rulebook(request, rulebook_slug, rulebook_id):
                                            'rulebook_slug': rulebook.slug,
                                            'rulebook_id': rulebook_id, })
 
-    class_list = [
-        character_class_variant.character_class
-        for character_class_variant
-        in rulebook.characterclassvariant_set.select_related('character_class').all()
-    ]
+    class_ids = rulebook.characterclassvariant_set.values_list('character_class_id', flat=True)
+    class_list = search_book_names(CharacterClass.objects.filter(pk__in=class_ids), request)
+    paginator = DndPaginator(class_list, request)
 
     return render_to_response('dnd/character_classes/character_classes_in_rulebook.html',
                               {
                                   'rulebook': rulebook,
-                                  'class_list': class_list,
+                                  'class_list': paginator.items(),
+                                  'paginator': paginator,
                                   'request': request,
                                   'display_3e_warning': is_3e_edition(rulebook.dnd_edition),
                               }, context_instance=RequestContext(request), )

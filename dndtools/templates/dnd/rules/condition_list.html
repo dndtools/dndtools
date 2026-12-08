@@ -1,0 +1,11 @@
+{% extends "dnd/rules/rule_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
+{% block title %}{% translate 'Conditions' %}{% endblock %}
+{% block breadcrumbs %} &raquo; <a href="{% url 'rule_list' %}">{% translate 'Rules' %}</a> &raquo; {% translate 'Conditions' %}{% endblock %}
+{% block content %}
+<header class="page-heading"><span class="eyebrow">{% translate 'Rules reference' %}</span><h1>{% translate 'Conditions' %}</h1></header>
+<ul class="result-list">{% for condition in conditions %}
+  <li><a href="{{ condition.get_absolute_url }}">{% localized condition 'name' %}</a></li>
+{% empty %}<li>{% translate 'No conditions available.' %}</li>{% endfor %}</ul>
+{% endblock %}

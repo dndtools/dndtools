@@ -1,0 +1,275 @@
+{
+  "rulebook": "Races of Stone",
+  "rulebook_id": 82,
+  "counts": {
+    "total": 6,
+    "create": 3,
+    "translate_only": 3,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Chaos Gnome",
+      "source_reference": "Races of Stone, p. 86.",
+      "rulebook": "Races of Stone",
+      "rulebook_id": 82,
+      "page": 86,
+      "description": "Chaos gnomes stand 3 to 3-1/2 feet tall, much like other gnomes. They have the same slight build and trim appearance that other gnomes favor, but their coloring differs wildly. Chaos gnomes have bright red, blue, green, or violet eyes, and their eyes change in hue and brightness depending on their mood—from bright red when angry or excited to dull green or blue when bored or disappointed. They have similarly bright hair color, ranging from vivid red to blond.\n\nChaos gnomes favor bright colors in their clothing, particularly and oranges. They decorate their clothing with seemingly random bead patterns.\n\n\t\t\tGender\n\n\t\t\tHeight\n\n\t\t\tWeight\n\n\t\t\tChaos Gnome, male\n\n\t\t\t2’8″\n\n\t\t\t+2d4\n\n\t\t\t30 lb.\n\n\t\t\tx 1 lb.\n\n\t\t\tChaos Gnome, female\n\n\t\t\t2’6″\n\n\t\t\t+2d4\n\n\t\t\t25 lb.\n\n\t\t\tx 1 lb.",
+      "racial_traits": "* +2 Dexterity, +2 Constitution, +2 Charisma, —2 Strength: Chaos gnomes are agile and share the typical gnome toughness. Many find their spontaneity compelling, but they are Small and therefore not as strong as other humanoids.\n\n* Low-Light Vision: A chaos gnome can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. She retains the ability to distinguish color and detail under these conditions.\n\n* Weapon Familiarity: Chaos gnomes treat gnome hooked hammers as martial weapons rather than exotic weapons.\n\n* Spell Power: A chaos gnome’s effective caster level when casting spells with the chaos descriptor increases by 1. This increase applies when determining level-dependent spell variables and on caster level checks, and it stacks with other spell power abilities, such as from the hierophant prestige class.\n\n* +4 dodge bonus to Armor Class against monsters of the giant type: This bonus represents special training that chaos gnomes undergo, during which they learn tricks that previous generations developed in their battles with giants. Any time a creature loses its Dexterity bonus to Armor Class, it loses its dodge bonus, too.\n\n* +2 racial bonus on Listen checks: Chaos gnomes have keen ears.\n\n* Luck of Chaos (Ex): Once per day, a chaos gnome can reroll one roll that she has just made before the Dungeon Master declares whether the roll results in success or failure. The character must take the result of the reroll, even if it’s worse than the original roll.\n\n* Immunity to confusion effects.\n\n* Spell-Like Abilities: 1/day—entropic shield. A chaos gnome with a Charisma score of at least 10 has the following spell-like abilities: 1/day—daze, flare, prestidigitation. Caster level 1st; save DC 10 + chaos gnome’s Cha modifier + spell level.\n\n* Favored Class: \"Sorcerer\":/classes/psion/ . A multiclass chaos gnome’s sorcerer class does not count when determining whether she takes an experience point penalty for multi-classing. Many chaos gnomes are multiclass sorcerer/clerics with the Luck domain.\n\n* Level adjustment +1.",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Gnome"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": "Sorcerer",
+      "str": 0,
+      "dex": 2,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 2,
+      "status": "create",
+      "href": "/races/chaos-gnome-135",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Dream Dwarf",
+      "source_reference": "Races of Stone, p. 88.",
+      "rulebook": "Races of Stone",
+      "rulebook_id": 82,
+      "page": 88,
+      "description": "Dream dwarves stand about 4 feet tall and weigh about 10 to 15 pounds less than a typical dwarf. Their skin color ranges from dark gray to deep brown, and their hair is dark brown or black. They have pale eyes, usually green or blue in color but with the occasional lavender or pale red. Dream dwarves usually decorate their clothing with abstract symbols that represent important personal experiences within the earth dream.",
+      "racial_traits": "* +2 Constitution, —2 Dexterity: Dream dwarves are as tough as other dwarves (and stronger of personality), but they are a bit clumsy and slow to react.\n\n* Dream dwarf base land speed is 20 feet. However, dream dwarves can move at this speed even when wearing medium or heavy armor or when carrying a medium or heavy load (unlike other creatures, whose speed is reduced in such situations).\n\n* Darkvision: Dream dwarves can see in the dark out to 90 feet. Darkvision is black and white only, but it is otherwise like normal sight, and dream dwarves can function just fine with no light at all.\n\n* Stonecunning: Dream dwarves have the same knack for finding unusual stonework that dwarves do. This ability grants a dream dwarf a +2 racial bonus on Search checks to notice unusual stonework, such as sliding walls, stonework traps, new construction (even when built to match the old), unsafe stone surfaces, shaky stone ceilings, and the like. Something that isn’t stone but that is disguised like stone also counts as unusual stonework. A dream dwarf who merely comes within 10 feet of unusual stonework can make a Search check as if he were actively searching, and a dream dwarf can use Search to find stonework traps as a rogue can. A dream dwarf can also intuit depth, sensing his approximate depth underground as naturally as a human can sense which way is up. Dream dwarves have a sixth sense about stonework, an innate ability that they get plenty of opportunity to practice and hone in their underground homes.\n\n* Weapon Familiarity: Dream dwarves treat dwarven waraxes and dwarven urgroshes as martial weapons rather than exotic weapons.\n\n* Stability: Dream dwarves are exceptionally stable on their feet. A dream dwarf gains a +4 bonus on ability checks made to resist being bull rushed or tripped when standing on the ground (but not when climbing, flying, riding, or otherwise not standing firmly on the ground).\n\n* +2 racial bonus on \"Diplomacy\":/skills/diplomacy checks made with creatures of the earth subtype: Dream dwarves get along well with earth elementals and similar creatures.\n\n* Dream Sight (Su): A dream dwarf can see ethereal creatures as easily as she sees material creatures and objects. A dream dwarf can easily distinguish between ethereal creatures and material ones, because ethereal creatures appear translucent and indistinct.\n\n* Spell Power: When in contact with the ground, a dream dwarf’s effective caster level when casting \"divination\":/spells?school=Divination spells or spells with the earth descriptor increases by 1. This increase applies when determining level-dependent spell variables and on caster level checks. This increase stacks with other spell power abilities, such as from the \"hierophant\":/classes/heir-of-siberys/ prestige class.\n\n* Favored Class: \"Druid\":/classes/specialized-wizard-variants/ . A multiclass dream dwarf’s druid class does not count when determining whether she takes an experience point penalty for multiclassing.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Dwarven"
+      ],
+      "bonus_languages": [],
+      "speed": 20,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 20
+        }
+      ],
+      "favored": "Druid",
+      "str": 0,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/dream-dwarf-136",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Feral Gargun",
+      "source_reference": "Races of Stone, p. 90.",
+      "rulebook": "Races of Stone",
+      "rulebook_id": 82,
+      "page": 90,
+      "description": "A typical feral gargun is as big as a goliath and larger than the largest half-orc. Most stand between 7 and 8 feet tall and weigh between 280 and 340 pounds. As with their goliath kindred, there is no appreciable difference in height or weight between male and female feral garguns. Feral garguns are covered in smooth, thick fur. This fur ranges in color from white to light gray to dark brown. Although their bodies are humanoid in shape, the faces of feral garguns are similar to those of bears, and they have longer, narrower faces than other humanoids.",
+      "racial_traits": "* Darkvision: Feral garguns can see in the dark out to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and feral garguns can function just fine with no light at all.\n\n* Powerful Build: The physical stature of a feral gargun lets him function in many ways as if he were one size category larger. Whenever a feral gargun is subject to a size modifier or special size modifier for an opposed check (such as during grapple checks, bull rush attempts, and trip attempts), the feral gargun is treated as one size larger if doing so is advantageous to him. A feral gargun is also considered to be one size larger when determining whether a creature’s special attacks based on size (such as improved grab or swallow whole) can affect him. A feral gargun can use weapons designed for a creature one size larger without penalty. However, his space and reach remain those of a creature of his actual size. The benefits of this racial trait stack with the effects of powers, abilities, and spells that change the subject’s size category.\n\n* Mountain Movement: Because feral gargun practically live on the ledges and cliffs of the most forbidding mountains, they are particularly adept at negotiating mountain hazards. Feral gargun can make standing long jumps and high jumps as if they were running long jumps and high jumps. A feral gargun can engage in accelerated climbing (climbing half his speed as a move action) without taking the —5 penalty on the Climb check.\n\n* Acclimated: Feral gargun are automatically acclimated to life at high altitude. They don’t take the penalties for altitude described in the Mountain Travel section on page 90 of the Dungeon Master’s Guide. Unlike other denizens of the mountains, feral gargun don’t lose their acclimation to high altitude even if they spend a long time at a lower elevation.\n\n* Racial Hit Dice: A feral gargun begins with two levels of monstrous humanoid, which provide 2d8 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +0, Ref +3, and Will +3.\n\n* Racial Skills: A feral gargun’s monstrous humanoid levels give him skill points equal to 5 × (2 + Int modifier). A feral gargun’s class skills are Climb, Hide, Jump, Listen, Search, Spot, and Survival.\n\n* Racial Feats: A feral gargun’s monstrous humanoid levels give him one feat.\n\n* Resistance to Cold 5 (Ex): Feral garguns have adapted to the harsh conditions of their homelands, growing a tough hide and thick fur to protect them from low temperatures. They can ignore the fi rst 5 points of cold damage dealt by any attack, whether mundane or magical.\n\n* Natural Armor: A feral gargun’s tough hide and thick fur protect him from harm, giving him a +2 natural armor bonus to AC.\n\n* Weapon and Armor Proficiency: As a monstrous humanoid, a feral gargun is proficient with all simple weapons but has no proficiency with any armor or shield.\n\n* Natural Attack: A feral gargun has two claw attacks, each dealing 1d6 points of damage. A feral gargun armed with a weapon sometimes uses the weapon as its primary attack and a claw as a natural secondary attack (provided it has a claw free to make the secondary attack).\n\n* Goliath Blood: For all effects related to race, a feral gargun is considered a goliath. Feral garguns, for example, are just as vulnerable to special effects that affect goliaths as their goliath ancestors are, and they can use magic items that are only usable by goliaths.\n\n* Favored Class: \"Barbarian\":/classes/barbarian-89. A multiclass feral gargun’s barbarian class does not count when determining whether he takes an experience point penalty. The rough life of the feral garguns in the wild produces many barbarians.\n\n* Level adjustment +2",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": 2,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Barbarian A multiclass feral gargun",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/feral-gargan-14",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 14,
+        "name": "Feral gargan",
+        "slug": "feral-gargan",
+        "book": "Races of Stone",
+        "book_slug": "races-of-stone",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Goliath",
+      "source_reference": "Races of Stone, p. 53.",
+      "rulebook": "Races of Stone",
+      "rulebook_id": 82,
+      "page": 53,
+      "description": "A typical goliath is larger than the largest half-orc. Most stand between 7 and 8 feet tall and weigh between 280 and 340 pounds. Unlike with most other races, there is no appreciable difference in height or weight between male and female goliaths. Goliaths have gray skin, mottled with dark and light patches that goliath shamans say hint at a particular goliath’s fate. Lithoderms—coin-sized bone-and-skin growths as hard as pebbles—speckle their arms, shoulders, and torso. Their skulls have a jutting eyebrow ridge, wide jaw, and occasional lithoderms as well. Female goliaths have dark hair on their heads, grown to great length and always kept braided. Male goliaths generally have hair only on their limbs. Goliaths’ eyes are a brilliant blue or green, and they often seem to glow a little from underneath their furrowed brows.\n\nBecause their skin mottling has cultural significance, goliaths generally dress as lightly as possible, displaying their skin patterns for all to see. For the same reason, few goliaths would willingly get a tattoo—to draw on one’s skin is tantamount to trying to rewrite one’s fate. Goliaths instead decorate themselves with jewelry, often sporting ear, nose, or brow rings. A goliath’s lithoderms are also common places to embed a gem or two, since they have few nerve endings and stand out on the goliath’s body already.",
+      "racial_traits": "* Monstrous Humanoid: As monstrous humanoids, goliaths are proficient with all simple weapons, but they have no proficiency with any armor or shield.\n\n* Powerful Build: The physical stature of a goliath lets him function in many ways as if he were one size category larger. Whenever a goliath is subject to a size modifier or special size modifier for an opposed check (such as during grapple checks, bull rush attempts, and trip attempts), the goliath is treated as one size larger if doing so is advantageous to him. A goliath is also considered to be one size larger when determining whether a creature’s special attacks based on size (such as improved grab or swallow whole) can affect him. A goliath can use weapons designed for a creature one size larger without penalty. However, his space and reach remain those of a creature of his actual size. The benefits of this racial trait stack with the effects of powers, abilities, and spells that change the subject’s size category.\n\n* Mountain Movement: Because goliaths practically live on the ledges and cliffs of the most forbidding mountains, they are particularly adept at negotiating mountain hazards. Goliaths can make standing long jumps and high jumps as if they were running long jumps and high jumps. A goliath can engage in accelerated climbing (climbing half his speed as a move action) without taking the —5 penalty on the Climb check.\n\n* Acclimated: Goliaths are automatically acclimated to life at high altitude. They don’t take the penalties for altitude described in the Mountain Travel section on page 90 of the Dungeon Master’s Guide. Unlike other denizens of the mountains, goliaths don’t lose their acclimation to high altitude even if they spend a long time at a lower elevation.\n\n* +2 bonus on Sense Motive checks: When speaking to one another, goliaths tend to augment their verbal communication with subtle body language. They are likewise able to “read” the unintentional body language of others.\n\n* Favored Class: \"Barbarian\":/classes/paladin-of-tyranny/ . A multiclass goliath’s barbarian class does not count when determining whether he takes an experience point penalty (see the XP for Multiclass Characters section, page 60 of the Player’s Handbook). The tribal life of the goliaths produces many barbarians.\n\n* Level adjustment +1.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Barbarian",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/goliath-13",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 13,
+        "name": "Goliath",
+        "slug": "goliath",
+        "book": "Races of Stone",
+        "book_slug": "races-of-stone",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    },
+    {
+      "name": "Stonechild",
+      "source_reference": "Races of Stone, p. 92.",
+      "rulebook": "Races of Stone",
+      "rulebook_id": 82,
+      "page": 92,
+      "description": "With rough, gray skin and a stony bulk, a stonechild looks like a powerful human made out of stone. Stonechildren have tremendous physical strength and fortitude, and can easily overpower most humanoids. Stonechildren do not have hair, and their eyes are limited to shades of gray, black, or the occasional gemlike hue (usually a muted blue or green). Although their tough hide resembles stone, they are outsiders, not elementals. Stonechildren grow nearly 7 feet tall, and they can easily weigh more than 300 pounds.",
+      "racial_traits": "* Darkvision: Stonechildren can see in the dark out to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and stonechildren can function just fine with no light at all.\n\n* Racial Hit Dice: A stonechild begins with two levels of outsider, which provide her with 2d8 Hit Dice, a base attack bonus of +2, and base saving throw bonuses of Fort +3, Ref +3, and Will +3.\n\n* Racial Skills: A stonechild’s outsider levels give her skill points equal to 5 × (8 + Int modifi er). Their class skills are Appraise, Climb, Craft (stoneworking), Intimidate, Knowledge (history), Knowledge (the planes), Listen, Search, Spot, and Survival.\n\n* Racial Feats: A stonechild’s outsider levels give her one feat. In addition, stonechildren get Blind-Fight as a bonus feat.\n\n* Weapon and Armor Proficiency: As an outsider, a stonechild is proficient with all simple and martial weapons, with light and medium armor, and with shields (except tower shields).\n\n* Natural Armor: A stonechild’s tough hide protects her from harm, giving her a +4 natural armor bonus to Armor Class.\n\n* Immunity to Acid and Poison: Stonechildren take no damage and suffer no ill effects from acid or poison.\n\n* Magic Stone (Sp): Three times per day, a stonechild can use a magic stone effect, as the spell (caster level 3rd).\n\n* Favored Class: \"Fighter\":/classes/fighter-93.\n\n* Level adjustment +4.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": 4,
+      "race_type": "Outsider",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Terran"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Fighter",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/stonechild-138",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Whisper Gnome",
+      "source_reference": "Races of Stone, p. 94.",
+      "rulebook": "Races of Stone",
+      "rulebook_id": 82,
+      "page": 94,
+      "description": "Whisper gnomes outwardly resemble common \"gnomes\":/races/gnome-12, but they lack the jovial nature and easy outlook on life that their more common relatives enjoy. Instead, whisper gnomes are creatures of stealth and suspicion. In profession and behavior, they range from dangerous spies to peaceful recluses. Few mempers of other races can match a whisper gnome’s powers of stealth, and whisper gnome scouts and rangers always stalk any creatures that come within a few miles of their hidden hillside communities.\n\nWhisper gnomes reluctantly ally themselves with common \"gnomes\":/races/gnome-12 and other races when necessary. They know that they lack the physical strength and numbers to stand completly on their own.\n\n*Personality:* Whisper gnomes are quiet, suspicious sorts who find it hard to build lasting relationships with members of other races. Although no other race is openly friendly with these reclusive individuals, no race bears them active malice either. Often, whisper gnomes share information about inmending threats when allying themselves with more powerful or numerous humanoid races; in most cases, this arrangement has worked out extremely well for both sides. If the whisper gnomes’ allies find themselves short of a few valuables after the gnomes have left their community, the losses are offset by the whisper gnomes’ valuable scouting and information-gathering abilities.\n\n*Physical Description:* Whisper gnomes are slightly taller than other \"gnomes\":/races/gnome-12, standing between 3-1/2 and 4 feet tall. Whisper gnomes are skinny, almost gaunt creatures, and rarely weigh more than 40 pounds. Their skin ranges in color from light gray to light green, although none of this variation in skin tone is noticeable without careful attention. Whisper gnomes have gray or blue eyes, but agains they are rarely bright or striking in intensity.\n\n*Relations:* Many other humanoid races regard whisper gnomes as they would an untrustworthy cousin – they know that whisper gnomes are unlikely to do any lasting harm or steal their most precious items, but at the same time, they deserve to be watched carefully. \"Dwarves\":/races/dwarf-4 in particular distrust whisper gnomes; these serious and stoic individuals let whisper gnomes into their cities only under the direst of circumstances.\n\n\"Elves\":/races/elf-2, \"humans\":/races/human-5 and \"half-elves\":/races/half-elf-3 generally tolerate whisper gnomes. Of all the other races, \"halflings\":/races/halfling-15 are the most accepting of whisper gnomes, and many whisper gnomes travel for a time with halfling caravans.\n\n\"Half-orcs\":/races/half-orc-7 and whisper gnomes get along very well. Whether because the two races are such opposites that they end up respecting the other’s strengths, or because they both often find themselves outcast from other races, they seem to enjoy each other’s company and approach to life. \"Half-orcs\":/races/half-orc-7 with nowhere else to go occasionally settle in a whisper gnome community.\n\n*Alignment:* Most whisper gnomes are neutral or neutral good. Whisper gnomes favor personal freedom and choice, but at the same time they value an ordered community and respect the rights of others and – to an extent – the property of others.\n\n*Whisper Gnomes Lands:* Whisper gnomes live in and among the communities of more common gnomes, or they form small, carefully hidden communities of their own. They favor the rolling hills and light woods that other gnomes enjoy, and like their distant cousins, they live underground.\n\nWhisper gnomes who want a more active lifestyle settle in human lands and find work as spies, emissaries, or as simple thieves.\n\n*Religion:* Whisper gnomes pay homage to Garl Glittergold, but many also venerate Olidamarra. Whisper gnomes are very open-minded about religion, and they find the single-minded religious devotion of other races strange and confining. Most whisper gnomes believe it expedient to pay attention to whatever deity can help them the most in their current situation, and they do not see it as strange to frequently pray to different deities.\n\n*Language:* Whisper gnomes speak Gnome, which uses the Dwarven alphabet. Most whisper gnomes also speak Terran, and they sometimes use that tongue as a sort of semisecret code when in the company of other races.\n\n*Names:* Whisper gnomes consider names as semipermanent aliases at best, and one usually goes by a different name in each nongnome community he or she visits. When among other \"gnomes\":/races/gnome-12 (of any kind), whisper gnomes usually stick to the names given to them by their parents. Whisper gnome family names are similar to, but not exactly like, the clan names of common \"gnomes\":/races/gnome-12.\n\n_Male Names:_ Alth, Fash, Threan.\n\n_Female Names:_ Bella, Freith, Geim, Mala, Nan.\n\n_Family Names:_ Bermin, Daergel, Falath, Shrenan.\n\n*Adventurers:* Whisper gnome adventurers travel to test themselves. They seek not only to try out their powers of speed and stealth against the physical strength of larger creatures, but also to test their own moral limits. Many adventuresome whisper gnomes know that they are capable of stealing from humans and other creatures that can’t hope to compete with their powers of stealth, and they seek some rationale for why they shouldn’t take advantage of this superiority.",
+      "racial_traits": "* +2 Dexterity, +2 Constitution, -2 Strength, -2 Charisma: Whisper gnomes are agile and tough, but they are Small and therefore not as strong as larger humanoids. Their quiet nature also leads to a lack of personal presence.\n\n* Small: As a Small creature, a whisper gnome gains a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on Hide checks, but he uses smaller weapons than \"humans\":/races/human-5 use, and his lifting and carrying limits are three-quarters of those of a Medium character.\n\n* Whisper gnome base land speed is 30 feet, despite their size.\n\n* Low-Light Vision: A whisper gnome can see twice as far as a \"human\":/races/human-5 in starlight, moonlight, and similar conditions of poor illumination. He retains the ability to distinguish color and detail under these conditions.\n\n* Darkvision: Whisper gnomes can see in the dark out to 60 feet. Darkvision is black and white only, but it is otherwise like normal sight, and whisper gnomes can function just fine with no light at all.\n\n* Weapon Familiarity: Whisper gnomes treat gnome hooked hammers as martial weapons rather than exotic weapons.\n\n* +1 racial bonus on attack rolls against kobolds and goblinoids (including goblins, hobgoblins, and bugbears): Like their more common cousins, whisper gnomes battle these creatures frequently and practice special techniques for fighting them.\n\n* +4 dodge bonus to Armor Class against monsters of the giant type (such as ogres, trolls, and hill giants): This bonus represents special training that whisper gnomes undergo, during which they learn tricks that previous generations developed in their battles with giants. Any time a creature loses its Dexterity bonus (if any) to Armor Class, such as when it’s caught flat-footed, it loses its dodge bonus, too. The Monster Manual has information on which creatures are of the giant type.\n\n* +4 racial bonus on Hide and Move Silently checks: Whisper gnomes have an uncanny knack for stealth.\n\n* +2 racial bonus on Listen and Spot checks: Whisper gnomes have keen eyes and ears.\n\n* Spell-Like Abilities: 1/day – _silence_\"\":/spells/silence-2704 (must be centered on whisper gnome’s body). A whisper gnome with a Charisma score of at least 10 also has the following spell-like abilities: 1/day – _ghost sound_\"\":/spells/ghost-sound-2670, _mage hand_\"\":/spells/mage-hand-2833, _message_\"\":/spells/message-2843. Caster level 1st; save DC 10 + whisper gnome’s Cha modifier + spell level.\n\n* Favored Class: \"Rogue\":/classes/rogue-97. The best multiclass choices for whisper gnome rogues are \"fighter\":/classes/fighter-93, \"ranger\":/ranger-93/, and \"cleric\":/classes/cleric-91. A fair number of whisper gnome \"wizards\":/classes/dragon-shaman/ and \"sorcerers\":/classes/psion/ become \"arcane tricksters\":/classes/arcane-trickster-379.\n\n* Racial Feats: The \"Extra Silence\":/feats/races-of-stone--82/extra-silence--1035/ and \"Silencing Strike\":/feats/races-of-stone--82/silencing-strike--2624/ feats can be taken by whisper gnome characters (see Chapter 6: Character Options).",
+      "combat": "",
+      "size": "Small",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Gnome"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Rogue The best multiclass choices for whisper gnome rogues are fighter ranger and cleric A fair number of whisper gnome wizards and sorcerers become arcane tricksters",
+      "str": -2,
+      "dex": 2,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": -2,
+      "status": "translate-only",
+      "href": "/races/whisper-gnome-35",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 35,
+        "name": "Whisper Gnome",
+        "slug": "whisper-gnome",
+        "book": "Races of Stone",
+        "book_slug": "races-of-stone",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    }
+  ]
+}

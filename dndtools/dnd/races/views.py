@@ -4,6 +4,7 @@ from django.template.context import RequestContext
 from dnd.menu import MenuItem
 from dnd.menu import menu_item, submenu_item
 from dnd.dnd_paginator import DndPaginator
+from dnd.catalog_ordering import search_book_names
 from dnd.filters import (   RaceFilter, RaceTypeFilter )
 
 from dnd.models import (Rulebook, Race, RaceType )
@@ -14,7 +15,7 @@ from dnd.views import is_3e_edition, permanent_redirect_view
 @submenu_item(MenuItem.Bestiary.RACES)
 def race_index(request):
     f = RaceFilter(request.GET, queryset=Race.objects.select_related(
-        'rulebook', 'rulebook__dnd_edition', 'school').distinct())
+        'rulebook', 'rulebook__dnd_edition').distinct())
 
     paginator = DndPaginator(f.qs, request)
 
@@ -55,8 +56,8 @@ def races_in_rulebook(request, rulebook_slug, rulebook_id):
                                            'rulebook_slug': rulebook.slug,
                                            'rulebook_id': rulebook_id, })
 
-    race_list = rulebook.race_set.select_related(
-        'rulebook', 'rulebook__dnd_edition', 'school').all()
+    race_list = search_book_names(rulebook.race_set.select_related(
+        'rulebook', 'rulebook__dnd_edition').all(), request)
 
     paginator = DndPaginator(race_list, request)
 
@@ -74,8 +75,7 @@ def races_in_rulebook(request, rulebook_slug, rulebook_id):
 @submenu_item(MenuItem.Bestiary.RACES)
 def race_detail(request, rulebook_slug, rulebook_id, race_slug, race_id):
     race = get_object_or_404(
-        Race.objects.select_related('rulebook', 'rulebook__dnd_edition', 'size', 'automatic_languages',
-                                    'bonus_languages', 'race_type'),
+        Race.objects.select_related('rulebook', 'rulebook__dnd_edition', 'size', 'race_type'),
         pk=race_id)
     assert isinstance(race, Race)
 

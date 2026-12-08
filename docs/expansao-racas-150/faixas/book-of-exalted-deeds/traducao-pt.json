@@ -1,0 +1,12 @@
+{
+  "rulebook": "Book of Exalted Deeds",
+  "rows": [
+    {
+      "name": "Bariaur",
+      "name_pt": "Bariaur",
+      "description": "Para os não familiarizados, um bariaur era semelhante a um \"centauro\":/races/centaur-145, mas enquanto um \"centauro\":/races/centaur-145 parecia uma mistura de traços de \"humano\":/races/human-5 e cavalo, um bariaur era uma mistura de traços de \"humano\":/races/human-5 e carneiro ou ovelha. Abaixo da cintura, pareciam carneiros ou ovelhas poderosos. Seus torsos eram semelhantes aos de \"humanos\":/races/human-5 musculosos. Os machos tinham chifres enrolados emergindo da testa, mas as fêmeas não tinham chifres. Sua pele ia do bege-pálido ao marrom-escuro, enquanto a pelagem da metade inferior era marrom ou dourada. Seus cascos eram fendidos.\n\nBariaurs tipicamente pesavam quase 140 kg nos machos e 120 kg nas fêmeas. Em média, eram cerca de 15 cm mais altos que a maioria dos \"humanos\":/races/human-5.\n\nA maioria dos bariaurs usava alguma forma de vestimenta no tronco superior — blusa, camisa, colete ou cíngulo. Frequentemente tingiam a pelagem em várias cores ou aparavam o pelo em estilos da moda. Usavam joias nos chifres ou as trançavam no cabelo. Quando prontos para o combate, bariaurs se equipavam com barda de escamas.",
+      "racial_traits": "* Visão no escuro até 18 m.\n\n* Dados de Vida Raciais: Um bariaur começa com três níveis de forasteiro, que fornecem 3d8 Dados de Vida, um bônus base de ataque de +3 e bônus base de testes de resistência de Fort +3, Ref +3 e Von +3.\n\n* Perícias Raciais: Os níveis de forasteiro de um bariaur concedem pontos de perícia iguais a 6 * (8 + modificador de Int). Suas perícias de classe são Adestrar Animal, Esconder-se, Saltar, Ouvir, Furtividade, Sentir Motivação, Observar e Sobrevivência.\n\n* Os níveis de forasteiro de um bariaur concedem dois talentos.\n\n* Bônus de Perícia: Bariaurs têm sentidos aguçados e recebem um bônus racial de +2 em testes de Ouvir e Observar.",
+      "combat": ""
+    }
+  ]
+}

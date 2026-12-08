@@ -1,0 +1,40 @@
+{% INCLUDE 'overall_header.html' %}
+<main class="dnd-my-dnd" style="max-width: 52rem; margin: 1rem auto; padding: 0 1rem;">
+  <p><a href="{{ DND_INDEX_URL }}">← My D&amp;D</a></p>
+  <h1>{{ DND_COLLECTION_NAME }}</h1>
+  <p>{{ DND_COUNT }} {% if DND_PT %}referências{% else %}references{% endif %}</p>
+  {% if DND_ERROR == 'invalid' %}<p role="alert">{% if DND_PT %}Informe um nome de até 80 caracteres.{% else %}Enter a name of up to 80 characters.{% endif %}</p>{% endif %}
+  {% if DND_ERROR == 'duplicate' %}<p role="alert">{% if DND_PT %}Você já tem uma coleção com esse nome.{% else %}You already have a collection with that name.{% endif %}</p>{% endif %}
+  <form method="post" action="{{ DND_COLLECTION_URL }}">
+    <label for="dnd-rename">{% if DND_PT %}Nome da coleção{% else %}Collection name{% endif %}</label>
+    <input id="dnd-rename" name="name" value="{{ DND_COLLECTION_NAME }}" maxlength="80" required>
+    <input type="hidden" name="action" value="rename">
+    {{ S_FORM_TOKEN }}
+    <button class="button" type="submit">{% if DND_PT %}Renomear{% else %}Rename{% endif %}</button>
+  </form>
+  <h2>{% if DND_PT %}Referências salvas{% else %}Saved references{% endif %}</h2>
+  <ul>
+  {% for favorite in favorites %}
+    <li>
+      {% if favorite.AVAILABLE %}<a href="{{ favorite.URL }}">{{ favorite.NAME }}</a>{% else %}{{ favorite.NAME }} — {% if DND_PT %}indisponível{% else %}unavailable{% endif %}{% endif %}
+      <form method="post" action="{{ DND_COLLECTION_URL }}" style="display: inline;">
+        <input type="hidden" name="action" value="remove"><input type="hidden" name="favorite_id" value="{{ favorite.ID }}">
+        {{ S_FORM_TOKEN }}
+        <button type="submit">{% if DND_PT %}Remover{% else %}Remove{% endif %}</button>
+      </form>
+    </li>
+  {% else %}
+    <li>{% if DND_PT %}Nenhuma referência salva. Abra uma ficha do catálogo para adicioná-la.{% else %}No saved references. Open a catalog entry to add one.{% endif %}</li>
+  {% endfor %}
+  </ul>
+  <nav aria-label="{% if DND_PT %}Páginas da coleção{% else %}Collection pages{% endif %}">
+    {% if DND_PREVIOUS_URL %}<a href="{{ DND_PREVIOUS_URL }}">← {% if DND_PT %}Anterior{% else %}Previous{% endif %}</a>{% endif %}
+    {% if DND_NEXT_URL %}<a href="{{ DND_NEXT_URL }}">{% if DND_PT %}Próxima{% else %}Next{% endif %} →</a>{% endif %}
+  </nav>
+  <form method="post" action="{{ DND_COLLECTION_URL }}" onsubmit="return confirm('{% if DND_PT %}Excluir esta coleção e suas referências?{% else %}Delete this collection and its references?{% endif %}')">
+    <input type="hidden" name="action" value="delete">
+    {{ S_FORM_TOKEN }}
+    <button type="submit">{% if DND_PT %}Excluir coleção{% else %}Delete collection{% endif %}</button>
+  </form>
+</main>
+{% INCLUDE 'overall_footer.html' %}

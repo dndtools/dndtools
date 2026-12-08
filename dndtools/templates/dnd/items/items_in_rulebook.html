@@ -1,17 +1,20 @@
 {% extends "dnd/items/item_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
 
 {#{% block extra_link %}<link rel="canonical" href="{% url 'items_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id  %}" />{% endblock %}#}
 
-{% block title %}Items in {{ rulebook.name }}{% endblock %}
+{% block title %}Items in {% localized rulebook 'name' %}{% endblock %}
 
 {% block breadcrumbs %}
-    &raquo; <a href="{% url 'item_index' %}">Items</a>
-    &raquo; <a href="{% url 'items_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id  %}">{{ rulebook.name }}</a> (<a href="{{ rulebook.get_absolute_url }}">book</a>)
+    &raquo; <a href="{% url 'item_index' %}">{% translate 'Items' %}</a>
+    &raquo; <a href="{% url 'items_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id  %}">{% localized rulebook 'name' %}</a> (<a href="{{ rulebook.get_absolute_url }}">{% translate 'book' %}</a>)
 {% endblock %}
 
 {% block content %}
 
-    <h2>Items in {{ rulebook.name }}</h2>
+    <h2>{% translate 'Items in' %} {% localized rulebook 'name' %}</h2>
+    {% include 'dnd/catalog_book_search.html' %}
 
     {% include "dnd/items/item_table.html" %}
 

@@ -1,18 +1,19 @@
 {% extends "dnd/spells/spell_layout.html" %}
+{% load i18n %}
 
-{% block extra_meta %}{% include "dnd/meta_noindex.html" %}{% endblock %}
+{% block meta_description %}{% translate 'Spells' %} — {% translate 'Schools, levels and sources' %} · D&amp;D 3.5{% endblock %}
 
-{% block title %}Spells{% endblock %}
+{% block title %}{% translate 'Spells' %}{% endblock %}
 
 {% block breadcrumbs %}
-    &raquo; <a href="{% url 'spell_index' %}">Spells</a>
+    &raquo; <a href="{% url 'spell_index' %}">{% translate 'Spells' %}</a>
 {% endblock %}
 
 {% block content %}
 
-<h2>Spells</h2>
+<h2>{% translate 'Spells' %}</h2>
 
-{% include "dnd/filter_form.html" %}
+{% include "dnd/spells/spell_filters.html" %}
 
 {% include "dnd/spells/spell_table.html" %}
 

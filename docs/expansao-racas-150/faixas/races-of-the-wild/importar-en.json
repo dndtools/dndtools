@@ -1,0 +1,236 @@
+{
+  "rulebook": "Races of the Wild",
+  "rulebook_id": 84,
+  "counts": {
+    "total": 5,
+    "create": 4,
+    "translate_only": 1,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Catfolk",
+      "source_reference": "Races of the Wild, p. 92.",
+      "rulebook": "Races of the Wild",
+      "rulebook_id": 84,
+      "page": 92,
+      "description": "Catfolk resemble a cross between a large predatory cat and a human, with a sleekly muscled humanoid body and the head and mane of a feline. Most male catfolk wear their thick hair in braids, while females keep theirs short and sleek. The most common catfolk have feline characteristics reminiscent of lions, including thick manes for the males. Other groups have the characteristic markings and appearance of leopards, tigers, or cheetahs. Catfolk have thicker nails than other humanoids, but no the powerful claws of their feline counterparts, and they make unarmed attacks just like humans. Many catfolk favor the use of charms and totems that they braid into their hair for luck in battle, success on the hunt, and good fortune in other such endeavors.",
+      "racial_traits": "* +4 Dexterity, +2 Charisma.\n\n* A catfolk’s base land speed is 40 feet.\n\n* Low-light Vision: Catfolk can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.\n\n* Racial Skills: Catfolk have a +2 racial bonus on listen and Move Silently checks.\n\n* +1 natural armor bonus.\n\n* Automatic languages: Common, Feline. Bonus languages: Draconic, Gnoll, Halfling, Sylvan.\n\n* Favored Class: Ranger.\n\n* Level adjustment +1.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": 1,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Feline"
+      ],
+      "bonus_languages": [
+        "Draconic",
+        "Gnoll",
+        "Halfling",
+        "Sylvan"
+      ],
+      "speed": 40,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 40
+        }
+      ],
+      "favored": "Ranger",
+      "str": 0,
+      "dex": 4,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 2,
+      "status": "create",
+      "href": "/races/catfolk-121",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Centaur",
+      "source_reference": "Races of the Wild, p. 95.",
+      "rulebook": "Races of the Wild",
+      "rulebook_id": 84,
+      "page": 95,
+      "description": "With the lower body of a large horse and the upper torso and arms of a human, centaurs combine speed and strength in their powerful forms. A centaur is as big and heavy as a horse, standing about 7 feet high and weighing about 2,100 pounds. Brown dominates most of a centaur’s coloring, the long hair on the top of the head and the glossy fur of the horselike body ranging from a light tan to a deep, dark brown. A centaur’s humanlike torso has a swarthy, earthy complexion. In some isolated tribes and rare individuals, other colorings emerge, such as white, gray, or black, but these are extremely uncommon.",
+      "racial_traits": "* +8 Strength, +4 Dexterity, +4 Constitution, —2 Intelligence, +2 Wisdom.\n\n* Large size: —1 penalty to Armor Class, —1 penalty on attack rolls, —4 penalty on Hide checks, +4 bonus on grapple checks, lifting and carrying limits double those of Medium characters.\n\n* Space/Reach: 10 feet/5 feet.\n\n* A centaur’s base land speed is 50 feet.\n\n* Darkvision out to 60 feet.\n\n* Racial Hit Dice: A centaur begins with four levels of monstrous humanoid, which provide 4d8 Hit Dice; a base attack bonus of +4; and base saving throw bonuses of Fort +1, Ref +4, and Will +4.\n\n* Racial Skills: A centaur’s monstrous humanoid levels give him skill points equal to 7 × (2 + Int modifier). His class skills are Listen, Move Silently, Spot, and Survival.\n\n* Racial Feats: A centaur’s monstrous humanoid levels give him two feats.\n\n* +3 natural armor bonus.\n\n* Favored Class: Ranger. Centaur rangers often choose magical beasts or some variety of humanoid as their favored enemy.\n\n* Level adjustment +2.",
+      "combat": "",
+      "size": "Large",
+      "space": 10,
+      "reach": 10,
+      "level_adjustment": 0,
+      "natural_armor": 3,
+      "race_type": "Monstrous humanoid",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Elven",
+        "Sylvan"
+      ],
+      "bonus_languages": [],
+      "speed": 50,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 50
+        }
+      ],
+      "favored": "Ranger",
+      "str": 8,
+      "dex": 4,
+      "con": 4,
+      "int": 0,
+      "wis": 2,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/centaur-145",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Gnoll",
+      "source_reference": "Races of the Wild, p. 99.",
+      "rulebook": "Races of the Wild",
+      "rulebook_id": 84,
+      "page": 99,
+      "description": "Gnolls have hyenalike heads, and their long limbs possess a lean strength. Gnolls are covered in coarse yellow or reddish- brown fur, and their feet and legs are structured more like a hyena’s hind legs than those of other humanoids. Despite the somewhat awkward appearance of their legs and feet, gnolls walk as bipeds and are as agile and speedy as a normal human. The wild gnolls who prey on the civilized races use patchwork armor and rusted weapons that they’ve stolen from past kills. Tribes that have found some level of personal honor favor hide or leather armor similar to the barbarian tribes of humans.",
+      "racial_traits": "* Strength +4, Constitution +2, Intelligence —2, Charisma —2.\n\n* Medium size.\n\n* A gnoll’s base land speed is 30 feet.\n\n* Darkvision out to 60 feet.\n\n* Racial Hit Dice: A gnoll begins with two levels of humanoid, which provide 2d8 Hit Dice; a base attack bonus of +1; and base saving throw bonuses of Fort +3, Ref +0, and Will +0.\n\n* Racial Skills: A gnoll’s humanoid levels give him skill points equal to 5 × (2 + Int modifier). His class skills are Listen and Spot.\n\n* Racial Feats: A gnoll’s humanoid levels give him one feat.\n\n* +1 natural armor bonus.\n\n* Automatic Language: Gnoll. Bonus Languages: Common, Draconic, Elven, Goblin, Orc.\n\n* Favored Class: Ranger.\n\n* Level adjustment +1.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": 1,
+      "race_type": "Humanoid (good fort)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Gnoll"
+      ],
+      "bonus_languages": [
+        "Common",
+        "Draconic",
+        "Elven",
+        "Goblin",
+        "Orc"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Ranger",
+      "str": 4,
+      "dex": 0,
+      "con": 2,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/gnoll-146",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Killoren",
+      "source_reference": "Races of the Wild, p. 103.",
+      "rulebook": "Races of the Wild",
+      "rulebook_id": 84,
+      "page": 103,
+      "description": "Killoren resemble half-elves, and males and females alike average about 5-1/2 feet in height. They mature quickly, being full-grown by the age of 10, and live very long lives, hardly changing at all in appearance for their first century. Killoren have green or tan skin the texture of a soft, young leaf, and their limbs are unusually long and slender when compared with those of the humanoid races. An individual killoren’s hair and eye color depends on which aspect of nature the killoren is currently manifesting.",
+      "racial_traits": "* Fey: Killoren are of the fey type and are therefore not affected by spells such as \"charm person\":/spells/players-handbook-v35--6/charm-person--2535/ and \"hold person\":/spells/hold-person-2558. Unlike other fey, killoren gain Hit Dice only by acquiring levels in a character class.\n\n* A killoren’s base land speed is 30 feet.\n\n* Low-Light Vision: Killoren can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. They retain the ability to distinguish color and detail under these conditions.\n\n* Immunity to magic sleep effects and a +2 racial bonus on saves against \"enchantment\":/spells?school=Enchantment spells or effects.\n\n* Racial Skills: Killoren have a +2 racial bonus on \"Handle Animal\":/skills/handle-animal and \"Survival\":/skills/survival checks.\n\n* Cold Iron Anathema (Su): Killoren have a difficult time wielding weapons made of cold iron. Killoren take a —2 penalty on any attack roll they make with a cold iron weapon or a weapon made only partially out of cold iron, such as a cold iron spear or a bow firing cold iron arrows.\n\n* Manifest Nature’s Might (Su): Killoren are forever bound to the raw forces of nature itself, manifesting this bond even in their physical form. A killoren can only manifest one aspect of nature’s might at a time. Each morning as the sun rises, a killoren spends 10 minutes in quiet meditation, filling her spirit with the aspect of nature that is most needed for her current tasks. Once a killoren chooses an aspect, she manifests that aspect until the next morning, when she chooses again which aspect to manifest. Many killoren favor one aspect over the others and rarely choose to manifest one of the other two aspects.\n\n_Aspect of the Ancient_: While manifesting the aspect of the ancient, a killoren embodies the deep and ancient secrets of nature itself. With this bond to nature’s secret lore, a killoren gains a racial bonus on Knowledge (nature) checks equal to her Hit Dice and gains an additional +2 bonus on saving throws against enchantment effects. This bonus stacks with the killoren’s normal racial bonus on saving throws against enchantment effects. While a killoren manifests the aspect of the ancient, her hair turns white and her eyes turn to the color of a blue summer sky.\n\n_Aspect of the Destroyer_: Many races revere nature for its power to destroy, but none more so than a killoren manifesting the aspect of the destroyer. Once per hour (up to a maximum number of times per day equal to the character’s Charisma bonus, minimum 1), a killoren manifesting the aspect of the destroyer can make a special smite attack that deals extra damage to the foes of nature. When making this smite attack, a killoren adds her Charisma bonus to her attack roll and deals an extra 1 point of damage per Hit Die. This smite attack works only against aberrations, constructs, humanoids, oozes, outsiders, and undead. If a killoren accidentally smites a creature that is not one of the creature types listed above, the smite has no effect, but the ability is still used up for that hour and counts against the total uses per day. While a killoren manifests the aspect of the destroyer, her hair and eyes turn a deep, lusterless black; many find the gaze of a killoren destroyer’s coal-black eyes to be unnerving.\n\n_Aspect of the Hunter_: The hunt affects nearly every aspect of nature and claims a place of great prominence and importance in the cycle of life. A killoren manifesting the aspect of the hunt is bound to nature’s ancient tradition of the hunt, and her senses sharpen to an amazing degree. While manifesting the aspect of the hunt, a killoren gains a +2 racial bonus on Hide, Listen, Move Silently, and Spot checks, and a +2 racial bonus on initiative checks. While a killoren manifests the aspect of the hunter, her hair and eyes turn a deep forest green, and her skin tone becomes a deeper brown than when manifesting one of the other aspects.\n\n* Automatic Languages: Common, Sylvan. Bonus Languages: Aquan, Auran, Elven, Gnome, Ignan, Terran.\n\n* Favored Class: \"Druid\":/classes/druid-92.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Fey",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common",
+        "Sylvan"
+      ],
+      "bonus_languages": [
+        "Aquan",
+        "Elven",
+        "Gnome",
+        "Ignan",
+        "Terran"
+      ],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Druid",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/killoren-147",
+      "edition": "Supplementals (3.5)",
+      "quest_match": null
+    },
+    {
+      "name": "Raptoran",
+      "source_reference": "Races of the Wild, p. 65.",
+      "rulebook": "Races of the Wild",
+      "rulebook_id": 84,
+      "page": 65,
+      "description": "Raptorans are unique among the common races for their ability to fly. In ancient times, the raptorans made a pact with the lords of the Elemental Plane of Air, gaining the ability to fly in exchange for pledging the finest warriors of their race to the service of the air elementals in various extraplanar battles. Although the elementals have not called upon the raptorans for assistance in generations, the pact entered into by those distant ancestors continues to shape raptoran society today.\n\nTo ensure that only the fittest and most capable raptorans are available to fill the ranks of these would-be warriors, the agreement with the elementals called for the raptorans to put their offspring through a test of survival and selfreliance called the Walk of the Four Winds. To this day, every member of a raptoran flock must undergo this trial before becoming able to fly. When the flock chief judges a young adult raptoran to be ready for the walk, that raptoran can leave immediately to start the test. Those who do not leave at their earliest opportunity are referred to by other members of the community as “gliders” (reflecting their limited capacity to use their wings).\n\nThe pact led to the creation of the skypledged, who draw their ranks from raptoran druids and clerics. By vowing to forgo earth, fire, and water spells, skypledged gain great flexiblity in spellcasting as well as ever-increasing power over the wind. Skypledged are not structured in a single great organization but scattered among the tribes, each honoring the pact as he or she sees best. The pact also set out details regarding the creation of the stormtalons, the organization of elite raptoran soldiers who assist raptoran flocks that find themselves in danger.\n\n*Personality*: Raptorans have a reputation for being deep thinkers who always weigh their options carefully. They’re notorious for treating strangers coolly, yet they’re also slow to judge and usually give newcomers ample time to prove themselves worthy of friendship. They are slow to anger but even slower to forgive an insult or injury.\n\nWhen faced with uncertainty, raptorans usually retreat to a safe distance and settle down to observe and ponder the situation for a while. Their detractors dismiss this behavior as cowardly or indecisive, yet raptorans are perfectly capable of improvising when the need arises, and they generally stick to a task once they have decided how to take it on. Raptorans seldom flee from danger; they just back off a little.\n\nRaptorans love to argue and debate, whether or not they actually agree with the philosophy they are defending so passionately. They do not, however, waste time arguing when danger threatens or when they perceive that time is of the essence.\n\nA raptoran’s cautious nature takes a back seat whenever physical violence is imminent. In the blink of an eye, a raptoran’s demeanor can change from serene to fierce. In combat, raptorans attack their enemies with savage aggressiveness, seeking overwhelming victory as quickly as possible.\n\n*Physical Description*: Feathered wings are a raptoran’s singular identifying feature. When fully outstretched, they span 10 to 12 feet, although raptorans (when not flying) are more comfortable with them folded behind their backs. An interlocking series of ligaments allows raptorans to lock their wings in the outstretched position, enabling them to glide for long periods without tiring. The wing feathers are ordinarily white, with black-tipped feathers appearing more often as a raptoran ages.\n\nRaptorans tend to be thinner and slightly taller than humans, with most of their extra height in their legs; their arms are likewise somewhat longer. They average just over 6 feet tall and weigh around 150 pounds. Their legs end in bony talons that aren’t particularly sharp but have tremendous gripping strength. Raptoran hands are much like human hands, but each finger ends in a thick, almost clawlike fingernail. The race does not have facial hair, but downy feathers on a raptoran’s scalp can resemble hair when viewed at a distance. Some female raptorans have a row of more substantial feathers running from earlobe to earlobe across the back of the head and neck. Females can fan out this neck ruff to display it; male raptorans consider a wellgroomed neck ruff to be attractive.\n\nRaptoran clothing tends to be utilitarian and streamlined. Garb that’s heavy, restrictive, or too loose would impede flight, so most raptorans rely on a close-fitting shirt and a simple set of breeches. Because a raptoran’s feathered wings provide better insulation than a down quilt, lightly dressed raptorans are comfortable even in cold climes. Raptoran clothing includes straps and buckles for keeping pockets closed, because raptorans in flight would otherwise drop coins and other possessions. Dangling jewelry is disdained as an annoyance in flight. Raptorans sometimes dye individual wing feathers in arresting combinations – a decorative art not unlike the cosmetics that some humans wear.\n\n*Relations*: Strangers who meet raptorans usually receive cordial but wary treatment. To a raptoran, any unfamiliar being is potentially an ally or an enemy, and she keeps her distance until she can be sure of a newcomer’s intentions. Other creatures often consider raptorans to be aloof and somewhat snobbish toward creatures that cannot fly. The truth of the matter is that while raptorans literally look down on land-bound creatures, that situation is more a matter of circumstance than of arrogance. Raptorans instinctively pity creatures that can’t soar on the winds, but they’re introspective enough to realize that not everyone shares the desire to fly.\n\nAs hunters and ranchers on the edge of civilization, raptorans tend to be territorial. They tolerate travelers who are just passing through their territories, but they expect visitors to ask permission before hunting or harvesting forest plants in the area. Those who tarry overlong in raptoran territory – and those who settle too close for raptoran comfort – face increasing harassment from, and eventual war with, the raptorans.\n\nRaptorans tend to be tolerant of other folk who come to visit and not to stay. They often barter with gnomes and halflings, trading game, furs, and other products for metal goods, cloth, and salt.\n\nRaptorans regard most sylvan fey creatures as charming but somewhat frivolous. Raptorans are no fools, and they treat kobolds, goblins, orcs, and other warlike creatures with extra caution. They find dwarves somewhat odd, even comical to look at because of their stout bodies and long beards. They also think of dwarves as strange folk because of their habit of living underground.\n\n*Alignment*: Raptorans love their freedom and tend strongly toward chaotic alignments. Their tribal structure and small communities reflect their individualism. Raptorans also favor good over evil. They dislike excess and never seek to dominate others or own more than they need. They stand ready to give a helping hand to others in need, as long as such help doesn’t entangle them in the affairs of far-off lands.\n\n*Raptoran Lands*: A typical raptoran community lives either in spiraling towers built in a hollow or depression halfway up a canyon cliff, or in large communal dwellings excavated into the side of a cliff. Cliffs with overhangs and southern exposures are particularly comfortable for raptorans. If a canyon has a prevailing breeze that blows through it, raptorans regard that location as a particularly auspicious place to live.\n\nWhile raptorans do engage in some agriculture (mostly fruit orchards), they subsist on hunting whatever herd animals are prevalent near their cliff dwellings. Thus, they usually live far from large settlements of other races, in areas where game is plentiful and the hunting is good. Some raptoran flocks tend herds of bison, deer, or elk near their communities, taking some of the livestock each season for food.\n\n*Religion*: The goddess Tuilviel Glithien, the Queen of Air and Night, is the raptorans’ primary deity. The raptorans call her Lady of the Silent Wings or simply The Lady. Tuilviel cherishes and protects all nocturnal birds. She is the patron of the hunt and of the family.\n\nBecause many raptorans are druids, generalized nature worship is common among members of the race. Some raptorans, especially arcane spellcasters, venerate powerful elementals from the Elemental Plane of Air.\n\n*Language*: Raptorans speak a fluid and lyrical tongue they call Tuilvilanuue. Ultimately derived from Elven but quite distinct in its development, Tuilvilanuue has many long, tongue-twisting words but simple grammar, relying on inflection to convey much of its meaning. Written Tuilvilanuue uses a simple form of the Elven script.\n\nMost raptorans have a practical mind-set, so they confine their writing to messages. Many raptoran songs, poems, and histories exist, but the raptorans prefer memorizing these to writing them down. “Memories are lighter to carry than books,” a raptoran saying goes.\n\n*Names*: A raptoran child receives a birth name from her parents, which serves to identify the child as she grows up. Sometime after the child reaches adolescence she acquires a nickname – occasionally from a flock elder but often a sobriquet that just seems to stick. As a matter of practice, only members of a raptoran’s flock may refer to her by her nickname, and even then they only do so when no strangers are present. Close friends and family members often continue to use a raptoran’s birth name as a mark of affection.\n\nA raptoran may reveal her flock nickname to someone outside the flock if she wishes, but no one else may do so. Sharing one’s flock nickname with an outsider is a mark of deep respect, trust, or affection.\n\nWhen a raptoran gains the ability to fly under her own power, she chooses an adult name for herself. In addition, a raptoran has a family name, which is often a compound of several descriptive Tuilvilanuue words.",
+      "racial_traits": "* Wing-Aided Movement: Raptorans can use their wings to help with movement even if they can’t fly yet. The extra lift from her wings gives a raptoran a +10 racial bonus on Jump checks.\n\n* Gliding (Ex): A raptoran can use her wings to glide, negating damage from a fall of any height and allowing 20 feet of forward travel for every 5 feet of descent. Raptorans glide at a speed of 40 feet (average maneuverability). Even if a raptoran’s maneuverability improves, she can’t hover while gliding. A raptoran can’t glide while carrying a medium or heavy load. If a raptoran becomes unconscious or helpless while in midair, her wings naturally unfurl and powerful ligaments stiffen the wings. The raptoran descends in a tight corkscrew and takes only 1d6 points of falling damage, no matter what the actual distance of the fall.\n\n* Flight (Ex): When a raptoran reaches 5 Hit Dice, she becomes able to fly at a speed of 40 feet (average maneuverability). A raptoran can’t fly while carrying a medium or heavy load or while fatigued or exhausted. Raptorans can safely fly for a number of rounds equal to their Constitution modifier (minimum 1 round). They can exert themselves to fly for up to twice as long, but then they’re fatigued at the end of the flight. Raptorans are likewise fatigued after spending a total of more than 10 minutes per day flying. Because raptorans can glide before, after, and between rounds of actual flight, they can remain aloft for extended periods (even if they can only use flight for 1 round at a time without becoming fatigued). When they reach 10 Hit Dice, raptorans have enough stamina and prowess to fly for longer periods. They can fly at a speed of 40 feet (average maneuverability), and flying requires no more exertion than walking or running. A raptoran with flight can make a dive attack. A dive attack works like a charge, but the raptoran must move a minimum of 30 feet and descend at least 10 feet. A raptoran can make a dive attack only when wielding a piercing weapon; if the attack hits, it deals double damage. A raptoran with flight can use the run action while flying, provided she flies in a straight line.\n\n* Pact with Wind Lords: Because of the ancient bargain raptorans made with powerful air elementals, raptoran spellcasters cast spells with the air descriptor at +1 caster level.\n\n* Unerring Direction: Raptorans have an instinctive sense of which direction is north, even when they are underground or otherwise unable to see the sky or other visual cues. Beyond the Material Plane, this ability doesn’t function.\n\n* Low-Light Vision: A raptoran can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination. A raptoran retains the ability to distinguish color and detail under these conditions.\n\n* Weapon Familiarity: Raptorans treat the footbow as a martial weapon rather than as an exotic weapon.\n\n* +2 racial bonus on Climb and Spot checks. Raptorans have strong grips with both hands and feet, and their eyes are unusually keen.\n\n* Favored Class: Cleric. A multiclass raptoran’s cleric class does not count when determining whether she takes an experience point penalty.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": "Humanoid (good reflex)",
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Cleric",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "translate-only",
+      "href": "/races/raptoran-16",
+      "edition": "Supplementals (3.5)",
+      "quest_match": {
+        "id": 16,
+        "name": "Raptoran",
+        "slug": "raptoran",
+        "book": "Races of the Wild",
+        "book_slug": "races-of-the-wild",
+        "edition": "Supplementals (3.5)",
+        "has_pt": false,
+        "pt_name": null
+      }
+    }
+  ]
+}

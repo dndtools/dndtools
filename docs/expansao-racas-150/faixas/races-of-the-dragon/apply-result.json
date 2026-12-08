@@ -1,0 +1,43 @@
+{
+  "book": "Races of the Dragon",
+  "book_id": 83,
+  "created": 3,
+  "translated": 3,
+  "skipped_existing_en": 0,
+  "relations": 5,
+  "results": [
+    {
+      "name": "Dragonborn of Bahamut",
+      "pk": 60,
+      "action": "created",
+      "url": "/races/races-of-the-dragon--83/dragonborn-of-bahamut--60/"
+    },
+    {
+      "name": "Dragonborn of Bahamut",
+      "pk": 60,
+      "action": "translated"
+    },
+    {
+      "name": "Kobold",
+      "pk": 61,
+      "action": "created",
+      "url": "/races/races-of-the-dragon--83/kobold--61/"
+    },
+    {
+      "name": "Kobold",
+      "pk": 61,
+      "action": "translated"
+    },
+    {
+      "name": "Spellscale",
+      "pk": 62,
+      "action": "created",
+      "url": "/races/races-of-the-dragon--83/spellscale--62/"
+    },
+    {
+      "name": "Spellscale",
+      "pk": 62,
+      "action": "translated"
+    }
+  ]
+}

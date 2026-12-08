@@ -1,31 +1,38 @@
 {% extends "dnd/character_classes/character_class_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
+{% load catalog_sort %}
 
 {% load custom_filters %}
 
-{% block title %}Classes in {{ rulebook.name }}{% endblock %}
+{% block title %}Classes in {% localized rulebook 'name' %}{% endblock %}
 
 {% block breadcrumbs %}
-    &raquo; <a href="{% url 'character_class_list' %}">Classes</a>
-    &raquo; <a href="{% url 'character_classes_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id  %}">{{ rulebook.name }}</a> (<a href="{{ rulebook.get_absolute_url }}">book</a>)
+    &raquo; <a href="{% url 'character_class_list' %}">{% translate 'Classes' %}</a>
+    &raquo; <a href="{% url 'character_classes_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id  %}">{% localized rulebook 'name' %}</a> (<a href="{{ rulebook.get_absolute_url }}">{% translate 'book' %}</a>)
 {% endblock %}
 
 {% block content %}
 
-<h2>Classes in {{ rulebook.name }}</h2>
+<h2>{% translate 'Classes in' %} {% localized rulebook 'name' %}</h2>
+{% include 'dnd/catalog_book_search.html' %}
 
-<table class="common">
+{{ paginator.print_navigation }}
+
+<table class="common catalog-sortable" tabindex="0">
 <tr>
-  <th>Class name</th>
-  <th>Prestige</th>
+  {% sortable_header paginator 'name' 'Class name' %}
+  {% sortable_header paginator 'prestige' 'Prestige' %}
 </tr>
 
 {% for character_class in class_list %}
     <tr>
-        <td><a href="{{ character_class.get_absolute_url }}">{{ character_class.name }}</a></td>
+        <td><a href="{{ character_class.get_absolute_url }}">{% localized character_class 'name' %}</a></td>
         <td>{{ character_class.prestige|boolean_as_img }}</td>
     </tr>
 {% endfor %}
 
 </table>
+{{ paginator.print_navigation }}
 
 {% endblock %}

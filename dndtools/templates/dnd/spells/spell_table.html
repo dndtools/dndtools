@@ -1,40 +1,36 @@
+{% load catalog_i18n %}
+{% load i18n %}
 {% load custom_filters %}
+{% load catalog_sort %}
 
 {{ paginator.print_navigation }}
 
-<table class="common">
+<p class="table-scroll-hint" id="spell-table-hint">{% translate 'Scroll the table sideways to see all spell details.' %}</p>
+<table class="common catalog-sortable spell-catalog-table" aria-label="{% translate 'Spells' %}" aria-describedby="spell-table-hint" tabindex="0">
 <tr>
-  <th>Spell name</th>
-  <th>Spell School</th>
-  <th>Rulebook</th>
-  <th>Effect</th>
-  <th>Duration</th>
-  <th>Range</th>
-  <th>Components</th>
-  <th>Casting Time</th>  
+  {% sortable_header paginator 'name' 'Spell name' %}
+  {% sortable_header paginator 'school' 'Spell School' %}
+  {% sortable_header paginator 'book' 'Rulebook' %}
+  {% sortable_header paginator 'effect' 'Effect' %}
+  {% sortable_header paginator 'duration' 'Duration' %}
+  {% sortable_header paginator 'range' 'Range' %}
+  {% sortable_header paginator 'components' 'Components' %}
+  {% sortable_header paginator 'casting' 'Casting Time' %}
 </tr>
 {% for spell in spell_list %}
 <tr>
-    <td><a href="{{ spell.get_absolute_url }}">{{ spell.name }}</a></td>
-    <td><a href="{{ spell.school.get_absolute_url }}">{{ spell.school.name }}</a></td>
+    <td><a href="{{ spell.get_absolute_url }}">{% localized spell 'name' %}</a></td>
+    <td><a href="{{ spell.school.get_absolute_url }}">{% localized spell.school 'name' %}</a></td>
 	<td><a href="{{ spell.rulebook.get_absolute_url }}">{{ spell.rulebook.abbr }}</a></td>
-    <td> </td>
-	<td>{{ spell.duration }}</td>
-	<td>{{ spell.range }}</td>
+    <td>{% localized spell 'effect' %}</td>
+	<td>{% localized spell 'duration' %}</td>
+	<td>{% localized spell 'range' %}</td>
 	<td>
-		{% if spell.verbal_component %}<abbr title="Verbal">V</abbr>, {% endif %}
-		{% if spell.somatic_component %}<abbr title="Somatic">S</abbr>, {% endif %}
-		{% if spell.material_component %}<abbr title="Material">M</abbr>, {% endif %}
-		{% if spell.arcane_focus_component %}<abbr title="Arcane Focus">AF</abbr>, {% endif %}
-		{% if spell.divine_focus_component %}<abbr title="Divine Focus">DF</abbr>, {% endif %}
-		{% if spell.xp_component %}<abbr title="Experience">XP</abbr>, {% endif %}
-		{% if spell.meta_breath_component %}<abbr title="Meta Breath">MB</abbr>, {% endif %}
-		{% if spell.true_name_component %}<abbr title="True Name">TN</abbr>, {% endif %}
 		{% if spell.corrupt_component %}Corrupt, {% endif %}
 		{% if spell.extra_components %}{{ spell.extra_components }}{% endif %}
 	</td>
 	
-	<td>{{ spell.casting_time }}</td>
+	<td>{% localized spell 'casting_time' %}</td>
 </tr>
 {% endfor %}
 </table>

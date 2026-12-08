@@ -1,0 +1,376 @@
+[
+  {
+    "pk": 78,
+    "name": "Animal Friends",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Animal Friends",
+      "description": "Your ability to speak with animals has allowed you to befriend an animal as a permanent ally.",
+      "benefit": "You gain up to 2 HD of animal friends, just as if you had cast animal friendship with a caster level of 1st. The animals befriended must be native to the area around your home. If these animal friends are lost, you may replace them after one month.",
+      "special": "You may take this feat multiple times. Each time you take it, you gain another 2 HD of animal friends. These HD do not stack with any previous times you took this feat; therefore you cannot have an animal companion with more than 2 HD."
+    }
+  },
+  {
+    "pk": 224,
+    "name": "Blind-Fight",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special",
+      "normal"
+    ],
+    "en": {
+      "name": "Blind-Fight",
+      "description": "You know how to fight in melee without being able to see your foes.",
+      "benefit": "In melee, every time you miss because of concealment, you can reroll your miss chance percentile roll one time to see if you actually hit (see Concealment, page 152). An invisible attacker gets no advantages related to hitting you in melee. That is, you don't lose your Dexterity bonus to Armor Class, and the attacker doesn't get the usual +2 bonus for being invisible (see Table 8-5: Attack Roll Modifiers and Table 8-6: Armor Class Modifiers, page 151). The invisible attacker's bonuses do still apply for ranged attacks, however. You take only half the usual penalty to speed for being unable to see. Darkness and poor visibility in general reduces your speed to three-quarters normal, instead of one-half (see Table 9-4: Hampered Movement, page 163).",
+      "special": "The Blind-Fight feat is of no use against a character who is the subject of a blink spell (see page 206). A fighter may select Blind-Fight as one of his fighter bonus feats (see page 38).",
+      "normal": "Regular attack roll modifiers for invisible attackers trying to hit you (see Table 8-5: Attack Roll Modifiers, page 151) apply, and you lose your Dexterity bonus to AC. The speed reduction for darkness and poor visibility (see Table 9-4: Hampered Movement, page 163) also applies."
+    }
+  },
+  {
+    "pk": 235,
+    "name": "Blooded",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Blooded",
+      "description": "You know what it means to fi ght for your life, and you understand the value of quick wits and quicker reactions when blades are bared and deadly spells are chanted.",
+      "benefit": "You get a +2 bonus on initiative checks and a +2 bonus on Spot checks. You cannot become shaken, and you ignore the effects of the shaken condition. However, you can still be frightened or panicked.",
+      "special": "You may select this feat only as a 1st-level character. You may have only one regional feat."
+    }
+  },
+  {
+    "pk": 271,
+    "name": "Breathing Link",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Breathing Link",
+      "description": "You can allow a person adjacent to you to breathe water.",
+      "benefit": "As a free action on your turn, you may select one creature within 5 feet of you and give that creature the ability to breathe water as easily as you do. This supernatural ability renews automatically for that creature until you direct the ability to another creature or withdraw your power from it (a free action). The creature's ability to breathe water ends immediately if you are separated by more than 5 feet or if you die, at which point the creature begins to drown if it is still underwater. This ability does not hamper the creature's ability to breathe air, nor does it change the creature's ability (or inability) to swim.",
+      "special": "You may select this feat more than once. Each time you take this feat, you may affect an additional creature with this ability. All such creatures need to remain within 5 feet of you (not each other). If one creature exceeds the range of this ability, it has no effect on the other creatures you are helping."
+    }
+  },
+  {
+    "pk": 520,
+    "name": "Daylight Adaptation",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Daylight Adaptation",
+      "description": "You have accustomed yourself to the painful sunlight of the surface world.",
+      "benefit": "Unlike other members of your race, you are not dazzled or blinded by exposure to bright light or sunlight. However, spells or effects that affect all creatures regardless of race, such as a sunbeam or sunburst spell, still affect you normally.",
+      "special": "You may select this feat only as a 1st-level character. You may have only one regional feat."
+    }
+  },
+  {
+    "pk": 764,
+    "name": "Drow Eyes",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "normal"
+    ],
+    "en": {
+      "name": "Drow Eyes",
+      "description": "You have trained your eyes to see in the dark as well as your full drow ancestors.",
+      "benefit": "You gain darkvision 120 ft.",
+      "normal": "A half-drow normally has darkvision 60 ft."
+    }
+  },
+  {
+    "pk": 3320,
+    "name": "Expertise",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "normal"
+    ],
+    "en": {
+      "name": "Expertise",
+      "description": "You are trained at using your combat skill for defense as well as offense",
+      "benefit": "When you use the attack action or full attack action in melee, you can take a penalty of as much as -5 on your attack and add the same number (up to +5) to your Armor Class.\n\nThis number may not exceed your base attack bonus.\n\nThe changes to attack rolls and Armor Class last until your next action.\n\nThe bonus to your Armor Class is a dodge bonus.",
+      "normal": "A character not capable of the Expertise feat can fight defensively while using the attack or full attack action to take a -4 penalty on attacks and gain a +2 dodge bonus to Armor Class."
+    }
+  },
+  {
+    "pk": 1035,
+    "name": "Extra Silence",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special",
+      "normal"
+    ],
+    "en": {
+      "name": "Extra Silence",
+      "description": "You can generate a fi eld of silence more often than other whisper gnomes can.",
+      "benefit": "You can use your racial silence spell-like ability a number of times per day equal to 3 + your Charisma bonus.",
+      "special": "You can take this feat more than once. Each time you take it after the fi rst, you gain three additional uses of your silence ability per day.",
+      "normal": "A whisper gnome can normally use his silence spell-like ability once per day."
+    }
+  },
+  {
+    "pk": 1153,
+    "name": "Flyby Attack",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "normal"
+    ],
+    "en": {
+      "name": "Flyby Attack",
+      "description": "A creature with this feat can attack on the wing.",
+      "benefit": "When flying, the creature can take a move action (including a dive) and another standard action at any point during the move. The creature cannot take a second move action during a round when it makes a flyby attack.",
+      "normal": "Without this feat, the creature takes a standard action either before or after its move."
+    }
+  },
+  {
+    "pk": 1155,
+    "name": "Flyby Attack",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "normal"
+    ],
+    "en": {
+      "name": "Flyby Attack",
+      "description": "The creature can attack on the wing.",
+      "benefit": "When flying, the creature can take a move action (including a dive) and another partial action at any point during the move. The creature cannot take a second move action during a round when it makes a flyby attack.",
+      "normal": "Without this feat, the creature takes a partial action either before or after its move."
+    }
+  },
+  {
+    "pk": 1221,
+    "name": "Gift of Tongues",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Gift of Tongues",
+      "description": "You have an intuitive talent for learning languages. Regions: Moon elf, sun elf.",
+      "benefit": "Your Intelligence is 4 points higher for the purpose of determining how many bonus languages you may start with. You are not limited to the bonus languages of your region. Speak Language is always a class skill for you. You gain a +1 bonus on all Decipher Script and Sense Motive checks.",
+      "special": "If you choose this feat after 1st level, you do not immediately gain additional bonus languages, but all other effects of the feat apply."
+    }
+  },
+  {
+    "pk": 1412,
+    "name": "Hover",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "normal"
+    ],
+    "en": {
+      "name": "Hover",
+      "description": "The creature can halt its forward motion while flying, regardless of its maneuverability.",
+      "benefit": "While hovering, the creature can attack with all its natural weapons, except for wing attacks. Some creatures may be able to make additional attacks while hovering, as noted in the creatures descriptive text. If the creature has a breath weapon, it can use the breath weapon instead of making physical attacks.\n\nIf a creature hovers close to the ground in an area with lots of loose debris, the draft from its wings creates a hemispherical cloud with a radius specified in the creatures descriptive text. The winds so generated can snuff torches, small campfires, exposed lanterns, and other small, open flames of nonmagical origin. The cloud obscures vision, and creatures caught within it are blinded while inside and for 1 round after emerging. Each creature caught in the cloud must succeed at a Concentration check (DC 10 + 1/2 creature's HD) to cast a spell.",
+      "normal": "A creature without this feat cannot halt its forward motion without falling. A creature with average, poor, or clumsy maneuverability can slow it's flying movement to only half of it's fly speed. (See Tactical Aerial Movement in Chapter 3 of the Dungeon Master's Guide.)"
+    }
+  },
+  {
+    "pk": 1732,
+    "name": "Landwalker",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "normal"
+    ],
+    "en": {
+      "name": "Landwalker",
+      "description": "You can survive out of water for a longer period of time than most of your kind.",
+      "benefit": "You can survive out of water for 3 hours per point of Constitution. After this point you must make a Fortitude saving throw each hour (DC 15, +1 for each previous check) or you begin to suffocate.",
+      "normal": "Aquatic elves can survive out of water for one hour per point of Constitution; after this point they begin to suffocate (see Chapter 3 of the DUNGEON MASTER'S Guide)."
+    }
+  },
+  {
+    "pk": 2380,
+    "name": "Rapid Swimming",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "normal"
+    ],
+    "en": {
+      "name": "Rapid Swimming",
+      "description": "You are one with the water.",
+      "benefit": "Your swim speed increases by 20 feet.",
+      "normal": "A water genasi normally has a swim speed of 30 feet. An aquatic elf normally has a swim speed of 40 feet."
+    }
+  },
+  {
+    "pk": 2476,
+    "name": "Run",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "normal"
+    ],
+    "en": {
+      "name": "Run",
+      "description": "You are fleet of foot.",
+      "benefit": "When running, you move five times your normal speed (if wearing medium, light, or no armor and carrying no more than a medium load) or four times your speed (if wearing heavy armor or carrying a heavy load). If you make a jump after a running start (see the Jump skill description, page 77), you gain a +4 bonus on your Jump check. While running, you retain your Dexterity bonus to AC.",
+      "normal": "You move four times your speed while running (if wearing medium, light or no armor and carrying no more than a light load) or three times your speed (if wearing heavy armor or carrying a medium or heavy load), and you lose your Dexterity bonus to AC."
+    }
+  },
+  {
+    "pk": 2638,
+    "name": "Skill Focus",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Skill Focus",
+      "description": "Choose a skill, such as Move Silently. You have a special knack with that skill.",
+      "benefit": "You get a +3 bonus on all checks involving that skill.",
+      "special": "You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new skill."
+    }
+  },
+  {
+    "pk": 2733,
+    "name": "Spirited Charge",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Spirited Charge",
+      "description": "You are trained at making a devastating mounted charge.",
+      "benefit": "When mounted and using the charge action, you deal double damage with a melee weapon (or triple damage with a lance).",
+      "special": "A fighter may select Spirited Charge as one of his fighter bonus feats (see page 38)."
+    }
+  },
+  {
+    "pk": 2780,
+    "name": "Stoneblood",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "normal"
+    ],
+    "en": {
+      "name": "Stoneblood",
+      "description": "Your blood is thick like cooling lava, making it difficult for you to die after falling from injuries.",
+      "benefit": "When dying, you have a 50% chance per round to stabilize and stop bleeding to death.",
+      "normal": "A character normally has a 10% chance to stabilize when dying."
+    }
+  },
+  {
+    "pk": 2782,
+    "name": "Stonewalker Fist",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Stonewalker Fist",
+      "description": "You are trained in an unarmed fighting style that draws on your ability to pass through minerals as if they were air.",
+      "benefit": "By altering the elemental structure of your fists in order to strike through a creature's armor, you may ignore up to a +4 armor bonus due to metal or stone armor or shields. (This in no way affects or damages the armor.) You cannot use this ability on creatures with the earth subtype. Using this ability is a free action.",
+      "special": "A character may gain this feat twice at most, but the effects stack."
+    }
+  },
+  {
+    "pk": 2855,
+    "name": "Survivor",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Survivor",
+      "description": "Your people thrive in places that others fi nd almost uninhabitable, and you know many of the secrets of the wilderness.",
+      "benefit": "You get a +2 bonus on Fortitude saves and a +2 bonus on Survival checks.",
+      "special": "You may select this feat only as a 1st-level character. You may have only one regional feat."
+    }
+  },
+  {
+    "pk": 2948,
+    "name": "Toughness",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Toughness",
+      "description": "You are tougher than normal.",
+      "benefit": "You gain +3 hit points.",
+      "special": "A character may gain this feat multiple times. Its effects stack."
+    }
+  },
+  {
+    "pk": 2952,
+    "name": "Track",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special",
+      "normal"
+    ],
+    "en": {
+      "name": "Track",
+      "description": "You can follow the trails of creatures and characters across most types of terrain.",
+      "benefit": "To find tracks or to follow them for 1 mile requires a successful Survival check. You must make another Survival check every time the tracks become difficult to follow, such as when other tracks cross them or when the tracks backtrack and diverge. You move at half your normal speed (or at your normal speed with a -5 penalty on the check, or at up to twice your normal speed with a -20 penalty on the check). The DC depends on the surface and the prevailing conditions, as given on the table below:. \n\n\n|_. Surface |_. Survival DC |_. \n| Very soft ground | 5 |\n| Soft ground | 10 |\n| Firm ground | 15 |\n| Hard ground | 20 |\n\n_Very Soft Ground:_ Any surface (fresh snow, thick dust, wet mud) that holds deep, clear impressions of footprints. \n_Soft Ground:_ Any surface soft enough to yield to pressure, but firmer than wet mud or fresh snow, in which a creature leaves frequent but shallow footprints. \n_Firm Ground:_ Most normal outdoor surfaces (such as lawns, fields, woods, and the like) or exceptionally soft or dirty indoor surfaces (thick rugs and very dirty or dusty floors). The creature might leave some traces (broken branches or tufts of hair), but it leaves only occasional or partial footprints. \n_Hard Ground:_ Any surface that doesn't hold footprints at all, such as bare rock or an indoor floor. Most streambeds fall into this category, since any footprints left behind are obscured or washed away. The creature leaves only traces (scuff marks or displaced pebbles). \nSeveral modifiers may apply to the Survival check, as given on the table below. Condition Survival DC Modifier Every three creatures in the group being tracked -1. \n\n|_. Condition Survival |_. DC Modifier  |_.\n| Every three creatures in the group being tracked | –1  |\n|\\2. Size of creature or creatures being tracked ^1^: |\n|{padding-left:20px}.  Fine | +8  |\n|{padding-left:20px}. Diminutive | +4  |\n|{padding-left:20px}. Tiny | +2  |\n|{padding-left:20px}. Small | +1  |\n|{padding-left:20px}. Medium | +0  |\n|{padding-left:20px}. Large | –1  |\n|{padding-left:20px}. Huge | –2  |\n|{padding-left:20px}. Gargantuan | –4  |\n|{padding-left:20px}. Colossal | –8  |\n| Every 24 hours since the trail was made | +1  |\n| Every hour of rain since the trail was made | +1  |\n| Fresh snow cover since the trail was made | +10  |\n|\\2. Poor visibility ^2^:   |\n|{padding-left:20px}. Overcast or moonless night | +6  |\n|{padding-left:20px}. Moonlight | +3  |\n|{padding-left:20px}. Fog or precipitation | +3  |\n|{padding-left:20px}. Tracked party hides trail (and moves at half speed) | +5  |\n\n^1^ For a group of mixed sizes, apply only the modifier for the largest size category. \n^2^ Apply only the largest modifier from this category. If you fail a Survival check, you can retry after 1 hour (outdoors) or 10 minutes (indoors) of searching.",
+      "special": "A ranger automatically has Track as a bonus feat. He need not select it. This feat does not allow you to find or follow the tracks made by a subject of a pass without trace spell.",
+      "normal": "Without this feat, you can use the Survival skill to find tracks, but you can follow them only if the DC for the task is 10 or lower. Alternatively, you can use the Search skill to find a footprint or similar sign of a creature's passage using the DCs given above, but you can't use Search to follow tracks, even if someone else has already found them."
+    }
+  },
+  {
+    "pk": 2954,
+    "name": "Trample",
+    "fields": [
+      "name",
+      "description",
+      "benefit",
+      "special"
+    ],
+    "en": {
+      "name": "Trample",
+      "description": "You are trained in using your mount to knock down opponents.",
+      "benefit": "When you attempt to overrun an opponent while mounted, your target may not choose to avoid you. Your mount may make one hoof attack against any target you knock down, gaining the standard +4 bonus on attack rolls against prone targets (see Overrun, page 157).",
+      "special": "A fighter may select Trample as one of his fighter bonus feats (see page 38)."
+    }
+  }
+]

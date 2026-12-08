@@ -1,0 +1,379 @@
+{% extends "dnd/rules/rule_layout.html" %}
+{% load i18n %}
+{% load versioned_static %}
+{% block extra_link %}<link rel="stylesheet" href="{% versioned_static 'css/rules-reference.css' %}">{% endblock %}
+{% block title %}{% if request.LANGUAGE_CODE == 'pt-br' %}Tendência e descrição{% else %}Alignment and description{% endif %}{% endblock %}
+{% block meta_description %}{% if request.LANGUAGE_CODE == 'pt-br' %}Tendência, estatísticas vitais, idade, altura e peso do SRD 3.5 · D&amp;D Tools{% else %}Alignment, vital statistics, age, height and weight from the 3.5 SRD · D&amp;D Tools{% endif %}{% endblock %}
+{% block breadcrumbs %}
+  &raquo; <a href="{% url 'rule_list' %}">{% translate 'Rules' %}</a>
+  &raquo; {% if request.LANGUAGE_CODE == 'pt-br' %}Tendência e descrição{% else %}{% translate 'Alignment and description' %}{% endif %}
+{% endblock %}
+{% block content %}
+<article class="rules-reference" lang="{% if request.LANGUAGE_CODE == 'pt-br' %}pt-BR{% else %}en{% endif %}">
+{% if request.LANGUAGE_CODE == 'pt-br' %}
+  <header class="page-heading">
+    <span class="eyebrow">{% translate 'Rules reference' %}</span>
+    <h1>Tendência e descrição</h1>
+    <p>Texto do SRD 3.5 sobre tendência e estatísticas vitais, com terminologia Devir e sistema métrico decimal.</p>
+  </header>
+  <nav class="rules-jump" aria-label="Nesta página">
+    <a href="#alignment">Tendência</a>
+    <a href="#good-vs-evil">Bem vs. mal</a>
+    <a href="#law-vs-chaos">Ordem vs. caos</a>
+    <a href="#nine-alignments">As nove tendências</a>
+    <a href="#vital-statistics">Estatísticas vitais</a>
+    <a href="#age">Idade</a>
+    <a href="#height-and-weight">Altura e peso</a>
+  </nav>
+
+  <section id="alignment" aria-labelledby="alignment-heading">
+    <h2 id="alignment-heading"><a class="heading-anchor" href="#alignment">Tendência</a></h2>
+    <p>As atitudes morais e pessoais gerais de uma criatura são representadas por sua tendência: leal e bom, neutro e bom, caótico e bom, leal e neutro, neutro, caótico e neutro, leal e mau, neutro e mau ou caótico e mau.</p>
+    <p>A tendência é uma ferramenta para desenvolver a identidade do personagem. Não é uma camisa de força que restringe o personagem. Cada tendência representa uma ampla gama de tipos de personalidade ou filosofias pessoais, de modo que dois personagens da mesma tendência ainda podem ser bastante diferentes um do outro. Além disso, poucas pessoas são completamente consistentes.</p>
+
+    <h3 id="good-vs-evil"><a class="heading-anchor" href="#good-vs-evil">Bem vs. mal</a></h3>
+    <p>Personagens e criaturas bons protegem a vida inocente. Personagens e criaturas maus degradam ou destroem a vida inocente, seja por diversão ou por lucro.</p>
+    <p>“Bom” implica altruísmo, respeito pela vida e preocupação com a dignidade dos seres sencientes. Personagens bons fazem sacrifícios pessoais para ajudar os outros.</p>
+    <p>“Mau” implica ferir, oprimir e matar outros. Algumas criaturas más simplesmente não têm compaixão pelos outros e matam sem escrúpulos se isso for conveniente. Outras perseguem o mal ativamente, matando por esporte ou por dever a alguma divindade ou senhor maligno.</p>
+    <p>Pessoas neutras em relação ao bem e ao mal têm escrúpulos contra matar inocentes, mas carecem do compromisso de fazer sacrifícios para proteger ou ajudar os outros. Pessoas neutras se comprometem com os outros por relações pessoais.</p>
+    <p>Ser bom ou mau pode ser uma escolha consciente. Para a maioria das pessoas, porém, ser bom ou mau é uma atitude que se reconhece, mas não se escolhe. Ser neutro no eixo bem–mal normalmente representa falta de compromisso em um sentido ou outro, mas para alguns representa um compromisso positivo com uma visão equilibrada. Embora reconheçam que bem e mal são estados objetivos, e não meras opiniões, essas pessoas mantêm que um equilíbrio entre os dois é o lugar adequado para as pessoas, ou ao menos para elas.</p>
+    <p>Animais e outras criaturas incapazes de ação moral são neutros em vez de bons ou maus. Mesmo víboras mortais e tigres que comem pessoas são neutros porque carecem da capacidade de comportamento moralmente certo ou errado.</p>
+
+    <h3 id="law-vs-chaos"><a class="heading-anchor" href="#law-vs-chaos">Ordem vs. caos</a></h3>
+    <p>Personagens leais dizem a verdade, mantêm a palavra, respeitam a autoridade, honram a tradição e julgam aqueles que falham em seus deveres. Personagens caóticos seguem a própria consciência, ressentem-se de receber ordens, preferem ideias novas à tradição e cumprem o que prometem se tiverem vontade.</p>
+    <p>“Ordem” implica honra, confiabilidade, obediência à autoridade e confiabilidade. No lado negativo, a lealdade pode incluir mente fechada, adesão reacionária à tradição, julgamento severo e falta de adaptabilidade. Quem promove conscientemente a ordem diz que só o comportamento leal cria uma sociedade em que as pessoas podem depender umas das outras e tomar as decisões certas com plena confiança de que os outros agirão como deveriam.</p>
+    <p>“Caos” implica liberdade, adaptabilidade e flexibilidade. No lado negativo, o caos pode incluir imprudência, ressentimento contra autoridade legítima, ações arbitrárias e irresponsabilidade. Quem promove o comportamento caótico diz que só a liberdade pessoal sem amarras permite às pessoas se expressarem plenamente e deixa a sociedade beneficiar-se do potencial que seus indivíduos têm dentro de si.</p>
+    <p>Alguém neutro em relação à ordem e ao caos tem um respeito normal pela autoridade e não sente nem compulsão de obedecer nem de rebelar-se. É honesto, mas pode ser tentado a mentir ou enganar os outros.</p>
+    <p>A devoção à ordem ou ao caos pode ser uma escolha consciente, mas com mais frequência é um traço de personalidade reconhecido em vez de escolhido. A neutralidade no eixo leal–caótico costuma ser simplesmente um estado intermediário, o estado de não se sentir compelido a um lado ou ao outro. Alguns poucos neutros, porém, defendem a neutralidade como superior à ordem ou ao caos, considerando cada um um extremo com seus próprios pontos cegos e desvantagens.</p>
+    <p>Animais e outras criaturas incapazes de ação moral são neutros. Cães podem ser obedientes e gatos de espírito livre, mas não têm a capacidade moral de ser verdadeiramente leais ou caóticos.</p>
+
+    <h3 id="nine-alignments"><a class="heading-anchor" href="#nine-alignments">As nove tendências</a></h3>
+    <p>Nove tendências distintas definem todas as combinações possíveis do eixo leal–caótico com o eixo bem–mal. Cada descrição abaixo retrata um personagem típico daquela tendência. Lembre-se de que indivíduos variam dessa norma e de que um personagem pode agir mais ou menos de acordo com a própria tendência de um dia para o outro. Use estas descrições como diretrizes, não como roteiros.</p>
+    <p>As primeiras seis tendências, de leal e bom a caótico e neutro, são as tendências padrão para personagens jogadores. As três tendências más são para monstros e vilões.</p>
+
+    <div class="alignment-card" id="lawful-good">
+      <h4><a class="heading-anchor" href="#lawful-good">Leal e bom, “Cruzado”</a></h4>
+      <p>Um personagem leal e bom age como se espera ou se exige que uma boa pessoa aja. Combina o compromisso de se opor ao mal com a disciplina para lutar sem descanso. Diz a verdade, mantém a palavra, ajuda quem precisa e fala contra a injustiça. Um personagem leal e bom odeia ver o culpado escapar impune.</p>
+      <p>Leal e bom é a melhor tendência que você pode ter porque combina honra e compaixão.</p>
+    </div>
+    <div class="alignment-card" id="neutral-good">
+      <h4><a class="heading-anchor" href="#neutral-good">Neutro e bom, “Benfeitor”</a></h4>
+      <p>Um personagem neutro e bom faz o melhor que uma boa pessoa pode fazer. É dedicado a ajudar os outros. Trabalha com reis e magistrados, mas não se sente obrigado a eles.</p>
+      <p>Neutro e bom é a melhor tendência que você pode ter porque significa fazer o bem sem parcialidade a favor ou contra a ordem.</p>
+    </div>
+    <div class="alignment-card" id="chaotic-good">
+      <h4><a class="heading-anchor" href="#chaotic-good">Caótico e bom, “Rebelde”</a></h4>
+      <p>Um personagem caótico e bom age conforme a consciência o orienta, com pouco respeito pelo que os outros esperam dele. Segue o próprio caminho, mas é gentil e benevolente. Acredita no bem e no certo, mas tem pouco uso para leis e regulamentos. Odeia quando as pessoas tentam intimidar outras e dizer o que fazer. Segue a própria bússola moral, que, embora boa, pode não concordar com a da sociedade.</p>
+      <p>Caótico e bom é a melhor tendência que você pode ter porque combina um bom coração com um espírito livre.</p>
+    </div>
+    <div class="alignment-card" id="lawful-neutral">
+      <h4><a class="heading-anchor" href="#lawful-neutral">Leal e neutro, “Juiz”</a></h4>
+      <p>Um personagem leal e neutro age conforme a lei, a tradição ou um código pessoal o orienta. Ordem e organização são primordiais para ele. Pode acreditar na ordem pessoal e viver por um código ou padrão, ou pode acreditar na ordem para todos e favorecer um governo forte e organizado.</p>
+      <p>Leal e neutro é a melhor tendência que você pode ter porque significa que você é confiável e honrado sem ser um fanático.</p>
+    </div>
+    <div class="alignment-card" id="neutral">
+      <h4><a class="heading-anchor" href="#neutral">Neutro, “Indeciso”</a></h4>
+      <p>Um personagem neutro faz o que parece uma boa ideia. Não se sente fortemente de um lado ou de outro quando se trata de bem vs. mal ou ordem vs. caos. A maioria dos personagens neutros apresenta falta de convicção ou parcialidade em vez de um compromisso com a neutralidade. Esse personagem pensa no bem como melhor que o mal — afinal, preferiria ter vizinhos e governantes bons a maus. Ainda assim, não está pessoalmente comprometido a defender o bem de qualquer modo abstrato ou universal.</p>
+      <p>Alguns personagens neutros, por outro lado, se comprometem filosoficamente com a neutralidade. Veem bem, mal, ordem e caos como preconceitos e extremos perigosos. Defendem o caminho do meio da neutralidade como a melhor e mais equilibrada estrada a longo prazo.</p>
+      <p>Neutro é a melhor tendência que você pode ter porque significa que você age naturalmente, sem preconceito ou compulsão.</p>
+    </div>
+    <div class="alignment-card" id="chaotic-neutral">
+      <h4><a class="heading-anchor" href="#chaotic-neutral">Caótico e neutro, “Espírito livre”</a></h4>
+      <p>Um personagem caótico e neutro segue seus caprichos. É individualista primeiro e por último. Valoriza a própria liberdade, mas não se esforça para proteger a liberdade dos outros. Evita a autoridade, ressentindo restrições, e desafia tradições. Um personagem caótico e neutro não interrompe organizações intencionalmente como parte de uma campanha de anarquia. Para fazê-lo, teria de ser motivado ou pelo bem (e o desejo de libertar os outros) ou pelo mal (e o desejo de fazer sofrer aqueles diferentes de si). Um personagem caótico e neutro pode ser imprevisível, mas seu comportamento não é totalmente aleatório. Não é tão propenso a pular de uma ponte quanto a atravessá-la.</p>
+      <p>Caótico e neutro é a melhor tendência que você pode ter porque representa a verdadeira liberdade tanto das restrições da sociedade quanto do zelo de um bem-feitor.</p>
+    </div>
+    <div class="alignment-card" id="lawful-evil">
+      <h4><a class="heading-anchor" href="#lawful-evil">Leal e mau, “Dominador”</a></h4>
+      <p>Um vilão leal e mau toma metodicamente o que quer dentro dos limites de seu código de conduta, sem se importar com quem machuca. Importa-se com tradição, lealdade e ordem, mas não com liberdade, dignidade ou vida. Joga pelas regras, mas sem misericórdia ou compaixão. Sente-se confortável em uma hierarquia e gostaria de governar, mas está disposto a servir. Condena os outros não segundo suas ações, mas segundo raça, religião, terra natal ou posição social. Reluta em quebrar leis ou promessas. Essa relutância vem em parte de sua natureza e em parte porque depende da ordem para se proteger daqueles que se opõem a ele em bases morais. Alguns vilões leais e maus têm tabus particulares, como não matar a sangue frio (mas deixar que subordinados o façam) ou não deixar que crianças sofram dano (se puder evitar). Imaginam que esses escrúpulos os colocam acima de vilões sem princípios.</p>
+      <p>Algumas pessoas e criaturas leais e más se comprometem com o mal com um zelo semelhante ao de um cruzado comprometido com o bem. Além de estarem dispostas a ferir outros por seus próprios fins, têm prazer em espalhar o mal como um fim em si. Também podem ver fazer o mal como parte de um dever a uma divindade ou senhor maligno.</p>
+      <p>Leal e mau às vezes é chamado de “diabólico”, porque diabos são o epítome do leal e mau.</p>
+      <p>Leal e mau é a tendência mais perigosa porque representa o mal metódico, intencional e frequentemente bem-sucedido.</p>
+    </div>
+    <div class="alignment-card" id="neutral-evil">
+      <h4><a class="heading-anchor" href="#neutral-evil">Neutro e mau, “Malfeitor”</a></h4>
+      <p>Um vilão neutro e mau faz o que pode se safar. Busca o próprio interesse, puro e simples. Não derrama lágrimas por aqueles que mata, seja por lucro, esporte ou conveniência. Não ama a ordem e não tem a ilusão de que seguir leis, tradições ou códigos a tornaria melhor ou mais nobre. Por outro lado, não tem a natureza inquieta nem o amor ao conflito de um vilão caótico e mau.</p>
+      <p>Alguns vilões neutros e maus elevam o mal a um ideal, cometendo o mal por si mesmo. Na maioria das vezes, tais vilões são dedicados a divindades malignas ou sociedades secretas.</p>
+      <p>Neutro e mau é a tendência mais perigosa porque representa o mal puro sem honra e sem variação.</p>
+    </div>
+    <div class="alignment-card" id="chaotic-evil">
+      <h4><a class="heading-anchor" href="#chaotic-evil">Caótico e mau, “Destruidor”</a></h4>
+      <p>Um personagem caótico e mau faz o que a ganância, o ódio e a sede de destruição o levam a fazer. É temperamental, cruel, arbitrariamente violento e imprevisível. Se busca simplesmente o que puder obter, é implacável e brutal. Se está comprometido com a disseminação do mal e do caos, é ainda pior. Felizmente, seus planos são desorganizados, e quaisquer grupos que junte ou forme são mal organizados. Tipicamente, pessoas caóticas e más só podem ser feitas trabalhar juntas pela força, e seu líder dura apenas enquanto puder impedir tentativas de derrubá-lo ou assassiná-lo.</p>
+      <p>Caótico e mau às vezes é chamado de “demoníaco” porque demônios são o epítome do caótico e mau.</p>
+      <p>Caótico e mau é a tendência mais perigosa porque representa a destruição não só da beleza e da vida, mas também da ordem da qual beleza e vida dependem.</p>
+    </div>
+  </section>
+
+  <section id="vital-statistics" aria-labelledby="vital-statistics-heading">
+    <h2 id="vital-statistics-heading"><a class="heading-anchor" href="#vital-statistics">Estatísticas vitais</a></h2>
+
+    <h3 id="age"><a class="heading-anchor" href="#age">Idade</a></h3>
+    <p>Você pode escolher ou gerar aleatoriamente a idade do personagem. Se a escolher, ela deve ser pelo menos a idade mínima para a raça e a classe do personagem (veja a Tabela: Idades iniciais aleatórias). A idade inicial mínima do personagem é a idade adulta da raça mais o número de dados indicado na entrada correspondente à raça e à classe do personagem na Tabela: Idades iniciais aleatórias.</p>
+    <p>Como alternativa, consulte a Tabela: Idades iniciais aleatórias e role os dados para determinar quantos anos o personagem tem.</p>
+    <p class="table-note">Medidas seguem a escala Devir (5 pés = 1,5 m). As idades permanecem em anos.</p>
+    <table>
+      <caption>Tabela: Idades iniciais aleatórias</caption>
+      <thead>
+        <tr>
+          <th scope="col">Raça</th>
+          <th scope="col">Idade adulta</th>
+          <th scope="col"><a class="catalog-auto-link" href="{{ catalog.classes.barbarian }}">Bárbaro</a>, <a class="catalog-auto-link" href="{{ catalog.classes.rogue }}">Ladino</a>, <a class="catalog-auto-link" href="{{ catalog.classes.sorcerer }}">Feiticeiro</a></th>
+          <th scope="col"><a class="catalog-auto-link" href="{{ catalog.classes.bard }}">Bardo</a>, <a class="catalog-auto-link" href="{{ catalog.classes.fighter }}">Guerreiro</a>, <a class="catalog-auto-link" href="{{ catalog.classes.paladin }}">Paladino</a>, <a class="catalog-auto-link" href="{{ catalog.classes.ranger }}">Ranger</a></th>
+          <th scope="col"><a class="catalog-auto-link" href="{{ catalog.classes.cleric }}">Clérigo</a>, <a class="catalog-auto-link" href="{{ catalog.classes.druid }}">Druida</a>, <a class="catalog-auto-link" href="{{ catalog.classes.monk }}">Monge</a>, <a class="catalog-auto-link" href="{{ catalog.classes.wizard }}">Mago</a></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.human }}">Humano</a></th><td>15 anos</td><td>+1d4</td><td>+1d6</td><td>+2d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.dwarf }}">Anão</a></th><td>40 anos</td><td>+3d6</td><td>+5d6</td><td>+7d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.elf }}">Elfo</a></th><td>110 anos</td><td>+4d6</td><td>+6d6</td><td>+10d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.gnome }}">Gnomo</a></th><td>40 anos</td><td>+4d6</td><td>+6d6</td><td>+9d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_elf }}">Meio-elfo</a></th><td>20 anos</td><td>+1d6</td><td>+2d6</td><td>+3d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_orc }}">Meio-orc</a></th><td>14 anos</td><td>+1d4</td><td>+1d6</td><td>+2d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.halfling }}">Halfling</a></th><td>20 anos</td><td>+2d4</td><td>+3d6</td><td>+4d6</td></tr>
+      </tbody>
+    </table>
+    <p>Com a idade, os valores de habilidade físicos de um personagem diminuem e os valores de habilidade mentais aumentam (veja a Tabela: Efeitos do envelhecimento). Os efeitos de cada etapa de envelhecimento são cumulativos. Contudo, nenhum valor de habilidade do personagem pode ser reduzido abaixo de 1 desse modo.</p>
+    <p>Quando um personagem atinge a idade venerável, role secretamente a idade máxima dele, que é o número da coluna Venerável na Tabela: Efeitos do envelhecimento mais o resultado da rolagem de dados indicada na coluna Idade máxima daquela tabela, e registre o resultado, que o jogador não conhece. Um personagem que atinge a idade máxima morre de velhice em algum momento do ano seguinte.</p>
+    <p>As idades máximas são para personagens jogadores. A maioria das pessoas no mundo em geral morre de peste, acidentes, infecções ou violência antes de chegar à idade venerável.</p>
+    <table>
+      <caption>Tabela: Efeitos do envelhecimento</caption>
+      <thead>
+        <tr>
+          <th scope="col">Raça</th>
+          <th scope="col">Meia-idade<sup>1</sup></th>
+          <th scope="col">Velho<sup>2</sup></th>
+          <th scope="col">Venerável<sup>3</sup></th>
+          <th scope="col">Idade máxima</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.human }}">Humano</a></th><td>35 anos</td><td>53 anos</td><td>70 anos</td><td>+2d20 anos</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.dwarf }}">Anão</a></th><td>125 anos</td><td>188 anos</td><td>250 anos</td><td>+2d% anos</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.elf }}">Elfo</a></th><td>175 anos</td><td>263 anos</td><td>350 anos</td><td>+4d% anos</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.gnome }}">Gnomo</a></th><td>100 anos</td><td>150 anos</td><td>200 anos</td><td>+3d% anos</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_elf }}">Meio-elfo</a></th><td>62 anos</td><td>93 anos</td><td>125 anos</td><td>+3d20 anos</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_orc }}">Meio-orc</a></th><td>30 anos</td><td>45 anos</td><td>60 anos</td><td>+2d10 anos</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.halfling }}">Halfling</a></th><td>50 anos</td><td>75 anos</td><td>100 anos</td><td>+5d20 anos</td></tr>
+      </tbody>
+    </table>
+    <ol class="table-note">
+      <li>Na meia-idade, –1 em For, Des e Con; +1 em Int, Sab e Car.</li>
+      <li>Na velhice, –2 em For, Des e Con; +1 em Int, Sab e Car.</li>
+      <li>Na idade venerável, –3 em For, Des e Con; +1 em Int, Sab e Car.</li>
+    </ol>
+
+    <h3 id="height-and-weight"><a class="heading-anchor" href="#height-and-weight">Altura e peso</a></h3>
+    <p>A rolagem de dados dada na coluna Modificador de altura determina a altura extra do personagem além da altura-base. Esse mesmo número multiplicado pela rolagem de dados ou quantidade dada na coluna Modificador de peso determina o peso extra do personagem além do peso-base.</p>
+    <p class="table-note">Alturas e pesos usam 1 polegada = 2,5 cm e 1 libra = 0,45 kg (escala em que 5 pés = 1,5 m).</p>
+    <table>
+      <caption>Tabela: Altura e peso aleatórios</caption>
+      <thead>
+        <tr>
+          <th scope="col">Raça</th>
+          <th scope="col">Altura-base</th>
+          <th scope="col">Modificador de altura</th>
+          <th scope="col">Peso-base</th>
+          <th scope="col">Modificador de peso</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.human }}">Humano</a>, masculino</th><td>1,45 m</td><td>+2d10 × 2,5 cm</td><td>54 kg</td><td>× (2d4) × 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.human }}">Humano</a>, feminino</th><td>1,32 m</td><td>+2d10 × 2,5 cm</td><td>38,25 kg</td><td>× (2d4) × 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.dwarf }}">Anão</a>, masculino</th><td>1,12 m</td><td>+2d4 × 2,5 cm</td><td>58,5 kg</td><td>× (2d6) × 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.dwarf }}">Anão</a>, feminino</th><td>1,07 m</td><td>+2d4 × 2,5 cm</td><td>45 kg</td><td>× (2d6) × 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.elf }}">Elfo</a>, masculino</th><td>1,32 m</td><td>+2d6 × 2,5 cm</td><td>38,25 kg</td><td>× (1d6) × 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.elf }}">Elfo</a>, feminino</th><td>1,32 m</td><td>+2d6 × 2,5 cm</td><td>36 kg</td><td>× (1d6) × 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.gnome }}">Gnomo</a>, masculino</th><td>0,90 m</td><td>+2d4 × 2,5 cm</td><td>18 kg</td><td>× 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.gnome }}">Gnomo</a>, feminino</th><td>0,85 m</td><td>+2d4 × 2,5 cm</td><td>15,75 kg</td><td>× 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_elf }}">Meio-elfo</a>, masculino</th><td>1,37 m</td><td>+2d8 × 2,5 cm</td><td>45 kg</td><td>× (2d4) × 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_elf }}">Meio-elfo</a>, feminino</th><td>1,32 m</td><td>+2d8 × 2,5 cm</td><td>36 kg</td><td>× (2d4) × 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_orc }}">Meio-orc</a>, masculino</th><td>1,45 m</td><td>+2d12 × 2,5 cm</td><td>67,5 kg</td><td>× (2d6) × 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_orc }}">Meio-orc</a>, feminino</th><td>1,32 m</td><td>+2d12 × 2,5 cm</td><td>49,5 kg</td><td>× (2d6) × 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.halfling }}">Halfling</a>, masculino</th><td>0,80 m</td><td>+2d4 × 2,5 cm</td><td>13,5 kg</td><td>× 0,45 kg</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.halfling }}">Halfling</a>, feminino</th><td>0,75 m</td><td>+2d4 × 2,5 cm</td><td>11,25 kg</td><td>× 0,45 kg</td></tr>
+      </tbody>
+    </table>
+  </section>
+{% else %}
+  <header class="page-heading">
+    <span class="eyebrow">{% translate 'Rules reference' %}</span>
+    <h1>Alignment and description</h1>
+    <p>SRD 3.5 text covering alignment and a character’s vital statistics.</p>
+  </header>
+  <nav class="rules-jump" aria-label="On this page">
+    <a href="#alignment">Alignment</a>
+    <a href="#good-vs-evil">Good vs. evil</a>
+    <a href="#law-vs-chaos">Law vs. chaos</a>
+    <a href="#nine-alignments">The nine alignments</a>
+    <a href="#vital-statistics">Vital statistics</a>
+    <a href="#age">Age</a>
+    <a href="#height-and-weight">Height and weight</a>
+  </nav>
+
+  <section id="alignment" aria-labelledby="alignment-heading">
+    <h2 id="alignment-heading"><a class="heading-anchor" href="#alignment">Alignment</a></h2>
+    <p>A creature’s general moral and personal attitudes are represented by its alignment: lawful good, neutral good, chaotic good, lawful neutral, neutral, chaotic neutral, lawful evil, neutral evil, or chaotic evil.</p>
+    <p>Alignment is a tool for developing your character’s identity. It is not a straitjacket for restricting your character. Each alignment represents a broad range of personality types or personal philosophies, so two characters of the same alignment can still be quite different from each other. In addition, few people are completely consistent.</p>
+
+    <h3 id="good-vs-evil"><a class="heading-anchor" href="#good-vs-evil">Good vs. evil</a></h3>
+    <p>Good characters and creatures protect innocent life. Evil characters and creatures debase or destroy innocent life, whether for fun or profit.</p>
+    <p>“Good” implies altruism, respect for life, and a concern for the dignity of sentient beings. Good characters make personal sacrifices to help others.</p>
+    <p>“Evil” implies hurting, oppressing, and killing others. Some evil creatures simply have no compassion for others and kill without qualms if doing so is convenient. Others actively pursue evil, killing for sport or out of duty to some evil deity or master.</p>
+    <p>People who are neutral with respect to good and evil have compunctions against killing the innocent but lack the commitment to make sacrifices to protect or help others. Neutral people are committed to others by personal relationships.</p>
+    <p>Being good or evil can be a conscious choice. For most people, though, being good or evil is an attitude that one recognizes but does not choose. Being neutral on the good–evil axis usually represents a lack of commitment one way or the other, but for some it represents a positive commitment to a balanced view. While acknowledging that good and evil are objective states, not just opinions, these folk maintain that a balance between the two is the proper place for people, or at least for them.</p>
+    <p>Animals and other creatures incapable of moral action are neutral rather than good or evil. Even deadly vipers and tigers that eat people are neutral because they lack the capacity for morally right or wrong behavior.</p>
+
+    <h3 id="law-vs-chaos"><a class="heading-anchor" href="#law-vs-chaos">Law vs. chaos</a></h3>
+    <p>Lawful characters tell the truth, keep their word, respect authority, honor tradition, and judge those who fall short of their duties. Chaotic characters follow their consciences, resent being told what to do, favor new ideas over tradition, and do what they promise if they feel like it.</p>
+    <p>“Law” implies honor, trustworthiness, obedience to authority, and reliability. On the downside, lawfulness can include close-mindedness, reactionary adherence to tradition, judgmentalness, and a lack of adaptability. Those who consciously promote lawfulness say that only lawful behavior creates a society in which people can depend on each other and make the right decisions in full confidence that others will act as they should.</p>
+    <p>“Chaos” implies freedom, adaptability, and flexibility. On the downside, chaos can include recklessness, resentment toward legitimate authority, arbitrary actions, and irresponsibility. Those who promote chaotic behavior say that only unfettered personal freedom allows people to express themselves fully and lets society benefit from the potential that its individuals have within them.</p>
+    <p>Someone who is neutral with respect to law and chaos has a normal respect for authority and feels neither a compulsion to obey nor a compulsion to rebel. She is honest but can be tempted into lying or deceiving others.</p>
+    <p>Devotion to law or chaos may be a conscious choice, but more often it is a personality trait that is recognized rather than being chosen. Neutrality on the lawful–chaotic axis is usually simply a middle state, a state of not feeling compelled toward one side or the other. Some few such neutrals, however, espouse neutrality as superior to law or chaos, regarding each as an extreme with its own blind spots and drawbacks.</p>
+    <p>Animals and other creatures incapable of moral action are neutral. Dogs may be obedient and cats free-spirited, but they do not have the moral capacity to be truly lawful or chaotic.</p>
+
+    <h3 id="nine-alignments"><a class="heading-anchor" href="#nine-alignments">The nine alignments</a></h3>
+    <p>Nine distinct alignments define all the possible combinations of the lawful–chaotic axis with the good–evil axis. Each alignment description below depicts a typical character of that alignment. Remember that individuals vary from this norm, and that a given character may act more or less in accord with his or her alignment from day to day. Use these descriptions as guidelines, not as scripts.</p>
+    <p>The first six alignments, lawful good through chaotic neutral, are the standard alignments for player characters. The three evil alignments are for monsters and villains.</p>
+
+    <div class="alignment-card" id="lawful-good">
+      <h4><a class="heading-anchor" href="#lawful-good">Lawful Good, “Crusader”</a></h4>
+      <p>A lawful good character acts as a good person is expected or required to act. She combines a commitment to oppose evil with the discipline to fight relentlessly. She tells the truth, keeps her word, helps those in need, and speaks out against injustice. A lawful good character hates to see the guilty go unpunished.</p>
+      <p>Lawful good is the best alignment you can be because it combines honor and compassion.</p>
+    </div>
+    <div class="alignment-card" id="neutral-good">
+      <h4><a class="heading-anchor" href="#neutral-good">Neutral Good, “Benefactor”</a></h4>
+      <p>A neutral good character does the best that a good person can do. He is devoted to helping others. He works with kings and magistrates but does not feel beholden to them.</p>
+      <p>Neutral good is the best alignment you can be because it means doing what is good without bias for or against order.</p>
+    </div>
+    <div class="alignment-card" id="chaotic-good">
+      <h4><a class="heading-anchor" href="#chaotic-good">Chaotic Good, “Rebel”</a></h4>
+      <p>A chaotic good character acts as his conscience directs him with little regard for what others expect of him. He makes his own way, but he’s kind and benevolent. He believes in goodness and right but has little use for laws and regulations. He hates it when people try to intimidate others and tell them what to do. He follows his own moral compass, which, although good, may not agree with that of society.</p>
+      <p>Chaotic good is the best alignment you can be because it combines a good heart with a free spirit.</p>
+    </div>
+    <div class="alignment-card" id="lawful-neutral">
+      <h4><a class="heading-anchor" href="#lawful-neutral">Lawful Neutral, “Judge”</a></h4>
+      <p>A lawful neutral character acts as law, tradition, or a personal code directs her. Order and organization are paramount to her. She may believe in personal order and live by a code or standard, or she may believe in order for all and favor a strong, organized government.</p>
+      <p>Lawful neutral is the best alignment you can be because it means you are reliable and honorable without being a zealot.</p>
+    </div>
+    <div class="alignment-card" id="neutral">
+      <h4><a class="heading-anchor" href="#neutral">Neutral, “Undecided”</a></h4>
+      <p>A neutral character does what seems to be a good idea. She doesn’t feel strongly one way or the other when it comes to good vs. evil or law vs. chaos. Most neutral characters exhibit a lack of conviction or bias rather than a commitment to neutrality. Such a character thinks of good as better than evil—after all, she would rather have good neighbors and rulers than evil ones. Still, she’s not personally committed to upholding good in any abstract or universal way.</p>
+      <p>Some neutral characters, on the other hand, commit themselves philosophically to neutrality. They see good, evil, law, and chaos as prejudices and dangerous extremes. They advocate the middle way of neutrality as the best, most balanced road in the long run.</p>
+      <p>Neutral is the best alignment you can be because it means you act naturally, without prejudice or compulsion.</p>
+    </div>
+    <div class="alignment-card" id="chaotic-neutral">
+      <h4><a class="heading-anchor" href="#chaotic-neutral">Chaotic Neutral, “Free Spirit”</a></h4>
+      <p>A chaotic neutral character follows his whims. He is an individualist first and last. He values his own liberty but doesn’t strive to protect others’ freedom. He avoids authority, resents restrictions, and challenges traditions. A chaotic neutral character does not intentionally disrupt organizations as part of a campaign of anarchy. To do so, he would have to be motivated either by good (and a desire to liberate others) or evil (and a desire to make those different from himself suffer). A chaotic neutral character may be unpredictable, but his behavior is not totally random. He is not as likely to jump off a bridge as to cross it.</p>
+      <p>Chaotic neutral is the best alignment you can be because it represents true freedom from both society’s restrictions and a do-gooder’s zeal.</p>
+    </div>
+    <div class="alignment-card" id="lawful-evil">
+      <h4><a class="heading-anchor" href="#lawful-evil">Lawful Evil, “Dominator”</a></h4>
+      <p>A lawful evil villain methodically takes what he wants within the limits of his code of conduct without regard for whom it hurts. He cares about tradition, loyalty, and order but not about freedom, dignity, or life. He plays by the rules but without mercy or compassion. He is comfortable in a hierarchy and would like to rule, but is willing to serve. He condemns others not according to their actions but according to race, religion, homeland, or social rank. He is loath to break laws or promises. This reluctance comes partly from his nature and partly because he depends on order to protect himself from those who oppose him on moral grounds. Some lawful evil villains have particular taboos, such as not killing in cold blood (but having underlings do it) or not letting children come to harm (if it can be helped). They imagine that these compunctions put them above unprincipled villains.</p>
+      <p>Some lawful evil people and creatures commit themselves to evil with a zeal like that of a crusader committed to good. Beyond being willing to hurt others for their own ends, they take pleasure in spreading evil as an end unto itself. They may also see doing evil as part of a duty to an evil deity or master.</p>
+      <p>Lawful evil is sometimes called “diabolical,” because devils are the epitome of lawful evil.</p>
+      <p>Lawful evil is the most dangerous alignment because it represents methodical, intentional, and frequently successful evil.</p>
+    </div>
+    <div class="alignment-card" id="neutral-evil">
+      <h4><a class="heading-anchor" href="#neutral-evil">Neutral Evil, “Malefactor”</a></h4>
+      <p>A neutral evil villain does whatever she can get away with. She is out for herself, pure and simple. She sheds no tears for those she kills, whether for profit, sport, or convenience. She has no love of order and holds no illusion that following laws, traditions, or codes would make her any better or more noble. On the other hand, she doesn’t have the restless nature or love of conflict that a chaotic evil villain has.</p>
+      <p>Some neutral evil villains hold up evil as an ideal, committing evil for its own sake. Most often, such villains are devoted to evil deities or secret societies.</p>
+      <p>Neutral evil is the most dangerous alignment because it represents pure evil without honor and without variation.</p>
+    </div>
+    <div class="alignment-card" id="chaotic-evil">
+      <h4><a class="heading-anchor" href="#chaotic-evil">Chaotic Evil, “Destroyer”</a></h4>
+      <p>A chaotic evil character does whatever his greed, hatred, and lust for destruction drive him to do. He is hot-tempered, vicious, arbitrarily violent, and unpredictable. If he is simply out for whatever he can get, he is ruthless and brutal. If he is committed to the spread of evil and chaos, he is even worse. Thankfully, his plans are haphazard, and any groups he joins or forms are poorly organized. Typically, chaotic evil people can be made to work together only by force, and their leader lasts only as long as he can thwart attempts to topple or assassinate him.</p>
+      <p>Chaotic evil is sometimes called “demonic” because demons are the epitome of chaotic evil.</p>
+      <p>Chaotic evil is the most dangerous alignment because it represents the destruction not only of beauty and life but also of the order on which beauty and life depend.</p>
+    </div>
+  </section>
+
+  <section id="vital-statistics" aria-labelledby="vital-statistics-heading">
+    <h2 id="vital-statistics-heading"><a class="heading-anchor" href="#vital-statistics">Vital statistics</a></h2>
+
+    <h3 id="age"><a class="heading-anchor" href="#age">Age</a></h3>
+    <p>You can choose or randomly generate your character’s age. If you choose it, it must be at least the minimum age for the character’s race and class (see Table: Random Starting Ages). Your character’s minimum starting age is the adulthood age of his or her race plus the number of dice indicated in the entry corresponding to the character’s race and class on Table: Random Starting Ages.</p>
+    <p>Alternatively, refer to Table: Random Starting Ages and roll dice to determine how old your character is.</p>
+    <table>
+      <caption>Table: Random Starting Ages</caption>
+      <thead>
+        <tr>
+          <th scope="col">Race</th>
+          <th scope="col">Adulthood</th>
+          <th scope="col"><a class="catalog-auto-link" href="{{ catalog.classes.barbarian }}">Barbarian</a>, <a class="catalog-auto-link" href="{{ catalog.classes.rogue }}">Rogue</a>, <a class="catalog-auto-link" href="{{ catalog.classes.sorcerer }}">Sorcerer</a></th>
+          <th scope="col"><a class="catalog-auto-link" href="{{ catalog.classes.bard }}">Bard</a>, <a class="catalog-auto-link" href="{{ catalog.classes.fighter }}">Fighter</a>, <a class="catalog-auto-link" href="{{ catalog.classes.paladin }}">Paladin</a>, <a class="catalog-auto-link" href="{{ catalog.classes.ranger }}">Ranger</a></th>
+          <th scope="col"><a class="catalog-auto-link" href="{{ catalog.classes.cleric }}">Cleric</a>, <a class="catalog-auto-link" href="{{ catalog.classes.druid }}">Druid</a>, <a class="catalog-auto-link" href="{{ catalog.classes.monk }}">Monk</a>, <a class="catalog-auto-link" href="{{ catalog.classes.wizard }}">Wizard</a></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.human }}">Human</a></th><td>15 years</td><td>+1d4</td><td>+1d6</td><td>+2d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.dwarf }}">Dwarf</a></th><td>40 years</td><td>+3d6</td><td>+5d6</td><td>+7d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.elf }}">Elf</a></th><td>110 years</td><td>+4d6</td><td>+6d6</td><td>+10d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.gnome }}">Gnome</a></th><td>40 years</td><td>+4d6</td><td>+6d6</td><td>+9d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_elf }}">Half-elf</a></th><td>20 years</td><td>+1d6</td><td>+2d6</td><td>+3d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_orc }}">Half-orc</a></th><td>14 years</td><td>+1d4</td><td>+1d6</td><td>+2d6</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.halfling }}">Halfling</a></th><td>20 years</td><td>+2d4</td><td>+3d6</td><td>+4d6</td></tr>
+      </tbody>
+    </table>
+    <p>With age, a character’s physical ability scores decrease and his or her mental ability scores increase (see Table: Aging Effects). The effects of each aging step are cumulative. However, none of a character’s ability scores can be reduced below 1 in this way.</p>
+    <p>When a character reaches venerable age, secretly roll his or her maximum age, which is the number from the Venerable column on Table: Aging Effects plus the result of the dice roll indicated on the Maximum Age column on that table, and records the result, which the player does not know. A character who reaches his or her maximum age dies of old age at some time during the following year.</p>
+    <p>The maximum ages are for player characters. Most people in the world at large die from pestilence, accidents, infections, or violence before getting to venerable age.</p>
+    <table>
+      <caption>Table: Aging Effects</caption>
+      <thead>
+        <tr>
+          <th scope="col">Race</th>
+          <th scope="col">Middle Age<sup>1</sup></th>
+          <th scope="col">Old<sup>2</sup></th>
+          <th scope="col">Venerable<sup>3</sup></th>
+          <th scope="col">Maximum Age</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.human }}">Human</a></th><td>35 years</td><td>53 years</td><td>70 years</td><td>+2d20 years</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.dwarf }}">Dwarf</a></th><td>125 years</td><td>188 years</td><td>250 years</td><td>+2d% years</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.elf }}">Elf</a></th><td>175 years</td><td>263 years</td><td>350 years</td><td>+4d% years</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.gnome }}">Gnome</a></th><td>100 years</td><td>150 years</td><td>200 years</td><td>+3d% years</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_elf }}">Half-elf</a></th><td>62 years</td><td>93 years</td><td>125 years</td><td>+3d20 years</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_orc }}">Half-orc</a></th><td>30 years</td><td>45 years</td><td>60 years</td><td>+2d10 years</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.halfling }}">Halfling</a></th><td>50 years</td><td>75 years</td><td>100 years</td><td>+5d20 years</td></tr>
+      </tbody>
+    </table>
+    <ol class="table-note">
+      <li>At middle age, –1 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</li>
+      <li>At old age, –2 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</li>
+      <li>At venerable age, –3 to Str, Dex, and Con; +1 to Int, Wis, and Cha.</li>
+    </ol>
+
+    <h3 id="height-and-weight"><a class="heading-anchor" href="#height-and-weight">Height and weight</a></h3>
+    <p>The dice roll given in the Height Modifier column determines the character’s extra height beyond the base height. That same number multiplied by the dice roll or quantity given in the Weight Modifier column determines the character’s extra weight beyond the base weight.</p>
+    <table>
+      <caption>Table: Random Height and Weight</caption>
+      <thead>
+        <tr>
+          <th scope="col">Race</th>
+          <th scope="col">Base Height</th>
+          <th scope="col">Height Modifier</th>
+          <th scope="col">Base Weight</th>
+          <th scope="col">Weight Modifier</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.human }}">Human</a>, male</th><td>4′ 10″</td><td>+2d10</td><td>120 lb.</td><td>× (2d4) lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.human }}">Human</a>, female</th><td>4′ 5″</td><td>+2d10</td><td>85 lb.</td><td>× (2d4) lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.dwarf }}">Dwarf</a>, male</th><td>3′ 9″</td><td>+2d4</td><td>130 lb.</td><td>× (2d6) lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.dwarf }}">Dwarf</a>, female</th><td>3′ 7″</td><td>+2d4</td><td>100 lb.</td><td>× (2d6) lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.elf }}">Elf</a>, male</th><td>4′ 5″</td><td>+2d6</td><td>85 lb.</td><td>× (1d6) lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.elf }}">Elf</a>, female</th><td>4′ 5″</td><td>+2d6</td><td>80 lb.</td><td>× (1d6) lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.gnome }}">Gnome</a>, male</th><td>3′ 0″</td><td>+2d4</td><td>40 lb.</td><td>× 1 lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.gnome }}">Gnome</a>, female</th><td>2′ 10″</td><td>+2d4</td><td>35 lb.</td><td>× 1 lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_elf }}">Half-elf</a>, male</th><td>4′ 7″</td><td>+2d8</td><td>100 lb.</td><td>× (2d4) lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_elf }}">Half-elf</a>, female</th><td>4′ 5″</td><td>+2d8</td><td>80 lb.</td><td>× (2d4) lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_orc }}">Half-orc</a>, male</th><td>4′ 10″</td><td>+2d12</td><td>150 lb.</td><td>× (2d6) lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.half_orc }}">Half-orc</a>, female</th><td>4′ 5″</td><td>+2d12</td><td>110 lb.</td><td>× (2d6) lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.halfling }}">Halfling</a>, male</th><td>2′ 8″</td><td>+2d4</td><td>30 lb.</td><td>× 1 lb.</td></tr>
+        <tr><th scope="row"><a class="catalog-auto-link" href="{{ catalog.races.halfling }}">Halfling</a>, female</th><td>2′ 6″</td><td>+2d4</td><td>25 lb.</td><td>× 1 lb.</td></tr>
+      </tbody>
+    </table>
+  </section>
+{% endif %}
+</article>
+{% endblock %}

@@ -1,0 +1,27 @@
+* Outsider (nativo): Diaboli são outsiders com o subtipo nativo. Diaboli têm jeito para se sentir em casa em novos planos.
+
+* Caótico: Diaboli têm o subtipo caótico.
+
+* Médio: Como criaturas Médias, diaboli não têm bônus ou penalidades especiais devido ao tamanho.
+
+* O deslocamento terrestre base dos diaboli é 9 m.
+
+* Visão no escuro: Diaboli podem ver no escuro a até 18 m. Visão no escuro é apenas em preto e branco, mas fora isso é como a visão normal, e diaboli funcionam bem sem luz alguma.
+
+* Bônus racial de +2 em todos os Testes de Resistência contra magias e efeitos similares a magia: Diaboli vêm de um semiplano ligeiramente fora de fase com outros planos, o que lhes dá alguma resistência a efeitos mágicos.
+
+* Bônus racial de +2 em testes de Intimidar feitos contra animais e humanóides. A aparência aterradora e a psicologia alienígena dos diaboli os tornam particularmente bons em coagir nativos do Plano Material.
+
+* Penalidade de -2 em testes de Diplomacia, Adestrar Animal, Atuação e Sentir Motivação. A aparência hedionda e os maneirismos estranhos dos diaboli dificultam interagir pacificamente com humanóides e animais nativos do Plano Material.
+
+* Familiaridade com Armas: Diaboli tratam tridentes como armas simples em vez de armas marciais.
+
+* Ataque Natural: Cauda. Um diabolus pode fazer um ataque natural secundário com sua cauda (com uma penalidade de -5 nas jogadas de ataque). Esse ataque causa 1d4 pontos de dano e injeta no alvo um veneno leve (CD 10 + 1/2 DV + modificador de Constituição). O dano inicial do veneno faz a vítima ficar enjoada por 2d4 rodadas; não há dano secundário. Uma criatura enjoada sofre uma penalidade de -2 em todas as jogadas de ataque, jogadas de dano de arma, Testes de Resistência, testes de perícia e testes de habilidade. Um diaboli pode produzir um número de doses de veneno igual a 3 + seu modificador de Constituição por dia.
+
+* Idiomas Automáticos: Diabolano e código de cauda diaboli.
+
+* Idiomas Bônus: Abissal, Comum, Dracônico e Infernal. Diaboli aprendem os idiomas mais fáceis de pronunciar bem como os mais frequentemente usados perto de seus lares adotivos.
+
+* Classe favorecida: Feiticeiro. A classe de feiticeiro de um diabolus multiclasse não conta ao determinar se ele sofre uma penalidade de pontos de experiência por multiclasse (veja XP para Personagens Multiclasse na página 60 do Livro do Jogador). Com um vínculo único com o multiverso e uma forte veia de individualismo caótico, diaboli fazem excelentes feiticeiros.
+
+* Ajuste de Nível: +1.

@@ -1,4 +1,7 @@
 {% extends "dnd/feats/feat_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
+{% load catalog_sort %}
 
 {% block extra_link %}{{ paginator.print_rel_prev_next }}{{ block.super }}{% endblock %}
 {% block extra_meta %}{% include "dnd/meta_noindex.html" %}{% endblock %}
@@ -6,21 +9,21 @@
 {% block title %}Feat Categories{% endblock %}
 
 {% block breadcrumbs %}
-    &raquo; <a href="{% url 'feat_index' %}">Feats</a>
-    &raquo; <a href="{% url 'feat_category_list' %}">Categories</a>
+    &raquo; <a href="{% url 'feat_index' %}">{% translate 'Feats' %}</a>
+    &raquo; <a href="{% url 'feat_category_list' %}">{% translate 'Categories' %}</a>
 {% endblock %}
 
 
 {% block content %}
 
-<h2>Feat Categories</h2>
+<h2>{% translate 'Feat Categories' %}</h2>
 
 {{ paginator.print_navigation }}
 
-<table class="common">
-  <tr><th>Category name</th></tr>
+<table class="common catalog-sortable" tabindex="0">
+  <tr>{% sortable_header paginator 'name' 'Category name' %}</tr>
     {% for feat_category in feat_category_list %}
-        <tr><td><a href="{{ feat_category.get_absolute_url }}">{{ feat_category.name }}</a></td></tr>
+        <tr><td><a href="{{ feat_category.get_absolute_url }}">{% localized feat_category 'name' %}</a></td></tr>
     {% endfor %}
 </table>
 

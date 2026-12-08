@@ -1,0 +1,46 @@
+{% extends 'dnd/layout.html' %}
+{% load catalog_i18n %}
+{% load catalog_sort %}
+{% load i18n %}
+{% block title %}{{ label }}{% endblock %}
+{% block breadcrumbs %} » {{ label }}{% endblock %}
+{% block content %}
+<h1>{{ label }}</h1>
+<p>{% translate 'Source-backed D&D 3.5 entries reviewed before publication.' %}</p>
+<details class="catalog-filters" open><summary>{% translate 'Filters' %}</summary>
+<form method="get" class="typed-filter-form">
+  <div class="filter-field"><label for="supplemental-query">{% translate 'Name' %}</label>
+  <input id="supplemental-query" type="search" name="q" value="{{ query }}"></div>
+  <div class="filter-field"><label for="supplemental-book">{% translate 'Rulebook' %}</label>
+  <select id="supplemental-book" name="book"><option value="">{% translate 'All' %}</option>
+    {% for book in books %}<option value="{{ book.pk }}" {% if selected_book == book.pk|stringformat:'s' %}selected{% endif %}>{% localized book 'name' %}</option>{% endfor %}
+  </select></div>
+  {% for facet in facets %}<div class="filter-field"><label for="facet-{{ facet.name }}">{{ facet.label }}</label>
+  <select id="facet-{{ facet.name }}" name="{{ facet.name }}"><option value="">{% translate 'All' %}</option>
+    {% for value, label in facet.options %}<option value="{{ value }}" {% if facet.selected == value %}selected{% endif %}>{{ label }}</option>{% endfor %}
+  </select></div>{% endfor %}
+  <div class="filter-field"><label for="supplemental-page-size">{% translate 'Items per page' %}</label>
+  <select id="supplemental-page-size" name="page_size">
+    <option value="20" {% if page_size == 20 %}selected{% endif %}>20</option>
+    <option value="50" {% if page_size == 50 %}selected{% endif %}>50</option>
+    <option value="100" {% if page_size == 100 %}selected{% endif %}>100</option>
+    <option value="1000" {% if page_size == 1000 %}selected{% endif %}>1000</option>
+    <option value="5000" {% if page_size == 5000 %}selected{% endif %}>5000</option>
+  </select></div>
+  <button type="submit">{% translate 'Apply filters' %}</button>
+  <a href="{% url 'supplemental_index' kind %}">{% translate 'Clear all' %}</a>
+</form></details>
+{% if mantle_rule %}<p><a href="{{ mantle_rule.get_absolute_url }}">{% localized_value mantle_rule 'name' %}</a></p>{% endif %}
+<p>{{ entries.paginator.count }} {% translate 'results found.' %}</p>
+<div class="typed-results"><table tabindex="0"><thead><tr>{% editorial_sort_header 'name' 'Name' order %}{% editorial_sort_header 'details' 'Details' order %}{% editorial_sort_header 'book' 'Rulebook' order %}</tr></thead><tbody>
+{% for entry in entries %}<tr><td><a href="{{ entry.get_absolute_url }}">{% localized entry 'name' %}</a></td>
+<td>{% for label, value, url in entry.summary %}<span><strong>{{ label }}:</strong> {% if url %}<a href="{{ url }}">{{ value }}</a>{% else %}{{ value }}{% endif %}{% if not forloop.last %} · {% endif %}</span>{% empty %}{{ entry.category }}{% endfor %}</td>
+<td>{% localized entry.rulebook 'name' %}</td></tr>
+{% empty %}<tr><td colspan="3">{% translate 'No published entries yet.' %}</td></tr>{% endfor %}
+</tbody></table></div>
+<nav aria-label="{% translate 'Pagination' %}">
+{% if entries.has_previous %}<a href="?{{ querystring }}&page={{ entries.previous_page_number }}">{% translate 'Previous' %}</a>{% endif %}
+{{ entries.number }} / {{ entries.paginator.num_pages }}
+{% if entries.has_next %}<a href="?{{ querystring }}&page={{ entries.next_page_number }}">{% translate 'Next' %}</a>{% endif %}
+</nav>
+{% endblock %}

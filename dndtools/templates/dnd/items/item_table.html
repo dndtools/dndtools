@@ -1,44 +1,47 @@
+{% load catalog_i18n %}
+{% load i18n %}
 {% load custom_filters %}
+{% load catalog_sort %}
 
 {{ paginator.print_navigation }}
 
-<table class="common">
+<table class="common catalog-sortable" tabindex="0">
     <tr>
-        <th>Name</th>
-        <th>Level</th>
-        <th class="align-right">Cost</th>
-        <th>Slot/Property</th>
-        <th>Rulebook name</th>
-        <th>Edition</th>
+        {% sortable_header paginator 'name' 'Name' %}
+        {% sortable_header paginator 'level' 'Level' %}
+        {% sortable_header paginator 'cost' 'Cost' 'align-right' %}
+        {% sortable_header paginator 'slot' 'Slot/Property' %}
+        {% sortable_header paginator 'book' 'Rulebook name' %}
+        {% sortable_header paginator 'edition' 'Edition' %}
     </tr>
     {% for item in item_list %}
         <tr>
-            <td><a href="{{ item.get_absolute_url }}">{{ item.name }}</a></td>
+            <td><a href="{{ item.get_absolute_url }}">{% localized_value item 'name' %}</a></td>
             <td>
-                {{ item.item_level|empty_as_dash|ordinal_number }}
+                {{ item.item_level|empty_as_dash|catalog_ordinal }}
             </td>
             <td class="align-right">
                 {% if item.price_gp %}
-                    {% if item.type == ItemType.ENHANCEMENT %}+{% endif %}{{ item.price_gp|thousands_separator }} gp<br/>
+                    {% if item.type == ItemType.ENHANCEMENT %}+{% endif %}{{ item.price_gp|catalog_thousands_separator }} {% translate 'gp' %}<br/>
                 {% endif %}
                 {% if item.price_bonus %}
-                    +{{ item.price_bonus }} bonus
+                    +{{ item.price_bonus }} {% translate 'bonus' %}
                 {% endif %}
             </td>
             <td>
                {# both? Well, display both #}
                 {% if item.body_slot and item.property %}
-                    {{ item.body_slot }}/{{ item.property }}
+                    {% localized_value item.body_slot 'name' %}/{% localized_value item.property 'name' %}
                 {% else %}
                     {% if item.body_slot %}
-                        {{ item.body_slot }}
+                        {% localized_value item.body_slot 'name' %}
                     {% else %}
-                        {{ item.property|empty_as_dash }}
+                        {% if item.property %}{% localized_value item.property 'name' %}{% else %}&mdash;{% endif %}
                     {% endif %}
                 {% endif %}
             </td>
-            <td><a href="{{ item.rulebook.get_absolute_url }}">{{ item.rulebook.name }}</a></td>
-            <td><a href="{{ item.rulebook.dnd_edition.get_absolute_url }}">{{ item.rulebook.dnd_edition.name }}</a></td>
+            <td><a href="{{ item.rulebook.get_absolute_url }}">{% localized item.rulebook 'name' %}</a></td>
+            <td><a href="{{ item.rulebook.dnd_edition.get_absolute_url }}">{% localized item.rulebook.dnd_edition 'name' %}</a></td>
         </tr>
     {% endfor %}
 </table>

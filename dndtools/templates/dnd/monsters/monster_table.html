@@ -1,16 +1,19 @@
+{% load catalog_i18n %}
+{% load i18n %}
+{% load catalog_sort %}
 {{ paginator.print_navigation }}
 
-<table class="common">
+<table class="common catalog-sortable" tabindex="0">
     <tr>
-        <th>Monster name</th>
-        <th>Rulebook name</th>
-        <th>Edition</th>
+        {% sortable_header paginator 'name' 'Monster name' %}
+        {% sortable_header paginator 'book' 'Rulebook name' %}
+        {% sortable_header paginator 'edition' 'Edition' %}
     </tr>
     {% for monster in monster_list %}
         <tr>
-            <td><a href="{{ monster.get_absolute_url }}">{{ monster.name }}</a></td>
-            <td><a href="{{ monster.rulebook.get_absolute_url }}">{{ monster.rulebook.name }}</a></td>
-            <td><a href="{{ monster.rulebook.dnd_edition.get_absolute_url }}">{{ monster.rulebook.dnd_edition.name }}</a></td>
+            <td><a href="{{ monster.get_absolute_url }}">{% localized monster 'name' %}</a></td>
+            <td><a href="{{ monster.rulebook.get_absolute_url }}">{% localized monster.rulebook 'name' %}</a></td>
+            <td><a href="{{ monster.rulebook.dnd_edition.get_absolute_url }}">{% localized monster.rulebook.dnd_edition 'name' %}</a></td>
         </tr>
     {% endfor %}
 </table>

@@ -1,0 +1,51 @@
+{
+  "rulebook": "Eberron Campaign Setting",
+  "rulebook_id": 12,
+  "counts": {
+    "total": 1,
+    "create": 1,
+    "translate_only": 0,
+    "already": 0
+  },
+  "rows": [
+    {
+      "name": "Warforged",
+      "source_reference": "Eberron Campaign Setting, p. 20.",
+      "rulebook": "Eberron Campaign Setting",
+      "rulebook_id": 12,
+      "page": 20,
+      "description": "Warforged appear as massive humanoids molded from a composite of materials—obsidian, iron, stone, darkwood, silver, and organic material—though they move with a surprising grace and flexibility. Flexible plates connected by fibrous bundles make up the body of a warforged, topped by a mostly featureless head.\n\nWarforged have no physical distinction of gender; all of them have a basically muscular, sexless body shape. In personality, some warforged seem more masculine or feminine, but different people might judge the same warforged in different ways. The warforged themselves seem unconcerned with matters of gender. They do not age naturally, though their bodies do decay slowly even as their minds improve through learning and experience.\n\nUnique among constructs, warforged have learned to modify their bodies through magic and training. Many warforged are adorned with heavier metal plates than those their creator originally endowed them with. This customized armor, built-in weaponry, and other enhancements to their physical form help to differentiate one warforged from another.",
+      "racial_traits": "* Living Construct Subtype (Ex): Warforged are constructs with the living construct subtype. A living construct is a created being given sentience and free will through powerful and complex creation enchantments. Warforged are living constructs that combine aspects of both constructs and living creatures, as detailed below.\n\n _Features:_ As a living construct, a warforged has the following features.\n\t\tul\n\t\t\tliA warforged derives its Hit Dice, base attack bonus progression, saving throws, and skill points from the class it selects.\n\n\t\t/li\n\n* _Traits:_ A warforged possesses the following traits.\n\t\tul\n\t\t\tliUnlike other constructs, a warforged has a Constitution score.\n\n* Unlike other constructs, a warforged does not have low-light vision or darkvision.\n\n* Unlike other constructs, a warforged is not immune to mind-affecting spells and abilities.\n\n* Immunity to poison, sleep effects, paralysis, disease, nausea, fatigue, exhaustion, effects that cause the sickened condition, and energy drain.\n\n* A warforged cannot heal lethal damage naturally.\n\n* Unlike other constructs, warforged are subject to critical hits, nonlethal damage, stunning, ability damage, ability drain, and death effects or necromancy effects.\n\n* As living constructs, warforged can be affected by spells that target living creatures as well as by those that target constructs. Damage dealt to a warforged can be healed by a _cure light wounds_\"\":/spells/cure-light-wounds-2380 spell or a _repair light damage_\"\":/spells/repair-light-damage-4892 spell, for example, and a warforged is vulnerable to _disable construct_\"\":/spells/disable-construct-4921 and _harm_\"\":/spells/harm-2741. However, spells from the healing subschool and supernatural abilities that cure hit point damage or ability damage provide only half their normal effect to a warforged.\n\n* The unusual physical construction of warforged makes them vulnerable to certain spells and effects that normally don’t affect living creatures. A warforged takes damage from _heat metal_\"\":/spells/heat-metal-2824 and _chill metal_\"\":/spells/chill-metal-2793 as if he were wearing metal armor. Likewise, a warforged is affected by _repell metal or stone_\"\":/spells/repel-metal-or-stone-2354 as if he were wearing metal armor. A warforged is repelled by _repell wood_\"\":/spells/repel-wood-2863. The iron in the body of a warforged makes him vulnerable to _rusting grasp_\"\":/spells/rusting-grasp-2867. The creature takes 2d6 points of damage from the spell (Reflex half; save DC 14 + caster’s ability modifier). A warforged takes the same damage from a rust monster’s touch (Reflex DC 17 half). Spells such as _stone to flesh_\"\":/spells/stone-to-flesh-2882, _stone shape_\"\":/spells/stone-shape-2881, _warp wood_\"\":/spells/warp-wood-2892, and _wood shape_\"\":/spells/wood-shape-2897 affect objects only, and thus cannot be used on the stone and wood parts of a warforged.\n\n* A warforged responds slightly differently from other living creatures when reduced to 0 hit points. A warforged with 0 hit points is disabled, just like a living creature. He can only take a single move action or standard action in each round, but strenuous activity does not risk further injury. When his hit points are less than 0 and greater than —10, a warforged is inert. He is unconscious and helpless, and he cannot perform any actions. However, an inert warforged does not lose additional hit points unless more damage is dealt to him, as with a living creature that is stable.\n\n* As a living construct, a warforged can be raised or resurrected.\n\n* A warforged does not need to eat, sleep, or breathe, but he can still benefit from the effects of consumable spells and magic items such as _hero’s feast_\"\":/spells/heroes-feast-2400 or potions.\n\n* Although living constructs do not need to sleep, a warforged wizard must rest for 8 hours before preparing spells.\n\n\t\t/ul\n\t\t/li\n\t/ul\n\n* +2 Constitution, -2 Wisdom, -2 Charisma: Warforged are resilient and powerful, but their difficulty in relating to other creatures makes them seem aloof or even hostile.\n\n* Medium: As Medium constructs, warforged have no special bonuses or penalties due to their size.\n\n* Warforged base land speed is 30 feet.\n\n* Composite Plating: The plating used to build a warforged provides a +2 armor bonus. This plating is not natural armor and does not stack with other effects that give an armor bonus (other than natural armor). This composite plating occupies the same space on the body as a suit of armor or a robe, and thus a warforged cannot wear armor or magic robes. Warforged can be enchanted just as armor can be. The character must be present for the entire time it takes to enchant him. Composite plating also provides a warforged with a 5% arcane spell failure chance, similar to the penalty for wearing light armor. Any class ability that allows a warforged to ignore the arcane spell failure chance for light armor lets him ignore this penalty as well.\n\n* Light Fortification (Ex): When a critical hit or sneak attack is scored on a warforged, there is a 25% chance that the critical hit or sneak attack is negated and damage is instead rolled normally.\n\n* A warforged has a natural weapon in the form of a slam attack that deals 1d4 points of damage.\n\n* Automatic Languages: Common. Bonus Languages: None.\n\n* Favored Class: \"Fighter\":/classes/fighter-93. A multiclass warforged’s fighter class does not count when determining whether he takes an experience point penalty for multiclassing.",
+      "combat": "",
+      "size": "Medium",
+      "space": 5,
+      "reach": 5,
+      "level_adjustment": 0,
+      "natural_armor": null,
+      "race_type": null,
+      "racial_hit_dice_count": null,
+      "automatic_languages": [
+        "Common"
+      ],
+      "bonus_languages": [],
+      "speed": 30,
+      "speeds": [
+        {
+          "type": "Land",
+          "speed": 30
+        }
+      ],
+      "favored": "Fighter A multiclass warforged",
+      "str": 0,
+      "dex": 0,
+      "con": 0,
+      "int": 0,
+      "wis": 0,
+      "cha": 0,
+      "status": "create",
+      "href": "/races/warforged-45",
+      "edition": "Eberron (3.5)",
+      "quest_match": null
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{% extends "dnd/monsters/monster_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
+{% block title %}{% translate 'Monster' %} {{ kind_label }}{% endblock %}
+{% block breadcrumbs %} &raquo; <a href="{% url 'monster_index' %}">{% translate 'Monsters' %}</a> &raquo; {{ kind_label }}{% endblock %}
+{% block content %}
+<h1>{% translate 'Monster' %} {{ kind_label|lower }}</h1>
+<ul class="result-list">
+  {% for kind in kinds %}<li><a href="{{ kind.get_absolute_url }}">{% localized kind 'name' %}</a></li>
+  {% empty %}<li>{% blocktranslate with label=kind_label|lower %}No {{ label }} available.{% endblocktranslate %}</li>{% endfor %}
+</ul>
+{% endblock %}

@@ -1,10 +1,22 @@
 {% extends "admin/base.html" %}
-{% load i18n %}
+{% load i18n versioned_static %}
 
-{% block title %}{{ title }} | D&amp;Dtools Administration {% endblock %}
+{% block responsive %}{{ block.super }}<link rel="stylesheet" href="{% versioned_static 'css/admin-workspace.css' %}">{% endblock %}
+
+{% block title %}{{ title }} | D&amp;D Tools {% translate "Administration" %}{% endblock %}
 
 {% block branding %}
-    <h1 id="site-name">D&amp;Dtools Administration</h1>
+    <h1 id="site-name"><a href="{% url 'admin:index' %}">D&amp;D Tools <span>{% translate "Administration" %}</span></a></h1>
 {% endblock %}
 
-{% block nav-global %}{% endblock %}
+{% block usertools %}{% endblock %}
+{% block nav-global %}
+    <nav class="editorial-nav-tools" aria-label="{% translate 'Account and language' %}">
+        {% if user.is_staff %}<a href="{% url 'editorial_dashboard' %}" class="editorial-nav">{% translate "Editorial workspace" %}{% if editorial_queue_count %} <strong>{{ editorial_queue_count }}</strong>{% endif %}</a>{% endif %}
+        <span class="editorial-language" aria-label="{% translate 'Interface language' %}"><a href="{% url 'switch_language' %}?language=en-us&amp;next={{ request.get_full_path|urlencode }}" {% if request.LANGUAGE_CODE == 'en-us' %}aria-current="true"{% endif %}>EN</a> · <a href="{% url 'switch_language' %}?language=pt-br&amp;next={{ request.get_full_path|urlencode }}" {% if request.LANGUAGE_CODE == 'pt-br' %}aria-current="true"{% endif %}>PT-BR</a></span>
+        {% if user.is_staff and user.has_usable_password %}<a href="{% url 'admin:password_change' %}">{% translate "Change password" %}</a>{% endif %}
+        {% if user.is_staff %}
+            <form method="post" action="{% url 'editorial_switch_account' %}" class="editorial-signout">{% csrf_token %}<button type="submit">{% translate "Sign out / switch account" %}</button></form>
+        {% endif %}
+    </nav>
+{% endblock %}

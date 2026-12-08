@@ -1,0 +1,18 @@
+.rules-reference { max-width: 92ch; }
+.rules-reference .page-heading { margin-bottom: 1.3rem; }
+.rules-jump { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-bottom: 2rem; }
+.rules-reference section,
+.rules-reference h2,
+.rules-reference h3,
+.rules-reference .alignment-card { scroll-margin-top: 6rem; }
+.rules-reference section + section { margin-top: 2.25rem; }
+.rules-reference h2 { margin-top: 0; }
+.rules-reference h3 { margin-top: 1.6rem; }
+.rules-reference .heading-anchor { color: inherit; text-decoration: none; }
+.rules-reference .heading-anchor:hover,
+.rules-reference .heading-anchor:focus-visible { text-decoration: underline; }
+.rules-reference .alignment-card { margin: 1rem 0 1.35rem; padding: .85rem 1rem; border-left: 3px solid var(--gold); background: color-mix(in srgb, var(--paper) 92%, var(--gold) 8%); }
+.rules-reference .alignment-card h4 { margin: 0 0 .45rem; }
+.rules-reference .alignment-card p:last-child { margin-bottom: 0; }
+.rules-reference .table-note { color: var(--muted); font-size: .92rem; }
+.rules-reference table caption { caption-side: top; text-align: left; font-weight: 700; margin-bottom: .55rem; }

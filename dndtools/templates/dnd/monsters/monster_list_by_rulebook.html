@@ -1,30 +1,33 @@
 {% extends "dnd/monsters/monster_layout.html" %}
+{% load i18n %}
+{% load catalog_i18n %}
+{% load catalog_sort %}
 
 {% block extra_link %}{{ paginator.print_rel_prev_next }}{{ block.super }}{% endblock %}
 {% block extra_meta %}{% include "dnd/meta_noindex.html" %}{% endblock %}
 
-{% block title %}Monsters{% endblock %}
+{% block title %}{% translate 'Monsters' %}{% endblock %}
 
 {% block breadcrumbs %}
-    &raquo; <a href="{% url 'monster_index' %}">monsters</a>
-    &raquo; <a href="{% url 'monster_list_by_rulebook' %}">By Rulebooks</a>
+    &raquo; <a href="{% url 'monster_index' %}">{% translate 'Monsters' %}</a>
+    &raquo; <a href="{% url 'monster_list_by_rulebook' %}">{% translate 'By Rulebooks' %}</a>
 {% endblock %}
 
 {% block content %}
 
-    <h2>Monsters by rulebook</h2>
+    <h2>{% translate 'Monsters by rulebook' %}</h2>
 
     {{ paginator.print_navigation }}
 
-    <table class="common">
+    <table class="common catalog-sortable" tabindex="0">
         <tr>
-            <th>Rulebook name</th>
-            <th>Edition</th>
+            {% sortable_header paginator 'name' 'Rulebook name' %}
+            {% sortable_header paginator 'edition' 'Edition' %}
         </tr>
         {% for rulebook in rulebook_list %}
             <tr>
-                <td><a href="{% url 'monsters_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">{{ rulebook.name }}</a></td>
-                <td><a href="{{ rulebook.dnd_edition.get_absolute_url }}">{{ rulebook.dnd_edition.name }}</a></td>
+                <td><a href="{% url 'monsters_in_rulebook' rulebook_slug=rulebook.slug rulebook_id=rulebook.id %}">{% localized rulebook 'name' %}</a></td>
+                <td><a href="{{ rulebook.dnd_edition.get_absolute_url }}">{% localized rulebook.dnd_edition 'name' %}</a></td>
             </tr>
         {% endfor %}
     </table>

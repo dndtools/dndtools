@@ -1,0 +1,4419 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: D&D Tools\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-17 03:56+0100\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: django_filters2/filters.py:158
+msgid "Any Date"
+msgstr "Qualquer data"
+
+#: django_filters2/filters.py:159
+msgid "Today"
+msgstr "Hoje"
+
+#: django_filters2/filters.py:164
+msgid "Past 7 days"
+msgstr "Últimos 7 dias"
+
+#: django_filters2/filters.py:168
+msgid "This month"
+msgstr "Este mês"
+
+#: django_filters2/filters.py:172
+msgid "This year"
+msgstr "Este ano"
+
+#: django_filters2/widgets.py:50 dnd/filters.py:306 dnd/spells/filtering.py:17
+#: dnd/spells/filtering.py:37 dnd/spells/filtering.py:67
+#: dnd/spells/filtering.py:70 dnd/spells/filtering.py:73
+#: dnd/spells/filtering.py:79 dnd/spells/filtering.py:86
+#: dnd/spells/filtering.py:89
+msgid "All"
+msgstr "Todos"
+
+#: dnd/editorial.py:23
+msgid "Rulebooks and rules"
+msgstr "Livros e regras"
+
+#: dnd/editorial.py:24
+msgid "Character options"
+msgstr "Opções de personagem"
+
+#: dnd/editorial.py:30 dnd/navigation.py:15
+msgid "Magic"
+msgstr "Magia"
+
+#: dnd/editorial.py:32 dnd/navigation.py:21
+msgid "Bestiary"
+msgstr "Bestiário"
+
+#: dnd/editorial.py:36 dnd/editorial.py:66 dnd/filters.py:358
+#: dnd/navigation.py:26 dnd/search.py:35 templates/dnd/index.html:21
+#: templates/dnd/items/item_detail.html:10
+#: templates/dnd/items/item_index.html:9 templates/dnd/items/item_index.html:14
+#: templates/dnd/items/item_list_by_rulebook.html:11
+#: templates/dnd/items/items_in_rulebook.html:10
+#: templates/dnd/mobile/items/item_index.html:8
+#: templates/dnd/mobile/items/item_layout.html:5
+#: templates/dnd/mobile/layout.html:48
+#: templates/dnd/mobile/rulebooks/rulebook_detail.html:17
+#: templates/dnd/rulebooks/rulebook_detail.html:24
+msgid "Items"
+msgstr "Itens"
+
+#: dnd/editorial.py:37
+msgid "Additional 3.5 mechanics"
+msgstr "Regras adicionais de D&D 3.5"
+
+#: dnd/editorial.py:41 dnd/navigation.py:10 dnd/search.py:37
+#: templates/dnd/mobile/rulebooks/edition_list.html:8
+#: templates/dnd/mobile/rulebooks/rulebooks_layout.html:6
+#: templates/dnd/rulebooks/edition_detail.html:10
+#: templates/dnd/rulebooks/edition_list.html:11
+#: templates/dnd/rulebooks/edition_list.html:17
+msgid "Editions"
+msgstr "Edições"
+
+#: dnd/editorial.py:41 dnd/navigation.py:9 dnd/search.py:36
+#: templates/dnd/index.html:23 templates/dnd/mobile/layout.html:43
+#: templates/dnd/mobile/rulebooks/rulebook_list.html:8
+#: templates/dnd/mobile/rulebooks/rulebooks_layout.html:5
+#: templates/dnd/rulebooks/rulebook_detail.html:10
+#: templates/dnd/rulebooks/rulebook_list.html:6
+#: templates/dnd/rulebooks/rulebook_list.html:7
+#: templates/dnd/rulebooks/rulebook_list.html:12
+msgid "Rulebooks"
+msgstr "Livros"
+
+#: dnd/editorial.py:41 dnd/navigation.py:10 dnd/search.py:41
+#: templates/dnd/rules/condition_detail.html:5
+#: templates/dnd/rules/condition_list.html:5
+#: templates/dnd/rules/rule_detail.html:16 templates/dnd/rules/rule_list.html:7
+#: templates/dnd/rules/rule_list.html:10 templates/dnd/rules/rule_list.html:15
+msgid "Rules"
+msgstr "Regras"
+
+#: dnd/editorial.py:42
+msgid "Rule conditions"
+msgstr "Condições das regras"
+
+#: dnd/editorial.py:42 dnd/filters.py:358 dnd/navigation.py:11 dnd/search.py:26
+#: templates/dnd/character_classes/character_class_detail.html:9
+#: templates/dnd/character_classes/character_class_list.html:13
+#: templates/dnd/character_classes/character_class_list.html:18
+#: templates/dnd/character_classes/character_class_spells.html:12
+#: templates/dnd/character_classes/character_class_variant_detail.html:8
+#: templates/dnd/character_classes/character_classes_in_rulebook.html:10
+#: templates/dnd/index.html:18
+#: templates/dnd/mobile/character_classes/character_class_list.html:10
+#: templates/dnd/mobile/layout.html:46
+#: templates/dnd/mobile/rulebooks/rulebook_detail.html:15
+#: templates/dnd/rulebooks/rulebook_detail.html:22
+msgid "Classes"
+msgstr "Classes"
+
+#: dnd/editorial.py:43
+msgid "Class variants"
+msgstr "Variantes de classe"
+
+#: dnd/editorial.py:44
+msgid "Class variant race requirements"
+msgstr "Requisitos de raça das variantes de classe"
+
+#: dnd/editorial.py:45
+msgid "Class variant feat requirements"
+msgstr "Requisitos de talento das variantes de classe"
+
+#: dnd/editorial.py:46
+msgid "Class variant skill requirements"
+msgstr "Requisitos de perícia das variantes de classe"
+
+#: dnd/editorial.py:47 dnd/editorial.py:130 dnd/navigation.py:12
+#: dnd/search.py:46
+msgid "Feat categories"
+msgstr "Categorias de talentos"
+
+#: dnd/editorial.py:47 dnd/filters.py:288 dnd/filters.py:357
+#: dnd/navigation.py:12 dnd/search.py:25
+#: templates/dnd/feats/feat_category_detail.html:9
+#: templates/dnd/feats/feat_category_list.html:11
+#: templates/dnd/feats/feat_detail.html:8 templates/dnd/feats/feat_index.html:7
+#: templates/dnd/feats/feat_index.html:10
+#: templates/dnd/feats/feat_index.html:15
+#: templates/dnd/feats/feats_in_rulebook.html:10 templates/dnd/index.html:17
+#: templates/dnd/mobile/feats/feat_layout.html:5
+#: templates/dnd/mobile/layout.html:44
+#: templates/dnd/mobile/rulebooks/rulebook_detail.html:14
+#: templates/dnd/rulebooks/rulebook_detail.html:21
+msgid "Feats"
+msgstr "Talentos"
+
+#: dnd/editorial.py:48
+msgid "Special feat prerequisites"
+msgstr "Pré-requisitos especiais de talentos"
+
+#: dnd/editorial.py:49
+msgid "Text feat prerequisites"
+msgstr "Pré-requisitos textuais de talentos"
+
+#: dnd/editorial.py:50
+msgid "Feat special prerequisites"
+msgstr "Pré-requisitos especiais dos talentos"
+
+#: dnd/editorial.py:51
+msgid "Feat requirements"
+msgstr "Dependências entre talentos"
+
+#: dnd/editorial.py:52
+msgid "Feat skill requirements"
+msgstr "Requisitos de perícia dos talentos"
+
+#: dnd/editorial.py:53 dnd/filters.py:285 dnd/navigation.py:14 dnd/search.py:28
+#: templates/dnd/index.html:22 templates/dnd/mobile/layout.html:47
+#: templates/dnd/mobile/rulebooks/rulebook_detail.html:16
+#: templates/dnd/mobile/skills/skill_layout.html:5
+#: templates/dnd/mobile/skills/skill_list.html:8
+#: templates/dnd/rulebooks/rulebook_detail.html:23
+#: templates/dnd/skills/skill_detail.html:15
+#: templates/dnd/skills/skill_in_rulebook.html:10
+#: templates/dnd/skills/skill_list.html:10
+#: templates/dnd/skills/skill_list.html:15
+#: templates/dnd/skills/skills_list_by_rulebook.html:5
+msgid "Skills"
+msgstr "Perícias"
+
+#: dnd/editorial.py:53
+msgid "Skill variants"
+msgstr "Variantes de perícia"
+
+#: dnd/editorial.py:54 dnd/editorial.py:108 dnd/editorial.py:110
+#: dnd/navigation.py:15 dnd/search.py:40
+#: templates/dnd/deities/deity_detail.html:9
+#: templates/dnd/deities/deity_list.html:8
+#: templates/dnd/mobile/deities/deity_list.html:8
+#: templates/dnd/mobile/layout.html:50
+msgid "Deities"
+msgstr "Divindades"
+
+#: dnd/editorial.py:54 dnd/navigation.py:15 dnd/search.py:39
+#: templates/dnd/languages/language_detail.html:11
+#: templates/dnd/languages/language_index.html:9
+#: templates/dnd/languages/language_index.html:14
+#: templates/dnd/mobile/languages/language_index.html:8
+#: templates/dnd/mobile/races_monsters_layout.html:26
+msgid "Languages"
+msgstr "Idiomas"
+
+#: dnd/editorial.py:55 dnd/filters.py:357 dnd/navigation.py:16 dnd/search.py:24
+#: templates/dnd/index.html:16 templates/dnd/mobile/layout.html:45
+#: templates/dnd/mobile/rulebooks/rulebook_detail.html:13
+#: templates/dnd/mobile/spells/spell_index.html:8
+#: templates/dnd/mobile/spells/spell_layout.html:5
+#: templates/dnd/rulebooks/rulebook_detail.html:20
+#: templates/dnd/spells/spell_descriptor_detail.html:10
+#: templates/dnd/spells/spell_descriptor_list.html:10
+#: templates/dnd/spells/spell_detail.html:10
+#: templates/dnd/spells/spell_domain_detail.html:16
+#: templates/dnd/spells/spell_domain_list.html:11
+#: templates/dnd/spells/spell_index.html:6
+#: templates/dnd/spells/spell_index.html:9
+#: templates/dnd/spells/spell_index.html:14
+#: templates/dnd/spells/spell_list_by_rulebook.html:11
+#: templates/dnd/spells/spell_school_detail.html:10
+#: templates/dnd/spells/spell_school_list.html:10
+#: templates/dnd/spells/spell_sub_school_detail.html:10
+#: templates/dnd/spells/spell_table.html:8
+#: templates/dnd/spells/spells_in_rulebook.html:10
+msgid "Spells"
+msgstr "Magias"
+
+#: dnd/editorial.py:55
+msgid "Spell class levels"
+msgstr "Níveis de magia por classe"
+
+#: dnd/editorial.py:56
+msgid "Spell domain levels"
+msgstr "Níveis de magia por domínio"
+
+#: dnd/editorial.py:57 dnd/navigation.py:17 dnd/search.py:43
+msgid "Spell schools"
+msgstr "Escolas de magia"
+
+#: dnd/editorial.py:57
+msgid "Spell subschools"
+msgstr "Subescolas de magia"
+
+#: dnd/editorial.py:58
+msgid "Spell descriptors"
+msgstr "Descritores de magia"
+
+#: dnd/editorial.py:58 dnd/navigation.py:18 dnd/search.py:38
+#: templates/dnd/spells/spell_domain_list.html:12
+msgid "Domains"
+msgstr "Domínios"
+
+#: dnd/editorial.py:59
+msgid "Domain variants"
+msgstr "Variantes de domínio"
+
+#: dnd/editorial.py:59 dnd/filters.py:359 dnd/navigation.py:21 dnd/search.py:29
+#: templates/dnd/index.html:19 templates/dnd/mobile/races/race_index.html:8
+#: templates/dnd/mobile/races_monsters_layout.html:14
+#: templates/dnd/mobile/rulebooks/rulebook_detail.html:18
+#: templates/dnd/races/race_detail.html:12
+#: templates/dnd/races/race_index.html:9 templates/dnd/races/race_index.html:14
+#: templates/dnd/races/race_list_by_rulebook.html:11
+#: templates/dnd/races/race_type_detail.html:10
+#: templates/dnd/races/race_type_index.html:9
+#: templates/dnd/races/races_in_rulebook.html:10
+#: templates/dnd/rulebooks/rulebook_detail.html:25
+msgid "Races"
+msgstr "Raças"
+
+#: dnd/editorial.py:60
+msgid "Race sizes"
+msgstr "Tamanhos de raça"
+
+#: dnd/editorial.py:60
+msgid "Race speed types"
+msgstr "Tipos de deslocamento"
+
+#: dnd/editorial.py:61 dnd/navigation.py:22 dnd/search.py:47
+msgid "Race types"
+msgstr "Tipos de raça"
+
+#: dnd/editorial.py:61
+msgid "Race speeds"
+msgstr "Deslocamentos das raças"
+
+#: dnd/editorial.py:62
+msgid "Race favored classes"
+msgstr "Classes favorecidas das raças"
+
+#: dnd/editorial.py:63 dnd/filters.py:359 dnd/navigation.py:23 dnd/search.py:30
+#: templates/dnd/index.html:20
+#: templates/dnd/mobile/monsters/monster_index.html:8
+#: templates/dnd/mobile/races_monsters_layout.html:6
+#: templates/dnd/monsters/monster_detail.html:10
+#: templates/dnd/monsters/monster_index.html:9
+#: templates/dnd/monsters/monster_index.html:14
+#: templates/dnd/monsters/monster_kind_detail.html:5
+#: templates/dnd/monsters/monster_kind_list.html:5
+#: templates/dnd/monsters/monster_list_by_rulebook.html:8
+#: templates/dnd/monsters/monster_list_by_rulebook.html:11
+#: templates/dnd/monsters/monsters_in_rulebook.html:10
+msgid "Monsters"
+msgstr "Monstros"
+
+#: dnd/editorial.py:63 dnd/navigation.py:24 dnd/search.py:48
+msgid "Monster types"
+msgstr "Tipos de monstro"
+
+#: dnd/editorial.py:64 dnd/navigation.py:24 dnd/search.py:49
+msgid "Monster subtypes"
+msgstr "Subtipos de monstro"
+
+#: dnd/editorial.py:64
+msgid "Monster feats"
+msgstr "Talentos dos monstros"
+
+#: dnd/editorial.py:65
+msgid "Monster skills"
+msgstr "Perícias dos monstros"
+
+#: dnd/editorial.py:65
+msgid "Monster speeds"
+msgstr "Deslocamentos dos monstros"
+
+#: dnd/editorial.py:66 dnd/filters.py:360 dnd/search.py:31
+#: templates/dnd/creature_templates/detail.html:5
+#: templates/dnd/creature_templates/index.html:4
+#: templates/dnd/creature_templates/index.html:5
+#: templates/dnd/creature_templates/index.html:7
+msgid "Creature templates"
+msgstr "Modelos de criaturas"
+
+#: dnd/editorial.py:67
+msgid "Item slots"
+msgstr "Espaços dos itens"
+
+#: dnd/editorial.py:67
+msgid "Item properties"
+msgstr "Propriedades dos itens"
+
+#: dnd/editorial.py:68
+msgid "Item aura types"
+msgstr "Tipos de aura dos itens"
+
+#: dnd/editorial.py:68
+msgid "Item activation types"
+msgstr "Tipos de ativação dos itens"
+
+#: dnd/editorial.py:69 dnd/search.py:33
+msgid "Additional mechanics"
+msgstr "Regras adicionais"
+
+#: dnd/editorial.py:72
+msgid "Shadow casting mysteries"
+msgstr "Mistérios de magia das sombras"
+
+#: dnd/editorial.py:73 dnd/navigation.py:19
+msgid "Invocations"
+msgstr "Invocações"
+
+#: dnd/editorial.py:74
+msgid "Psionic powers"
+msgstr "Poderes psiônicos"
+
+#: dnd/editorial.py:75 dnd/navigation.py:20
+msgid "Auras"
+msgstr "Auras"
+
+#: dnd/editorial.py:76
+msgid "Martial maneuvers"
+msgstr "Manobras marciais"
+
+#: dnd/editorial.py:77 dnd/navigation.py:25
+msgid "Monstrous traits"
+msgstr "Traços monstruosos"
+
+#: dnd/editorial.py:80 templates/dnd/creature_templates/index.html:9
+#: templates/dnd/items/item_table.html:9
+#: templates/dnd/mobile/items/item_table.html:8
+#: templates/dnd/mobile/spells/spell_descriptor_list.html:16
+#: templates/dnd/mobile/spells/spell_domain_list.html:16
+#: templates/dnd/spells/spell_descriptor_list.html:25
+#: templates/dnd/spells/spell_domain_list.html:26
+#: templates/dnd/supplemental/index.html:10
+msgid "Name"
+msgstr "Nome"
+
+#: dnd/editorial.py:80 dnd/filters.py:158 dnd/filters.py:220 dnd/filters.py:262
+#: dnd/filters.py:380 dnd/filters.py:478 dnd/filters.py:496
+#: dnd/spells/filtering.py:32 dnd/spells/filtering.py:52
+#: templates/dnd/character_classes/character_class_list.html:29
+#: templates/dnd/creature_templates/index.html:9
+#: templates/dnd/feats/feat_table.html:9
+#: templates/dnd/mobile/character_classes/character_class_list.html:21
+#: templates/dnd/mobile/feats/feat_table.html:7
+#: templates/dnd/spells/spell_table.html:12
+#: templates/dnd/supplemental/index.html:10
+msgid "Rulebook"
+msgstr "Livro"
+
+#: dnd/editorial.py:80 dnd/filters.py:155 dnd/filters.py:217 dnd/filters.py:266
+#: dnd/filters.py:345 dnd/filters.py:384 dnd/filters.py:482 dnd/filters.py:500
+#: templates/dnd/items/item_list_by_rulebook.html:24
+#: templates/dnd/items/item_table.html:14
+#: templates/dnd/mobile/items/item_list_by_rulebook.html:15
+#: templates/dnd/mobile/monsters/monster_list_by_rulebook.html:15
+#: templates/dnd/mobile/races/race_list_by_rulebook.html:16
+#: templates/dnd/mobile/rulebooks/edition_detail.html:15
+#: templates/dnd/mobile/rulebooks/rulebook_list.html:17
+#: templates/dnd/mobile/skills/skills_list_by_rulebook.html:15
+#: templates/dnd/mobile/spells/spell_list_by_rulebook.html:15
+#: templates/dnd/monsters/monster_list_by_rulebook.html:24
+#: templates/dnd/monsters/monster_table.html:9
+#: templates/dnd/races/race_list_by_rulebook.html:24
+#: templates/dnd/races/race_table.html:9
+#: templates/dnd/spells/spell_list_by_rulebook.html:24
+msgid "Edition"
+msgstr "Edição"
+
+#: dnd/editorial.py:81
+msgid "Page"
+msgstr "Página"
+
+#: dnd/editorial.py:81
+msgid "First page"
+msgstr "Página inicial"
+
+#: dnd/editorial.py:81
+msgid "Last page"
+msgstr "Página final"
+
+#: dnd/editorial.py:82 templates/dnd/creature_templates/detail.html:14
+#: templates/dnd/mobile/races/race_detail.html:135
+#: templates/dnd/races/race_detail.html:164
+#: templates/dnd/skills/skill_variant_inner.html:5
+#: templates/dnd/supplemental/detail.html:13
+msgid "Description"
+msgstr "Descrição"
+
+#: dnd/editorial.py:82 templates/dnd/feats/feat_table.html:8
+msgid "Short description"
+msgstr "Descrição resumida"
+
+#: dnd/editorial.py:83
+msgid "Rule text"
+msgstr "Texto da regra"
+
+#: dnd/editorial.py:83
+msgid "Text"
+msgstr "Texto"
+
+#: dnd/editorial.py:83
+msgid "Additional details"
+msgstr "Detalhes adicionais"
+
+#: dnd/editorial.py:84 templates/dnd/creature_templates/detail.html:9
+#: templates/dnd/creature_templates/index.html:9
+msgid "Type"
+msgstr "Tipo"
+
+#: dnd/editorial.py:84 templates/dnd/search.html:11
+#: templates/dnd/supplemental/detail.html:9
+#: templates/dnd/supplemental/index.html:10
+msgid "Category"
+msgstr "Categoria"
+
+#: dnd/editorial.py:85
+#: templates/dnd/character_classes/character_class_detail.html:57
+#: templates/dnd/character_classes/character_class_detail.html:58
+#: templates/dnd/character_classes/character_class_detail.html:59
+#: templates/dnd/character_classes/character_class_detail.html:60
+#: templates/dnd/character_classes/character_class_detail.html:61
+#: templates/dnd/character_classes/character_class_detail.html:62
+#: templates/dnd/character_classes/character_class_detail.html:63
+#: templates/dnd/character_classes/character_class_detail.html:64
+#: templates/dnd/character_classes/character_class_detail.html:65
+#: templates/dnd/character_classes/character_class_detail.html:66
+#: templates/dnd/items/item_table.html:10
+#: templates/dnd/supplemental/detail.html:10
+msgid "Level"
+msgstr "Nível"
+
+#: dnd/editorial.py:85
+msgid "Rules text"
+msgstr "Texto das regras"
+
+#: dnd/editorial.py:85 dnd/filters.py:399
+#: templates/dnd/supplemental/detail.html:11
+msgid "Prerequisites"
+msgstr "Pré-requisitos"
+
+#: dnd/editorial.py:86 dnd/filters.py:166 dnd/spells/filtering.py:22
+#: templates/dnd/character_classes/character_class_detail.html:6
+msgid "Class"
+msgstr "Classe"
+
+#: dnd/editorial.py:86
+msgid "Class variant"
+msgstr "Variante de classe"
+
+#: dnd/editorial.py:87 dnd/filters.py:282
+#: templates/dnd/races/race_detail.html:9
+msgid "Race"
+msgstr "Raça"
+
+#: dnd/editorial.py:87 templates/dnd/feats/feat_detail.html:5
+msgid "Feat"
+msgstr "Talento"
+
+#: dnd/editorial.py:87 templates/dnd/spells/spell_detail.html:7
+msgid "Spell"
+msgstr "Magia"
+
+#: dnd/editorial.py:87
+msgid "Skill"
+msgstr "Perícia"
+
+#: dnd/editorial.py:88 templates/dnd/monsters/monster_detail.html:7
+#: templates/dnd/monsters/monster_kind_list.html:4
+#: templates/dnd/monsters/monster_kind_list.html:7
+msgid "Monster"
+msgstr "Monstro"
+
+#: dnd/editorial.py:88 dnd/filters.py:177 dnd/spells/filtering.py:38
+msgid "Domain"
+msgstr "Domínio"
+
+#: dnd/editorial.py:88 dnd/filters.py:138 dnd/spells/filtering.py:26
+#: dnd/spells/filtering.py:53
+msgid "School"
+msgstr "Escola"
+
+#: dnd/editorial.py:89
+msgid "Subschool"
+msgstr "Subescola"
+
+#: dnd/editorial.py:89
+msgid "Size"
+msgstr "Tamanho"
+
+#: dnd/editorial.py:89
+msgid "System"
+msgstr "Sistema"
+
+#: dnd/editorial.py:90
+msgid "Core book"
+msgstr "Livro básico"
+
+#: dnd/editorial.py:90
+msgid "Prestige class"
+msgstr "Classe de prestígio"
+
+#: dnd/editorial.py:91
+#: templates/dnd/character_classes/character_class_variant_inner.html:88
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:77
+msgid "Skill points"
+msgstr "Pontos de perícia"
+
+#: dnd/editorial.py:91
+#: templates/dnd/character_classes/character_class_variant_inner.html:5
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:5
+msgid "Requirements"
+msgstr "Requisitos"
+
+#: dnd/editorial.py:92
+msgid "Required base attack bonus"
+msgstr "Bônus base de ataque exigido"
+
+#: dnd/editorial.py:92
+msgid "Class features"
+msgstr "Características de classe"
+
+#: dnd/editorial.py:93
+#: templates/dnd/character_classes/character_class_variant_inner.html:72
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:61
+msgid "Hit die"
+msgstr "Dado de vida"
+
+#: dnd/editorial.py:93
+#: templates/dnd/character_classes/character_class_variant_inner.html:78
+#: templates/dnd/deities/deity_detail.html:29
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:67
+#: templates/dnd/mobile/deities/deity_detail.html:18
+msgid "Alignment"
+msgstr "Tendência"
+
+#: dnd/editorial.py:94
+#: templates/dnd/character_classes/character_class_variant_inner.html:83
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:72
+msgid "Starting gold"
+msgstr "Ouro inicial"
+
+#: dnd/editorial.py:94
+#: templates/dnd/character_classes/character_class_variant_inner.html:101
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:90
+msgid "Advancement"
+msgstr "Progressão"
+
+#: dnd/editorial.py:95
+#: templates/dnd/character_classes/character_class_variant_inner.html:106
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:95
+msgid "Class skills"
+msgstr "Perícias de classe"
+
+#: dnd/editorial.py:95
+msgid "Ranks"
+msgstr "Graduações"
+
+#: dnd/editorial.py:96
+msgid "Text before"
+msgstr "Texto anterior"
+
+#: dnd/editorial.py:96
+msgid "Text after"
+msgstr "Texto posterior"
+
+#: dnd/editorial.py:97
+msgid "Remove comma"
+msgstr "Remover vírgula"
+
+#: dnd/editorial.py:97 templates/dnd/feats/feat_detail.html:68
+msgid "Benefit"
+msgstr "Benefício"
+
+#: dnd/editorial.py:98 templates/dnd/feats/feat_detail.html:77
+#: templates/dnd/skills/skill_variant_inner.html:25
+msgid "Special"
+msgstr "Especial"
+
+#: dnd/editorial.py:98 templates/dnd/feats/feat_detail.html:86
+msgid "Normal"
+msgstr "Normal"
+
+#: dnd/editorial.py:99
+msgid "Source feat"
+msgstr "Talento de origem"
+
+#: dnd/editorial.py:99
+msgid "Required feat"
+msgstr "Talento exigido"
+
+#: dnd/editorial.py:100
+msgid "Minimum ranks"
+msgstr "Graduações mínimas"
+
+#: dnd/editorial.py:100
+msgid "Additional text"
+msgstr "Texto adicional"
+
+#: dnd/editorial.py:101
+msgid "Special prerequisite"
+msgstr "Pré-requisito especial"
+
+#: dnd/editorial.py:102
+msgid "First value"
+msgstr "Primeiro valor"
+
+#: dnd/editorial.py:102
+msgid "Second value"
+msgstr "Segundo valor"
+
+#: dnd/editorial.py:103
+msgid "Base skill"
+msgstr "Perícia base"
+
+#: dnd/editorial.py:103 templates/dnd/skills/skill_table_inner.html:10
+msgid "Trained only"
+msgstr "Somente treinado"
+
+#: dnd/editorial.py:104 templates/dnd/skills/skill_table_inner.html:11
+msgid "Armor check penalty"
+msgstr "Penalidade de armadura"
+
+#: dnd/editorial.py:105 templates/dnd/skills/skill_variant_inner.html:10
+msgid "Check"
+msgstr "Teste"
+
+#: dnd/editorial.py:105 templates/admin/editorial/dashboard.html:8
+#: templates/admin/editorial/dashboard.html:11
+#: templates/dnd/skills/skill_variant_inner.html:15
+msgid "Action"
+msgstr "Ação"
+
+#: dnd/editorial.py:106 templates/dnd/skills/skill_variant_inner.html:20
+msgid "Try again"
+msgstr "Tentar novamente"
+
+#: dnd/editorial.py:106 templates/dnd/skills/skill_variant_inner.html:30
+msgid "Synergy"
+msgstr "Sinergia"
+
+#: dnd/editorial.py:107 templates/dnd/skills/skill_variant_inner.html:35
+msgid "Restriction"
+msgstr "Restrição"
+
+#: dnd/editorial.py:107 templates/dnd/skills/skill_variant_inner.html:40
+msgid "Untrained"
+msgstr "Sem treinamento"
+
+#: dnd/editorial.py:108 dnd/filters.py:291
+msgid "Requirement"
+msgstr "Exigência"
+
+#: dnd/editorial.py:109 templates/dnd/spells/spell_domain_detail.html:62
+msgid "Granted power"
+msgstr "Poder concedido"
+
+#: dnd/editorial.py:109
+msgid "Granted power type"
+msgstr "Tipo do poder concedido"
+
+#: dnd/editorial.py:110
+msgid "Other deities"
+msgstr "Outras divindades"
+
+#: dnd/editorial.py:111
+msgid "Favored weapon"
+msgstr "Arma favorita"
+
+#: dnd/editorial.py:111
+msgid "Display format"
+msgstr "Formato de exibição"
+
+#: dnd/editorial.py:112 templates/dnd/creature_templates/detail.html:10
+msgid "Applicable creatures"
+msgstr "Criaturas aplicáveis"
+
+#: dnd/editorial.py:113
+msgid "Challenge rating adjustment"
+msgstr "Ajuste no nível de desafio"
+
+#: dnd/editorial.py:114
+msgid "Level adjustment"
+msgstr "Ajuste de nível"
+
+#: dnd/editorial.py:115 templates/dnd/creature_templates/detail.html:13
+msgid "Mechanical changes"
+msgstr "Alterações mecânicas"
+
+#: dnd/editorial.py:116 dnd/spells/filtering.py:36
+msgid "Publication type"
+msgstr "Tipo de publicação"
+
+#: dnd/editorial.py:116
+msgid "ISBN"
+msgstr "ISBN"
+
+#: dnd/editorial.py:117 templates/dnd/rulebooks/rulebook_detail.html:52
+msgid "Authors"
+msgstr "Autores"
+
+#: dnd/editorial.py:117 templates/dnd/rulebooks/rulebook_detail.html:53
+msgid "Cover artist"
+msgstr "Artista da capa"
+
+#: dnd/editorial.py:118 templates/dnd/rulebooks/rulebook_detail.html:54
+msgid "Publisher"
+msgstr "Editora"
+
+#: dnd/editorial.py:118 templates/dnd/rulebooks/rulebook_detail.html:56
+msgid "Pages"
+msgstr "Páginas"
+
+#: dnd/editorial.py:118 templates/dnd/rulebooks/rulebook_detail.html:57
+msgid "Format"
+msgstr "Formato"
+
+#: dnd/editorial.py:119
+msgid "Bibliography URL"
+msgstr "URL bibliográfica"
+
+#: dnd/editorial.py:119
+msgid "Year"
+msgstr "Ano"
+
+#: dnd/editorial.py:120
+msgid "Published"
+msgstr "Publicado"
+
+#: dnd/editorial.py:120
+msgid "Official URL"
+msgstr "URL oficial"
+
+#: dnd/editorial.py:121
+msgid "Abbreviation"
+msgstr "Abreviação"
+
+#: dnd/editorial.py:121
+msgid "Price in gp"
+msgstr "Preço em po"
+
+#: dnd/editorial.py:116
+msgid "Equivalent price bonus"
+msgstr "Bônus equivalente de preço"
+
+#: dnd/editorial.py:122
+msgid "Item level"
+msgstr "Nível do item"
+
+#: dnd/editorial.py:123
+msgid "Body slot"
+msgstr "Espaço no corpo"
+
+#: dnd/editorial.py:123 dnd/filters.py:235
+msgid "Property"
+msgstr "Propriedade"
+
+#: dnd/editorial.py:124
+msgid "Caster level"
+msgstr "Nível de conjurador"
+
+#: dnd/editorial.py:124
+msgid "Aura"
+msgstr "Aura"
+
+#: dnd/editorial.py:124
+msgid "Aura DC"
+msgstr "CD da aura"
+
+#: dnd/editorial.py:125
+msgid "Activation"
+msgstr "Ativação"
+
+#: dnd/editorial.py:125
+msgid "Weight"
+msgstr "Peso"
+
+#: dnd/editorial.py:126
+msgid "Appearance"
+msgstr "Aparência"
+
+#: dnd/editorial.py:126
+msgid "Creation cost"
+msgstr "Custo de criação"
+
+#: dnd/editorial.py:127
+msgid "Other requirements"
+msgstr "Outros requisitos"
+
+#: dnd/editorial.py:128
+msgid "Synergy prerequisite"
+msgstr "Pré-requisito de sinergia"
+
+#: dnd/editorial.py:129
+msgid "Aura schools"
+msgstr "Escolas da aura"
+
+#: dnd/editorial.py:129
+msgid "Required feats"
+msgstr "Talentos exigidos"
+
+#: dnd/editorial.py:130
+msgid "Required spells"
+msgstr "Magias exigidas"
+
+#: dnd/editorial.py:131 dnd/navigation.py:17 dnd/search.py:45
+#: dnd/spells/filtering.py:29
+msgid "Descriptors"
+msgstr "Descritores"
+
+#: dnd/editorial.py:131 dnd/monsters/views.py:24
+msgid "Subtypes"
+msgstr "Subtipos"
+
+#: dnd/editorial.py:132
+msgid "Automatic languages"
+msgstr "Idiomas automáticos"
+
+#: dnd/editorial.py:133
+msgid "Bonus languages"
+msgstr "Idiomas adicionais"
+
+#: dnd/editorial.py:133
+msgid "Race type"
+msgstr "Tipo de raça"
+
+#: dnd/editorial.py:134
+msgid "Racial hit dice"
+msgstr "Dados de vida raciais"
+
+#: dnd/editorial.py:135
+msgid "Hit die size"
+msgstr "Tamanho do dado de vida"
+
+#: dnd/editorial.py:136
+msgid "Base attack progression"
+msgstr "Progressão do ataque base"
+
+#: dnd/editorial.py:137
+msgid "Fortitude save progression"
+msgstr "Progressão de Fortitude"
+
+#: dnd/editorial.py:138
+msgid "Reflex save progression"
+msgstr "Progressão de Reflexos"
+
+#: dnd/editorial.py:139
+msgid "Will save progression"
+msgstr "Progressão de Vontade"
+
+#: dnd/editorial.py:140
+msgid "Speed"
+msgstr "Deslocamento"
+
+#: dnd/editorial.py:140
+msgid "Order"
+msgstr "Ordem"
+
+#: dnd/editorial.py:141
+msgid "Hit dice"
+msgstr "Dados de vida"
+
+#: dnd/editorial.py:141
+msgid "Initiative"
+msgstr "Iniciativa"
+
+#: dnd/editorial.py:142
+msgid "Armor class"
+msgstr "Classe de armadura"
+
+#: dnd/editorial.py:142
+msgid "Touch armor class"
+msgstr "Classe de armadura de toque"
+
+#: dnd/editorial.py:143
+msgid "Flat-footed armor class"
+msgstr "Classe de armadura surpreso"
+
+#: dnd/editorial.py:144
+msgid "Base attack"
+msgstr "Ataque base"
+
+#: dnd/editorial.py:144
+msgid "Grapple"
+msgstr "Agarrar"
+
+#: dnd/editorial.py:145
+msgid "Attack"
+msgstr "Ataque"
+
+#: dnd/editorial.py:145
+msgid "Full attack"
+msgstr "Ataque total"
+
+#: dnd/editorial.py:146
+msgid "Space"
+msgstr "Espaço"
+
+#: dnd/editorial.py:146
+msgid "Reach"
+msgstr "Alcance"
+
+#: dnd/editorial.py:147
+msgid "Special attacks"
+msgstr "Ataques especiais"
+
+#: dnd/editorial.py:147
+msgid "Special qualities"
+msgstr "Qualidades especiais"
+
+#: dnd/editorial.py:148
+msgid "Fortitude save"
+msgstr "Teste de Fortitude"
+
+#: dnd/editorial.py:148
+msgid "Fortitude details"
+msgstr "Detalhes de Fortitude"
+
+#: dnd/editorial.py:149
+msgid "Reflex save"
+msgstr "Teste de Reflexos"
+
+#: dnd/editorial.py:149
+msgid "Reflex details"
+msgstr "Detalhes de Reflexos"
+
+#: dnd/editorial.py:150
+msgid "Will save"
+msgstr "Teste de Vontade"
+
+#: dnd/editorial.py:150
+msgid "Will details"
+msgstr "Detalhes de Vontade"
+
+#: dnd/editorial.py:151
+msgid "Strength"
+msgstr "Força"
+
+#: dnd/editorial.py:151
+msgid "Dexterity"
+msgstr "Destreza"
+
+#: dnd/editorial.py:151
+msgid "Constitution"
+msgstr "Constituição"
+
+#: dnd/editorial.py:152
+msgid "Intelligence"
+msgstr "Inteligência"
+
+#: dnd/editorial.py:152
+msgid "Wisdom"
+msgstr "Sabedoria"
+
+#: dnd/editorial.py:152
+msgid "Charisma"
+msgstr "Carisma"
+
+#: dnd/editorial.py:153
+msgid "Environment"
+msgstr "Ambiente"
+
+#: dnd/editorial.py:153
+msgid "Organization"
+msgstr "Organização"
+
+#: dnd/editorial.py:154
+msgid "Challenge rating"
+msgstr "Nível de desafio"
+
+#: dnd/editorial.py:154
+msgid "Treasure"
+msgstr "Tesouro"
+
+#: dnd/editorial.py:155 templates/dnd/mobile/monsters/monster_detail.html:139
+#: templates/dnd/mobile/races/race_detail.html:139
+#: templates/dnd/monsters/monster_detail.html:148
+#: templates/dnd/races/race_detail.html:168
+msgid "Combat"
+msgstr "Combate"
+
+#: dnd/editorial.py:155
+msgid "Racial traits"
+msgstr "Traços raciais"
+
+#: dnd/editorial.py:156
+msgid "Natural armor"
+msgstr "Armadura natural"
+
+#: dnd/editorial.py:157
+msgid "Verbal component"
+msgstr "Componente verbal"
+
+#: dnd/editorial.py:157
+msgid "Somatic component"
+msgstr "Componente somático"
+
+#: dnd/editorial.py:158
+msgid "Material component"
+msgstr "Componente material"
+
+#: dnd/editorial.py:159
+msgid "Arcane focus component"
+msgstr "Componente de foco arcano"
+
+#: dnd/editorial.py:160
+msgid "Divine focus component"
+msgstr "Componente de foco divino"
+
+#: dnd/editorial.py:161
+msgid "XP component"
+msgstr "Componente de XP"
+
+#: dnd/editorial.py:161
+msgid "Metabreath component"
+msgstr "Componente de metasopro"
+
+#: dnd/editorial.py:162
+msgid "Truename component"
+msgstr "Componente de nome verdadeiro"
+
+#: dnd/editorial.py:163
+msgid "Other components"
+msgstr "Outros componentes"
+
+#: dnd/editorial.py:163
+msgid "Casting time"
+msgstr "Tempo de execução"
+
+#: dnd/editorial.py:164 templates/dnd/spells/spell_table.html:15
+msgid "Range"
+msgstr "Alcance"
+
+#: dnd/editorial.py:164
+msgid "Target"
+msgstr "Alvo"
+
+#: dnd/editorial.py:164 templates/dnd/spells/spell_table.html:13
+msgid "Effect"
+msgstr "Efeito"
+
+#: dnd/editorial.py:165
+msgid "Area"
+msgstr "Área"
+
+#: dnd/editorial.py:165 templates/dnd/spells/spell_table.html:14
+msgid "Duration"
+msgstr "Duração"
+
+#: dnd/editorial.py:166
+msgid "Saving throw"
+msgstr "Teste de resistência"
+
+#: dnd/editorial.py:166
+msgid "Spell resistance"
+msgstr "Resistência à magia"
+
+#: dnd/editorial.py:167
+msgid "Corrupt component"
+msgstr "Componente corrupto"
+
+#: dnd/editorial.py:167
+msgid "Corrupt level"
+msgstr "Nível corrupto"
+
+#: dnd/editorial.py:170
+msgid "All additional mechanics"
+msgstr "Todas as regras adicionais"
+
+#: dnd/editorial.py:262 templates/admin/editorial/propose.html:6
+#: templates/admin/editorial/review.html:7
+msgid "Original"
+msgstr "Original"
+
+#: dnd/editorial_views.py:38
+msgid "Official D&D 3.5 source, page and editorial notes"
+msgstr "Fonte oficial de D&D 3.5, página e notas editoriais"
+
+#: dnd/editorial_views.py:43 templates/admin/editorial/dashboard.html:8
+msgid "Email"
+msgstr "E-mail"
+
+#: dnd/editorial_views.py:45 templates/admin/editorial/dashboard.html:15
+msgid "Catalog resources"
+msgstr "Recursos do catálogo"
+
+#: dnd/editorial_views.py:49
+msgid "Permissions"
+msgstr "Permissões"
+
+#: dnd/editorial_views.py:50
+msgid "Add records"
+msgstr "Adicionar registros"
+
+#: dnd/editorial_views.py:50
+msgid "Correct records"
+msgstr "Corrigir registros"
+
+#: dnd/editorial_views.py:51
+msgid "Translate records"
+msgstr "Traduzir registros"
+
+#: dnd/editorial_views.py:51
+msgid "Propose removals"
+msgstr "Propor remoções"
+
+#: dnd/editorial_views.py:58
+msgid "Multiple Django accounts use this email. Resolve them before inviting."
+msgstr ""
+"Mais de uma conta usa este e-mail. Resolva a duplicidade antes de convidar."
+
+#: dnd/editorial_views.py:62
+msgid "This email already has an active or unrelated Django account."
+msgstr ""
+"Este e-mail já pertence a uma conta ativa ou não vinculada a convites "
+"editoriais."
+
+#: dnd/editorial_views.py:67
+msgid "Invitation code"
+msgstr "Código do convite"
+
+#: dnd/editorial_views.py:93 templates/admin/editorial/catalog.html:4
+#: templates/admin/editorial/dashboard.html:4
+#: templates/admin/editorial/invite.html:4
+#: templates/admin/editorial/review.html:4
+msgid "Editorial workspace"
+msgstr "Área editorial"
+
+#: templates/admin/base_site.html
+msgid "Account and language"
+msgstr "Conta e idioma"
+
+#: templates/admin/base_site.html
+msgid "Sign out / switch account"
+msgstr "Sair / trocar de conta"
+
+#: templates/admin/index.html
+msgid "Catalog workspace"
+msgstr "Painel do catálogo"
+
+#: templates/admin/index.html
+msgid "Keep the library accurate, review sourcebooks and manage the content your community explores."
+msgstr "Mantenha a biblioteca correta, revise os livros e organize o conteúdo da comunidade."
+
+#: templates/admin/index.html
+msgid "Edit the catalog"
+msgstr "Editar o catálogo"
+
+#: templates/admin/index.html
+msgid "Browse"
+msgstr "Consultar"
+
+#: templates/admin/index.html
+msgid "Manage"
+msgstr "Gerenciar"
+
+#: dnd/admin.py
+#, python-format
+msgid "Manage %(model)s"
+msgstr "Gerenciar %(model)s"
+
+#: dnd/admin.py
+#, python-format
+msgid "Add record — %(model)s"
+msgstr "Adicionar registro — %(model)s"
+
+#: dnd/admin.py
+#, python-format
+msgid "Edit record — %(model)s"
+msgstr "Editar registro — %(model)s"
+
+#: dnd/admin.py
+msgid "record"
+msgstr "registro"
+
+#: templates/admin/dnd/change_list.html templates/admin/dnd/change_form.html
+msgid "Catalog"
+msgstr "Catálogo"
+
+#: templates/admin/dnd/change_form.html
+msgid "New record"
+msgstr "Novo registro"
+
+#: templates/admin/pagination.html
+msgid "records"
+msgstr "registros"
+
+#: dnd/templatetags/admin_labels.py
+msgid "Access attempts"
+msgstr "Tentativas de acesso"
+
+#: dnd/templatetags/admin_labels.py
+msgid "Access failures"
+msgstr "Falhas de acesso"
+
+#: dnd/templatetags/admin_labels.py
+msgid "Access logs"
+msgstr "Registros de acesso"
+
+#: dnd/admin.py
+msgid "Textile formatting is supported."
+msgstr "Este campo aceita formatação Textile."
+
+#: templates/admin/change_list_object_tools.html
+#, python-format
+msgid "Add record — %(name)s"
+msgstr "Adicionar registro — %(name)s"
+
+#: templates/admin/index.html
+msgid "All content and settings"
+msgstr "Todo o conteúdo e configurações"
+
+#: templates/admin/index.html
+msgid "Find supporting rules, publication tools, accounts and security records."
+msgstr "Encontre regras complementares, ferramentas de publicação, contas e registros de segurança."
+
+#: templates/admin/index.html templates/admin/app_list.html
+msgid "You don’t have permission to view or edit anything."
+msgstr "Você não tem permissão para consultar ou editar registros."
+
+#: dnd/templatetags/admin_labels.py
+msgid "News entries"
+msgstr "Notícias"
+
+#: dnd/templatetags/admin_labels.py
+msgid "Static pages"
+msgstr "Páginas estáticas"
+
+#: dnd/templatetags/admin_labels.py
+msgid "Editorial grants"
+msgstr "Permissões editoriais"
+
+#: dnd/editorial_import.py
+msgid "JSON records must declare resource. Download the current example for this importer."
+msgstr "Cada registro JSON deve declarar resource. Baixe o exemplo atual deste importador."
+
+#: dnd/editorial_import.py
+#, python-format
+msgid "This file declares %(actual)s, but this form imports %(expected)s. Use the correct importer."
+msgstr "Este arquivo declara %(actual)s, mas este formulário importa %(expected)s. Use o importador correto."
+
+#: templates/admin/editorial/import.html
+msgid "Each JSON record must declare the resource shown in the downloaded example. Files for another catalog type are rejected."
+msgstr "Cada registro JSON deve declarar o recurso mostrado no exemplo para download. Arquivos de outro tipo de catálogo são recusados."
+
+#: dnd/editorial_views.py:149
+msgid ""
+"The invitation could not be sent. Please try again; no account was changed."
+msgstr ""
+"Não foi possível enviar o convite. Tente novamente; nenhuma conta foi "
+"alterada."
+
+#: dnd/editorial_views.py:151
+msgid ""
+"Invitation emailed. The collaborator must complete Cloudflare MFA and "
+"activation."
+msgstr ""
+"Convite enviado por e-mail. O colaborador precisa concluir o MFA do "
+"Cloudflare e ativar a conta."
+
+#: dnd/editorial_views.py:154 templates/admin/editorial/dashboard.html:7
+#: templates/admin/editorial/invite.html:5
+msgid "Invite collaborator"
+msgstr "Convidar colaborador"
+
+#: dnd/editorial_views.py:162
+msgid "Cloudflare Access sign-in required."
+msgstr "É necessário entrar pelo Cloudflare Access."
+
+#: dnd/editorial_views.py:168
+msgid "No pending invitation for this Access identity."
+msgstr "Não há convite pendente para esta identidade do Cloudflare Access."
+
+#: dnd/editorial_views.py:175
+msgid "Code invalid or expired."
+msgstr "Código inválido ou expirado."
+
+#: dnd/editorial_views.py:182
+msgid "Invitation no longer available."
+msgstr "Este convite não está mais disponível."
+
+#: dnd/editorial_views.py:190
+msgid "Account activated. Your Cloudflare identity now signs you in."
+msgstr "Conta ativada. Sua identidade do Cloudflare agora permite entrar."
+
+#: dnd/editorial_views.py:193 templates/admin/editorial/activate.html:4
+msgid "Activate editorial access"
+msgstr "Ativar acesso editorial"
+
+#: dnd/editorial_views.py:212
+msgid ""
+"Django access revoked immediately. Synchronize the Access group as well."
+msgstr ""
+"Acesso ao Django revogado imediatamente. Sincronize também o grupo do "
+"Cloudflare Access."
+
+#: dnd/editorial_views.py:227 dnd/editorial_views.py:283
+msgid "Select a catalog type from the editorial workspace."
+msgstr "Selecione um tipo de catálogo na área editorial."
+
+#: dnd/editorial_views.py:298
+msgid "The selected catalog type changed. Reload the form."
+msgstr "O tipo de catálogo selecionado mudou. Recarregue o formulário."
+
+#: dnd/editorial_views.py:323
+msgid ""
+"Proposal saved, but the email alert could not be sent. The pending queue "
+"still shows it."
+msgstr ""
+"Proposta salva, mas o aviso por e-mail falhou. Ela continua na fila de "
+"revisão."
+
+#: dnd/editorial_views.py:325
+msgid "Proposal submitted for Ronassic’s review."
+msgstr "Proposta enviada para revisão de Ronassic."
+
+#: dnd/editorial_views.py:328
+msgid "Propose addition"
+msgstr "Propor inclusão"
+
+#: dnd/editorial_views.py:328 templates/admin/editorial/catalog.html:9
+msgid "Propose correction"
+msgstr "Propor correção"
+
+#: dnd/editorial_views.py:329
+msgid "Propose translation"
+msgstr "Propor tradução"
+
+#: dnd/editorial_views.py:329 templates/admin/editorial/catalog.html:9
+msgid "Propose removal"
+msgstr "Propor remoção"
+
+#: dnd/editorial_views.py:343
+msgid "Review proposal"
+msgstr "Revisar proposta"
+
+#: dnd/editorial_views.py:363
+msgid "Proposal approved and published."
+msgstr "Proposta aprovada e publicada."
+
+#: dnd/editorial_views.py:368
+msgid "This proposal has already been reviewed."
+msgstr "Esta proposta já foi revisada."
+
+#: dnd/editorial_views.py:375
+msgid "Proposal rejected."
+msgstr "Proposta rejeitada."
+
+#: dnd/filters.py:115 dnd/spells/filtering.py:21
+#: templates/dnd/spells/spell_table.html:10
+msgid "Spell name"
+msgstr "Nome da magia"
+
+#: dnd/filters.py:141 dnd/spells/filtering.py:27
+msgid "Sub-school"
+msgstr "Subescola"
+
+#: dnd/filters.py:144
+msgid "Descriptor"
+msgstr "Descritor"
+
+#: dnd/filters.py:171
+msgid "Level for class"
+msgstr "Nível por classe"
+
+#: dnd/filters.py:182
+msgid "Level for domain"
+msgstr "Nível por domínio"
+
+#: dnd/filters.py:213
+msgid "Item name"
+msgstr "Nome do item"
+
+#: dnd/filters.py:223
+msgid "Item Type"
+msgstr "Tipo de item"
+
+#: dnd/filters.py:226
+msgid "Body Slot"
+msgstr "Espaço no corpo"
+
+#: dnd/filters.py:229
+msgid "Price bonus"
+msgstr "Bônus no preço"
+
+#: dnd/filters.py:232
+msgid "Price in GP (range)"
+msgstr "Preço em PO (intervalo)"
+
+#: dnd/filters.py:248 templates/dnd/languages/language_table.html:7
+msgid "Language name"
+msgstr "Nome do idioma"
+
+#: dnd/filters.py:258
+#: templates/dnd/character_classes/character_class_list.html:27
+#: templates/dnd/character_classes/character_classes_in_rulebook.html:20
+#: templates/dnd/mobile/character_classes/character_class_list.html:19
+#: templates/dnd/mobile/character_classes/character_classes_in_rulebook.html:14
+msgid "Class name"
+msgstr "Nome da classe"
+
+#: dnd/filters.py:269
+msgid "Required Base Attack (range)"
+msgstr "Ataque base exigido (intervalo)"
+
+#: dnd/filters.py:272
+msgid "Skill points/level (range)"
+msgstr "Pontos de perícia por nível (intervalo)"
+
+#: dnd/filters.py:275
+msgid "Class feature"
+msgstr "Característica de classe"
+
+#: dnd/filters.py:279
+msgid "Hit die (range)"
+msgstr "Dado de vida (intervalo)"
+
+#: dnd/filters.py:339
+msgid "Title contains"
+msgstr "Título contém"
+
+#: dnd/filters.py:342 dnd/spells/filtering.py:44
+msgid "Description contains"
+msgstr "Descrição contém"
+
+#: dnd/filters.py:348
+msgid "Type of book"
+msgstr "Tipo de livro"
+
+#: dnd/filters.py:351
+msgid "Publication year"
+msgstr "Ano de publicação"
+
+#: dnd/filters.py:355
+msgid "Includes"
+msgstr "Inclui"
+
+#: dnd/filters.py:356
+msgid "All content"
+msgstr "Todo o conteúdo"
+
+#: dnd/filters.py:372 templates/dnd/feats/feat_table.html:7
+#: templates/dnd/mobile/feats/feat_table.html:6
+#: templates/dnd/mobile/skills/skill_detail.html:33
+#: templates/dnd/skills/skill_detail.html:54
+msgid "Feat name"
+msgstr "Nome do talento"
+
+#: dnd/filters.py:376
+msgid "Feat category"
+msgstr "Categoria de talento"
+
+#: dnd/filters.py:411
+msgid "Domain name"
+msgstr "Nome do domínio"
+
+#: dnd/filters.py:421
+msgid "Descriptor name"
+msgstr "Nome do descritor"
+
+#: dnd/filters.py:475 templates/dnd/monsters/monster_table.html:7
+msgid "Monster name"
+msgstr "Nome do monstro"
+
+#: dnd/filters.py:493 templates/dnd/races/race_table.html:7
+msgid "Race name"
+msgstr "Nome da raça"
+
+#: dnd/filters.py:517 templates/dnd/races/race_type_table.html:9
+msgid "Race type name"
+msgstr "Nome do tipo de raça"
+
+#: dnd/filters.py:520
+msgid "Hit Die Size"
+msgstr "Tamanho do dado de vida"
+
+#: dnd/filters.py:524
+msgid "Base Attack Type"
+msgstr "Tipo de ataque base"
+
+#: dnd/filters.py:527
+msgid "Fort Save Type"
+msgstr "Tipo de resistência de Fortitude"
+
+#: dnd/filters.py:530
+msgid "Reflex Save Type"
+msgstr "Tipo de resistência de Reflexos"
+
+#: dnd/filters.py:533
+msgid "Will Save Type"
+msgstr "Tipo de resistência de Vontade"
+
+#: dnd/models.py:56
+msgid "Core rulebook"
+msgstr "Livro básico"
+
+#: dnd/models.py:57
+msgid "Campaign setting"
+msgstr "Cenário de campanha"
+
+#: dnd/models.py:58
+msgid "Setting guide"
+msgstr "Guia de cenário"
+
+#: dnd/models.py:59
+msgid "Rules sourcebook"
+msgstr "Suplemento de regras"
+
+#: dnd/models.py:60
+msgid "Adventure"
+msgstr "Aventura"
+
+#: dnd/models.py:61
+msgid "Magazine or web article"
+msgstr "Revista ou artigo web"
+
+#: dnd/models.py:2511
+msgid "Create"
+msgstr "Criar"
+
+#: dnd/models.py:2511
+msgid "Correct"
+msgstr "Corrigir"
+
+#: dnd/models.py:2512
+msgid "Translate"
+msgstr "Traduzir"
+
+#: dnd/models.py:2512
+msgid "Remove"
+msgstr "Remover"
+
+#: dnd/models.py:2518 dnd/models.py:2552
+msgid "Pending"
+msgstr "Pendente"
+
+#: dnd/models.py:2518
+msgid "Approved"
+msgstr "Aprovada"
+
+#: dnd/models.py:2519
+msgid "Rejected"
+msgstr "Rejeitada"
+
+#: dnd/models.py:2552
+msgid "Active"
+msgstr "Ativo"
+
+#: dnd/models.py:2552
+msgid "Revoked"
+msgstr "Revogado"
+
+#: dnd/monsters/views.py:16 templates/dnd/races/race_type_detail.html:11
+#: templates/dnd/races/race_type_index.html:10
+msgid "Types"
+msgstr "Tipos"
+
+#: dnd/monsters/views.py:34
+msgid "type"
+msgstr "tipo"
+
+#: dnd/monsters/views.py:44
+msgid "subtype"
+msgstr "subtipo"
+
+#: dnd/navigation.py:9 templates/dnd/rulebooks/rulebook_list.html:18
+msgid "All rulebooks"
+msgstr "Todos os livros"
+
+#: dnd/navigation.py:10 dnd/search.py:42
+#: templates/dnd/rules/condition_detail.html:5
+#: templates/dnd/rules/condition_list.html:4
+#: templates/dnd/rules/condition_list.html:5
+#: templates/dnd/rules/condition_list.html:7
+msgid "Conditions"
+msgstr "Condições"
+
+#: dnd/navigation.py:13
+msgid "Alignment and description"
+msgstr "Tendência e descrição"
+
+#: dnd/navigation.py:12
+msgid "Character Options"
+msgstr "Opções de personagem"
+
+#: dnd/navigation.py:13
+msgid "Traits"
+msgstr "Traços"
+
+#: dnd/navigation.py:13
+msgid "Flaws"
+msgstr "Defeitos"
+
+#: dnd/navigation.py:13
+msgid "Skill tricks"
+msgstr "Truques de perícia"
+
+#: dnd/navigation.py:14 templates/dnd/skills/skills_list_by_rulebook.html:7
+msgid "Skills by rulebook"
+msgstr "Perícias por livro"
+
+#: dnd/navigation.py:16 templates/dnd/spells/spell_list_by_rulebook.html:17
+msgid "Spells by rulebook"
+msgstr "Magias por livro"
+
+#: dnd/navigation.py:18
+msgid "Shadow casting"
+msgstr "Magia das sombras"
+
+#: dnd/navigation.py:19
+msgid "Psionics"
+msgstr "Psiquismo"
+
+#: dnd/navigation.py:20
+msgid "Maneuvers"
+msgstr "Manobras"
+
+#: dnd/navigation.py:22 templates/dnd/races/race_list_by_rulebook.html:17
+msgid "Races by rulebook"
+msgstr "Raças por livro"
+
+#: dnd/navigation.py:23 templates/dnd/monsters/monster_list_by_rulebook.html:17
+msgid "Monsters by rulebook"
+msgstr "Monstros por livro"
+
+#: dnd/navigation.py:25
+msgid "Templates"
+msgstr "Modelos de criaturas"
+
+#: dnd/navigation.py:26
+msgid "Magical items"
+msgstr "Itens mágicos"
+
+#: dnd/navigation.py:27 templates/dnd/items/item_list_by_rulebook.html:17
+msgid "Items by rulebook"
+msgstr "Itens por livro"
+
+#: dnd/navigation.py:28
+msgid "Mundane / alchemical"
+msgstr "Mundanos e alquímicos"
+
+#: dnd/navigation.py:29
+msgid "Contacts"
+msgstr "Contatos"
+
+#: dnd/navigation.py:29
+msgid "News"
+msgstr "Notícias"
+
+#: dnd/navigation.py:29
+msgid "Contact us"
+msgstr "Fale conosco"
+
+#: dnd/navigation.py:30 templates/dnd/layout.html:68
+msgid "Help"
+msgstr "Ajuda"
+
+#: dnd/navigation.py:31
+msgid "Maintainer"
+msgstr "Responsável"
+
+#: dnd/navigation.py:31
+msgid "Android"
+msgstr "Android"
+
+#: dnd/navigation.py:31
+msgid "My D&D"
+msgstr "Meu D&D"
+
+#: dnd/search.py:44
+msgid "Spell sub-schools"
+msgstr "Subescolas de magia"
+
+#: dnd/spells/filtering.py:17
+msgid "Yes"
+msgstr "Sim"
+
+#: dnd/spells/filtering.py:17
+msgid "No"
+msgstr "Não"
+
+#: dnd/spells/filtering.py:24 dnd/spells/filtering.py:53
+msgid "Class level"
+msgstr "Nível de classe"
+
+#: dnd/spells/filtering.py:24 dnd/spells/filtering.py:40
+#: dnd/spells/filtering.py:67 dnd/spells/filtering.py:73
+#: dnd/spells/filtering.py:76 dnd/spells/filtering.py:79
+msgid "Not specified"
+msgstr "Não informado"
+
+#: dnd/spells/filtering.py:30
+msgid "Casting time contains"
+msgstr "Tempo de execução contém"
+
+#: dnd/spells/filtering.py:31
+msgid "Casting time not specified"
+msgstr "Tempo de execução não informado"
+
+#: dnd/spells/filtering.py:34
+msgid "Edition / setting"
+msgstr "Edição / cenário"
+
+#: dnd/spells/filtering.py:35
+msgid "Ruleset"
+msgstr "Sistema de regras"
+
+#: dnd/spells/filtering.py:37
+msgid "Core"
+msgstr "Básico"
+
+#: dnd/spells/filtering.py:37
+msgid "Other"
+msgstr "Outro"
+
+#: dnd/spells/filtering.py:40
+msgid "Domain level"
+msgstr "Nível do domínio"
+
+#: dnd/spells/filtering.py:42
+msgid "Range contains"
+msgstr "Alcance contém"
+
+#: dnd/spells/filtering.py:43
+msgid "Duration contains"
+msgstr "Duração contém"
+
+#: dnd/spells/filtering.py:45 templates/dnd/spells/spell_detail.html:56
+msgid "Verbal"
+msgstr "Verbal"
+
+#: dnd/spells/filtering.py:46 templates/dnd/spells/spell_detail.html:57
+msgid "Somatic"
+msgstr "Somático"
+
+#: dnd/spells/filtering.py:47 templates/dnd/spells/spell_detail.html:58
+msgid "Material"
+msgstr "Material"
+
+#: dnd/spells/filtering.py:48
+msgid "Arcane focus"
+msgstr "Foco arcano"
+
+#: dnd/spells/filtering.py:49
+msgid "Divine focus"
+msgstr "Foco divino"
+
+#: dnd/spells/filtering.py:50
+msgid "XP"
+msgstr "XP"
+
+#: dnd/spells/filtering.py:51
+msgid "Sort by"
+msgstr "Ordenar por"
+
+#: dnd/spells/filtering.py:52
+msgid "Name A–Z"
+msgstr "Nome A–Z"
+
+#: dnd/spells/filtering.py:52
+msgid "Name Z–A"
+msgstr "Nome Z–A"
+
+#: dnd/spells/filtering.py:93
+msgid "Verified"
+msgstr "Verificado"
+
+#: dnd/templatetags/catalog_i18n.py:40
+#: templates/dnd/creature_templates/detail.html:7
+#: templates/dnd/feats/feat_detail.html:17
+#: templates/dnd/monsters/monster_detail.html:20 templates/dnd/search.html:22
+#: templates/dnd/spells/spell_detail.html:27
+#: templates/dnd/supplemental/detail.html:7
+msgid "Original EN"
+msgstr "Original em inglês"
+
+#: dnd/templatetags/catalog_i18n.py:58 templates/dnd/layout.html:49
+msgid "This record is still available only in its original English version."
+msgstr ""
+"Este registro ainda está disponível apenas na versão original em inglês."
+
+#: templates/admin/base_site.html:6 templates/admin/base_site.html:9
+msgid "Administration"
+msgstr "Administração"
+
+#: templates/admin/base_site.html:12
+msgid "Editorial queue"
+msgstr "Fila editorial"
+
+#: templates/admin/base_site.html:12
+msgid "Interface language"
+msgstr "Idioma da interface"
+
+#: templates/admin/editorial/activate.html:5
+msgid "Cloudflare Access identity"
+msgstr "Identidade do Cloudflare Access"
+
+#: templates/admin/editorial/activate.html:6
+msgid "This invitation has expired. Ask the project owner to resend it."
+msgstr "Este convite expirou. Peça ao responsável pelo projeto que o reenvie."
+
+#: templates/admin/editorial/activate.html:7
+msgid ""
+"Enter the one-time code sent by D&D Tools to this email. The Cloudflare "
+"login code is separate. Future visits use your Cloudflare identity and MFA."
+msgstr ""
+"Digite o código de uso único enviado pelo D&D Tools para este e-mail. O "
+"código de login do Cloudflare é diferente. Nas próximas visitas, use sua "
+"identidade do Cloudflare e o autenticador."
+
+#: templates/admin/editorial/activate.html:8
+msgid "Activate account"
+msgstr "Ativar conta"
+
+#: templates/admin/editorial/catalog.html:6
+msgid "Propose new"
+msgstr "Propor novo registro:"
+
+#: templates/admin/editorial/catalog.html:7
+msgid "Find by name or ID"
+msgstr "Buscar por nome ou ID"
+
+#: templates/admin/editorial/catalog.html:7
+msgid "Find"
+msgstr "Buscar"
+
+#: templates/admin/editorial/catalog.html:8
+msgid "Current record"
+msgstr "Registro atual"
+
+#: templates/admin/editorial/catalog.html:8
+msgid "Actions"
+msgstr "Ações"
+
+#: templates/admin/editorial/catalog.html:9
+msgid "Propose PT-BR translation"
+msgstr "Propor tradução para PT-BR"
+
+#: templates/admin/editorial/catalog.html:10
+msgid "No matching records."
+msgstr "Nenhum registro encontrado."
+
+#: templates/admin/editorial/catalog.html:12
+#: templates/dnd/creature_templates/index.html:12 templates/dnd/search.html:26
+#: templates/dnd/supplemental/index.html:14
+msgid "Previous"
+msgstr "Anterior"
+
+#: templates/admin/editorial/catalog.html:13 templates/dnd/search.html:27
+#, python-format
+msgid "Page %(number)s of %(total)s"
+msgstr "Página %(number)s de %(total)s"
+
+#: templates/admin/editorial/catalog.html:14
+#: templates/dnd/creature_templates/index.html:13 templates/dnd/search.html:28
+#: templates/dnd/supplemental/index.html:16
+msgid "Next"
+msgstr "Próxima"
+
+#: templates/admin/editorial/dashboard.html:5
+msgid ""
+"Submit catalog additions, corrections, removals and complete PT-BR "
+"translations. All submissions wait for Ronassic's review."
+msgstr ""
+"Envie inclusões, correções, remoções e traduções completas para PT-BR. Todas "
+"as propostas aguardam revisão de Ronassic."
+
+#: templates/admin/editorial/dashboard.html:6
+#, python-format
+msgid "Pending collaborations: %(pending_count)s"
+msgstr "Colaborações pendentes: %(pending_count)s"
+
+#: templates/admin/editorial/dashboard.html:7
+msgid "Collaborators"
+msgstr "Colaboradores"
+
+#: templates/admin/editorial/dashboard.html:7
+msgid "Manage resource grants"
+msgstr "Gerenciar permissões por recurso"
+
+#: templates/admin/editorial/dashboard.html:8
+msgid "Access state"
+msgstr "Situação do acesso"
+
+#: templates/admin/editorial/dashboard.html:9
+msgid "Revoke access"
+msgstr "Revogar acesso"
+
+#: templates/admin/editorial/dashboard.html:9
+msgid "No collaborators invited yet."
+msgstr "Nenhum colaborador convidado ainda."
+
+#: templates/admin/editorial/dashboard.html:10
+msgid "Proposals"
+msgstr "Propostas"
+
+#: templates/admin/editorial/dashboard.html:11
+#: templates/admin/editorial/review.html:6
+msgid "Submitted"
+msgstr "Enviada em"
+
+#: templates/admin/editorial/dashboard.html:11
+#: templates/admin/editorial/review.html:6
+msgid "Author"
+msgstr "Autor"
+
+#: templates/admin/editorial/dashboard.html:11
+msgid "Resource"
+msgstr "Recurso"
+
+#: templates/admin/editorial/dashboard.html:11
+#: templates/admin/editorial/review.html:6
+msgid "Status"
+msgstr "Situação"
+
+#: templates/admin/editorial/dashboard.html:13
+msgid "No proposals yet."
+msgstr "Nenhuma proposta ainda."
+
+#: templates/admin/editorial/dashboard.html:17
+msgid "Additional D&D 3.5 mechanics"
+msgstr "Regras adicionais de D&D 3.5"
+
+#: templates/admin/editorial/invite.html:6
+msgid ""
+"Choose exactly which catalog resources and proposal actions this person may "
+"use. An activation code will be emailed; they cannot publish directly. "
+"Inviting a pending or revoked account again replaces its code and grants."
+msgstr ""
+"Escolha os tipos de registro e as ações permitidas. A pessoa receberá um "
+"código de ativação por e-mail e não poderá publicar diretamente. Um novo "
+"convite substitui o código e as permissões de uma conta pendente ou revogada."
+
+#: templates/admin/editorial/invite.html:7
+msgid "Create invitation"
+msgstr "Criar convite"
+
+#: templates/admin/editorial/propose.html:7
+msgid ""
+"The record will stay public until Ronassic approves removal. Records with "
+"dependent catalog links cannot be removed until those links are resolved."
+msgstr ""
+"O registro continuará público até Ronassic aprovar a remoção. Vínculos com "
+"outros registros precisam ser resolvidos antes da exclusão."
+
+#: templates/admin/editorial/propose.html:7
+msgid ""
+"Changes will appear in the public catalog only after Ronassic approves them."
+msgstr ""
+"As alterações só aparecerão no catálogo público após aprovação de Ronassic."
+
+#: templates/admin/editorial/propose.html:11
+msgid "Submit for review"
+msgstr "Enviar para revisão"
+
+#: templates/admin/editorial/review.html:5
+msgid "Review"
+msgstr "Revisar"
+
+#: templates/admin/editorial/review.html:8
+msgid "Source and editorial notes"
+msgstr "Fonte e notas editoriais"
+
+#: templates/admin/editorial/review.html:9
+msgid ""
+"This approval removes the record from the public catalog. Dependent catalog "
+"links will block removal."
+msgstr ""
+"A aprovação remove o registro do catálogo público. Vínculos dependentes "
+"impedem a remoção."
+
+#: templates/admin/editorial/review.html:9
+msgid "Proposed values"
+msgstr "Valores propostos"
+
+#: templates/admin/editorial/review.html:9
+msgid "Field"
+msgstr "Campo"
+
+#: templates/admin/editorial/review.html:9
+msgid "Value"
+msgstr "Valor"
+
+#: templates/admin/editorial/review.html:13
+msgid "Review note"
+msgstr "Nota de revisão"
+
+#: templates/admin/editorial/review.html:14
+msgid "Approve and remove"
+msgstr "Aprovar e remover"
+
+#: templates/admin/editorial/review.html:14
+msgid "Approve and publish"
+msgstr "Aprovar e publicar"
+
+#: templates/admin/editorial/review.html:15
+msgid "Reject"
+msgstr "Rejeitar"
+
+#: templates/admin/editorial/review.html:15
+msgid "Reviewed by"
+msgstr "Revisado por"
+
+#: templates/admin/login.html:4
+msgid "Error:"
+msgstr "Erro:"
+
+#: templates/admin/login.html:15
+msgid "Catalog administration"
+msgstr "Administração do catálogo"
+
+#: templates/admin/login.html:16
+msgid "Sign in with your editor account to manage D&D Tools content."
+msgstr "Entre com sua conta editorial para gerenciar o conteúdo do D&D Tools."
+
+#: templates/admin/login.html:18
+msgid "Please correct the errors below."
+msgstr "Corrija os erros abaixo."
+
+#: templates/admin/login.html:22
+msgid ""
+"This account does not have access to the administration. Sign in with a "
+"staff account."
+msgstr ""
+"Esta conta não tem acesso à administração. Entre com uma conta autorizada."
+
+#: templates/admin/login.html:27
+msgid "Log in"
+msgstr "Entrar"
+
+#: templates/admin/login.html:29
+msgid ""
+"Too many attempts? Wait 15 minutes before trying again. Administrators can "
+"reset the lockout from the server."
+msgstr ""
+"Tentativas demais? Aguarde 15 minutos antes de tentar novamente. "
+"Administradores podem redefinir o bloqueio no servidor."
+
+#: templates/admin/login.html:30
+msgid "Back to the catalog"
+msgstr "Voltar ao catálogo"
+
+#: templates/404.html
+msgid "Error 404"
+msgstr "Erro 404"
+
+#: templates/404.html
+msgid "Page not found"
+msgstr "Página não encontrada"
+
+#: templates/404.html
+msgid "Check the address or return to the catalog to find what you were looking for."
+msgstr "Confira o endereço ou volte ao catálogo para encontrar o que procurava."
+
+#: templates/admin/editorial/dashboard.html
+msgid "Choose a resource to open its records, submit a proposal or import a file. Proposals go through review before publication."
+msgstr "Escolha um recurso para ver os registros, enviar uma proposta ou importar um arquivo. As propostas passam por revisão antes da publicação."
+
+#: templates/admin/editorial/catalog.html templates/admin/editorial/dashboard.html
+msgid "Propose an addition"
+msgstr "Propor inclusão"
+
+#: templates/admin/editorial/dashboard.html
+msgid "View records"
+msgstr "Ver registros"
+
+#: templates/admin/editorial/dashboard.html
+msgid "No catalog permissions assigned. Contact the project maintainer to request access."
+msgstr "Você ainda não tem permissões no catálogo. Fale com o responsável pelo projeto para solicitar acesso."
+
+#: templates/dnd/character_classes/character_class_detail.html:21
+#: templates/dnd/deities/deity_detail.html:15
+#: templates/dnd/feats/feat_category_detail.html:14
+#: templates/dnd/feats/feat_detail.html:13
+#: templates/dnd/items/item_detail.html:15
+#: templates/dnd/languages/language_detail.html:15
+#: templates/dnd/monsters/monster_detail.html:16
+#: templates/dnd/races/race_detail.html:19
+#: templates/dnd/races/race_type_detail.html:15
+#: templates/dnd/rulebooks/edition_detail.html:14
+#: templates/dnd/rulebooks/rulebook_detail.html:30
+#: templates/dnd/rules/rule_detail.html:22
+#: templates/dnd/skills/skill_detail.html:21
+#: templates/dnd/spells/spell_descriptor_detail.html:15
+#: templates/dnd/spells/spell_detail.html:16
+#: templates/dnd/spells/spell_domain_detail.html:22
+#: templates/dnd/spells/spell_school_detail.html:15
+#: templates/dnd/spells/spell_sub_school_detail.html:15
+msgid "EDIT"
+msgstr "EDITAR"
+
+#: templates/dnd/character_classes/character_class_detail.html:23
+#: templates/dnd/skills/skill_detail.html:23
+#: templates/dnd/spells/spell_domain_detail.html:24
+msgid "EDIT VARIANT"
+msgstr "EDITAR VARIANTE"
+
+#: templates/dnd/character_classes/character_class_detail.html:31
+msgid "variant"
+msgstr "variante"
+
+#: templates/dnd/character_classes/character_class_detail.html:46
+#: templates/dnd/feats/feat_detail.html:96
+#: templates/dnd/mobile/character_classes/character_class_detail.html:26
+#: templates/dnd/mobile/feats/feat_detail.html:88
+#: templates/dnd/mobile/races/race_detail.html:149
+#: templates/dnd/mobile/skills/skill_detail.html:19
+#: templates/dnd/mobile/spells/spell_detail.html:93
+#: templates/dnd/mobile/spells/spell_domain_detail.html:49
+#: templates/dnd/races/race_detail.html:178
+#: templates/dnd/skills/skill_detail.html:40
+#: templates/dnd/spells/spell_detail.html:111
+#: templates/dnd/spells/spell_domain_detail.html:70
+msgid "Also appears in"
+msgstr "Também aparece em"
+
+#: templates/dnd/character_classes/character_class_detail.html:54
+msgid "Spells for"
+msgstr "Magias para"
+
+#: templates/dnd/character_classes/character_class_list.html:28
+#: templates/dnd/character_classes/character_classes_in_rulebook.html:21
+#: templates/dnd/mobile/character_classes/character_class_list.html:20
+#: templates/dnd/mobile/character_classes/character_classes_in_rulebook.html:15
+msgid "Prestige"
+msgstr "Prestígio"
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:9
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:9
+msgid "Base Attack Bonus:"
+msgstr "Bônus base de ataque:"
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:13
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:13
+#: templates/dnd/mobile/monsters/monster_detail.html:121
+#: templates/dnd/monsters/monster_detail.html:130
+msgid "Alignment:"
+msgstr "Tendência:"
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:17
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:17
+msgid "Race:"
+msgstr "Raça:"
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:19
+msgid "or"
+msgstr "ou"
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:30
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:30
+#: templates/dnd/mobile/monsters/monster_detail.html:89
+#: templates/dnd/monsters/monster_detail.html:98
+msgid "Skills:"
+msgstr "Perícias:"
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:36
+#: templates/dnd/feats/feat_detail.html:46
+msgid "ranks"
+msgstr "graduações"
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:43
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:43
+#: templates/dnd/mobile/monsters/monster_detail.html:100
+#: templates/dnd/monsters/monster_detail.html:109
+msgid "Feats:"
+msgstr "Talentos:"
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:63
+msgid "Work in progress"
+msgstr "Em desenvolvimento"
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:65
+msgid "This class entry is incomplete."
+msgstr "Esta ficha de classe está incompleta."
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:66
+msgid ""
+"If you have the official source and page number, please report the missing "
+"information."
+msgstr ""
+"Se você tiver a fonte oficial e o número da página, informe o conteúdo "
+"ausente."
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:66
+msgid "Report missing information"
+msgstr "Informar conteúdo ausente"
+
+#: templates/dnd/character_classes/character_class_variant_inner.html:94
+#: templates/dnd/mobile/character_classes/character_class_variant_inner.html:83
+msgid "Class Features"
+msgstr "Características de classe"
+
+#: templates/dnd/character_classes/character_classes_in_rulebook.html:11
+#: templates/dnd/feats/feat_detail.html:9
+#: templates/dnd/feats/feats_in_rulebook.html:11
+#: templates/dnd/items/item_detail.html:11
+#: templates/dnd/items/items_in_rulebook.html:11
+#: templates/dnd/monsters/monster_detail.html:12
+#: templates/dnd/monsters/monsters_in_rulebook.html:11
+#: templates/dnd/races/race_detail.html:15
+#: templates/dnd/races/races_in_rulebook.html:11
+#: templates/dnd/skills/skill_in_rulebook.html:11
+#: templates/dnd/spells/spell_detail.html:11
+#: templates/dnd/spells/spells_in_rulebook.html:11
+msgid "book"
+msgstr "livro"
+
+#: templates/dnd/character_classes/character_classes_in_rulebook.html:16
+msgid "Classes in"
+msgstr "Classes em"
+
+#: templates/dnd/contacts/contact.html:3 templates/dnd/layout.html:68
+msgid "Contact"
+msgstr "Contato"
+
+#: templates/dnd/contacts/contact.html:5
+msgid "Community"
+msgstr "Comunidade"
+
+#: templates/dnd/contacts/contact.html:5
+msgid "Contact the project"
+msgstr "Entre em contato com o projeto"
+
+#: templates/dnd/contacts/contact.html:6
+msgid "Questions, corrections and contributions are welcome."
+msgstr "Perguntas, correções e contribuições são bem-vindas."
+
+#: templates/dnd/contacts/contact.html:7
+msgid ""
+"Open an issue in the project repository to report a problem or ask for "
+"access to the private database. We will agree on a private channel for the "
+"file; please do not attach it to the issue."
+msgstr ""
+"Abra uma issue no repositório para informar um problema ou pedir acesso ao "
+"banco privado. Combinaremos um canal privado para enviar o arquivo; não o "
+"anexe à issue."
+
+#: templates/dnd/contacts/contact.html:8
+#: templates/dnd/inaccurate_content.html:9
+msgid "Open a project issue"
+msgstr "Abrir uma issue do projeto"
+
+#: templates/dnd/contacts/contact.html:9
+msgid "The"
+msgstr "O"
+
+#: templates/dnd/contacts/contact.html:9
+msgid "explains how to run and host your own copy."
+msgstr "explica como executar e hospedar sua própria cópia."
+
+#: templates/dnd/contacts/contact_sent.html:6
+#: templates/dnd/inaccurate_content_sent.html:6
+msgid "Email sent"
+msgstr "E-mail enviado"
+
+#: templates/dnd/contacts/contact_sent.html:8
+#: templates/dnd/inaccurate_content_sent.html:8
+msgid "Thanks for your feedback!"
+msgstr "Obrigado pelo retorno!"
+
+#: templates/dnd/contacts/staff.html:3 templates/dnd/contacts/staff.html:5
+msgid "Project maintainer"
+msgstr "Responsável pelo projeto"
+
+#: templates/dnd/contacts/staff.html:5
+msgid "D&D Tools fork"
+msgstr "Fork do D&D Tools"
+
+#: templates/dnd/contacts/staff.html:6
+msgid "Ronassic currently maintains this fork."
+msgstr "Ronassic mantém este fork atualmente."
+
+#: templates/dnd/contacts/staff.html:7
+msgid ""
+"Ronassic has been part of Brazil's RPG community for 37 years and formerly "
+"administered SpellBrasil, once the country's largest RPG website. Today he "
+"runs a WhatsApp community of 270 members focused on D&D 3.5."
+msgstr ""
+"Ronassic tem 37 anos de trajetória na comunidade de RPG no Brasil e foi "
+"administrador do SpellBrasil, que já foi o maior site de RPG do país. Hoje "
+"mantém uma comunidade no WhatsApp com 270 membros, focada em D&D 3.5."
+
+#: templates/dnd/contacts/staff.html:8
+msgid "Email:"
+msgstr "E-mail:"
+
+#: templates/dnd/contacts/staff.html:9
+msgid "For corrections or contributions,"
+msgstr "Para correções ou contribuições,"
+
+#: templates/dnd/contacts/staff.html:9
+msgid "open a project issue"
+msgstr "abra uma issue do projeto"
+
+#: templates/dnd/creature_templates/detail.html:11
+msgid "Challenge Rating adjustment"
+msgstr "Ajuste do nível de desafio"
+
+#: templates/dnd/creature_templates/detail.html:12
+msgid "Level Adjustment"
+msgstr "Ajuste de nível"
+
+#: templates/dnd/creature_templates/index.html:8
+msgid "Search templates"
+msgstr "Buscar modelos"
+
+#: templates/dnd/creature_templates/index.html:8 templates/dnd/layout.html:34
+#: templates/dnd/search.html:3 templates/dnd/search.html:4
+#: templates/dnd/search.html:14 templates/dnd/supplemental/index.html:9
+msgid "Search"
+msgstr "Buscar"
+
+#: templates/dnd/creature_templates/index.html:11
+msgid "No creature templates found."
+msgstr "Nenhum modelo de criatura encontrado."
+
+#: templates/dnd/deities/deity_detail.html:34
+#: templates/dnd/mobile/deities/deity_detail.html:23
+msgid "Favored Weapon"
+msgstr "Arma favorita"
+
+#: templates/dnd/deities/deity_table_inner.html:8
+#: templates/dnd/mobile/deities/deity_table_inner.html:7
+msgid "Deity name"
+msgstr "Nome da divindade"
+
+#: templates/dnd/dndpaginator_navigation.html:4
+#: templates/dnd/dndpaginator_navigation.html:6
+msgid "previous"
+msgstr "anterior"
+
+#: templates/dnd/dndpaginator_navigation.html:20
+#: templates/dnd/dndpaginator_navigation.html:22
+msgid "next"
+msgstr "próxima"
+
+#: templates/dnd/dndpaginator_navigation.html:24
+#, python-format
+msgid "total %(count)s items"
+msgstr "total de %(count)s itens"
+
+#: templates/dnd/dndpaginator_navigation.html:29
+msgid "Items per page"
+msgstr "Itens por página"
+
+#: templates/dnd/feats/feat_category_detail.html:6
+#: templates/dnd/feats/feat_category_detail.html:19
+msgid "Feat Category"
+msgstr "Categoria de talento"
+
+#: templates/dnd/feats/feat_category_detail.html:10
+#: templates/dnd/feats/feat_category_list.html:12
+#: templates/dnd/mobile/feats/feat_layout.html:6
+msgid "Categories"
+msgstr "Categorias"
+
+#: templates/dnd/feats/feat_category_list.html:18
+#: templates/dnd/mobile/feats/feat_category_list.html:8
+msgid "Feat Categories"
+msgstr "Categorias de talentos"
+
+#: templates/dnd/feats/feat_category_list.html:23
+#: templates/dnd/mobile/feats/feat_category_list.html:13
+msgid "Category name"
+msgstr "Nome da categoria"
+
+#: templates/dnd/feats/feat_detail.html:36
+#: templates/dnd/mobile/feats/feat_detail.html:28
+msgid "Prerequisite"
+msgstr "Pré-requisito"
+
+#: templates/dnd/feats/feat_detail.html:57
+#: templates/dnd/mobile/feats/feat_detail.html:49
+msgid "Required for"
+msgstr "Exigido para"
+
+#: templates/dnd/feats/feat_index.html:18
+msgid "Experimental filter form"
+msgstr "Formulário experimental de filtros"
+
+#: templates/dnd/feats/feat_index.html:18
+msgid "let us know"
+msgstr "conte para nós"
+
+#: templates/dnd/feats/feat_index.html:18
+msgid "what you think about it!"
+msgstr "o que você achou!"
+
+#: templates/dnd/feats/feats_in_rulebook.html:16
+msgid "Feats in"
+msgstr "Talentos em"
+
+#: templates/dnd/filter_form.html:4 templates/dnd/spells/spell_filters.html:4
+msgid "Filters"
+msgstr "Filtros"
+
+#: templates/dnd/filter_form.html:4 templates/dnd/spells/spell_filters.html:4
+#, python-format
+msgid "%(count)s active"
+msgid_plural "%(count)s active"
+msgstr[0] "%(count)s ativo"
+msgstr[1] "%(count)s ativos"
+
+#: templates/dnd/filter_form.html:6 templates/dnd/spells/spell_filters.html:6
+msgid ""
+"These filters could not be applied. Correct the highlighted fields; the list "
+"below is unfiltered."
+msgstr ""
+"Não foi possível aplicar os filtros. Corrija os campos destacados; a lista "
+"abaixo está sem filtros."
+
+#: templates/dnd/filter_form.html:10 templates/dnd/spells/spell_filters.html:38
+msgid "Apply filters"
+msgstr "Aplicar filtros"
+
+#: templates/dnd/filter_form.html:10 templates/dnd/spells/spell_filters.html:38
+msgid "Clear all"
+msgstr "Limpar tudo"
+
+#: templates/dnd/filter_form.html:13 templates/dnd/spells/spell_filters.html:41
+msgid "Active filters"
+msgstr "Filtros ativos"
+
+#: templates/dnd/filter_form.html:14 templates/dnd/spells/spell_filters.html:42
+#, python-format
+msgid "Remove %(label)s"
+msgstr "Remover %(label)s"
+
+#: templates/dnd/filter_form.html:16
+#, python-format
+msgid "%(count)s result found."
+msgid_plural "%(count)s results found."
+msgstr[0] "%(count)s resultado encontrado."
+msgstr[1] "%(count)s resultados encontrados."
+
+#: templates/dnd/inaccurate_content.html:3
+#: templates/dnd/inaccurate_content.html:5
+msgid "Report an issue"
+msgstr "Informar um problema"
+
+#: templates/dnd/inaccurate_content.html:5
+msgid "Improve the catalog"
+msgstr "Ajude a melhorar o catálogo"
+
+#: templates/dnd/inaccurate_content.html:6
+msgid "Thank you for helping us correct the project."
+msgstr "Obrigado por ajudar a corrigir o projeto."
+
+#: templates/dnd/inaccurate_content.html:7
+msgid "Page to mention in your report:"
+msgstr "Página para mencionar no seu relato:"
+
+#: templates/dnd/inaccurate_content.html:8
+msgid ""
+"Open a GitHub issue and describe what is wrong, the rulebook and page number "
+"if available, and your proposed correction. Do not upload the private "
+"database or copyrighted source scans."
+msgstr ""
+"Abra uma issue no GitHub e descreva o problema, o livro e a página, se "
+"disponíveis, além da correção proposta. Não envie o banco privado nem cópias "
+"digitalizadas de obras protegidas."
+
+#: templates/dnd/index.html:3
+msgid "Explore the library"
+msgstr "Explore a biblioteca"
+
+#: templates/dnd/index.html:6
+msgid "The D&D reference library"
+msgstr "A biblioteca de referência de D&D"
+
+#: templates/dnd/index.html:7
+msgid "Every adventure starts with a discovery."
+msgstr "Toda aventura começa com uma descoberta."
+
+#: templates/dnd/index.html:8
+msgid ""
+"Browse spells, feats, classes and sourcebooks in a searchable catalog built "
+"for tabletop explorers."
+msgstr ""
+"Explore magias, talentos, classes e livros em um catálogo pesquisável para "
+"aventureiros de mesa."
+
+#: templates/dnd/index.html:9 templates/dnd/layout.html:30
+#: templates/dnd/search.html:6
+msgid "Search the catalog"
+msgstr "Pesquisar no catálogo"
+
+#: templates/dnd/index.html:9
+msgid "Explore rulebooks"
+msgstr "Explorar livros"
+
+#: templates/dnd/index.html:14
+msgid "Browse by category"
+msgstr "Explore por categoria"
+
+#: templates/dnd/index.html:16
+msgid "Schools, levels and sources"
+msgstr "Escolas, níveis e fontes"
+
+#: templates/dnd/index.html:17
+msgid "Options for every build"
+msgstr "Opções para cada personagem"
+
+#: templates/dnd/index.html:18
+msgid "Base and prestige classes"
+msgstr "Classes básicas e de prestígio"
+
+#: templates/dnd/index.html:19
+msgid "Origins and traits"
+msgstr "Origens e características"
+
+#: templates/dnd/index.html:20
+msgid "Creatures of the realms"
+msgstr "Criaturas dos reinos"
+
+#: templates/dnd/index.html:21
+msgid "Equipment and treasures"
+msgstr "Equipamentos e tesouros"
+
+#: templates/dnd/index.html:22
+msgid "Checks and training"
+msgstr "Testes e treinamento"
+
+#: templates/dnd/index.html:23 templates/dnd/rulebooks/edition_detail.html:18
+msgid "Browse by edition"
+msgstr "Explore por edição"
+
+#: templates/dnd/index.html:28
+msgid "Project updates"
+msgstr "Atualizações do projeto"
+
+#: templates/dnd/index.html:38
+msgid "Project update · November 15, 2026"
+msgstr "Atualização do projeto · 15 de novembro de 2026"
+
+#: templates/dnd/index.html:29
+msgid "The library is online again"
+msgstr "A biblioteca está no ar novamente"
+
+#: templates/dnd/index.html:30
+msgid ""
+"This community fork now runs on current Python, Django and MySQL. We can "
+"resume corrections and carefully reviewed D&D 3.5 additions."
+msgstr ""
+"Esta versão da comunidade usa versões atuais de Python, Django e MySQL. "
+"Podemos retomar as correções e incluir conteúdo de D&D 3.5 após revisão."
+
+#: templates/dnd/index.html:31
+msgid ""
+"The <a href=\"https://github.com/lagame/dndtools-1#readme\">README</a> "
+"explains how to run and host a copy with MySQL. To contribute or request the "
+"private database, <a href=\"https://github.com/lagame/dndtools-1/"
+"issues\">open a project issue</a>; file transfer is arranged privately."
+msgstr ""
+"O <a href=\"https://github.com/lagame/dndtools-1#readme\">README</a> explica "
+"como executar e hospedar uma cópia com MySQL. Para colaborar ou solicitar o "
+"banco privado, <a href=\"https://github.com/lagame/dndtools-1/issues\">abra "
+"uma issue</a>; a transferência do arquivo é combinada em particular."
+
+#: templates/dnd/index.html:34
+msgid "Original project archive"
+msgstr "Arquivo do projeto original"
+
+#: templates/dnd/index.html:35
+msgid ""
+"These announcements are preserved from the original project. Their team and "
+"project status information may be outdated."
+msgstr ""
+"Estes avisos foram preservados do projeto original. As informações sobre a "
+"equipe e o estado do projeto podem estar desatualizadas."
+
+#: templates/dnd/index.html:42
+msgid "About the sources"
+msgstr "Sobre as fontes"
+
+#: templates/dnd/index.html:43
+msgid ""
+"Pages identify their sourcebooks and editions. Consult the original books "
+"for authoritative rules and support their publishers."
+msgstr ""
+"As páginas identificam seus livros e edições. Consulte os livros originais "
+"para conferir as regras oficiais e apoiar seus editores."
+
+#: templates/dnd/items/item_detail.html:7
+msgid "Item"
+msgstr "Item"
+
+#: templates/dnd/items/item_detail.html:26
+#: templates/dnd/items/item_detail.html:29
+#: templates/dnd/mobile/items/item_detail.html:17
+#: templates/dnd/mobile/items/item_detail.html:20
+msgid "Price:"
+msgstr "Preço:"
+
+#: templates/dnd/items/item_statistics.html
+msgid "Price increase:"
+msgstr "Acréscimo ao preço:"
+
+#: templates/dnd/items/item_statistics.html
+msgid "Equivalent price bonus:"
+msgstr "Bônus equivalente de preço:"
+
+#: templates/dnd/items/item_statistics.html
+msgid "Not provided"
+msgstr "Não informada"
+
+#: templates/dnd/items/item_detail.html
+msgid "Edit item"
+msgstr "Editar item"
+
+#: templates/dnd/items/item_prerequisites.html
+msgid "Creation prerequisites"
+msgstr "Pré-requisitos de criação"
+
+#: templates/dnd/items/item_detail.html:32
+#: templates/dnd/mobile/items/item_detail.html:23
+msgid "Item Level:"
+msgstr "Nível do item:"
+
+#: templates/dnd/items/item_detail.html:63
+#: templates/dnd/mobile/items/item_detail.html:54
+msgid "Prerequisites:"
+msgstr "Pré-requisitos:"
+
+#: templates/dnd/items/item_detail.html:80
+#: templates/dnd/mobile/items/item_detail.html:71
+msgid "Cost to Create:"
+msgstr "Custo de criação:"
+
+#: templates/dnd/items/item_detail_enhancement.html:5
+#: templates/dnd/mobile/items/item_detail_enhancement.html:4
+msgid "Property:"
+msgstr "Propriedade:"
+
+#: templates/dnd/items/item_detail_enhancement.html:7
+#: templates/dnd/items/item_detail_magic.html:6
+#: templates/dnd/mobile/items/item_detail_enhancement.html:6
+#: templates/dnd/mobile/items/item_detail_magic.html:6
+msgid "Caster Level:"
+msgstr "Nível de conjurador:"
+
+#: templates/dnd/items/item_detail_enhancement.html:9
+#: templates/dnd/items/item_detail_magic.html:8
+#: templates/dnd/mobile/items/item_detail_enhancement.html:8
+#: templates/dnd/mobile/items/item_detail_magic.html:8
+msgid "Aura:"
+msgstr "Aura:"
+
+#: templates/dnd/items/item_detail_enhancement.html:17
+#: templates/dnd/items/item_detail_magic.html:16
+#: templates/dnd/items/item_detail_mundane.html:6
+#: templates/dnd/mobile/items/item_detail_enhancement.html:16
+#: templates/dnd/mobile/items/item_detail_magic.html:16
+#: templates/dnd/mobile/items/item_detail_mundane.html:6
+msgid "Activation:"
+msgstr "Ativação:"
+
+#: templates/dnd/items/item_detail_enhancement.html:19
+msgid "Synergy Prerequisite:"
+msgstr "Pré-requisito de sinergia:"
+
+#: templates/dnd/items/item_detail_magic.html:4
+#: templates/dnd/items/item_detail_mundane.html:4
+#: templates/dnd/mobile/items/item_detail_magic.html:4
+#: templates/dnd/mobile/items/item_detail_mundane.html:4
+msgid "Body Slot:"
+msgstr "Espaço no corpo:"
+
+#: templates/dnd/items/item_detail_magic.html:17
+#: templates/dnd/items/item_detail_mundane.html:7
+#: templates/dnd/mobile/items/item_detail_magic.html:17
+#: templates/dnd/mobile/items/item_detail_mundane.html:7
+msgid "Weight:"
+msgstr "Peso:"
+
+#: templates/dnd/items/item_list_by_rulebook.html:12
+#: templates/dnd/mobile/items/item_layout.html:6
+#: templates/dnd/mobile/skills/skill_layout.html:7
+#: templates/dnd/mobile/spells/spell_layout.html:9
+#: templates/dnd/monsters/monster_list_by_rulebook.html:12
+#: templates/dnd/races/race_list_by_rulebook.html:12
+#: templates/dnd/spells/spell_list_by_rulebook.html:12
+msgid "By Rulebooks"
+msgstr "Por livro"
+
+#: templates/dnd/items/item_list_by_rulebook.html:23
+#: templates/dnd/items/item_table.html:13
+#: templates/dnd/mobile/items/item_list_by_rulebook.html:14
+#: templates/dnd/mobile/items/item_table.html:11
+#: templates/dnd/mobile/monsters/monster_list_by_rulebook.html:14
+#: templates/dnd/mobile/monsters/monster_table.html:7
+#: templates/dnd/mobile/races/race_list_by_rulebook.html:15
+#: templates/dnd/mobile/races/race_table.html:7
+#: templates/dnd/mobile/rulebooks/edition_detail.html:14
+#: templates/dnd/mobile/rulebooks/rulebook_list.html:16
+#: templates/dnd/mobile/skills/skills_list_by_rulebook.html:14
+#: templates/dnd/mobile/spells/spell_list_by_rulebook.html:14
+#: templates/dnd/mobile/spells/spell_table.html:10
+#: templates/dnd/monsters/monster_list_by_rulebook.html:23
+#: templates/dnd/monsters/monster_table.html:8
+#: templates/dnd/races/race_list_by_rulebook.html:23
+#: templates/dnd/races/race_table.html:8
+#: templates/dnd/spells/spell_list_by_rulebook.html:23
+msgid "Rulebook name"
+msgstr "Nome do livro"
+
+#: templates/dnd/items/item_table.html:11
+msgid "Cost"
+msgstr "Custo"
+
+#: templates/dnd/items/item_table.html:12
+msgid "Slot/Property"
+msgstr "Espaço/Propriedade"
+
+#: templates/dnd/items/items_in_rulebook.html:16
+msgid "Items in"
+msgstr "Itens em"
+
+#: templates/dnd/languages/language_detail.html:26
+msgid "Races speaking this language"
+msgstr "Raças que falam este idioma"
+
+#: templates/dnd/layout.html:6
+msgid "Browse D&D spells, feats, classes, creatures, items and rulebooks."
+msgstr "Explore magias, talentos, classes, criaturas, itens e livros de D&D."
+
+#: templates/dnd/layout.html:7 templates/dnd/layout.html:46
+msgid "Home"
+msgstr "Início"
+
+#: templates/dnd/layout.html:19
+msgid "Skip to content"
+msgstr "Ir para o conteúdo"
+
+#: templates/dnd/layout.html:22
+msgid "Toggle catalog menu"
+msgstr "Alternar menu do catálogo"
+
+#: templates/dnd/layout.html:22
+msgid "Menu"
+msgstr "Menu"
+
+#: templates/dnd/layout.html:23
+msgid "D&D Tools home"
+msgstr "Página inicial do D&D Tools"
+
+#: templates/dnd/layout.html:25
+msgid "Explore the worlds of 3.5"
+msgstr "Explore os mundos da 3.5"
+
+#: templates/dnd/layout.html:27
+msgid "Language"
+msgstr "Idioma"
+
+#: templates/dnd/layout.html:28
+msgid "Theme"
+msgstr "Tema"
+
+#: templates/dnd/layout.html:28
+msgid "Site theme"
+msgstr "Tema do site"
+
+#: templates/dnd/layout.html:31
+msgid "Search spells, feats, books…"
+msgstr "Buscar magias, talentos, livros…"
+
+#: templates/dnd/layout.html:41
+msgid "Browse catalog"
+msgstr "Explorar catálogo"
+
+#: templates/dnd/layout.html:45
+msgid ""
+"This page describes D&D 3.0 material. Check whether a 3.5 edition version "
+"exists."
+msgstr ""
+"Esta página descreve material de D&D 3.0. Verifique se existe uma versão da "
+"edição 3.5."
+
+#: templates/dnd/layout.html:46
+msgid "Breadcrumbs"
+msgstr "Navegação estrutural"
+
+#: templates/dnd/layout.html:50
+msgid "Report an issue with this page"
+msgstr "Informar um problema nesta página"
+
+#: templates/dnd/layout.html:54
+msgid "Related information"
+msgstr "Informações relacionadas"
+
+#: templates/dnd/layout.html:56
+msgid "Open project"
+msgstr "Projeto aberto"
+
+#: templates/dnd/layout.html:57
+msgid "Help improve the catalog"
+msgstr "Ajude a melhorar o catálogo"
+
+#: templates/dnd/layout.html:58
+msgid ""
+"Found an error or want to contribute? Open an issue in the project "
+"repository."
+msgstr ""
+"Encontrou um erro ou quer colaborar? Abra uma issue no repositório do "
+"projeto."
+
+#: templates/dnd/layout.html:59
+msgid "Visit project issues"
+msgstr "Ver issues do projeto"
+
+#: templates/dnd/layout.html:67
+msgid "A community maintained reference for tabletop adventurers."
+msgstr ""
+"Uma referência mantida pela comunidade para aventureiros de RPG de mesa."
+
+#: templates/dnd/layout.html:68
+msgid "Footer"
+msgstr "Rodapé"
+
+#: templates/dnd/layout.html:68
+msgid "Privacy and cookies"
+msgstr "Privacidade e cookies"
+
+#: templates/dnd/layout.html:68
+msgid "Source and setup"
+msgstr "Código e instalação"
+
+#: templates/dnd/menu.html:2
+msgid "Browse the catalog"
+msgstr "Explore o catálogo"
+
+#: templates/dnd/menu.html:3
+msgid "Close menu"
+msgstr "Fechar menu"
+
+#: templates/dnd/menu.html:3
+msgid "Close"
+msgstr "Fechar"
+
+#: templates/dnd/menu.html:5
+msgid "Catalog sections"
+msgstr "Seções do catálogo"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:27
+#: templates/dnd/monsters/monster_detail.html:36
+msgid "Hit dice:"
+msgstr "Dados de vida:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:29
+#: templates/dnd/monsters/monster_detail.html:38
+msgid "Initiative:"
+msgstr "Iniciativa:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:32
+#: templates/dnd/monsters/monster_detail.html:41
+msgid "Speed:"
+msgstr "Deslocamento:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:46
+#: templates/dnd/monsters/monster_detail.html:55
+msgid "Armor class:"
+msgstr "Classe de armadura:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:51
+#: templates/dnd/monsters/monster_detail.html:60
+msgid "Base Attack/Grapple:"
+msgstr "Ataque base/Agarrar:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:53
+#: templates/dnd/monsters/monster_detail.html:62
+msgid "Attack:"
+msgstr "Ataque:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:55
+#: templates/dnd/monsters/monster_detail.html:64
+msgid "Full Attack:"
+msgstr "Ataque total:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:57
+#: templates/dnd/monsters/monster_detail.html:66
+msgid "Space/Reach:"
+msgstr "Espaço/Alcance:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:60
+#: templates/dnd/monsters/monster_detail.html:69
+msgid "Special Attacks:"
+msgstr "Ataques especiais:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:64
+#: templates/dnd/monsters/monster_detail.html:73
+msgid "Special Qualities:"
+msgstr "Qualidades especiais:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:68
+#: templates/dnd/monsters/monster_detail.html:77
+msgid "Saves:"
+msgstr "Resistências:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:78
+#: templates/dnd/monsters/monster_detail.html:87
+msgid "Abilities:"
+msgstr "Atributos:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:107
+#: templates/dnd/monsters/monster_detail.html:116
+msgid "Environment:"
+msgstr "Ambiente:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:111
+#: templates/dnd/monsters/monster_detail.html:120
+msgid "Organization:"
+msgstr "Organização:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:114
+#: templates/dnd/monsters/monster_detail.html:123
+msgid "Challenge Rating:"
+msgstr "Nível de desafio:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:117
+#: templates/dnd/monsters/monster_detail.html:126
+msgid "Treasure:"
+msgstr "Tesouro:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:125
+#: templates/dnd/monsters/monster_detail.html:134
+msgid "Advancement:"
+msgstr "Progressão:"
+
+#: templates/dnd/mobile/monsters/monster_detail.html:129
+#: templates/dnd/mobile/races/race_detail.html:60
+#: templates/dnd/monsters/monster_detail.html:138
+#: templates/dnd/races/race_detail.html:76
+msgid "Level adjustment:"
+msgstr "Ajuste de nível:"
+
+#: templates/dnd/mobile/races/race_type_index.html:8
+#: templates/dnd/mobile/races_monsters_layout.html:22
+#: templates/dnd/races/race_type_detail.html:7
+#: templates/dnd/races/race_type_index.html:6
+#: templates/dnd/races/race_type_index.html:15
+msgid "Race Types"
+msgstr "Tipos de raça"
+
+#: templates/dnd/mobile/spells/spell_descriptor_list.html:8
+#: templates/dnd/spells/spell_descriptor_detail.html:11
+#: templates/dnd/spells/spell_descriptor_list.html:11
+#: templates/dnd/spells/spell_descriptor_list.html:17
+msgid "Spell Descriptors"
+msgstr "Descritores de magia"
+
+#: templates/dnd/mobile/spells/spell_detail.html:24
+#: templates/dnd/spells/spell_detail.html:42
+msgid "Level:"
+msgstr "Nível:"
+
+#: templates/dnd/mobile/spells/spell_detail.html:32
+#: templates/dnd/mobile/spells/spell_detail.html:46
+#: templates/dnd/spells/spell_detail.html:50
+#: templates/dnd/spells/spell_detail.html:64
+msgid "Corrupt"
+msgstr "Corrupto"
+
+#: templates/dnd/mobile/spells/spell_detail.html:37
+#: templates/dnd/spells/spell_detail.html:55
+msgid "Components:"
+msgstr "Componentes:"
+
+#: templates/dnd/mobile/spells/spell_detail.html:51
+#: templates/dnd/spells/spell_detail.html:69
+msgid "Casting Time:"
+msgstr "Tempo de execução:"
+
+#: templates/dnd/mobile/spells/spell_detail.html:55
+#: templates/dnd/spells/spell_detail.html:73
+msgid "Range:"
+msgstr "Alcance:"
+
+#: templates/dnd/mobile/spells/spell_detail.html:59
+#: templates/dnd/spells/spell_detail.html:77
+msgid "Effect:"
+msgstr "Efeito:"
+
+#: templates/dnd/mobile/spells/spell_detail.html:63
+#: templates/dnd/spells/spell_detail.html:81
+msgid "Area:"
+msgstr "Área:"
+
+#: templates/dnd/mobile/spells/spell_detail.html:67
+#: templates/dnd/spells/spell_detail.html:85
+msgid "Target:"
+msgstr "Alvo:"
+
+#: templates/dnd/mobile/spells/spell_detail.html:71
+#: templates/dnd/spells/spell_detail.html:89
+msgid "Duration:"
+msgstr "Duração:"
+
+#: templates/dnd/mobile/spells/spell_detail.html:75
+#: templates/dnd/spells/spell_detail.html:93
+msgid "Saving Throw:"
+msgstr "Teste de resistência:"
+
+#: templates/dnd/mobile/spells/spell_detail.html:79
+#: templates/dnd/spells/spell_detail.html:97
+msgid "Spell Resistance:"
+msgstr "Resistência à magia:"
+
+#: templates/dnd/mobile/spells/spell_domain_list.html:8
+#: templates/dnd/spells/spell_domain_detail.html:17
+#: templates/dnd/spells/spell_domain_list.html:8
+#: templates/dnd/spells/spell_domain_list.html:18
+msgid "Spell Domains"
+msgstr "Domínios de magia"
+
+#: templates/dnd/mobile/spells/spell_school_list.html:8
+#: templates/dnd/spells/spell_school_detail.html:11
+#: templates/dnd/spells/spell_school_list.html:11
+#: templates/dnd/spells/spell_school_list.html:17
+#: templates/dnd/spells/spell_sub_school_detail.html:11
+msgid "Spell Schools"
+msgstr "Escolas de magia"
+
+#: templates/dnd/monsters/monster_kind_list.html:10
+#, python-format
+msgid "No %(label)s available."
+msgstr "Não há %(label)s disponíveis."
+
+#: templates/dnd/monsters/monsters_in_rulebook.html:7
+#: templates/dnd/monsters/monsters_in_rulebook.html:16
+msgid "Monsters in"
+msgstr "Monstros em"
+
+#: templates/dnd/navigation_nodes.html:6
+msgid "Planned"
+msgstr "Planejado"
+
+#: templates/dnd/navigation_nodes.html:7
+#, python-format
+msgid "Toggle %(label)s sections"
+msgstr "Alternar seções de %(label)s"
+
+#: templates/dnd/races/race_detail.html:24
+msgid "Illustration hidden in Simple"
+msgstr "Ilustração oculta no modo Simple"
+
+#: templates/dnd/races/race_detail.html:24
+msgid "Illustration unavailable"
+msgstr "Ilustração indisponível"
+
+#: templates/dnd/races/race_detail.html:33
+msgid "Attributes"
+msgstr "Atributos"
+
+#: templates/dnd/races/race_detail.html:37
+msgid "Size:"
+msgstr "Tamanho:"
+
+#: templates/dnd/races/race_detail.html:43
+msgid "Base speed:"
+msgstr "Deslocamento base:"
+
+#: templates/dnd/races/race_detail.html:52
+msgid "Strength:"
+msgstr "Força:"
+
+#: templates/dnd/races/race_detail.html:56
+msgid "Intelligence:"
+msgstr "Inteligência:"
+
+#: templates/dnd/races/race_detail.html:60
+msgid "Dexterity:"
+msgstr "Destreza:"
+
+#: templates/dnd/races/race_detail.html:64
+msgid "Wisdom:"
+msgstr "Sabedoria:"
+
+#: templates/dnd/races/race_detail.html:68
+msgid "Constitution:"
+msgstr "Constituição:"
+
+#: templates/dnd/races/race_detail.html:72
+msgid "Charisma:"
+msgstr "Carisma:"
+
+#: templates/dnd/races/race_detail.html:80
+msgid "Space:"
+msgstr "Espaço:"
+
+#: templates/dnd/races/race_detail.html:87
+msgid "Reach:"
+msgstr "Alcance:"
+
+#: templates/dnd/races/race_detail.html:95
+msgid "Natural armor:"
+msgstr "Armadura natural:"
+
+#: templates/dnd/races/race_detail.html:103
+msgid "Automatic languages:"
+msgstr "Idiomas automáticos:"
+
+#: templates/dnd/races/race_detail.html:115
+msgid "Favored Classes:"
+msgstr "Classes favorecidas:"
+
+#: templates/dnd/races/race_detail.html:127
+msgid "Bonus Languages:"
+msgstr "Idiomas adicionais:"
+
+#: templates/dnd/races/race_detail.html:140
+msgid "Racial Hit Dice:"
+msgstr "Dados de Vida raciais:"
+
+#: templates/dnd/races/race_detail.html:146
+msgid "Racial Base Attack:"
+msgstr "Bônus base de ataque racial:"
+
+#: templates/dnd/races/race_detail.html:152
+msgid "Racial Base Saves:"
+msgstr "Salvaguardas raciais base:"
+
+#: templates/dnd/races/race_detail.html:172
+msgid "Racial Traits"
+msgstr "Características raciais"
+
+#: templates/dnd/races/race_type_detail.html:23
+msgid "Hit Die:"
+msgstr "Dado de Vida:"
+
+#: templates/dnd/races/race_type_detail.html:29
+msgid "Base Attack:"
+msgstr "Ataque base:"
+
+#: templates/dnd/races/race_type_detail.html:32
+msgid "Fighter (as HD)"
+msgstr "Guerreiro (igual aos dados de vida)"
+
+#: templates/dnd/races/race_type_detail.html:35
+msgid "Cleric (HD x 3/4)"
+msgstr "Clérigo (dados de vida × 3/4)"
+
+#: templates/dnd/races/race_type_detail.html:38
+msgid "Wizard (HD x 1/2)"
+msgstr "Mago (dados de vida × 1/2)"
+
+#: templates/dnd/races/race_type_detail.html:43
+msgid "Fort Save:"
+msgstr "Salvaguarda de Fortitude:"
+
+#: templates/dnd/races/race_type_detail.html:45
+#: templates/dnd/races/race_type_detail.html:52
+#: templates/dnd/races/race_type_detail.html:59
+msgid "Bad"
+msgstr "Ruim"
+
+#: templates/dnd/races/race_type_detail.html:46
+#: templates/dnd/races/race_type_detail.html:53
+#: templates/dnd/races/race_type_detail.html:60
+msgid "Good"
+msgstr "Boa"
+
+#: templates/dnd/races/race_type_detail.html:50
+msgid "Reflex Save:"
+msgstr "Salvaguarda de Reflexos:"
+
+#: templates/dnd/races/race_type_detail.html:57
+msgid "Will Save:"
+msgstr "Salvaguarda de Vontade:"
+
+#: templates/dnd/races/race_type_detail.html:65
+msgid "Races with this Type"
+msgstr "Raças deste tipo"
+
+#: templates/dnd/races/race_type_table.html:10
+msgid "Hit Die"
+msgstr "Dado de Vida"
+
+#: templates/dnd/races/race_type_table.html:11
+msgid "Attack Bonus"
+msgstr "Bônus de ataque"
+
+#: templates/dnd/races/race_type_table.html:12
+msgid "Good Fort Save"
+msgstr "Boa salvaguarda de Fortitude"
+
+#: templates/dnd/races/race_type_table.html:13
+msgid "Good Reflex Save"
+msgstr "Boa salvaguarda de Reflexos"
+
+#: templates/dnd/races/race_type_table.html:14
+msgid "Good Will Save"
+msgstr "Boa salvaguarda de Vontade"
+
+#: templates/dnd/races/races_in_rulebook.html:16
+msgid "Races in"
+msgstr "Raças em"
+
+#: templates/dnd/rulebooks/edition_detail.html:18
+msgid "Game material listed for this edition."
+msgstr "Material de jogo catalogado nesta edição."
+
+#: templates/dnd/rulebooks/edition_detail.html:24
+msgid "No rulebooks are listed for this edition."
+msgstr "Não há livros catalogados para esta edição."
+
+#: templates/dnd/rulebooks/edition_list.html:23
+msgid "Edition name"
+msgstr "Nome da edição"
+
+#: templates/dnd/rulebooks/rulebook_card.html:14
+msgid "Summary pending source verification."
+msgstr "Resumo aguardando verificação da fonte."
+
+#: templates/dnd/rulebooks/rulebook_detail.html:17
+msgid "In this rulebook"
+msgstr "Neste livro"
+
+#: templates/dnd/rulebooks/rulebook_detail.html:43
+msgid "About this book"
+msgstr "Sobre este livro"
+
+#: templates/dnd/rulebooks/rulebook_detail.html:46
+msgid ""
+"A verified summary is not available yet. You can still browse the catalog "
+"entries linked to this book."
+msgstr ""
+"Ainda não há resumo verificado. Você pode consultar os registros do catálogo "
+"ligados a este livro."
+
+#: templates/dnd/rulebooks/rulebook_detail.html:50
+msgid "Publication details"
+msgstr "Dados da publicação"
+
+#: templates/dnd/rulebooks/rulebook_detail.html:59
+msgid "Bibliographic source"
+msgstr "Fonte bibliográfica"
+
+#: templates/dnd/rulebooks/rulebook_detail.html:65
+#, python-format
+msgid "Cover of %(title)s"
+msgstr "Capa de %(title)s"
+
+#: templates/dnd/rulebooks/rulebook_detail.html:66
+msgid "Cover unavailable"
+msgstr "Capa indisponível"
+
+#: templates/dnd/rulebooks/rulebook_list.html:11
+msgid "D&D reference library"
+msgstr "Biblioteca de referência de D&D"
+
+#: templates/dnd/rulebooks/rulebook_list.html:13
+msgid ""
+"Browse game material by publication type or use the filters to find a "
+"specific book."
+msgstr ""
+"Explore o material de jogo por tipo de publicação ou use os filtros para "
+"encontrar um livro."
+
+#: templates/dnd/rulebooks/rulebook_list.html:17
+msgid "Publication types"
+msgstr "Tipos de publicação"
+
+#: templates/dnd/rulebooks/rulebook_list.html:27
+msgid "No rulebooks match these filters."
+msgstr "Nenhum livro corresponde a esses filtros."
+
+#: templates/dnd/rules/condition_detail.html:7
+msgid "Condition"
+msgstr "Condição"
+
+#: templates/dnd/rules/condition_list.html:7
+msgid "Rules reference"
+msgstr "Referência de regras"
+
+#: templates/dnd/rules/condition_list.html:10
+msgid "No conditions available."
+msgstr "Nenhuma condição disponível."
+
+#: templates/dnd/rules/rule_list.html:16
+msgid "Browse conditions"
+msgstr "Ver condições"
+
+#: templates/dnd/rules/rule_table.html:7
+msgid "Rule name"
+msgstr "Nome da regra"
+
+#: templates/dnd/search.html:6
+msgid "Library"
+msgstr "Biblioteca"
+
+#: templates/dnd/search.html:7
+msgid "Find spells, feats, classes, books and more."
+msgstr "Encontre magias, talentos, classes, livros e muito mais."
+
+#: templates/dnd/search.html:9
+msgid "Search terms"
+msgstr "Termos de busca"
+
+#: templates/dnd/search.html:12
+msgid "All categories"
+msgstr "Todas as categorias"
+
+#: templates/dnd/search.html:20
+#, python-format
+msgid "%(count)s result"
+msgid_plural "%(count)s results"
+msgstr[0] "%(count)s resultado"
+msgstr[1] "%(count)s resultados"
+
+#: templates/dnd/search.html:23
+msgid "No results in this category."
+msgstr "Nenhum resultado nesta categoria."
+
+#: templates/dnd/search.html:24
+#, python-format
+msgid "See all %(count)s %(label)s →"
+msgstr "Ver todos os %(count)s resultados em %(label)s →"
+
+#: templates/dnd/search.html:25
+msgid "Search pages"
+msgstr "Páginas da busca"
+
+#: templates/dnd/search.html:32
+#, python-format
+msgid "No matches for “%(query)s”. Try another name or category."
+msgstr "Nenhum resultado para “%(query)s”. Tente outro nome ou categoria."
+
+#: templates/dnd/search.html:33
+msgid "Enter a name or description to explore the library."
+msgstr "Digite um nome ou descrição para explorar a biblioteca."
+
+#: templates/dnd/skills/skill_detail.html:48
+msgid "Required for feats"
+msgstr "Exigida por talentos"
+
+#: templates/dnd/skills/skill_in_rulebook.html:16
+msgid "Skills in"
+msgstr "Perícias em"
+
+#: templates/dnd/skills/skill_table_inner.html:8
+msgid "Skill name"
+msgstr "Nome da perícia"
+
+#: templates/dnd/skills/skill_table_inner.html:9
+msgid "Key ability"
+msgstr "Atributo-chave"
+
+#: templates/dnd/spells/spell_descriptor_detail.html:19
+msgid "Spells with"
+msgstr "Magias com"
+
+#: templates/dnd/spells/spell_detail.html:59
+msgid "Arcane Focus"
+msgstr "Foco arcano"
+
+#: templates/dnd/spells/spell_detail.html:60
+msgid "Divine Focus"
+msgstr "Foco divino"
+
+#: templates/dnd/spells/spell_detail.html:61
+msgid "Experience"
+msgstr "Experiência"
+
+#: templates/dnd/spells/spell_detail.html:62
+msgid "Meta Breath"
+msgstr "Metassopro"
+
+#: templates/dnd/spells/spell_detail.html:63
+msgid "True Name"
+msgstr "Nome verdadeiro"
+
+#: templates/dnd/spells/spell_domain_detail.html:36
+#: templates/dnd/spells/spell_domain_detail.html:44
+msgid "Deities:"
+msgstr "Divindades:"
+
+#: templates/dnd/spells/spell_domain_detail.html:50
+msgid "Other deities:"
+msgstr "Outras divindades:"
+
+#: templates/dnd/spells/spell_domain_detail.html:58
+msgid "Requirement:"
+msgstr "Exigência:"
+
+#: templates/dnd/spells/spell_domain_detail.html:78
+#: templates/dnd/spells/spell_school_detail.html:19
+#: templates/dnd/spells/spell_sub_school_detail.html:19
+#: templates/dnd/spells/spells_in_rulebook.html:16
+msgid "Spells in"
+msgstr "Magias em"
+
+#: templates/dnd/spells/spell_domain_detail.html:78
+msgid "domain"
+msgstr "domínio"
+
+#: templates/dnd/spells/spell_filters.html:15
+msgid "More spell filters"
+msgstr "Mais filtros de magias"
+
+#: templates/dnd/spells/spell_filters.html:44
+#, python-format
+msgid "%(count)s spell found."
+msgid_plural "%(count)s spells found."
+msgstr[0] "%(count)s magia encontrada."
+msgstr[1] "%(count)s magias encontradas."
+
+#: templates/dnd/spells/spell_school_list.html:27
+msgid "Spell Subschools"
+msgstr "Subescolas de magia"
+
+#: templates/dnd/spells/spell_table.html:7
+msgid "Scroll the table sideways to see all spell details."
+msgstr "Deslize a tabela para o lado para ver todos os detalhes das magias."
+
+#: templates/dnd/spells/spell_table.html:11
+msgid "Spell School"
+msgstr "Escola de magia"
+
+#: templates/dnd/spells/spell_table.html:16
+msgid "Components"
+msgstr "Componentes"
+
+#: templates/dnd/spells/spell_table.html:17
+msgid "Casting Time"
+msgstr "Tempo de execução"
+
+#: templates/dnd/static/android.html:12
+msgid "The original Android page is not available in this catalog snapshot."
+msgstr ""
+"A página original do Android não está disponível nesta cópia do catálogo."
+
+#: templates/dnd/static/android.html:12
+msgid "Check project issues for updates."
+msgstr "Consulte as issues do projeto para novidades."
+
+#: templates/dnd/supplemental/detail.html:12
+msgid "Mechanics"
+msgstr "Mecânica"
+
+#: templates/dnd/supplemental/index.html:8
+msgid "Entries are published after source and edition review."
+msgstr "Os registros são publicados após revisão da fonte e da edição."
+
+#: templates/dnd/supplemental/index.html:9
+msgid "Search names"
+msgstr "Buscar nomes"
+
+#: templates/dnd/supplemental/index.html:12
+msgid "No published entries yet."
+msgstr "Ainda não há registros publicados."
+
+#~ msgid "Rulebooks in"
+#~ msgstr "Livros em"
+
+#: dnd/supplemental/catalog.py
+msgid "Path"
+msgstr "Caminho"
+
+msgid "Grade"
+msgstr "Grau"
+
+msgid "Mystery level"
+msgstr "Nível do mistério"
+
+msgid "Invocation type"
+msgstr "Tipo de invocação"
+
+msgid "Equivalent spell level"
+msgstr "Nível de magia equivalente"
+
+msgid "Class levels"
+msgstr "Níveis por classe"
+
+msgid "Mantle levels"
+msgstr "Níveis por manto"
+
+msgid "Psionic accesses"
+msgstr "Acessos psiônicos"
+
+msgid ""
+"Use canonical English names. One line per access: class | Name | Level | Specialty | PP, "
+"or mantle | Name | Level | | PP. Omit trailing fields that do not apply."
+msgstr ""
+"Use os nomes canônicos em inglês. Preencha um acesso por linha no formato "
+"class | Nome | Nível | Especialidade | PP ou mantle | Nome | Nível | | PP. "
+"Omita os campos finais que não se aplicam."
+
+msgid "Use one access per line in the published format."
+msgstr "Preencha um acesso por linha no formato indicado."
+
+msgid "Access level and power points must be whole numbers."
+msgstr "Informe números inteiros para o nível de acesso e os pontos de poder."
+
+msgid "An access level must be from 0 to 9."
+msgstr "Informe um nível de acesso entre 0 e 9."
+
+msgid "Access power points must be from 0 to 32767."
+msgstr "Informe um custo entre 0 e 32.767 pontos de poder por acesso."
+
+msgid "Choose one existing class for each class access."
+msgstr "Selecione uma classe cadastrada para cada acesso por classe."
+
+msgid "Choose a valid Psion specialty for this class access."
+msgstr "Selecione uma especialidade válida do Psiônico para este acesso."
+
+msgid "Choose a known mantle and leave its specialty blank."
+msgstr "Selecione um manto reconhecido e deixe a especialidade em branco."
+
+msgid "Each psionic access must be unique."
+msgstr "Informe cada acesso psiônico uma única vez."
+
+msgid "Too many psionic accesses."
+msgstr "Limite de acessos psiônicos excedido."
+
+msgid "Use either psionic accesses or the legacy class levels."
+msgstr "Preencha os acessos psiônicos ou os níveis por classe do formato anterior."
+
+msgid "Enter at least one psionic access."
+msgstr "Informe pelo menos um acesso psiônico."
+
+msgid "Enter a common power point cost or a power point cost for each access."
+msgstr "Informe um custo comum em pontos de poder ou o custo de cada acesso."
+
+#, python-format
+msgid "%(access)s (%(points)s power point)"
+msgid_plural "%(access)s (%(points)s power points)"
+msgstr[0] "%(access)s (%(points)s ponto de poder)"
+msgstr[1] "%(access)s (%(points)s pontos de poder)"
+
+msgid "Discipline"
+msgstr "Disciplina"
+
+#: dnd/models.py
+msgid "Clairsentience"
+msgstr "Clarissenciência"
+
+msgid "Metacreativity"
+msgstr "Metacriatividade"
+
+msgid "Psychokinesis"
+msgstr "Psicocinese"
+
+msgid "Psychometabolism"
+msgstr "Psicometabolismo"
+
+msgid "Psychoportation"
+msgstr "Psicoportação"
+
+msgid "Telepathy"
+msgstr "Telepatia"
+
+msgid "Psion"
+msgstr "Psiônico"
+
+msgid "Wilder"
+msgstr "Instintivo"
+
+msgid "Lurk"
+msgstr "Espreitador"
+
+msgid "Psychic Warrior"
+msgstr "Guerreiro Psíquico"
+
+msgid "Egoist"
+msgstr "Egoísta"
+
+msgid "Nomad"
+msgstr "Nômade"
+
+msgid "Seer"
+msgstr "Vidente"
+
+msgid "Telepath"
+msgstr "Telepata"
+
+msgid "Shaper"
+msgstr "Modelador"
+
+msgid "Corruption and Madness"
+msgstr "Corrupção e Loucura"
+
+msgid "Ardent"
+msgstr "Ardente"
+
+msgid "Chaos"
+msgstr "Caos"
+
+msgid "Communication"
+msgstr "Comunicação"
+
+msgid "Conflict"
+msgstr "Conflito"
+
+msgid "Consumption"
+msgstr "Consumo"
+
+msgid "Creation"
+msgstr "Criação"
+
+msgid "Deception"
+msgstr "Engano"
+
+msgid "Destruction"
+msgstr "Destruição"
+
+msgid "Energy"
+msgstr "Energia"
+
+msgid "Evil"
+msgstr "Mal"
+
+msgid "Fate"
+msgstr "Destino"
+
+msgid "Freedom"
+msgstr "Liberdade"
+
+msgctxt "psionic mantle"
+msgid "Good"
+msgstr "Bem"
+
+msgid "Knowledge"
+msgstr "Conhecimento"
+
+msgid "Law"
+msgstr "Ordem"
+
+msgid "Life"
+msgstr "Vida"
+
+msgid "Light and Darkness"
+msgstr "Luz e Escuridão"
+
+msgid "Mental Power"
+msgstr "Poder Mental"
+
+msgid "Repose"
+msgstr "Repouso"
+
+msgid "The Planes"
+msgstr "Os Planos"
+
+msgid "Divine Mind"
+msgstr "Mente Divina"
+
+msgid "General Psion list"
+msgstr "Lista geral do Psiônico"
+
+msgid "Consult the power list of the class whose manifesting you advance. The progression table below specifies which levels count."
+msgstr "Consulte a lista de poderes da classe cuja manifestação você escolheu avançar. A tabela de progressão abaixo indica em quais níveis isso ocorre."
+
+msgid "Consult the class features below for psionic abilities and their uses."
+msgstr "Consulte as características de classe abaixo para saber quais habilidades psiônicas ela concede e como usá-las."
+
+msgid "Feats in this book"
+msgstr "Talentos deste livro"
+
+msgid "Psion specialty"
+msgstr "Especialidade do Psiônico"
+
+msgid "Psion specialties"
+msgstr "Especialidades do Psiônico"
+
+msgid "Mantle"
+msgstr "Manto"
+
+msgid "Mantle progression"
+msgstr "Progressão por manto"
+
+msgid "Mantles with published powers"
+msgstr "Mantos com poderes publicados"
+
+msgid "Choose a mantle your character has adopted."
+msgstr "Escolha um manto que seu personagem tenha adotado."
+
+msgid "Consult your deity’s mantles in the class description and choose one your character has adopted."
+msgstr "Consulte os mantos da sua divindade na descrição da classe e escolha um que seu personagem tenha adotado."
+
+msgid "The level links open the general list. Choose a specialty to see its exclusive powers."
+msgstr "Os links por nível abrem a lista geral. Escolha uma especialidade para consultar seus poderes exclusivos."
+
+msgid "The level links open the general Psion list. Additional discipline powers follow the Erudite acquisition rules below."
+msgstr "Os links por nível abrem a lista geral do Psiônico. Para aprender poderes adicionais de disciplina, consulte as regras do Erudito abaixo."
+
+msgid "This class learns powers from the Psychic Warrior list using its own progression."
+msgstr "Esta classe aprende poderes da lista do Guerreiro Psíquico e segue sua própria tabela de progressão."
+
+msgid "Death"
+msgstr "Morte"
+
+msgid "Force"
+msgstr "Força"
+
+msgid "Elements"
+msgstr "Elementos"
+
+msgid "Justice"
+msgstr "Justiça"
+
+msgid "Natural World"
+msgstr "Mundo Natural"
+
+msgid "Pain and Suffering"
+msgstr "Dor e Sofrimento"
+
+msgid "Physical Power"
+msgstr "Poder Físico"
+
+msgid "Time"
+msgstr "Tempo"
+
+msgid "Guardian"
+msgstr "Guardião"
+
+msgid "Power points"
+msgstr "Pontos de poder"
+
+msgid "Manifestation time"
+msgstr "Tempo de manifestação"
+
+msgid "Power resistance"
+msgstr "Resistência ao Poder"
+
+msgid "Augment"
+msgstr "Ampliar"
+
+msgid "Radius"
+msgstr "Raio"
+
+msgid "Targets"
+msgstr "Alvos"
+
+msgid "Maneuver level"
+msgstr "Nível da manobra"
+
+msgid "Maneuver type"
+msgstr "Tipo de manobra"
+
+msgid "Initiation action"
+msgstr "Ação de iniciação"
+
+msgid "Ability type"
+msgstr "Tipo de habilidade"
+
+msgid "Role"
+msgstr "Função"
+
+msgid "Uses"
+msgstr "Usos"
+
+msgid "Save DC"
+msgstr "CD de resistência"
+
+#: dnd/supplemental/forms.py
+msgid "One class per line: Class name | Level. Use the printed class and level."
+msgstr "Uma classe por linha: Nome da classe | Nível. Use a classe e o nível impressos na fonte."
+
+msgid "Use one class per line: Class name | Level."
+msgstr "Use uma classe por linha: Nome da classe | Nível."
+
+msgid "Choose an existing class and a unique level from 0 to 9."
+msgstr "Escolha uma classe existente e um nível único de 0 a 9."
+
+msgid "Too many class levels."
+msgstr "Há níveis de classe demais."
+
+msgid "Required for this catalog type."
+msgstr "Obrigatório para este tipo de catálogo."
+
+msgid "Choose a class or monster source."
+msgstr "Escolha uma classe ou criatura como origem."
+
+#: templates/dnd/supplemental/index.html
+msgid "Source-backed D&D 3.5 entries reviewed before publication."
+msgstr "Registros de D&D 3.5 com fonte verificada antes da publicação."
+
+msgid "Details"
+msgstr "Detalhes"
+
+msgid "results found."
+msgstr "resultados encontrados."
+
+msgid "Pagination"
+msgstr "Paginação"
+
+#: templates/admin/editorial/review.html
+msgid "Current value"
+msgstr "Valor atual"
+
+msgid "Proposed value"
+msgstr "Valor proposto"
+
+#: dnd/models.py
+msgid "Apprentice"
+msgstr "Aprendiz"
+
+msgid "Initiate"
+msgstr "Iniciado"
+
+msgid "Master"
+msgstr "Mestre"
+
+msgid "Least"
+msgstr "Menor"
+
+msgid "Lesser"
+msgstr "Inferior"
+
+msgid "Greater"
+msgstr "Maior"
+
+msgid "Dark"
+msgstr "Sombria"
+
+msgid "Eldritch blast"
+msgstr "Rajada mística"
+
+msgid "Eldritch essence"
+msgstr "Essência mística"
+
+msgid "Blast shape"
+msgstr "Forma da rajada"
+
+msgid "Other invocation"
+msgstr "Outra invocação"
+
+msgid "Strike"
+msgstr "Golpe"
+
+msgid "Boost"
+msgstr "Impulso"
+
+msgid "Counter"
+msgstr "Contramedida"
+
+msgid "Stance"
+msgstr "Postura"
+
+msgid "Extraordinary"
+msgstr "Extraordinária"
+
+msgid "Supernatural"
+msgstr "Sobrenatural"
+
+msgid "Spell-like"
+msgstr "Similar a magia"
+
+msgid "Special attack"
+msgstr "Ataque especial"
+
+msgid "Special quality"
+msgstr "Qualidade especial"
+
+msgid "Linked monsters must come from confirmed D&D 3.5 rulebooks."
+msgstr "Monstros vinculados precisam vir de livros confirmados de D&D 3.5."
+
+msgid "Add source-specific details"
+msgstr "Adicionar detalhes específicos da fonte"
+
+#: templates/dnd/layout.html
+msgid "Forum"
+msgstr "Fórum"
+
+msgid "Discuss this record"
+msgstr "Discutir este registro"
+
+msgid "Questions, interpretations and corrections stay connected to this catalog entry."
+msgstr "Dúvidas, interpretações e correções ficam ligadas a esta ficha do catálogo."
+
+msgid "Open the forum"
+msgstr "Abrir o fórum"
+
+msgid "Save to My D&D"
+msgstr "Salvar em Meu D&D"
+
+msgid "Discussions for this record"
+msgstr "Discussões deste registro"
+
+#: dnd/editorial.py
+msgid "New catalog entries must use a confirmed D&D 3.5 rulebook."
+msgstr "Novos registros precisam usar um livro confirmado de D&D 3.5."
+
+msgid "A catalog record with this original name already exists."
+msgstr "Já existe um registro com esse nome original no catálogo."
+
+#: dnd/models.py
+msgid "Can publish imports directly"
+msgstr "Pode publicar importações diretamente"
+
+#: dnd/editorial_views.py
+msgid "Publish validated imports directly"
+msgstr "Publicar importações validadas diretamente"
+
+msgid "Direct import also requires permission to add records."
+msgstr "A importação direta também exige permissão para incluir registros."
+
+msgid "Direct import is available for spells, feats, monsters, items, creature templates and supplemental rules only."
+msgstr "A importação direta está disponível para magias, talentos, monstros, itens, modelos de criaturas e regras suplementares."
+
+msgid "Import preview expired. Upload the file again."
+msgstr "A prévia expirou. Envie o arquivo novamente."
+
+msgid "Nothing was published: %(error)s"
+msgstr "Nenhum registro foi publicado: %(error)s"
+
+msgid "The catalog changed while publishing. Nothing was saved. Upload the file again."
+msgstr "O catálogo mudou durante a publicação. Nenhum registro foi salvo. Envie o arquivo novamente."
+
+msgid "D&D Tools: direct catalog import"
+msgstr "D&D Tools: importação direta no catálogo"
+
+msgid "%(email)s published %(count)s records in %(resource)s. Review the private editorial history."
+msgstr "%(email)s publicou %(count)s registro(s) em %(resource)s. Consulte o histórico no Espaço editorial."
+
+msgid "Records published, but the email alert could not be sent."
+msgstr "Os registros foram publicados, mas não foi possível enviar o aviso por e-mail."
+
+msgid "Published %(count)s catalog record."
+msgid_plural "Published %(count)s catalog records."
+msgstr[0] "%(count)s registro publicado no catálogo."
+msgstr[1] "%(count)s registros publicados no catálogo."
+
+msgid "Choose a UTF-8 .csv or .json file up to %(mib)s MiB."
+msgstr "Escolha um arquivo .csv ou .json em UTF-8 com até %(mib)s MiB."
+
+msgid "The file must use UTF-8 encoding."
+msgstr "O arquivo precisa estar em UTF-8."
+
+msgid "Import catalog records — %(resource)s"
+msgstr "Importar registros do catálogo — %(resource)s"
+
+#: dnd/editorial_import.py
+msgid "Invalid JSON or repeated field name."
+msgstr "JSON inválido ou nome de campo repetido."
+
+msgid "JSON must be an array of record objects."
+msgstr "O JSON precisa conter uma lista de objetos, um por registro."
+
+msgid "CSV needs unique headers including source_reference, name and rulebook."
+msgstr "O CSV precisa ter cabeçalhos sem nomes repetidos, incluindo source_reference, name e rulebook."
+
+msgid "Row %(row)s does not match the CSV header."
+msgstr "A linha %(row)s não tem o mesmo número de campos do cabeçalho CSV."
+
+msgid "The file contains fields that cannot be imported: %(fields)s"
+msgstr "O arquivo contém campos que não podem ser importados: %(fields)s"
+
+msgid "Related record “%(value)s” must have one exact match; use its ID if the name is ambiguous."
+msgstr "O valor “%(value)s” precisa corresponder a um único registro relacionado. Use o ID se houver nomes iguais."
+
+msgid "Use true or false for yes/no fields."
+msgstr "Use true ou false nos campos de sim ou não."
+
+msgid "Use text or a number, or a list for multiple related records."
+msgstr "Use texto ou número. Para vários registros relacionados, você também pode usar uma lista."
+
+msgid "The file exceeds the %(mib)s MiB limit."
+msgstr "O arquivo excede o limite de %(mib)s MiB."
+
+msgid "Import at most %(rows)s records per file."
+msgstr "Importe até %(rows)s registros por arquivo."
+
+msgid "Enter the official source and page."
+msgstr "Informe a fonte oficial e a página."
+
+msgid "The source reference may contain up to 2000 characters."
+msgstr "A referência da fonte pode ter até 2.000 caracteres."
+
+msgid "This record has a different catalog type."
+msgstr "Este registro pertence a outro tipo do catálogo."
+
+msgid "This record duplicates another entry in the file."
+msgstr "Este registro está duplicado no arquivo."
+
+msgid "Row %(row)s: %(error)s"
+msgstr "Linha %(row)s: %(error)s"
+
+msgid "Invalid CSV format."
+msgstr "Formato CSV inválido."
+
+msgid "The file has no records."
+msgstr "O arquivo não contém registros."
+
+msgid "Catalog values changed after the preview. Upload the file again."
+msgstr "Os dados do catálogo mudaram depois da prévia. Envie o arquivo novamente."
+
+#: templates/admin/editorial/catalog.html
+msgid "Import records directly"
+msgstr "Importar registros diretamente"
+
+#: templates/admin/editorial/invite.html
+msgid "Choose the resources and actions this collaborator may use. Ronassic reviews proposals before publication. An activation code will be emailed. Reinviting a pending or revoked account replaces its code and permissions."
+msgstr "Escolha os recursos e ações que o colaborador poderá usar. Ronassic revisa as propostas antes da publicação. O colaborador receberá um código de ativação por e-mail. Reenviar o convite de uma conta pendente ou revogada substitui seu código e suas permissões."
+
+#: templates/admin/editorial/review.html
+msgid "Published by direct import:"
+msgstr "Publicado por importação direta:"
+
+#: templates/admin/editorial/import.html
+msgid "Upload up to %(max_rows)s new D&D 3.5 records in one UTF-8 file of up to %(max_mib)s MiB. Enter the official book and page in source_reference. Review the preview before publishing."
+msgstr "Envie até %(max_rows)s novos registros de D&D 3.5 em um arquivo UTF-8 de até %(max_mib)s MiB. Informe o livro oficial e a página em source_reference. Confira a prévia antes de publicar."
+
+#: templates/admin/editorial/import.html
+msgid "Download an example"
+msgstr "Baixar um modelo"
+
+#: templates/admin/editorial/import.html
+msgid "Upload a file"
+msgstr "Enviar um arquivo"
+
+msgid "Replace the example values with verified data. Related records accept an exact name or numeric ID. For multiple relations, separate values with | in CSV or use a JSON array."
+msgstr "Substitua os valores do exemplo por dados conferidos. Para registros relacionados, use o nome exato ou o ID numérico. Se houver vários, separe os valores com | no CSV ou use uma lista no JSON."
+
+msgid "Download CSV example (comma)"
+msgstr "Baixar exemplo de CSV com vírgula"
+
+msgid "Download CSV example (semicolon)"
+msgstr "Baixar exemplo de CSV com ponto e vírgula"
+
+msgid "Download JSON example"
+msgstr "Baixar exemplo em JSON"
+
+msgid "CSV or JSON file"
+msgstr "Arquivo CSV ou JSON"
+
+msgid "Preview import"
+msgstr "Ver prévia da importação"
+
+msgid "Review %(count)s record before publishing"
+msgid_plural "Review %(count)s records before publishing"
+msgstr[0] "Confira %(count)s registro antes de publicar"
+msgstr[1] "Confira %(count)s registros antes de publicar"
+
+msgid "Row"
+msgstr "Linha"
+
+msgid "Source"
+msgstr "Fonte"
+
+msgid "All submitted fields"
+msgstr "Ver campos enviados"
+
+msgid "This is a preview. No record has been published yet. Check the source, fields and publication rights before publishing."
+msgstr "Esta é apenas uma prévia. Nenhum registro foi publicado. Confira a fonte, os campos e os direitos de publicação antes de publicar."
+
+msgid "Publish %(count)s record now"
+msgid_plural "Publish %(count)s records now"
+msgstr[0] "Publicar %(count)s registro agora"
+msgstr[1] "Publicar %(count)s registros agora"
+
+msgid "Waiting for validation"
+msgstr "Aguardando validação"
+
+msgid "Validating"
+msgstr "Validando"
+
+msgid "Ready to review"
+msgstr "Pronto para conferência"
+
+msgid "Waiting to publish"
+msgstr "Aguardando publicação"
+
+msgid "Publishing"
+msgstr "Publicando"
+
+msgid "Failed"
+msgstr "Falhou"
+
+msgid "Expired"
+msgstr "Expirado"
+
+msgid "Cancelled"
+msgstr "Cancelado"
+
+msgid "Your import permission has changed. Nothing was published."
+msgstr "Sua permissão de importação mudou. Nenhum registro foi publicado."
+
+msgid "The import could not be processed. Nothing was published."
+msgstr "Não foi possível processar a importação. Nenhum registro foi publicado."
+
+msgid "Finish or cancel the current batch before uploading another large file."
+msgstr "Conclua ou cancele o lote atual antes de enviar outro arquivo grande."
+
+msgid "Import batch #%(number)s"
+msgstr "Lote de importação nº %(number)s"
+
+msgid "View your latest queued batch"
+msgstr "Ver seu lote mais recente na fila"
+
+msgid "Large files run in the background. You can close the page and return to check their status."
+msgstr "Arquivos grandes são processados em segundo plano. Você pode fechar a página e voltar para acompanhar o andamento."
+
+msgid "Records validated so far"
+msgstr "Registros validados até agora"
+
+msgid "Publishing %(count)s records as a single transaction."
+msgstr "Publicando %(count)s registros em uma única transação."
+
+msgid "You can close this page. Processing continues on the server."
+msgstr "Você pode fechar esta página. O processamento continua no servidor."
+
+msgid "Refresh status"
+msgstr "Atualizar andamento"
+
+msgid "%(count)s records published and logged in the editorial history."
+msgstr "%(count)s registros publicados e anotados no histórico editorial."
+
+msgid "This preview expired. Upload the file again to review it."
+msgstr "Esta prévia expirou. Envie o arquivo novamente para conferi-lo."
+
+msgid "Cancel batch"
+msgstr "Cancelar lote"
+
+msgid "Check the names, books and sources. This preview is available for 24 hours."
+msgstr "Confira os nomes, os livros e as fontes. A prévia fica disponível por 24 horas."
+
+msgid "Another batch is publishing records in this rulebook. Try again when it finishes."
+msgstr "Outro lote está publicando registros neste livro. Tente novamente quando ele terminar."
+
+msgid "Mundane Item"
+msgstr "Item mundano"
+
+msgid "Magic Item"
+msgstr "Item mágico"
+
+msgid "Enhancement"
+msgstr "Aprimoramento"
+
+msgid "gp"
+msgstr "po"
+
+msgid "bonus"
+msgstr "bônus"
+
+msgid "DC"
+msgstr "CD"
+
+msgid "Varies"
+msgstr "Varia"
+
+msgid "pound"
+msgid_plural "pounds"
+msgstr[0] "libra"
+msgstr[1] "libras"
+
+msgid "All of these are required"
+msgstr "Cumpra todos os requisitos abaixo"
+
+msgid "At least one of these options is enough"
+msgstr "Uma destas opções já basta"
+
+msgid "The reviewed source specifies no creation prerequisites."
+msgstr "A fonte conferida indica que não há pré-requisitos de criação."
+
+msgid "Reviewed source:"
+msgstr "Fonte conferida:"
+
+msgid "Structure prerequisites"
+msgstr "Estruturar pré-requisitos"
+
+msgid "Import creation prerequisites"
+msgstr "Importar pré-requisitos de criação"
+
+msgid "Psionic power"
+msgstr "Poder psiônico"
+
+msgid "JSON objects must not contain duplicate keys."
+msgstr "O JSON não pode conter chaves duplicadas."
+
+msgid "Use a JSON file of at most 1 MiB."
+msgstr "Use um arquivo JSON de até 1 MiB."
+
+msgid "Use a valid UTF-8 JSON file."
+msgstr "Use um arquivo JSON válido em UTF-8."
+
+msgid "Invalid fields in the prerequisite data."
+msgstr "Há campos inválidos nos pré-requisitos."
+
+msgid "IDs and printed pages must be positive integers."
+msgstr "IDs e páginas impressas devem ser números inteiros positivos."
+
+msgid "A required text field is empty or invalid."
+msgstr "Um campo de texto obrigatório está vazio ou inválido."
+
+msgid "Invalid or excessively nested prerequisite expression."
+msgstr "A estrutura de pré-requisitos é inválida ou tem níveis demais."
+
+msgid "Each group must contain at least two requirements."
+msgstr "Cada grupo deve conter pelo menos dois requisitos."
+
+msgid "Unknown prerequisite type or group."
+msgstr "Tipo de pré-requisito ou grupo desconhecido."
+
+msgid "A catalog link requires a confirmed book and page."
+msgstr "Um vínculo com o catálogo exige livro e página conferidos."
+
+msgid "List the printed pages that were reviewed."
+msgstr "Informe as páginas impressas que foram conferidas."
+
+msgid "This file is not a supported item creation prerequisites file."
+msgstr "Este arquivo não está no formato aceito para pré-requisitos de criação de itens."
+
+msgid "Include between 1 and 250 items in the file."
+msgstr "Inclua de 1 a 250 itens no arquivo."
+
+msgid "Each item may only appear once in the file."
+msgstr "Cada item só pode aparecer uma vez no arquivo."
+
+msgid "Row %(row)s · %(error)s"
+msgstr "Linha %(row)s · %(error)s"
+
+msgid "Row %(row)s · Item name, book or page does not match item #%(item)s."
+msgstr "Linha %(row)s · Nome, livro ou página não corresponde ao item #%(item)s."
+
+msgid "Row %(row)s · The reviewed source book does not exist."
+msgstr "Linha %(row)s · O livro conferido não existe no catálogo."
+
+msgid "Row %(row)s · Check the confirmed reference for %(name)s."
+msgstr "Linha %(row)s · Confira a referência de %(name)s."
+
+msgid "Choose a UTF-8 .json file up to 1 MiB."
+msgstr "Escolha um arquivo .json em UTF-8 de até 1 MiB."
+
+msgid "Choose a source rulebook and enter the printed pages separated by commas."
+msgstr "Escolha o livro usado como fonte e informe as páginas impressas separadas por vírgulas."
+
+msgid "This proposal must target an item."
+msgstr "Esta proposta deve se referir a um item."
+
+msgid "The preview expired. Preview the prerequisites again."
+msgstr "A prévia expirou. Gere uma nova prévia dos pré-requisitos."
+
+msgid "The original changed after preview. Preview the prerequisites again."
+msgstr "O registro mudou depois da prévia. Gere uma nova prévia dos pré-requisitos."
+
+msgid "Add requirement"
+msgstr "Adicionar requisito"
+
+msgid "All of these requirements"
+msgstr "Todos estes requisitos"
+
+msgid "At least one of these options"
+msgstr "Pelo menos uma destas opções"
+
+msgid "Choose a rulebook"
+msgstr "Escolha um livro"
+
+msgid "Condition in Brazilian Portuguese"
+msgstr "Condição em português do Brasil"
+
+msgid "Condition in English"
+msgstr "Condição em inglês"
+
+msgid "Confirmed catalog ID (optional)"
+msgstr "ID confirmado no catálogo (opcional)"
+
+msgid "Current creation prerequisites"
+msgstr "Pré-requisitos de criação atuais"
+
+msgid "JSON file"
+msgstr "Arquivo JSON"
+
+msgid "Move down"
+msgstr "Mover para baixo"
+
+msgid "Move up"
+msgstr "Mover para cima"
+
+msgid "No creation prerequisites (checked in source)"
+msgstr "Sem pré-requisitos de criação (confirmado na fonte)"
+
+msgid "Original name"
+msgstr "Nome original"
+
+msgid "Other condition"
+msgstr "Outra condição"
+
+msgid "Preview creation prerequisites"
+msgstr "Prévia dos pré-requisitos de criação"
+
+msgid "Printed page (optional)"
+msgstr "Página impressa (opcional)"
+
+msgid "Printed pages, separated by commas"
+msgstr "Páginas impressas, separadas por vírgulas"
+
+msgid "Reference book (optional)"
+msgstr "Livro de referência (opcional)"
+
+msgid "Requirement added."
+msgstr "Requisito adicionado."
+
+msgid "Requirement moved."
+msgstr "Requisito movido."
+
+msgid "Requirement removed."
+msgstr "Requisito removido."
+
+msgid "Requirement type"
+msgstr "Tipo de requisito"
+
+msgid "Source rulebook"
+msgstr "Livro usado como fonte"
+
+msgid "Structure creation prerequisites"
+msgstr "Estruturar pré-requisitos de criação"
+
+msgid "The group editor needs JavaScript. You can still propose a JSON file."
+msgstr "O editor de grupos requer JavaScript. Você também pode enviar uma proposta por arquivo JSON."
+
+msgid "The published groups need a new source check. The public page shows the original prerequisites in the meantime."
+msgstr "Os grupos publicados precisam de nova conferência na fonte. Enquanto isso, a ficha pública mostra os pré-requisitos originais."
+
+msgid "Upload prerequisite groups"
+msgstr "Enviar grupos de pré-requisitos"
+
+msgid "Use groups to show which conditions are required together and which may be alternatives. Check the printed source before submitting."
+msgstr "Use grupos para indicar quais condições precisam ser cumpridas juntas e quais são alternativas. Confira a fonte impressa antes de enviar."
+
+msgid "Use the example to prepare a UTF-8 JSON file for up to 250 existing items, with a maximum size of 1 MiB."
+msgstr "Use o exemplo para preparar um arquivo JSON em UTF-8 com até 250 itens já cadastrados e no máximo 1 MiB."
+
+msgid "Row %(row)s · The reviewed source is from a different rules edition."
+msgstr "Linha %(row)s · A fonte conferida é de outra edição das regras."
+
+msgid "Row %(row)s · Include the item’s printed page in the reviewed source."
+msgstr "Linha %(row)s · Inclua a página impressa do item na fonte conferida."
+
+msgid "These requirements apply to creation. See the rules for using the item."
+msgstr "Estes requisitos são para criar. Para saber como usar o item, consulte as regras."
+
+#, python-format
+msgctxt "typed feat prerequisite"
+msgid "Character Level %s"
+msgstr "Nível de personagem %s"
+
+#, python-format
+msgctxt "typed feat prerequisite"
+msgid "STR %s"
+msgstr "Força %s"
+
+#, python-format
+msgctxt "typed feat prerequisite"
+msgid "DEX %s"
+msgstr "Destreza %s"
+
+#, python-format
+msgctxt "typed feat prerequisite"
+msgid "WIS %s"
+msgstr "Sabedoria %s"
+
+msgid "Mantles"
+msgstr "Mantos"
+
+#, python-format
+msgid "Powers (%(mantle)s)"
+msgstr "Poderes (%(mantle)s)"
+
+msgid "Powers of this mantle"
+msgstr "Poderes deste manto"

@@ -1,16 +1,19 @@
+{% load catalog_i18n %}
+{% load i18n %}
+{% load catalog_sort %}
 {{ paginator.print_navigation }}
 
-<table class="common">
+<table class="common catalog-sortable" tabindex="0">
 <tr>
-  <th>Feat name</th>
-  <th>Short description</th>
-  <th>Rulebook</th>
+  {% sortable_header paginator 'name' 'Feat name' %}
+  {% sortable_header paginator 'description' 'Short description' %}
+  {% sortable_header paginator 'book' 'Rulebook' %}
 </tr>
 {% for feat in feat_list %}
     <tr>
-        <td><a href="{{ feat.get_absolute_url }}">{{ feat.name }}</a></td>
-        <td title="{{ feat.description }}">{{ feat.description|truncatewords:10 }}</td>
-        <td><a href="{{ feat.rulebook.get_absolute_url }}">{{ feat.rulebook.name }}</a></td>
+        <td><a href="{{ feat.get_absolute_url }}">{% localized feat 'name' %}</a></td>
+        {% localized feat 'description' as feat_description %}<td title="{{ feat_description }}">{{ feat_description|truncatewords:10 }}</td>
+        <td><a href="{{ feat.rulebook.get_absolute_url }}">{% localized feat.rulebook 'name' %}</a></td>
     </tr>
 {% endfor %}
 </table>

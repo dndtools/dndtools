@@ -1,12 +1,15 @@
+{% load catalog_i18n %}
+{% load catalog_sort %}
+{% load i18n %}
 {{ paginator.print_navigation }}
 
-<table class="common">
+<table class="common catalog-sortable" tabindex="0">
     <tr>
-        <th>Language name</th>
+        {% sortable_header paginator 'name' 'Language name' %}
     </tr>
     {% for language in language_list %}
         <tr>
-            <td><a href="{{ language.get_absolute_url }}">{{ language.name }}</a></td>
+            <td><a href="{{ language.get_absolute_url }}">{% localized language 'name' %}</a></td>
         </tr>
     {% endfor %}
 </table>

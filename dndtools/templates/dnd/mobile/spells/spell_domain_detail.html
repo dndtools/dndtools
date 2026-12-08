@@ -1,4 +1,6 @@
 {% extends "dnd/mobile/spells/spell_layout.html" %}
+{% load i18n %}
+{% load catalog_html %}
 
 {% block title %}{{ spell_domain.name }}{% endblock %}
 
@@ -38,13 +40,13 @@
     {% if selected_variant.granted_power_html %}
         <h4>Granted power{% if selected_variant.granted_power_type %} ({{ selected_variant.granted_power_type }}){% endif %}</h4>
         <div class="nice-textile">
-            {{ selected_variant.granted_power_html|safe }}
+            {{ selected_variant.granted_power_html|safe_catalog_html }}
         </div>
     {% endif %}
 {% endif %}
 
 {% if other_variants %}
-    <h3>Also appears in</h3>
+    <h3>{% translate 'Also appears in' %}</h3>
     <ol>
         {% for variant in other_variants %}
             <li><a href="{{ variant.get_absolute_url_mobile }}">{{ variant.rulebook.name }}</a></li>

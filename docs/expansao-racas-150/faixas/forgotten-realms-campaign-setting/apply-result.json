@@ -1,0 +1,257 @@
+{
+  "book": "Forgotten Realms Campaign Setting",
+  "book_id": 19,
+  "created": 22,
+  "translated": 23,
+  "skipped_existing_en": 1,
+  "relations": 26,
+  "results": [
+    {
+      "name": "Aasimar",
+      "pk": 104,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/aasimar-2--104/"
+    },
+    {
+      "name": "Aasimar",
+      "pk": 104,
+      "action": "translated"
+    },
+    {
+      "name": "Air Genasi",
+      "pk": 105,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/air-genasi--105/"
+    },
+    {
+      "name": "Air Genasi",
+      "pk": 105,
+      "action": "translated"
+    },
+    {
+      "name": "Deep Gnome",
+      "pk": 106,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/deep-gnome--106/"
+    },
+    {
+      "name": "Deep Gnome",
+      "pk": 106,
+      "action": "translated"
+    },
+    {
+      "name": "Drow",
+      "pk": 107,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/drow-2--107/"
+    },
+    {
+      "name": "Drow",
+      "pk": 107,
+      "action": "translated"
+    },
+    {
+      "name": "Earth Genasi",
+      "pk": 108,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/earth-genasi--108/"
+    },
+    {
+      "name": "Earth Genasi",
+      "pk": 108,
+      "action": "translated"
+    },
+    {
+      "name": "Fire Genasi",
+      "pk": 109,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/fire-genasi--109/"
+    },
+    {
+      "name": "Fire Genasi",
+      "pk": 109,
+      "action": "translated"
+    },
+    {
+      "name": "Ghostwise Halfling",
+      "pk": 110,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/ghostwise-halfling--110/"
+    },
+    {
+      "name": "Ghostwise Halfling",
+      "pk": 110,
+      "action": "translated"
+    },
+    {
+      "name": "Gold Dwarf",
+      "pk": 111,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/gold-dwarf--111/"
+    },
+    {
+      "name": "Gold Dwarf",
+      "pk": 111,
+      "action": "translated"
+    },
+    {
+      "name": "Gray Dwarf",
+      "pk": 112,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/gray-dwarf--112/"
+    },
+    {
+      "name": "Gray Dwarf",
+      "pk": 112,
+      "action": "translated"
+    },
+    {
+      "name": "Half-Elf",
+      "pk": 113,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/half-elf-2--113/"
+    },
+    {
+      "name": "Half-Elf",
+      "pk": 113,
+      "action": "translated"
+    },
+    {
+      "name": "Half-Orc",
+      "pk": 114,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/half-orc-2--114/"
+    },
+    {
+      "name": "Half-Orc",
+      "pk": 114,
+      "action": "translated"
+    },
+    {
+      "name": "Half-moon elf",
+      "pk": 19,
+      "action": "translated"
+    },
+    {
+      "name": "Human",
+      "pk": 115,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/human-2--115/"
+    },
+    {
+      "name": "Human",
+      "pk": 115,
+      "action": "translated"
+    },
+    {
+      "name": "Lightfoot Halfling",
+      "pk": 116,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/lightfoot-halfling--116/"
+    },
+    {
+      "name": "Lightfoot Halfling",
+      "pk": 116,
+      "action": "translated"
+    },
+    {
+      "name": "Moon Elf",
+      "pk": 117,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/moon-elf--117/"
+    },
+    {
+      "name": "Moon Elf",
+      "pk": 117,
+      "action": "translated"
+    },
+    {
+      "name": "Rock Gnome",
+      "pk": 118,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/rock-gnome--118/"
+    },
+    {
+      "name": "Rock Gnome",
+      "pk": 118,
+      "action": "translated"
+    },
+    {
+      "name": "Shield Dwarf",
+      "pk": 119,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/shield-dwarf--119/"
+    },
+    {
+      "name": "Shield Dwarf",
+      "pk": 119,
+      "action": "translated"
+    },
+    {
+      "name": "Strongheart Halfling",
+      "pk": 120,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/strongheart-halfling--120/"
+    },
+    {
+      "name": "Strongheart Halfling",
+      "pk": 120,
+      "action": "translated"
+    },
+    {
+      "name": "Sun Elf",
+      "pk": 121,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/sun-elf--121/"
+    },
+    {
+      "name": "Sun Elf",
+      "pk": 121,
+      "action": "translated"
+    },
+    {
+      "name": "Tiefling",
+      "pk": 122,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/tiefling-2--122/"
+    },
+    {
+      "name": "Tiefling",
+      "pk": 122,
+      "action": "translated"
+    },
+    {
+      "name": "Water Genasi",
+      "pk": 123,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/water-genasi--123/"
+    },
+    {
+      "name": "Water Genasi",
+      "pk": 123,
+      "action": "translated"
+    },
+    {
+      "name": "Wild Elf",
+      "pk": 124,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/wild-elf-2--124/"
+    },
+    {
+      "name": "Wild Elf",
+      "pk": 124,
+      "action": "translated"
+    },
+    {
+      "name": "Wood Elf",
+      "pk": 125,
+      "action": "created",
+      "url": "/races/forgotten-realms-campaign-setting--19/wood-elf-2--125/"
+    },
+    {
+      "name": "Wood Elf",
+      "pk": 125,
+      "action": "translated"
+    }
+  ]
+}

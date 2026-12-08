@@ -1,0 +1,19 @@
+{
+  "rulebook": "Savage Species",
+  "rows": [
+    {
+      "name": "Half-ogre",
+      "name_pt": "Meio-ogro",
+      "description": "Meio-ogros são mais altos que humanos ou meio-orcs, mas não tão altos quanto ogros de sangue puro. A cor da pele varia do amarelo-opaco ao marrom-opaco. Suas peles espessas apresentam manchas de saliências escuras e verrucosas, e em geral têm cabelo escuro.",
+      "racial_traits": "* Visão no escuro: Meio-ogros têm visão no escuro com alcance de 18 m.\n\n* Sangue de Gigante: Para todas as habilidades e efeitos especiais, um meio-ogro é considerado um gigante. Meio-ogros podem usar armas de gigante e itens mágicos com poderes racialmente específicos de gigante como se fossem gigantes.",
+      "combat": ""
+    },
+    {
+      "name": "Pixie (Sprite)",
+      "name_pt": "Pixie (Sprite)",
+      "description": "Pixies são trapaceiros e gostam muito de desencaminhar viajantes, mas alguns escapam dessa mentalidade simples e tentam aprender mais sobre o mundo, buscar grandes tesouros ou vingar um insulto particular a si mesmos, ao seu povo ou à sua terra natal. Com a capacidade natural de voar, perceber pensamentos, perturbar a magia inimiga e ficar invisíveis, pixies são criaturas formidáveis quando enfurecidas. São boas escolhas para jogadores que gostam de personagens maliciosos e querem alguma magia para executar seus planos.\n\nApesar do tamanho, pixies adultas podem ser muito perigosas. Seus poderes mágicos e o alto número de pontos de perícia e talentos são responsáveis pelo ECL total de 5, mas seus baixos Dados de Vida são o maior ponto fraco. A classe é construída em torno do escalonamento das habilidades semelhantes a magia, e a invisibilidade natural só é introduzida no 4º nível. No nível mais alto da classe estão as habilidades semelhantes a magia mais poderosas e a resistência à magia.",
+      "racial_traits": "* Como criaturas Pequenas, pixies recebem um bônus de tamanho de +1 na Classe de Armadura, um bônus de tamanho de +1 nas jogadas de ataque e um bônus de tamanho de +4 em testes de Esconder-se, mas devem usar armas menores do que as de criaturas Médias, e seus limites de levantamento e carga são três quartos dos de personagens Médios.\n\n* Visão na penumbra: Pixies enxergam o dobro da distância de um humano sob luz das estrelas, luar, tocha e condições semelhantes de iluminação precária. Conservam a capacidade de distinguir cor e detalhes nessas condições.\n\n* Perícias: bônus racial de +2 em testes de Ouvir, Procurar e Observar.\n\n* Idiomas Automáticos: Comum e Silvestre.",
+      "combat": ""
+    }
+  ]
+}
