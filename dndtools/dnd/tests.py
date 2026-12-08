@@ -24,7 +24,8 @@ from django.utils.html import strip_tags
 
 from dnd.models import (
     CharacterClass, CharacterClassVariant, DndEdition, Domain, DomainVariant, Feat, FeatCategory,
-    Item, ItemActivationType, ItemAuraType, ItemProperty, ItemSlot, MonsterSubtype, MonsterType, PublishedTranslation, Race, RaceSize,
+    Item, ItemActivationType, ItemAuraType, ItemProperty, ItemSlot, Monster, MonsterSubtype, MonsterType,
+    PublishedTranslation, Race, RaceSize,
     NewsEntry, RuleCondition, Rulebook, Spell, SpellClassLevel, SpellDescriptor, SpellDomainLevel, SpellSchool, StaticPage,
     SupplementalEntry, TextFeatPrerequisite,
 )
@@ -561,7 +562,7 @@ class CatalogSmokeTests(TestCase):
         path = item.get_absolute_url()
         english = self.client.get(path).content.decode()
         for value in ('Stamina', 'Enhancement', 'Armor', 'Faint', 'Evocation',
-                      'Standard (command)', '+8,000 gp', '5th', 'DC 17',
+                      'Standard (command)', '+8,000 gp', '5th', 'DC&nbsp;17',
                       'This armor looks sturdy.', 'It grants a +1 bonus.',
                       '4,000 gp, 320 XP, 8 days.'):
             self.assertIn(value, english)
@@ -577,7 +578,7 @@ class CatalogSmokeTests(TestCase):
         self.assertContains(response_pt, f'href="/pt-br{book.dnd_edition.get_absolute_url()}"')
         self.assertRegex(portuguese, r'Test Handbook</a>,\s*p\. 15')
         for value in ('Vigor', 'Aprimoramento', 'Armadura', 'Fraca', 'Evocação',
-                      'Padrão (comando)', '+8.000 po', '5º', 'CD 17',
+                      'Padrão (comando)', '+8.000 po', '5º', 'CD&nbsp;17',
                       '<i>Esta armadura parece resistente.</i>',
                       'Ela concede um bônus de +1.', '4.000 po, 320 XP, 8 dias.'):
             self.assertIn(value, portuguese)
@@ -1226,3 +1227,55 @@ class CatalogSmokeTests(TestCase):
         race.refresh_from_db()
         self.assertEqual(race.image.name, 'race/missing.jpg')
         self.assertIn('Corrected racial rule.', race.racial_traits_html)
+
+    def test_monster_image_upload_uses_supported_pillow_resampling(self):
+        size = RaceSize.objects.create(name='Medium', order=1)
+        monster_type = MonsterType.objects.create(name='Outsider', slug='outsider')
+        buffer = BytesIO()
+        Image.new('RGB', (600, 600), color='green').save(buffer, format='JPEG')
+        upload = SimpleUploadedFile('portrait.jpg', buffer.getvalue(), content_type='image/jpeg')
+        with TemporaryDirectory() as media_dir, override_settings(MEDIA_ROOT=media_dir), \
+                patch.object(project_settings, 'MEDIA_ROOT', media_dir):
+            monster = Monster.objects.create(
+                rulebook=self.spell.rulebook, size=size, type=monster_type,
+                name='Test Monster', slug='test-monster', hit_dice='1d8+0 (4 hp)',
+                initiative=0, armor_class='10', base_attack=0, grapple=0,
+                attack='slam +0 melee (1d4)', full_attack='slam +0 melee (1d4)',
+                space=5, reach=5, fort_save=0, reflex_save=0, will_save=0,
+                str=10, dex=10, con=10, int=10, wis=10, cha=10, challenge_rating=1,
+                image=upload)
+            self.assertEqual(monster.image.name, f'monster/{monster.pk}.jpg')
+            with Image.open(monster.image.path) as saved:
+                self.assertEqual(saved.size, (500, 500))
+            detail = self.client.get(monster.get_absolute_url())
+            self.assertContains(detail, 'class="monster-profile monster-profile-illustrated"')
+            self.assertContains(detail, '<figure class="monster-portrait">')
+            self.assertContains(detail, 'class="monster-details"')
+            self.assertContains(detail, f'data-theme-src="/media/monster/{monster.pk}.jpg"')
+            self.assertContains(detail, 'Illustration hidden in Simple')
+            self.assertContains(detail, f'<noscript><img src="/media/monster/{monster.pk}.jpg"')
+            replacement = BytesIO()
+            Image.new('RGB', (800, 400), color='orange').save(replacement, format='JPEG')
+            monster.image = SimpleUploadedFile('replacement.jpg', replacement.getvalue(), content_type='image/jpeg')
+            monster.save()
+            with Image.open(monster.image.path) as saved:
+                self.assertEqual(saved.size, (500, 250))
+
+    def test_monster_text_update_does_not_require_or_rewrite_existing_image(self):
+        size = RaceSize.objects.create(name='Medium', order=1)
+        monster_type = MonsterType.objects.create(name='Undead', slug='undead')
+        monster = Monster.objects.create(
+            rulebook=self.spell.rulebook, size=size, type=monster_type,
+            name='Text Monster', slug='text-monster', hit_dice='1d12 (6 hp)',
+            initiative=0, armor_class='10', base_attack=0, grapple=0,
+            attack='slam +0 melee (1d4)', full_attack='slam +0 melee (1d4)',
+            space=5, reach=5, fort_save=0, reflex_save=0, will_save=0,
+            str=10, dex=10, int=10, wis=10, cha=10, challenge_rating=1)
+        Monster.objects.filter(pk=monster.pk).update(image='monster/missing.jpg')
+        monster.refresh_from_db()
+        monster.description = 'Corrected monster lore.'
+        with patch('dnd.models.Image.open', side_effect=AssertionError('Text update touched image')):
+            monster.save()
+        monster.refresh_from_db()
+        self.assertEqual(monster.image.name, 'monster/missing.jpg')
+        self.assertIn('Corrected monster lore.', monster.description_html)

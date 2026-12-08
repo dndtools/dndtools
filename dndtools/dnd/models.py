@@ -1604,9 +1604,35 @@ class Monster(models.Model):
         blank=True,
     )
 
+    # noinspection PyMethodParameters,PyUnusedLocal
+    def image_filename(instance, filename):
+        return 'monster/%d.jpg' % instance.id
+
+    image = models.ImageField(
+        upload_to=image_filename,
+        blank=True,
+        null=True,
+        help_text='auto-resized to 500px * 500px max, jpeg only plz.',
+    )
+
     def save(self, *args, **kwargs):
         update_html_cache_attributes(self, 'description', 'combat')
-        super(Monster, self).save(*args, **kwargs)
+        resize_image = bool(self.image and not self.image._committed)
+        pending_image = self.image if self.image and not self.pk and not self.image._committed else None
+        with transaction.atomic():
+            if pending_image:
+                self.image = None
+            super(Monster, self).save(*args, **kwargs)
+            if pending_image:
+                self.image = pending_image
+                super(Monster, self).save(update_fields=['image'])
+
+            # resize
+            if resize_image:
+                filename = self.image.path
+                with Image.open(filename) as image:
+                    image.thumbnail((500, 500), Image.Resampling.LANCZOS)
+                    image.save(filename)
 
     class Meta:
         unique_together = (("name", "rulebook",))

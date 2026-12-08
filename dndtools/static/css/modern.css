@@ -92,20 +92,21 @@ pre { max-width: 100%; overflow-x: auto; }
 .main-content .nice-textile p { margin-bottom: 1rem; }
 .main-content .left { float: left; margin: 0 1rem 1rem 0; }
 .main-content .right { float: right; margin: 0 0 1rem 1rem; }
-.race-portrait { margin: 0 0 1rem; text-align: center; }
-.race-portrait img { max-height: 13rem; vertical-align: top; }
-.race-portrait .image-placeholder { width: fit-content; min-height: 0; }
-.race-details { min-width: 0; }
+.race-portrait, .monster-portrait { margin: 0 0 1rem; text-align: center; }
+.race-portrait img, .monster-portrait img { max-height: 13rem; vertical-align: top; }
+.race-portrait .image-placeholder, .monster-portrait .image-placeholder { width: fit-content; min-height: 0; }
+.race-details, .monster-details { min-width: 0; }
 @media (min-width: 48rem) {
-  html:not([data-theme="simple"]) .race-profile-illustrated {
+  html:not([data-theme="simple"]) .race-profile-illustrated,
+  html:not([data-theme="simple"]) .monster-profile-illustrated {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 32%);
     column-gap: clamp(1rem, 3vw, 2.5rem);
     align-items: start;
   }
-  .race-portrait { grid-column: 2; grid-row: 1 / 3; }
-  .race-portrait img { max-height: 30rem; }
-  .race-details { grid-column: 1; }
+  .race-portrait, .monster-portrait { grid-column: 2; grid-row: 1 / 3; }
+  .race-portrait img, .monster-portrait img { max-height: 30rem; }
+  .race-details, .monster-details { grid-column: 1; }
 }
 .main-content .small { font-size: .78em; color: var(--muted); }
 .main-content .disabled { color: #8b97a1; }

@@ -3,16 +3,29 @@
 {% load catalog_html %}
 
 {% load custom_filters %}
+{% load custom_tags %}
 
 {% block title %}{{ monster.name }} &ndash; Monster{% endblock %}
 
 {% block content %}
+{% available_catalog_image monster.image as portrait_url %}
 
     <h2>{{ monster.name }}</h2>
     (
     <a href="{{ rulebook.get_absolute_url_mobile }}">{{ rulebook.name }}</a>{% if monster.page != None %},  p. {{ monster.page }}{% endif %})
     <br/>
     <br/>
+    {% if monster.image %}
+      <figure class="monster-portrait">
+        {% if portrait_url %}
+          <img data-theme-src="{{ portrait_url }}" loading="lazy" alt="{{ monster.name }}">
+          <span class="image-placeholder theme-image-placeholder">{% translate 'Illustration hidden in Simple' %}</span>
+          <noscript><img src="{{ portrait_url }}" alt="{{ monster.name }}"></noscript>
+        {% else %}
+          <span class="image-placeholder" role="img" aria-label="{% translate 'Illustration unavailable' %}">{% translate 'Illustration unavailable' %}</span>
+        {% endif %}
+      </figure>
+    {% endif %}
 
     <div class="close-paragraphs">
         <p>

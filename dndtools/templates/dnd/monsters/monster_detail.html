@@ -3,6 +3,7 @@
 {% load catalog_html i18n %}
 
 {% load custom_filters %}
+{% load custom_tags %}
 
 {% block title %}{% localized monster 'name' %} &ndash; {% translate 'Monster' %}{% endblock %}
 {% block meta_description %}{% localized monster 'name' %} · {% translate 'Monster' %} · {% localized rulebook 'name' %} · D&amp;D Tools{% endblock %}
@@ -17,13 +18,26 @@
 {% block admin_edit %}<a href="{% url 'admin:dnd_monster_change' monster.id %}">{% translate 'EDIT' %}</a>{% endblock %}
 
 {% block content %}
-
+{% available_catalog_image monster.image as portrait_url %}
+<div class="monster-profile{% if portrait_url %} monster-profile-illustrated{% endif %}">
+  <header>
     <h2>{% localized monster 'name' %}</h2>{% if monster.original_english_name %}<p class="original-name">{% translate 'Original EN' %}: {{ monster.original_english_name }}</p>{% endif %}
-    (
+    <p>(
     <a href="{{ rulebook.get_absolute_url }}">{% localized rulebook 'name' %}</a>{% if monster.page != None %},  p. {{ monster.page }}{% endif %})
-    <br/>
-    <br/>
-
+    )</p>
+  </header>
+    {% if monster.image %}
+      <figure class="monster-portrait">
+        {% if portrait_url %}
+          <img data-theme-src="{{ portrait_url }}" loading="lazy" alt="{% localized monster 'name' %}">
+          <span class="image-placeholder theme-image-placeholder">{% translate 'Illustration hidden in Simple' %}</span>
+          <noscript><img src="{{ portrait_url }}" alt="{% localized monster 'name' %}"></noscript>
+        {% else %}
+          <span class="image-placeholder" role="img" aria-label="{% translate 'Illustration unavailable' %}">{% translate 'Illustration unavailable' %}</span>
+        {% endif %}
+      </figure>
+    {% endif %}
+  <div class="monster-details">
     <div class="close-paragraphs">
         <p>
             <strong>{{ monster.size }} <a href="{{ monster.type.get_absolute_url }}">{% localized monster.type 'name' %}</a>
@@ -150,5 +164,7 @@
 
         {{ monster.combat_html|safe_catalog_html }}
     </div>
+  </div>
+</div>
 
 {% endblock %}
